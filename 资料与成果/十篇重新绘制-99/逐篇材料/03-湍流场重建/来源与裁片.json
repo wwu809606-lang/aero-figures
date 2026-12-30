@@ -1,0 +1,182 @@
+{
+ "revision": "449835e76a2b35f24f066e4aa769ea23d3018ab6",
+ "sources": {
+  "K1.py": {
+   "path": "ConditionalDiffusionGeneration/src/guided_diffusion/condition_methods.py",
+   "sha256": "4b002b8fe1184efc74046244f9e9522d418c91461a51f88a9e21b2f1f1f94c85",
+   "clean": "1f5d46268196b642c85a33a08b5389e5cba8cdde9cbbc7361dbfe42bc27b6d99",
+   "lines": 123,
+   "url": "https://github.com/jx-wang-s-group/CoNFiLD/blob/449835e76a2b35f24f066e4aa769ea23d3018ab6/ConditionalDiffusionGeneration/src/guided_diffusion/condition_methods.py"
+  },
+  "K2.py": {
+   "path": "ConditionalDiffusionGeneration/src/guided_diffusion/gaussian_diffusion.py",
+   "sha256": "d2a6e2c05832d5d5e664d51b6ae997d9c55687551211bb06d387791fafe4de55",
+   "clean": "2f80195a615b7b3d03d67457e54137b05c7e07d6192adeaab995a11d524f5355",
+   "lines": 282,
+   "url": "https://github.com/jx-wang-s-group/CoNFiLD/blob/449835e76a2b35f24f066e4aa769ea23d3018ab6/ConditionalDiffusionGeneration/src/guided_diffusion/gaussian_diffusion.py"
+  },
+  "K3.py": {
+   "path": "ConditionalDiffusionGeneration/src/guided_diffusion/measurements.py",
+   "sha256": "9269ef5b464af080de0f9eb65f687103e6a3da2cd51b067c375add894485e5c2",
+   "clean": "eb9bde524e0e0a519cb6b43cb2325a730ab3523dad73b775dbcd18252480c18f",
+   "lines": 231,
+   "url": "https://github.com/jx-wang-s-group/CoNFiLD/blob/449835e76a2b35f24f066e4aa769ea23d3018ab6/ConditionalDiffusionGeneration/src/guided_diffusion/measurements.py"
+  },
+  "K4.py": {
+   "path": "ConditionalNeuralField/cnf/components.py",
+   "sha256": "b9b0ef204f96d4311150d1e583a6fb146022499148c5532417057dbaddb3a991",
+   "clean": "fc3d179683c7eaaa0c725880f4d0b63d0eff9de0e407873d6126d1436337e5ae",
+   "lines": 261,
+   "url": "https://github.com/jx-wang-s-group/CoNFiLD/blob/449835e76a2b35f24f066e4aa769ea23d3018ab6/ConditionalNeuralField/cnf/components.py"
+  },
+  "K5.py": {
+   "path": "ConditionalNeuralField/cnf/inference_function.py",
+   "sha256": "a4d8b153abdfefe6c3e3ebe30890ad52f47d35197f1e7e347cb76464e1fae0f1",
+   "clean": "08b1d5fc01c6bdab1ce888ed4b900e6389e19959dd6a4719b806e575a829fcbd",
+   "lines": 51,
+   "url": "https://github.com/jx-wang-s-group/CoNFiLD/blob/449835e76a2b35f24f066e4aa769ea23d3018ab6/ConditionalNeuralField/cnf/inference_function.py"
+  },
+  "K6.py": {
+   "path": "ConditionalNeuralField/cnf/nf_networks.py",
+   "sha256": "58881d060e861d72301f203add9b43a5d859db798eba4a8da3c9531080de759f",
+   "clean": "3b401ca599dfcfa45ae5b6739b0826d8f306c1facfb54821efb36504ef89d32b",
+   "lines": 503,
+   "url": "https://github.com/jx-wang-s-group/CoNFiLD/blob/449835e76a2b35f24f066e4aa769ea23d3018ab6/ConditionalNeuralField/cnf/nf_networks.py"
+  },
+  "K7.py": {
+   "path": "ConditionalNeuralField/cnf/utils/normalize.py",
+   "sha256": "d201ad6f449bf4a42d3884f7ebfe55d478bb8f0e079b36e489a6ba172d860f3b",
+   "clean": "1754038824d6ef06dfb86fb4185c6823235a920a9835e05663418ca5fac9e4c6",
+   "lines": 144,
+   "url": "https://github.com/jx-wang-s-group/CoNFiLD/blob/449835e76a2b35f24f066e4aa769ea23d3018ab6/ConditionalNeuralField/cnf/utils/normalize.py"
+  },
+  "K8.py": {
+   "path": "UnconditionalDiffusionTraining_and_Generation/scripts/train.py",
+   "sha256": "740c1ce7fc21c572e2dbba2d848632beeee4b0b820f039c218a30cdc1aaa6940",
+   "clean": "471014b85fc0beb44b6880297660802360d180b95d6f1d4b2d933c7efc6be850",
+   "lines": 52,
+   "url": "https://github.com/jx-wang-s-group/CoNFiLD/blob/449835e76a2b35f24f066e4aa769ea23d3018ab6/UnconditionalDiffusionTraining_and_Generation/scripts/train.py"
+  }
+ },
+ "pictures": {
+  "A": {
+   "n": 3,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11607081.1/41467_2024_54712_Fig3_HTML.jpg",
+   "source_sha256": "d073dcd14ea8fec2d402c9bed2a0b187c36ba0a936a5bb8a946b11005eb2122d",
+   "png_sha256": "1034cd2da6a2c169f3d35332ac2797bbfe801909457e5ef98001d1d094fe817a",
+   "size": [
+    683,
+    627
+   ]
+  },
+  "B": {
+   "n": 9,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11607081.1/41467_2024_54712_Fig9_HTML.jpg",
+   "source_sha256": "ce6e7a41af548c1d106969415f64dc75355586afadba54de7099e819fcdd9e75",
+   "png_sha256": "f2498744e27dce9bf167f7e43c9d527fcceeda0d92c2d3628661bb2e4dbfb7ac",
+   "size": [
+    683,
+    347
+   ]
+  },
+  "D": {
+   "n": 4,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11607081.1/41467_2024_54712_Fig4_HTML.jpg",
+   "source_sha256": "8ebf1b62517767e9ef55758be3a778d6daa10c2e2479cf0185b094087e512784",
+   "png_sha256": "47ff778be77b75f10c8b48250e33e2067e72b908903ac57bbf053b8d75437de9",
+   "size": [
+    684,
+    689
+   ]
+  },
+  "E": {
+   "n": 5,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11607081.1/41467_2024_54712_Fig5_HTML.jpg",
+   "source_sha256": "aa14134a54ab870b89bcbdec664de8b2eb9675dd835322bd9d85d4ac574d2dee",
+   "png_sha256": "6414d1315387441dcde70f97db2ee8da6ed9b18f8114f5d6557791f433878a16",
+   "size": [
+    684,
+    794
+   ]
+  },
+  "F": {
+   "n": 7,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11607081.1/41467_2024_54712_Fig7_HTML.jpg",
+   "source_sha256": "e8c8a487bb6d4714f25a8a62907376266357745ba1f07d72e4bf991da4ccea76",
+   "png_sha256": "727853497cf6f4de11fbcae0a7e65fee506cbf93fa5f095c9e2ffbbf4bd8f0a0",
+   "size": [
+    683,
+    246
+   ]
+  }
+ },
+ "locked_records": {
+  "FILLED": {
+   "sha256": "f754908aab97872cac2a98669c06ad9974649f9a22e8a8226b74f90509c83a2f",
+   "region": {
+    "file": "inputs/FILLED.png",
+    "source": "inputs/source-F.png",
+    "xyxy": [
+     20,
+     120,
+     101,
+     172
+    ],
+    "locator": "F",
+    "context": "F(a), frame t0, Recovered 1, first column. Full matched domain. Supplied task view, not the return value of a single reverse step.",
+    "source_sha256": "727853497cf6f4de11fbcae0a7e65fee506cbf93fa5f095c9e2ffbbf4bd8f0a0",
+    "file_sha256": "f754908aab97872cac2a98669c06ad9974649f9a22e8a8226b74f90509c83a2f"
+   }
+  },
+  "HOLE": {
+   "sha256": "1914b8efbb2f455ee55814bc05c754fc0060822f4050d0c1c0b078dc2e1d703a",
+   "region": {
+    "file": "inputs/HOLE.png",
+    "source": "inputs/source-F.png",
+    "xyxy": [
+     20,
+     64,
+     101,
+     116
+    ],
+    "locator": "F",
+    "context": "F(a), frame t0, Damaged Data, first column. Full available boundaries and central gap. Task view, no model-run attribution.",
+    "source_sha256": "727853497cf6f4de11fbcae0a7e65fee506cbf93fa5f095c9e2ffbbf4bd8f0a0",
+    "file_sha256": "1914b8efbb2f455ee55814bc05c754fc0060822f4050d0c1c0b078dc2e1d703a"
+   }
+  },
+  "KEY": {
+   "sha256": "06ed7578964b55ae68483363758ae217d337c6e93ce9569a46c3ddcf2d6a492b",
+   "region": {
+    "file": "inputs/KEY.png",
+    "source": "inputs/source-F.png",
+    "xyxy": [
+     43,
+     229,
+     332,
+     237
+    ],
+    "locator": "F",
+    "context": "F(a), shared color strip for the paired views, native values 0, 0.3, 0.6, 0.95 reset as editable type. Physical units and channel unspecified.",
+    "source_sha256": "727853497cf6f4de11fbcae0a7e65fee506cbf93fa5f095c9e2ffbbf4bd8f0a0",
+    "file_sha256": "06ed7578964b55ae68483363758ae217d337c6e93ce9569a46c3ddcf2d6a492b"
+   }
+  }
+ },
+ "article": {
+  "pmcid": "PMC11607081",
+  "title": "Conditional neural field latent diffusion model for generating spatiotemporal turbulence.",
+  "doi": "10.1038/s41467-024-54712-1",
+  "journalTitle": "Nat Commun",
+  "pubYear": "2024",
+  "isOpenAccess": "Y"
+ },
+ "repo": "https://github.com/jx-wang-s-group/CoNFiLD/tree/449835e76a2b35f24f066e4aa769ea23d3018ab6",
+ "originals": [
+  {
+   "label": "Fig. 1",
+   "url": "https://www.nature.com/articles/s41467-024-54712-1/figures/1",
+   "sha256": "97f7a3e9707d93d84728499f4cfa7f470d15390c2316100e10d9f80bb27f5582"
+  }
+ ]
+}

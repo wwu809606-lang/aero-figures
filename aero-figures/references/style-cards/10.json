@@ -1,0 +1,212 @@
+[
+  {
+    "index": 63,
+    "id": "flight.axes",
+    "terms": [
+      "body axes",
+      "body-fixed axes",
+      "body frame",
+      "body-fixed frame",
+      "aircraft axes",
+      "body coordinate system",
+      "body axis system",
+      "body axis triad",
+      "机体坐标轴",
+      "机体坐标系",
+      "机体系",
+      "体轴系",
+      "机体三轴",
+      "机身坐标系",
+      "飞机坐标轴",
+      "机固坐标系",
+      "机体轴系"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Superimpose three straight black axes from one visible body origin on an oblique aircraft. Extend their labelled heads clear of the outline.",
+      "Use separate local arcs at rotors or control surfaces only for defined inputs. Leave the central axis junction clear."
+    ],
+    "replace": [
+      "Use the project's airframe, origin, frame convention, camera projection, actuator numbering and positive rotation senses."
+    ],
+    "avoid": [
+      "Transferring a twin-propeller tailsitter's controls or origin to another aircraft.",
+      "Treating a hinge or rotor arrow as a body rotation or forcing projected axes to right angles on paper."
+    ],
+    "check": "At print size trace all three straight arrows back to the same specified origin and compare each positive end with the projected body basis.",
+    "family": "10",
+    "group": "10",
+    "role": "机体坐标轴",
+    "primary": [
+      "J-10G"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 64,
+    "id": "flight.attitude",
+    "terms": [
+      "aircraft attitude",
+      "attitude angles",
+      "Euler angles",
+      "roll pitch yaw",
+      "roll, pitch and yaw",
+      "roll, pitch, yaw",
+      "body angular rates",
+      "rotation directions",
+      "姿态角",
+      "欧拉角",
+      "滚转俯仰偏航",
+      "滚转、俯仰和偏航",
+      "滚转角",
+      "俯仰角",
+      "偏航角",
+      "横滚角",
+      "航向角",
+      "机体角速度",
+      "姿态转动方向"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Use separate end, side and overhead projections to isolate roll, pitch and heading. Draw the aircraft in solid black outline over dashed reference directions.",
+      "Put each angle arc between its defining rays and offset its body-rate arrow. Keep labels adjacent and upright."
+    ],
+    "replace": [
+      "Use the actual observer direction, frame sequence, zero references, rotation convention and aircraft. Include velocity directions only under the project's aerodynamic assumptions."
+    ],
+    "avoid": [
+      "Equating body rates with Euler-angle derivatives in general or aligning velocity with the fuselage by default.",
+      "Reversing roll when changing between front and rear views."
+    ],
+    "check": "At print size read the roll sign from the visible wingtip displacement and reference axis, then verify it against the documented observer direction and rotation convention.",
+    "family": "10",
+    "group": "10",
+    "role": "姿态角与转动方向",
+    "primary": [
+      "J-10D"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 65,
+    "id": "flight.forces",
+    "terms": [
+      "aircraft forces",
+      "flight forces",
+      "aircraft free body diagram",
+      "aircraft free-body diagram",
+      "force decomposition",
+      "aerodynamic force components",
+      "lift drag and weight",
+      "glider forces",
+      "飞机受力",
+      "飞行受力",
+      "滑翔机受力",
+      "受力分解",
+      "气动力分解",
+      "升阻力分解",
+      "升力阻力重力",
+      "飞机受力分析",
+      "飞行器受力图"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Align side, front and overhead views in a row. Use a compact black aircraft silhouette and dashed axes to separate attitude from the force arrows.",
+      "Draw body and velocity directions separately. Place black force labels at the arrow tips and use a single short key for angle marks."
+    ],
+    "replace": [
+      "Project the actual force system, reference velocity, gravity and moments as applicable in the declared frames. State whether lengths are schematic or scaled from data."
+    ],
+    "avoid": [
+      "Making drag oppose the fuselage regardless of relative velocity or rotating gravity with the banked wing.",
+      "Importing gliding assumptions into powered flight or implying measured force ratios through invented lengths."
+    ],
+    "check": "At print size verify that drag opposes the projected air-relative velocity in every view where both projections are nonzero.",
+    "family": "10",
+    "group": "10",
+    "role": "受力分解",
+    "primary": [
+      "J-10E"
+    ],
+    "alternates": [
+      "J-10H"
+    ],
+    "status": "selected",
+    "by_original": {
+      "J-10E": {
+        "keep": [
+          "Align side, front and overhead projections. Separate body and velocity rays, dashed axes and labelled force arrows with one compact angle key."
+        ],
+        "replace": [
+          "Project the actual flight state and force system in the declared frames. Mark schematic lengths or use verified magnitudes."
+        ],
+        "avoid": [
+          "Rotating gravity with the wing or aligning drag with the fuselage regardless of relative velocity."
+        ],
+        "check": "At print size verify that drag opposes air-relative velocity in each view where both projections are nonzero."
+      },
+      "J-10H": {
+        "keep": [
+          "Place the wind profile beside the inclined glider. Use a strong lift arrow and a thinner projection triangle along the flight direction."
+        ],
+        "replace": [
+          "Use the documented wind gradient, relative flow, ground-track direction and signed lift projection."
+        ],
+        "avoid": [
+          "Labelling the along-track lift component as engine thrust or using an invented shear profile."
+        ],
+        "check": "At print size follow the short along-track component to the lift arrowhead and verify its direction against the specified ground track."
+      }
+    }
+  },
+  {
+    "index": 66,
+    "id": "flight.trajectory",
+    "terms": [
+      "flight trajectory",
+      "flight path",
+      "flight track",
+      "aircraft trajectory",
+      "flight route",
+      "flight manoeuvre",
+      "flight maneuver",
+      "wind squares",
+      "square flight pattern",
+      "ground track",
+      "飞行轨迹",
+      "飞行航迹",
+      "飞行路径",
+      "飞行航线",
+      "方形航线",
+      "方形航迹",
+      "绕飞方向",
+      "转弯航迹",
+      "地面航迹",
+      "方形绕飞",
+      "航迹图"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Show the route from above as one thin black path with clear turns. Place repeated, equally sized plan silhouettes along separated legs and direction arrows in open spans.",
+      "Make heading readable from the nose and tail independently of the track arrows."
+    ],
+    "replace": [
+      "Use the planned legs and turn order for a manoeuvre schematic. For a flown track use ordered position data, coordinate frame, units and independently sourced headings."
+    ],
+    "avoid": [
+      "Copying the example's opposing cues on the upper leg, where the nose faces right and the arrow points left.",
+      "Inferring heading from ground track in wind, smoothing recorded turns or presenting a prescribed route as flown."
+    ],
+    "check": "At print size follow the arrows through one complete turn in source order and verify each adjacent aircraft heading independently, explaining any difference from track.",
+    "family": "10",
+    "group": "10",
+    "role": "飞行轨迹",
+    "primary": [
+      "N-craft-ask-turn"
+    ],
+    "alternates": [],
+    "status": "selected"
+  }
+]

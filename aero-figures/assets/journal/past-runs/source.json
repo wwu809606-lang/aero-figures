@@ -1,0 +1,44 @@
+{
+  "title": "Large language models as uncertainty-calibrated optimizers for experimental discovery",
+  "doi": "10.1038/s42256-026-01283-z",
+  "journal": "Nature Machine Intelligence",
+  "year": 2026,
+  "page": 2,
+  "fig": "1(c) 左端 Previous experiments 的三份运行记录",
+  "version": "期刊版，PMC 开放存档",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13585549.1/PMC13585549.1.pdf",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13585549.1/PMC13585549.1.pdf#page=2",
+  "publication": "https://doi.org/10.1038/s42256-026-01283-z",
+  "rect": [
+    55,
+    197,
+    113,
+    257
+  ],
+  "subject": "供模型读取的历次实验记录",
+  "feature": "三张纸沿对角错开，每张保留运行编号。纯黑矢量轮廓与粗横线在缩图中仍能辨认。",
+  "limit": "图中 Run 1 至 Run 3 的字样固定。适用语义是既往实验记录，单看它无法判断是否有记忆更新。",
+  "license": "CC BY 4.0",
+  "asset": "past-runs",
+  "library_id": "N-team-runs",
+  "category": "schematic",
+  "tone": "dark",
+  "authors": "Bojana Ranković, Ryan-Rhys Griffiths, Philippe Schwaller",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13585549.1/PMC13585549.1.pdf#page=12"
+  ],
+  "credit": "Figure excerpt, Fig. 1(c), previous experiments, Bojana Ranković, Ryan-Rhys Griffiths, Philippe Schwaller. Large language models as uncertainty-calibrated optimizers for experimental discovery. Nature Machine Intelligence (2026). https://doi.org/10.1038/s42256-026-01283-z. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "changes": "Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "source_sha256": "4d36e11b00b926c9c5796edbbf7bc0607236223a9ebbf76c5349dd870a8266ff",
+  "rect_units": "PDF points from upper left, page counted from 1",
+  "source_pt": [
+    58.0,
+    60.0
+  ],
+  "sha256": "e0a1b42f201d20c8839f2451dc1fbaba263fe312b5129dc3b1b2d700b375bb71",
+  "pdf_sha256": "ace14ca0f764e9389048edbfd12efda452d985f4b5dc306eb33a02fd8fca11ad",
+  "pdf": "past-runs.pdf",
+  "png": "past-runs.png",
+  "use_limit": "Previous experiment records with fixed Run 1 to Run 3 labels. No evidence of a memory update. Omit when run identifiers or fixed lettering are out of scope."
+}

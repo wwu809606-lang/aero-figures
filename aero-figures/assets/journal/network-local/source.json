@@ -1,0 +1,44 @@
+{
+  "title": "Learning, Memory, and the Role of Neural Network Architecture",
+  "doi": "10.1371/journal.pcbi.1002063",
+  "journal": "PLoS Computational Biology",
+  "year": 2011,
+  "page": 3,
+  "fig": "1(a) 中央 3 × 4 结构",
+  "version": "期刊出版版（PMC 收录）",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3127797.1/PMC3127797.1.pdf",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3127797.1/PMC3127797.1.pdf#page=3",
+  "publication": "https://doi.org/10.1371/journal.pcbi.1002063",
+  "rect": [
+    359,
+    92,
+    418,
+    185
+  ],
+  "subject": "三层局部连接前馈网络",
+  "feature": "白底近黑线，圆节点中空，三排四列的结构缩到 110 像素宽仍能数清。",
+  "limit": "单输入、单输出，三层隐藏层各含四个节点，层间仅局部连接，不适用于全连接模型。",
+  "license": "CC BY 4.0",
+  "asset": "network-local",
+  "library_id": "J-06I",
+  "category": "schematic",
+  "tone": "dark",
+  "authors": "Ann M. Hermundstad, Kevin S. Brown, Danielle S. Bassett, Jean M. Carlson",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "credit": "Figure excerpt, Fig. 1(a), central network, Ann M. Hermundstad, Kevin S. Brown, Danielle S. Bassett, Jean M. Carlson. Learning, Memory, and the Role of Neural Network Architecture. PLoS Computational Biology (2011). https://doi.org/10.1371/journal.pcbi.1002063. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "changes": "Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "source_sha256": "3d76a06e5cd28a421edab02d9651b2de365bd3dcea1d67dd1ed156fe72b09b18",
+  "rect_units": "PDF points from upper left, page counted from 1",
+  "source_pt": [
+    59.0,
+    93.0
+  ],
+  "sha256": "894513402de9e9ba851f4f06092b95c132535af68717e6e7d676b8c5c390147e",
+  "pdf_sha256": "2a4f12f5f860291fd97c4dc654fbb5a0fd42bea25bd4479f5ab135357df24ed7",
+  "pdf": "network-local.pdf",
+  "png": "network-local.png",
+  "use_limit": "Single input and output with three hidden layers of four units each. Keep local connectivity distinct from fully connected layers."
+}

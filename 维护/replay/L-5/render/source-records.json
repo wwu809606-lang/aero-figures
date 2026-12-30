@@ -1,0 +1,53 @@
+{
+  "EARLY": {
+    "sha256": "079f2a61f443c7618069d2d5384153f370bd773ffdc4c13826a866fe4ae9fe4d",
+    "region": {
+      "file": "inputs/EARLY.png",
+      "source": "inputs/source-J.png",
+      "xyxy": [
+        250,
+        117,
+        464,
+        331
+      ],
+      "locator": "J",
+      "context": "Double shear layer, column 2 row 1, t = 0. Complete field with both bands. Key SIGNED.",
+      "source_sha256": "c5aff4832331e51dd11d5f30d1a029d006b60566fa5a38f23137299a32170083",
+      "file_sha256": "079f2a61f443c7618069d2d5384153f370bd773ffdc4c13826a866fe4ae9fe4d"
+    }
+  },
+  "LATE": {
+    "sha256": "87ec7791d0997b611d9464bf65e7e091949b9dd19f8a9256bacb08b0fe5f14d7",
+    "region": {
+      "file": "inputs/LATE.png",
+      "source": "inputs/source-J.png",
+      "xyxy": [
+        250,
+        370,
+        464,
+        584
+      ],
+      "locator": "J",
+      "context": "Double shear layer, column 2 row 2, t = 4. Same domain, reference view over a longer interval. Key SIGNED.",
+      "source_sha256": "c5aff4832331e51dd11d5f30d1a029d006b60566fa5a38f23137299a32170083",
+      "file_sha256": "87ec7791d0997b611d9464bf65e7e091949b9dd19f8a9256bacb08b0fe5f14d7"
+    }
+  },
+  "SIGNED": {
+    "sha256": "b6b06bb61357c76b629ff067eeb50c64c54f1f45d7aff18c7abbdcd0efae8d6a",
+    "region": {
+      "file": "inputs/SIGNED.png",
+      "source": "inputs/source-J.png",
+      "xyxy": [
+        269,
+        853,
+        445,
+        870
+      ],
+      "locator": "J",
+      "context": "Column 2 signed scale from J including the terminal points. Labels and centre reset in type.",
+      "source_sha256": "c5aff4832331e51dd11d5f30d1a029d006b60566fa5a38f23137299a32170083",
+      "file_sha256": "b6b06bb61357c76b629ff067eeb50c64c54f1f45d7aff18c7abbdcd0efae8d6a"
+    }
+  }
+}

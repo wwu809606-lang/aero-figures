@@ -1,0 +1,104 @@
+{
+  "LC": {
+    "sha256": "775ca86254f442cf139eeb626d0e281252e6d077c8cf3ffde5ffd40a01d2b734",
+    "region": {
+      "file": "inputs/LC.png",
+      "source": "inputs/source-B.png",
+      "xyxy": [
+        355,
+        280,
+        439,
+        364
+      ],
+      "locator": "B",
+      "context": "B, panel c. LFM view (0, 0). Full displayed xy cell in the three view columns. Comparison only. Same display footprint as the paired method. No independent physical calibration in this cell.",
+      "source_sha256": "3b11685452de116c92a450eda954c4ac5ad34f82f10606b8dfeb2f1b085eb42f",
+      "file_sha256": "775ca86254f442cf139eeb626d0e281252e6d077c8cf3ffde5ffd40a01d2b734"
+    }
+  },
+  "LM": {
+    "sha256": "d4d22dc4ce8fa4a9f74502e23563f338c2545745dcdd6621afea8965c87f080e",
+    "region": {
+      "file": "inputs/LM.png",
+      "source": "inputs/source-B.png",
+      "xyxy": [
+        269,
+        280,
+        353,
+        364
+      ],
+      "locator": "B",
+      "context": "B, panel c. LFM view (-2, 0). Full displayed xy cell in the three view columns. Comparison only. Same display footprint as the paired method. Original white bar of unspecified physical length retained.",
+      "source_sha256": "3b11685452de116c92a450eda954c4ac5ad34f82f10606b8dfeb2f1b085eb42f",
+      "file_sha256": "d4d22dc4ce8fa4a9f74502e23563f338c2545745dcdd6621afea8965c87f080e"
+    }
+  },
+  "LP": {
+    "sha256": "85afcd356affc4b8a30be88773a234ac4bfff9a1d5e0df8d70b55c51b8c68689",
+    "region": {
+      "file": "inputs/LP.png",
+      "source": "inputs/source-B.png",
+      "xyxy": [
+        442,
+        280,
+        526,
+        364
+      ],
+      "locator": "B",
+      "context": "B, panel c. LFM view (3, 0). Full displayed xy cell in the three view columns. Comparison only. Same display footprint as the paired method. No independent physical calibration in this cell.",
+      "source_sha256": "3b11685452de116c92a450eda954c4ac5ad34f82f10606b8dfeb2f1b085eb42f",
+      "file_sha256": "85afcd356affc4b8a30be88773a234ac4bfff9a1d5e0df8d70b55c51b8c68689"
+    }
+  },
+  "VC": {
+    "sha256": "8274490e649263214c0d115bfcc7de374c755bcddd5759ac0d4bb7d794345ce8",
+    "region": {
+      "file": "inputs/VC.png",
+      "source": "inputs/source-B.png",
+      "xyxy": [
+        355,
+        371,
+        439,
+        455
+      ],
+      "locator": "B",
+      "context": "B, panel c. VsLFM view (0, 0). Full displayed xy cell in the three view columns. Comparison only. Same display footprint as the paired method. No independent physical calibration in this cell.",
+      "source_sha256": "3b11685452de116c92a450eda954c4ac5ad34f82f10606b8dfeb2f1b085eb42f",
+      "file_sha256": "8274490e649263214c0d115bfcc7de374c755bcddd5759ac0d4bb7d794345ce8"
+    }
+  },
+  "VM": {
+    "sha256": "86dd65be907d27f2b4e87ca11701ca51db4b0e0226fb0303f1fca4512bb8d94c",
+    "region": {
+      "file": "inputs/VM.png",
+      "source": "inputs/source-B.png",
+      "xyxy": [
+        269,
+        371,
+        353,
+        455
+      ],
+      "locator": "B",
+      "context": "B, panel c. VsLFM view (-2, 0). Full displayed xy cell in the three view columns. Comparison only. Same display footprint as the paired method. No independent physical calibration in this cell.",
+      "source_sha256": "3b11685452de116c92a450eda954c4ac5ad34f82f10606b8dfeb2f1b085eb42f",
+      "file_sha256": "86dd65be907d27f2b4e87ca11701ca51db4b0e0226fb0303f1fca4512bb8d94c"
+    }
+  },
+  "VP": {
+    "sha256": "712171e4aa7e2b4bcf8c50916e3e20c43bf2db9dfb881ac542699ec94ddf0bac",
+    "region": {
+      "file": "inputs/VP.png",
+      "source": "inputs/source-B.png",
+      "xyxy": [
+        442,
+        371,
+        526,
+        455
+      ],
+      "locator": "B",
+      "context": "B, panel c. VsLFM view (3, 0). Full displayed xy cell in the three view columns. Comparison only. Same display footprint as the paired method. No independent physical calibration in this cell.",
+      "source_sha256": "3b11685452de116c92a450eda954c4ac5ad34f82f10606b8dfeb2f1b085eb42f",
+      "file_sha256": "712171e4aa7e2b4bcf8c50916e3e20c43bf2db9dfb881ac542699ec94ddf0bac"
+    }
+  }
+}

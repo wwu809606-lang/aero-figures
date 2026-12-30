@@ -1,0 +1,68 @@
+{
+ "id": "Q48",
+ "originals": {
+  "T09-read": {
+   "verdict": "PASS",
+   "story": "模型融合全部 169 个光场视角的信息，通过像素重排生成细节修正量并加到三倍插值结果上，使每个视角从 69×69 像素增至 207×207 像素，视角数量保持不变。",
+   "issues": "无实质问题，橙色标记清楚对应一个粗像素与九个细像素，两条路径在加号处汇合，左右图能按相同视角逐行比较。",
+   "repair": ""
+  },
+  "T09-science": {
+   "verdict": "PASS",
+   "story": "模型保留 13×13 个视角，在单视角空间邻域、交错网格与同一位置的多视角之间交换特征，通过像素重排生成修正量，加到各视图的三倍双三次插值结果上。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "final": {
+  "read": {
+   "verdict": "PASS",
+   "story": "模型融合全部 169 个光场视角的信息，通过像素重排生成细节修正量并加到三倍插值结果上，使每个视角从 69×69 像素增至 207×207 像素，视角数量保持不变。",
+   "issues": "无实质问题，橙色标记清楚对应一个粗像素与九个细像素，两条路径在加号处汇合，左右图能按相同视角逐行比较。",
+   "repair": ""
+  },
+  "science": {
+   "verdict": "PASS",
+   "story": "模型保留 13×13 个视角，在单视角空间邻域、交错网格与同一位置的多视角之间交换特征，通过像素重排生成修正量，加到各视图的三倍双三次插值结果上。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "checks": {
+  "time": 1798559061.249611,
+  "k": "Q48",
+  "n": "7",
+  "id": "01a2c269-345d-7061-b332-e38a2de5816d",
+  "actual": {
+   "record": "rollout-2026-12-29T23-26-44-01a2c269-345d-7061-b332-e38a2de5816d.jsonl",
+   "model": "gpt-6.3-astra",
+   "turns": 2,
+   "efforts": [
+    "persistent"
+   ]
+  },
+  "final_seen": true,
+  "author_audit": "b6a9445d211ccfb2c0b1fb6ac3e37a34d2f4e103346dc5b024fa664c543672aa",
+  "labels": 52,
+  "native": 264,
+  "images": 6,
+  "matched": [
+   "LC",
+   "LM",
+   "LP",
+   "VC",
+   "VM",
+   "VP"
+  ],
+  "dimensions_mm": [
+   178.0,
+   118.37
+  ],
+  "no_title": true,
+  "shape_texts": 52,
+  "inspect": [],
+  "pdf": "93edcd84a115bbe2d62f379d98d970d108ee519c7309f7c0232a6491d0708b4f",
+  "pptx": "8542fd58f0884a959c0f84ee19b5e03752a8bff0eba5d772307becdf25eeead0"
+ },
+ "verified_previews": true
+}

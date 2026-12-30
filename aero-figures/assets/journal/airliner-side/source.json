@@ -1,0 +1,44 @@
+{
+  "title": "How to make climate-neutral aviation fly",
+  "doi": "10.1038/s41467-023-39749-y",
+  "journal": "Nature Communications",
+  "year": 2023,
+  "page": 2,
+  "fig": "1(a)（客机侧视符号）",
+  "version": "期刊版（PubMed Central 开放存档）",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10326079.1/PMC10326079.1.pdf",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10326079.1/PMC10326079.1.pdf#page=2",
+  "publication": "https://doi.org/10.1038/s41467-023-39749-y",
+  "rect": [
+    147,
+    528,
+    184,
+    544
+  ],
+  "subject": "民航客机侧视矢量符号",
+  "feature": "连续深色轮廓、舷窗节奏与翼下短舱让机头机尾在小图中仍容易辨认。",
+  "limit": "适合流程中的飞行或运输节点。高度简化，不能用于机翼几何或测点定位。",
+  "license": "CC BY 4.0",
+  "asset": "airliner-side",
+  "library_id": "J-03F",
+  "category": "schematic",
+  "tone": "dark",
+  "authors": "Romain Sacchi, Viola Becattini, Paolo Gabrielli, Brian Cox, Alois Dirnaichner, Christian Bauer, Marco Mazzotti",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10326079.1/PMC10326079.1.pdf#page=17"
+  ],
+  "credit": "Figure excerpt, Fig. 1(a), aircraft icon, Romain Sacchi, Viola Becattini, Paolo Gabrielli, Brian Cox, Alois Dirnaichner, Christian Bauer, Marco Mazzotti. How to make climate-neutral aviation fly. Nature Communications (2023). https://doi.org/10.1038/s41467-023-39749-y. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "changes": "Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "source_sha256": "34018d64523e5bffadfb4bfe6cdb39962be08880454649fee7f524f66e33d2c2",
+  "rect_units": "PDF points from upper left, page counted from 1",
+  "source_pt": [
+    37.0,
+    16.0
+  ],
+  "sha256": "a775d70dc3e2b391f26c13276e348faff101f6ee53f92030fe5daf8a2191ce92",
+  "pdf_sha256": "1190028861fc171448e62c15d0e2f057a623db79f145fca8ff892c6ee3288ccb",
+  "pdf": "airliner-side.pdf",
+  "png": "airliner-side.png",
+  "use_limit": "Side-view passenger aircraft for a flight or transport operation. Never locate measurements or infer geometry."
+}

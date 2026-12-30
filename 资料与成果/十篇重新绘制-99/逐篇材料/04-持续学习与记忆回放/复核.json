@@ -1,0 +1,75 @@
+{
+ "id": "Q29",
+ "originals": {
+  "T04-second-read": {
+   "verdict": "PASS",
+   "story": "每项任务结束后，冻结的模型副本为旧类别生成隐藏特征和软标签，与新类别的特征和已知标签一同用于加权训练，让同一模型在学习新类别时保留旧知识。",
+   "issues": "无实质问题，数字 5 和 2 分别串起回放与新样本两条路径，底部箭头也清楚区分了分类器接收像素和标签、生成器只接收像素。",
+   "repair": ""
+  },
+  "T04-read": {
+   "verdict": "PASS",
+   "story": "每完成一项任务就冻结一份模型副本，用它生成旧类别的隐藏特征和软标签，再与新类别的特征和已知标签一起加权训练同一模型，让模型学习新类别时仍能复习旧类别。",
+   "issues": "无实质问题，新旧两路输入、共同训练和模型复制回路清晰，下方的像素回放与硬标签对照也能独立读懂。",
+   "repair": ""
+  },
+  "T04-science": {
+   "verdict": "REVISE",
+   "story": "类增量学习时，旧模型按类生成隐藏特征并给出软目标，当前模型共同学习回放特征和新样本，标准回放则另用生成器生成像素并由旧分类器给出硬标签。",
+   "issues": "下方把“像素＋硬标签”一同连到两个模型，易误读为硬标签也监督生成器。该分支虽传入标签，但生成器无分类头、无门控，标准正态先验下重建和变分损失均不依赖标签。",
+   "repair": "In the standard replay panel, route pixels to both models and the hard target only to the classifier, or label the generator branch “Pixels only” (K1:207–214, K3:7–9, K5:284–325, K6:189–190)."
+  },
+  "T04-second-science": {
+   "verdict": "PASS",
+   "story": "类增量训练时，同一模型学习旧模型生成的隐藏特征及软目标和新样本的特征及标签，标准回放则用像素和硬标签训练分类器，仅用像素训练独立生成器。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "final": {
+  "read": {
+   "verdict": "PASS",
+   "story": "每项任务结束后，冻结的模型副本为旧类别生成隐藏特征和软标签，与新类别的特征和已知标签一同用于加权训练，让同一模型在学习新类别时保留旧知识。",
+   "issues": "无实质问题，数字 5 和 2 分别串起回放与新样本两条路径，底部箭头也清楚区分了分类器接收像素和标签、生成器只接收像素。",
+   "repair": ""
+  },
+  "science": {
+   "verdict": "PASS",
+   "story": "类增量训练时，同一模型学习旧模型生成的隐藏特征及软目标和新样本的特征及标签，标准回放则用像素和硬标签训练分类器，仅用像素训练独立生成器。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "checks": {
+  "time": 1798559218.658274,
+  "k": "Q29",
+  "n": "7",
+  "id": "01a2c269-2194-7ea3-8245-779763d61408",
+  "actual": {
+   "record": "rollout-2026-12-29T23-26-39-01a2c269-2194-7ea3-8245-779763d61408.jsonl",
+   "model": "gpt-6.3-astra",
+   "turns": 3,
+   "efforts": [
+    "persistent"
+   ]
+  },
+  "final_seen": true,
+  "author_audit": "c05973a7d88738e77d94905505fcb408db7835fd4c15ab6f2de4cc77324b9b3e",
+  "labels": 51,
+  "native": 367,
+  "images": 1,
+  "matched": [
+   "DIGITS"
+  ],
+  "dimensions_mm": [
+   178.0,
+   137.95
+  ],
+  "no_title": true,
+  "shape_texts": 51,
+  "inspect": [],
+  "pdf": "245cf370764a4f9704c38f0a411d4db77fa3b23c85a9a8b13a93d432cd3835d4",
+  "pptx": "f863e0fac0efbd0f117594776f75404a63205dd324354b0de2a5126fa7b2afdd"
+ },
+ "verified_previews": true
+}

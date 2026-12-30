@@ -1,0 +1,15 @@
+Core question
+How can the network make two points reflected across y = 0 agree for every set of weights when the Laplace boundary data already have that symmetry?
+
+Plain reading
+Reflecting a point swaps two hidden responses. Adding them before the final readout gives the same field value on both sides. If this operation were removed, a direct network could give different values there. An output-symmetrized network is a different construction that can also enforce equality.
+
+Evidence committed before drawing
+Use A, row a, Exact [243,75,366,193) as the left spatial reference and the upper ψ-NN field [654,13,754,120) as a separate comparison on the right or, in the rival, directly underneath the reference. Keep the original field scale [760,15,766,118) beside the ψ-NN crop with native tick labels at −1, 0, 1. Crops are original-pixel, half-open rectangles. Re-express X1, X2 as x, y, from −1 to 1, mark the horizontal reflection axis and a pair with the same x. The figure does not assume that a specific job generated the comparison. No bitmap feeds the network. At the target footprint the red and violet pairs in the exact and predicted fields remain distinguishable in both directions. B d versus f offers a more forceful asymmetry contrast but compares methods at several iterations and lacks the slice location. A b reverses sign. A c does not show this reflection. No use of the diagnostics to infer improvement.
+
+Two compositions
+First choice: run a common vertical y registration through the exact field on the far left, the two mirrored hidden-response curves at a fixed x in the centre, their sum and an even readout, then the separately identified ψ-NN field on the right. Two marked heights link the subject to computations. Keep the colour of each channel fixed, show opposite lengths at the two heights, then their equal total. Put the Laplace and edge losses in a local return to shared weights. Use the analytic example only to illustrate a legal shared-weight construction.
+Competing composition: use the whole two-dimensional domain. Put the real fields in a single aligned vertical comparison at left. To their right, build a large pair of reflected native contour maps of hidden contributions that reunite in a single two-lobed sum. Show a common readout, a short return from the field to the weights and the governing constraints. This tests whether seeing the entire reflected feature is stronger than tracing two points across one slice.
+
+Judgment
+Prefer the board where the movement of the same landmarks, the exchange inside one network, the equality and the feedback to the correct weights can be followed with the labels hidden. Retain the committed evidence. Avoid implying that a hidden response is a measured field or that internal symmetry is proven by the two external maps. The selected mechanism is [K9.py:L25-L33], boundary [K12.py:L174-L182], residual [K12.py:L212-L226], training [K12.py:L337-L378]. No configuration, run identity, time evolution or numerical advantage is established.

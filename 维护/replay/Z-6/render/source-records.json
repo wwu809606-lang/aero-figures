@@ -1,0 +1,70 @@
+{
+  "KEY": {
+    "sha256": "f5bbd63ff8716e2114d66a74f7bbbce37a9963e8b35ba2f78babe5ae1aff6734",
+    "region": {
+      "file": "inputs/KEY.png",
+      "source": "inputs/source-A.png",
+      "xyxy": [
+        117,
+        254,
+        581,
+        263
+      ],
+      "locator": "A",
+      "context": "Original common specific humidity scale. Source ticks 182,248,314,380,446,512 px reconstructed separately.",
+      "source_sha256": "d629a31ee71f4a286a4321ad133f4f77ed28b211566f05c0111194313b85ad81",
+      "file_sha256": "f5bbd63ff8716e2114d66a74f7bbbce37a9963e8b35ba2f78babe5ae1aff6734"
+    }
+  },
+  "ONE": {
+    "sha256": "f9c7dac35f7f65c2cab0e5350a154fcd2d171c4c93300af85985de55bba60905",
+    "region": {
+      "file": "inputs/ONE.png",
+      "source": "inputs/source-A.png",
+      "xyxy": [
+        122,
+        146,
+        208,
+        232
+      ],
+      "locator": "A",
+      "context": "A.h GenCast sample 1, 700 hPa specific humidity at 15 days. Entire coastal and offshore scene inside panel borders.",
+      "source_sha256": "d629a31ee71f4a286a4321ad133f4f77ed28b211566f05c0111194313b85ad81",
+      "file_sha256": "f9c7dac35f7f65c2cab0e5350a154fcd2d171c4c93300af85985de55bba60905"
+    }
+  },
+  "THREE": {
+    "sha256": "59379aa3219b9e2b0b872331d4575a1502cf760ab32c0d4261ab8bb72b0bbc3b",
+    "region": {
+      "file": "inputs/THREE.png",
+      "source": "inputs/source-A.png",
+      "xyxy": [
+        305,
+        146,
+        391,
+        232
+      ],
+      "locator": "A",
+      "context": "A.j GenCast sample 3, same date, lead, extent, variable and scale.",
+      "source_sha256": "d629a31ee71f4a286a4321ad133f4f77ed28b211566f05c0111194313b85ad81",
+      "file_sha256": "59379aa3219b9e2b0b872331d4575a1502cf760ab32c0d4261ab8bb72b0bbc3b"
+    }
+  },
+  "TWO": {
+    "sha256": "6f6d917e929d9ec6b33aeb2a4205b52aca9f181562823cf129dd54cc47551d03",
+    "region": {
+      "file": "inputs/TWO.png",
+      "source": "inputs/source-A.png",
+      "xyxy": [
+        214,
+        146,
+        300,
+        232
+      ],
+      "locator": "A",
+      "context": "A.i GenCast sample 2, same date, lead, extent, variable and scale.",
+      "source_sha256": "d629a31ee71f4a286a4321ad133f4f77ed28b211566f05c0111194313b85ad81",
+      "file_sha256": "6f6d917e929d9ec6b33aeb2a4205b52aca9f181562823cf129dd54cc47551d03"
+    }
+  }
+}

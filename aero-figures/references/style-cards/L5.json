@@ -1,0 +1,179 @@
+[
+  {
+    "index": 85,
+    "id": "layout.field_curve",
+    "terms": [
+      "field and curve",
+      "contours and curves",
+      "wake and lift",
+      "flow field and time history",
+      "wake and spectrum",
+      "flow and force history",
+      "flow field and spectrum",
+      "云图与定量曲线",
+      "云图和曲线",
+      "云图与曲线",
+      "流场与曲线",
+      "流场和曲线",
+      "尾迹与升力",
+      "尾迹和频谱",
+      "流场与时程",
+      "流场和频谱"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Tile one cell per condition. Within each, stack aligned plan and side fields in the wider left column and the corresponding signal and spectrum at right.",
+      "Register body origin, streamwise extent and field scale across cases. Line up the two plot frames and repeat axis conventions.",
+      "Use short condition headings, a calibrated dark field key and black single traces."
+    ],
+    "replace": [
+      "Use project fields and signals from the same case with traceable sampling windows, reference scales and spectral processing.",
+      "Adapt the number of cells to the available conditions and retain explicit units or normalization."
+    ],
+    "avoid": [
+      "Do not force a common time interval onto unequal records, imply a snapshot spans the whole signal or invent a spectrum.",
+      "Avoid copying the source's faint traces and unlabelled changes of scale."
+    ],
+    "check": "At print width, match each spectrum to its source history and read any change in time limits without consulting another cell.",
+    "family": "L5",
+    "group": "L5",
+    "role": "云图与定量曲线",
+    "primary": [
+      "N-flow-lift"
+    ],
+    "alternates": [],
+    "status": "selected",
+    "template": {
+      "module": "field_views",
+      "function": "field_curve",
+      "guide": "references/field-templates.md"
+    }
+  },
+  {
+    "index": 86,
+    "id": "layout.slices",
+    "terms": [
+      "3D field and slice",
+      "3D flow and slices",
+      "isosurface and slice",
+      "cut plane and field",
+      "probe plane",
+      "section through a flow field",
+      "三维流场和切片",
+      "三维流场与切片",
+      "三维流场切片",
+      "等值面与切片",
+      "等值面和截面",
+      "流场截面放大",
+      "探针平面",
+      "切片位置"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Let the oblique volume occupy the wider right side. Outline the section planes and lead from the selected plane to an enlarged orthogonal field at left.",
+      "Repeat the body intersection and any probe pattern in the slice. Use black open markers with white centres and a labelled dark scale immediately below.",
+      "Identify the isosurface criterion separately from the quantity encoded by colour."
+    ],
+    "replace": [
+      "Use actual volume coordinates, section station, orientation, probe sites, field normalization and isovalue.",
+      "Link the colour keys only when variable, units and limits agree."
+    ],
+    "avoid": [
+      "Do not treat pressure sample positions as the quantity mapped by the background.",
+      "Avoid translucent plane fills that hide sensor positions or a leader that could select two planes."
+    ],
+    "check": "At print width, trace the inset to exactly one section plane and match a probe row or body landmark in both views.",
+    "family": "L5",
+    "group": "L5",
+    "role": "三维流场和切片",
+    "primary": [
+      "M-F3"
+    ],
+    "alternates": [
+      "N-flow-forces"
+    ],
+    "status": "selected",
+    "template": {
+      "module": "field_views",
+      "function": "field_slice",
+      "guide": "references/field-templates.md"
+    },
+    "by_original": {
+      "M-F3": {
+        "keep": [
+          "Place the oblique volume at right and a larger orthogonal slice at left. Lead from one outlined plane to its slice.",
+          "Repeat the body intersection and probe locations. Put the calibrated dark field scale under the slice."
+        ],
+        "replace": [
+          "Use the real section station, coordinates, sample sites and field normalization. Specify the isosurface criterion separately from its colour variable."
+        ],
+        "avoid": [
+          "Do not confuse pressure probe locations with the mapped speed or use a plane fill that hides the sampling pattern."
+        ],
+        "check": "At print width, link the enlarged slice to one plane and match a probe row or body landmark between the two views."
+      },
+      "N-flow-forces": {
+        "keep": [
+          "Head each case or force-component column with a matched oblique isosurface. Align section rows below by spanwise station.",
+          "Use a signed dark scale with a clear zero and distinguish black vortex contours from the force field."
+        ],
+        "replace": [
+          "Use verified project times, component definitions, isovalues, stations and contour criteria. Share a scale only across compatible quantities."
+        ],
+        "avoid": [
+          "The reference panel and caption disagree on a time. Do not copy its time labels or infer synchronization from column order."
+        ],
+        "check": "At print width, pick one station across columns, identify each parent quantity and distinguish the field sign from the contour overlay."
+      }
+    }
+  },
+  {
+    "index": 87,
+    "id": "layout.conditions",
+    "terms": [
+      "condition by time",
+      "time-aligned snapshots",
+      "phase-aligned snapshots",
+      "flow evolution matrix",
+      "matched time instants",
+      "flow snapshots by condition",
+      "按工况或时刻对齐",
+      "工况对齐",
+      "时刻对齐",
+      "相位对齐",
+      "多工况多时刻",
+      "工况对比矩阵",
+      "流场演化组图",
+      "流场时序对比",
+      "不同时刻流场"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Head each column with a condition and index each row by matched time or phase. Keep the same camera and field limits across comparable cells.",
+      "Within each cell, pair a large oblique view with vertically stacked sections in fixed station order. Mark the cuts on the parent geometry.",
+      "Align a distribution plot below each column and repeat the row identities on its curves using dark colours and independent line styles."
+    ],
+    "replace": [
+      "Use the study's actual event origin, matched instants, conditions, section coordinates and corresponding distributions.",
+      "Label extra reference curves explicitly and identify any unavailable combinations."
+    ],
+    "avoid": [
+      "Do not equate row position with matched time without checking synchronization or normalization.",
+      "Do not imply an unmatched initial curve has its own snapshot or change the cut location between cases."
+    ],
+    "check": "At print width, choose a row and identify its matching section and curve in every populated condition column without using colour alone.",
+    "family": "L5",
+    "group": "L5",
+    "role": "按工况或时刻对齐",
+    "primary": [
+      "N-flow-stages"
+    ],
+    "alternates": [],
+    "status": "selected",
+    "template": {
+      "module": "field_views",
+      "function": "field_matrix",
+      "guide": "references/field-templates.md"
+    }
+  }
+]

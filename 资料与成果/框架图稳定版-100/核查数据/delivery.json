@@ -1,0 +1,20 @@
+{
+  "install": "/Users/wwj/.codex/skills/aero-figures",
+  "zip_sha256": "d367e126dff1b0e1aea275b194c9729f8f610499abc8579bad555de53afc3338",
+  "entries": 459,
+  "changed": [
+    "SKILL.md",
+    "references/blind-drawing.md",
+    "references/concept-workflow.md",
+    "references/framework-studio.md",
+    "references/illustration-workflow.md",
+    "references/production-steps.md",
+    "references/review-cycle.md",
+    "scripts/blind_context.py",
+    "scripts/framework_proof.py"
+  ],
+  "equal_install_desktop_archive": true,
+  "checked_hashes": 461,
+  "entry_bytes_before": 4003,
+  "entry_bytes_after": 4060
+}

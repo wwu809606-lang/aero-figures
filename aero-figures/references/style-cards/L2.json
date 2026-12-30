@@ -1,0 +1,209 @@
+[
+  {
+    "index": 74,
+    "id": "layout.agents",
+    "terms": [
+      "multi-agent architecture",
+      "multiagent architecture",
+      "multi-agent system",
+      "multi-agent collaboration",
+      "agent responsibilities",
+      "agent orchestration",
+      "supervisor and workers",
+      "多智能体分工",
+      "多智能体架构",
+      "多智能体系统",
+      "多智能体协作",
+      "智能体编排",
+      "智能体分工",
+      "主管与执行智能体"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Stack a system overview, a dispatch view and a detail of the specialist team. Carry the expanded subsystem name between adjacent frames.",
+      "Place the person at left, the coordinator centrally, and memory above the execution branch at right. Separate request and return ports.",
+      "In the detail, align the main handoff horizontally and route conditional repair below it. For peer workers, group parallel roles beneath their supervisor instead."
+    ],
+    "replace": [
+      "Use the project's real decision maker, worker roles, shared resources, delegated objects and returned evidence.",
+      "Expand only the branch whose internal responsibilities matter."
+    ],
+    "avoid": [
+      "Do not merge the two reference teams into a fictitious hierarchy or present peer feedback as independent review.",
+      "Omit the source's prose blocks, tinted panels and evaluation results."
+    ],
+    "check": "At print width, follow one assignment from the coordinator to a named worker and back with its product, without following a memory access link.",
+    "family": "L2",
+    "group": "L2",
+    "role": "多智能体分工",
+    "primary": [
+      "N-curator-E6-L2"
+    ],
+    "alternates": [
+      "N-curator-E4-L2"
+    ],
+    "status": "selected",
+    "by_original": {
+      "N-curator-E6-L2": {
+        "keep": [
+          "Stack the system comparison, coordinator view and specialist detail. Place memory above execution to the right of the coordinator.",
+          "Align the normal handoff across the detail and branch to debugging below. Use black dashes for conditional paths."
+        ],
+        "replace": [
+          "Use the real coordinator, stored objects, dispatch rule, escalation trigger and repair roles."
+        ],
+        "avoid": [
+          "Do not turn memory retrieval into task delegation or show repair as mandatory when the direct path is possible."
+        ],
+        "check": "At print width, trace the direct and conditional routes from the coding role to the output and identify their distinct junctions."
+      },
+      "N-curator-E4-L2": {
+        "keep": [
+          "Place the scientist and goal at left, supervision above a framed grid of specialist peers, and workers and context at right.",
+          "Distinguish peer exchanges from supervision with black line styles. Keep the overview above the detailed architecture."
+        ],
+        "replace": [
+          "Substitute the actual task owner, assigned roles, peer review links, resources and returned proposal."
+        ],
+        "avoid": [
+          "Do not infer independent review from mutual critique. Exclude the application results and long descriptions from an architecture."
+        ],
+        "check": "At print width, distinguish a supervisor assignment from an exchange inside the peer group and locate the returned proposal."
+      }
+    }
+  },
+  {
+    "index": 75,
+    "id": "layout.tools",
+    "terms": [
+      "tool integration",
+      "device integration",
+      "agent toolchain",
+      "planner and tools",
+      "laboratory automation",
+      "hardware interface",
+      "instrument control architecture",
+      "工具或设备接入",
+      "工具接入",
+      "设备接入",
+      "工具集成",
+      "智能体工具链",
+      "实验室自动化",
+      "仪器控制架构",
+      "软硬件接口"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Centre the planner in the upper frame with callable modules on either side and below. Put external services and instruments outside the boundary.",
+      "Label short black links with actual commands. Align each module with its operation in a narrow row below.",
+      "Anchor a larger apparatus view at the bottom with black leaders to the specific controlled parts. Key model use by outline style."
+    ],
+    "replace": [
+      "Substitute implemented tool interfaces, request and response objects, and actual software or hardware endpoints.",
+      "Use verified project apparatus or a software execution detail for a purely virtual system."
+    ],
+    "avoid": [
+      "Do not show a documentation query as device actuation or present simulated equipment as installed hardware.",
+      "Do not reuse the paper's laboratory photograph, example commands or tinted module backgrounds."
+    ],
+    "check": "At print width, trace one command through the correct interface to its labelled endpoint and distinguish it from a request for information.",
+    "family": "L2",
+    "group": "L2",
+    "role": "工具或设备接入",
+    "primary": [
+      "N-curator-E3-L2"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 76,
+    "id": "layout.human_review",
+    "terms": [
+      "human-in-the-loop",
+      "human in the loop",
+      "human feedback",
+      "human review",
+      "manual approval",
+      "human oversight",
+      "approval checkpoints",
+      "人的反馈和复核",
+      "人工反馈",
+      "人工复核",
+      "人工审核",
+      "人在回路",
+      "人机协同审核",
+      "人工审批",
+      "人工纠正"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Run the automatic sequence down the centre. Place the human at upper left, delivered objects below and a separate toolkit at right.",
+      "Land each dashed human intervention on the exact transition it can change. Keep the normal process solid and any follow-up return on the outside.",
+      "Connect the toolkit laterally at selection and draw the output from its true producer."
+    ],
+    "replace": [
+      "Identify who can approve, revise or stop each actual handoff and which object they inspect.",
+      "Use only available tools, deliverables and documented follow-up paths."
+    ],
+    "avoid": [
+      "Never add a second checkpoint by analogy or confuse human correction with automatic feedback.",
+      "Avoid copying the long inventory, numbered stages, icons and blue backgrounds."
+    ],
+    "check": "At print width, the tip of each human intervention can be located between two specific operations with no ambiguity about which action it precedes.",
+    "family": "L2",
+    "group": "L2",
+    "role": "人的反馈和复核",
+    "primary": [
+      "N-team-pheno"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 77,
+    "id": "layout.hierarchy",
+    "terms": [
+      "architecture hierarchy",
+      "subsystem hierarchy",
+      "nested subsystems",
+      "hierarchical architecture",
+      "semantic colour",
+      "semantic color",
+      "colour hierarchy",
+      "color hierarchy",
+      "层级和颜色含义",
+      "架构层级",
+      "子系统层级",
+      "嵌套子系统",
+      "主次层级",
+      "层级配色",
+      "颜色语义",
+      "配色层次",
+      "父子系统"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Show system context above a framed parent with peer units inside. Expand one child below using the same title and identifying mark.",
+      "Keep outside actors beyond the parent outline and sibling units on a shared alignment. Give separate inner frames to independently operating units.",
+      "Use white interiors, black upright titles and small dark symbols keyed to actual roles. Repeat the symbol and shape when a child becomes a parent."
+    ],
+    "replace": [
+      "Use the verified ownership tree, external participants, shared resources and expansion target.",
+      "Assign colour only to a distinction that persists between overview and detail."
+    ],
+    "avoid": [
+      "Do not reproduce the reference's pastel nesting, dark title blocks or hue changes based solely on depth.",
+      "Do not enclose an external user or a shared service inside a worker that merely calls it."
+    ],
+    "check": "At print width in greyscale, match the enlarged unit to exactly one parent-frame child and identify its siblings and external neighbours.",
+    "family": "L2",
+    "group": "L2",
+    "role": "层级和颜色含义",
+    "primary": [
+      "N-curator-E6-L2"
+    ],
+    "alternates": [],
+    "status": "selected"
+  }
+]

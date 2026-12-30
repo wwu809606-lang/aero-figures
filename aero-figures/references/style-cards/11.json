@@ -1,0 +1,238 @@
+[
+  {
+    "index": 67,
+    "id": "experiment.tunnel",
+    "terms": [
+      "wind tunnel setup",
+      "wind-tunnel setup",
+      "wind tunnel apparatus",
+      "wind tunnel schematic",
+      "wind tunnel layout",
+      "wind tunnel facility",
+      "wind tunnel test section",
+      "recirculating wind tunnel",
+      "closed-circuit wind tunnel",
+      "wind tunnel rig",
+      "风洞装置",
+      "风洞布置",
+      "风洞结构",
+      "风洞示意",
+      "风洞试验段",
+      "风洞实验段",
+      "风洞试验台",
+      "风洞系统",
+      "回流风洞",
+      "风洞整体"
+    ],
+    "mode": "component",
+    "keep": [
+      "Align a narrow second projection over the main engineering elevation using the same test-section stations. Draw the flow path, contraction and diffuser in fine dark linework on white.",
+      "Place local dimension chains outside the apparatus and overall dimensions farther out. Use black extension lines, arrowheads and a common unit."
+    ],
+    "replace": [
+      "Use the original only for the identified facility when the full apparatus and source markings are appropriate. For another tunnel transfer the arrangement to its documented geometry.",
+      "Use actual circuit type, test-section length, flow direction, mounting and relevant optical access from the project."
+    ],
+    "avoid": [
+      "Do not import the original facility's dimensions, turning vanes or return circuit into a different installation.",
+      "Do not combine partial spans as an overall length unless the endpoints coincide."
+    ],
+    "check": "At print size find both test-section ends in each projection and verify their separation against the facility's stated length and units.",
+    "family": "11",
+    "group": "11",
+    "role": "风洞装置",
+    "primary": [
+      "J-11F"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 68,
+    "id": "experiment.probe",
+    "terms": [
+      "five-hole probe",
+      "five hole probe",
+      "multi-hole probe",
+      "multihole probe",
+      "pressure probe",
+      "air data probe",
+      "Pitot probe",
+      "probe ports",
+      "probe head",
+      "pressure port pairing",
+      "五孔探针",
+      "五孔探头",
+      "五孔管",
+      "多孔探针",
+      "多孔探头",
+      "压力探针",
+      "空速探头",
+      "皮托管",
+      "探针孔位",
+      "测压孔配对",
+      "差压通道",
+      "传感器和探针"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Aim an oblique view toward the probe nose while keeping the barrel visible. Let the face occupy roughly a third of the width so individual ports remain separate.",
+      "Place short upright black port labels next to the openings and a compact channel key in the free space beside the barrel. Use paired symbols for pressure differences."
+    ],
+    "replace": [
+      "Use the project probe shape, orientation, actual port coordinates, static reference and wiring or calibration map.",
+      "Where the projection obscures a port, register a front or side detail and identify the observer direction."
+    ],
+    "avoid": [
+      "Do not assume five frontal holes, the reference's sixth channel or its pressure pairings. Keep physical holes distinct from grouped pressure channels.",
+      "Do not mirror the face, colour the text or copy the shaded barrel."
+    ],
+    "check": "At print size trace one labelled channel to its physical port or ordered port pair and verify the sign and reference against the calibration map.",
+    "family": "11",
+    "group": "11",
+    "role": "传感器和探针",
+    "primary": [
+      "N-craft-nose"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 69,
+    "id": "experiment.piv",
+    "terms": [
+      "PIV setup",
+      "PIV arrangement",
+      "PIV optical path",
+      "PIV optics",
+      "PIV measurement plane",
+      "PIV field of view",
+      "PIV camera",
+      "PIV light sheet",
+      "laser sheet",
+      "laser light sheet",
+      "particle image velocimetry setup",
+      "PIV光路",
+      "PIV布置",
+      "PIV装置",
+      "PIV测区",
+      "PIV测量区域",
+      "PIV测量平面",
+      "PIV视场",
+      "PIV相机",
+      "激光片光",
+      "激光光片",
+      "粒子图像测速装置",
+      "粒子图像测速光路"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "For a tank use an oblique line drawing with the light-sheet perimeter crossing the actual models and a dashed outline for the observed footprint. Keep camera positions visible outside the test volume.",
+      "For tunnel optics use a plan or section through the windows and model. Distinguish optical systems with dark strokes and symbol keys, black leaders and no tinted sheet."
+    ],
+    "replace": [
+      "Use the real apparatus, window positions, flow axis, sheet station and thickness, camera orientations, calibrated field of view and any masked regions.",
+      "State whether a footprint covers one camera, their union or their overlap. Include a second diagnostic only when installed."
+    ],
+    "avoid": [
+      "Do not combine the two-foil tank with the tunnel's background schlieren arrangement.",
+      "Do not equate illumination with valid vector coverage or add invented velocity arrows to a setup."
+    ],
+    "check": "At print size trace a camera sightline through the documented optical access to a calibrated edge of the measurement footprint and verify its position on the sheet.",
+    "family": "11",
+    "group": "11",
+    "role": "PIV 光路或测区",
+    "primary": [
+      "J-11A"
+    ],
+    "alternates": [
+      "J-11D"
+    ],
+    "status": "selected",
+    "by_original": {
+      "J-11A": {
+        "keep": [
+          "Use oblique tank linework with supports above and camera positions visible below. Mark the light sheet with a dark perimeter and the measured footprint with a dashed outline."
+        ],
+        "replace": [
+          "Use actual foil positions, sheet station, camera geometry and calibrated coverage. Identify the union or overlap of multiple views."
+        ],
+        "avoid": [
+          "Do not equate the full illuminated sheet with valid PIV coverage or assume both foils move."
+        ],
+        "check": "At print size locate one corner of the camera footprint relative to the downstream foil and verify it against the tank calibration."
+      },
+      "J-11D": {
+        "keep": [
+          "Use a plan view across the tunnel walls and optical windows, with a black inflow arrow and the model as a common datum.",
+          "Distinguish the PIV sheet and camera group from any background schlieren optics with dark symbols and short black labels."
+        ],
+        "replace": [
+          "Use the installed cameras, window positions, sheet orientation and model projection. Include a background target and illumination only if present."
+        ],
+        "avoid": [
+          "Do not mistake the model projection for a blocked window or assign the background illumination to the PIV sheet."
+        ],
+        "check": "At print size trace a PIV camera sightline through its window to the sheet and verify the viewing side against the tunnel arrangement."
+      }
+    }
+  },
+  {
+    "index": 70,
+    "id": "experiment.validation",
+    "terms": [
+      "experiment versus simulation",
+      "experiment vs simulation",
+      "experiment vs CFD",
+      "experimental and numerical comparison",
+      "simulation and experiment",
+      "CFD validation",
+      "wind tunnel validation",
+      "measured and computed",
+      "measurement versus prediction",
+      "hysteresis loop validation",
+      "dynamic stall validation",
+      "试验与计算对照",
+      "试验与计算对比",
+      "实验与计算对比",
+      "仿真与试验",
+      "仿真与实验",
+      "实验与仿真",
+      "试验与仿真",
+      "计算与试验",
+      "计算与实验",
+      "风洞验证",
+      "风洞试验对比",
+      "实测与预测",
+      "动态失速验证",
+      "升力迟滞回线"
+    ],
+    "mode": "data",
+    "keep": [
+      "Use black discrete measurement symbols against continuous predictions. Distinguish multiple predictions by dark ink and solid versus dashed strokes, with the key outside the peak region.",
+      "For cyclic data align a hysteresis plot and a wider phase history on one ordinate. Mark branch directions and the measured reversal. A steady comparison needs only the matched abscissa."
+    ],
+    "replace": [
+      "Use matched conditions, physical units, coefficient references, uncertainty, sample support and an explicit distinction between calibration and independent tests.",
+      "For cyclic evidence preserve acquisition order, trigger, period, event definitions and gaps. Reuse the same observations and case key in both views."
+    ],
+    "avoid": [
+      "Do not sort a loop by angle, pool upstroke and downstroke, close missing cycles or silently align peaks.",
+      "Do not count two projections of one cycle as independent validations or use another paper's measurements as project observations."
+    ],
+    "check": "At print size read the sign of prediction minus measurement at a difficult matched point and verify it against the source pair on the same branch or condition.",
+    "family": "11",
+    "group": "11",
+    "role": "试验与计算对照",
+    "primary": [
+      "J-11H"
+    ],
+    "alternates": [],
+    "status": "selected",
+    "template": {
+      "module": "plot_styles",
+      "function": "validation",
+      "guide": "references/plot-templates.md"
+    }
+  }
+]

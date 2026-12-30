@@ -1,0 +1,44 @@
+{
+  "title": "Agentic AI needs a science of interaction",
+  "doi": "10.1038/s41467-026-78879-x",
+  "journal": "Nature Communications",
+  "year": 2026,
+  "page": 2,
+  "fig": "1 右侧初始状态 Xₜ 的五节点网络",
+  "version": "期刊版，PMC 开放存档，经同行评议的 Comment",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13812033.1/PMC13812033.1.pdf",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13812033.1/PMC13812033.1.pdf#page=2",
+  "publication": "https://doi.org/10.1038/s41467-026-78879-x",
+  "rect": [
+    230,
+    143,
+    327,
+    194
+  ],
+  "subject": "智能体群体的交互网络",
+  "feature": "深蓝实心节点靠深灰实线连接，三处波纹和中心枢纽在小尺寸下仍清楚。",
+  "limit": "保留原图状态变量 Xₜ。该局部只展示一个时刻，连线不指示单向调用。",
+  "license": "CC BY 4.0",
+  "asset": "agent-state",
+  "library_id": "J-07J",
+  "category": "schematic",
+  "tone": "dark",
+  "authors": "Manlio De Domenico",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13812033.1/PMC13812033.1.pdf#page=5"
+  ],
+  "credit": "Figure excerpt, Fig. 1, interaction network at time t, Manlio De Domenico. Agentic AI needs a science of interaction. Nature Communications (2026). https://doi.org/10.1038/s41467-026-78879-x. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "changes": "Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "source_sha256": "3136b0ab369e8be044d958f807badeeb9430ff7279c0df410bc8428f0c0f6cf9",
+  "rect_units": "PDF points from upper left, page counted from 1",
+  "source_pt": [
+    97.0,
+    51.0
+  ],
+  "sha256": "5f8ed06aac2b82ed3ff4913fb7cef4c03dfd6d70c482fb02ab45a273f4ee52fc",
+  "pdf_sha256": "460148846a2cb232e7e70a09719ca05eaf4d7850a87e2703c2cacbf5d605732b",
+  "pdf": "agent-state.pdf",
+  "png": "agent-state.png",
+  "use_limit": "A single five-node interaction state. Retain the original state variable and undirected links. This does not encode temporal or tool-call direction."
+}

@@ -1,0 +1,145 @@
+{
+ "revision": "de9cf0e949bdee6e32cadf2605063b7bc6d33115",
+ "sources": {
+  "K1.py": {
+   "path": "TCNM/Unet3D_merge_tiny.py",
+   "sha256": "1575311e62d9feffbc58fdcc1ff1e40deb5aeef1655856a810e88fe1bf91ae97",
+   "clean": "8336ae236380fb5c6c34936657cc21d5100870ee906bf1cd039626bc763a8ac6",
+   "lines": 96,
+   "url": "https://github.com/xiaochengfuhuo/TropiCycloneNet/blob/de9cf0e949bdee6e32cadf2605063b7bc6d33115/TCNM/Unet3D_merge_tiny.py"
+  },
+  "K2.py": {
+   "path": "TCNM/data/trajectoriesWithMe_unet.py",
+   "sha256": "ff2e703cd663fdcf064d6ae22920fe91aaa43acf12c20fedc980d520a5a3f5c4",
+   "clean": "596a0fe8fbc07602d88268df6e76285f7e545f9ed318326832d7c20088d4470f",
+   "lines": 286,
+   "url": "https://github.com/xiaochengfuhuo/TropiCycloneNet/blob/de9cf0e949bdee6e32cadf2605063b7bc6d33115/TCNM/data/trajectoriesWithMe_unet.py"
+  },
+  "K3.py": {
+   "path": "TCNM/env_net_transformer_gphsplit.py",
+   "sha256": "4bc6921ec8c02bb4dd5c68fa9d2ddb21a563b735ec026533aaa53a79c852fbda",
+   "clean": "5175b7caa9a82d9bcbab9613f18ca80f766aaf27a8147f47553bb093b39d7598",
+   "lines": 70,
+   "url": "https://github.com/xiaochengfuhuo/TropiCycloneNet/blob/de9cf0e949bdee6e32cadf2605063b7bc6d33115/TCNM/env_net_transformer_gphsplit.py"
+  },
+  "K4.py": {
+   "path": "TCNM/losses.py",
+   "sha256": "5791a6faab234eb93591f9d34da241ddc14279e1b01920e79c0a5a00cee049b4",
+   "clean": "e34059b780fead11441b95e84464a9cd9317ad07c91528594bd94d79a2dc833a",
+   "lines": 137,
+   "url": "https://github.com/xiaochengfuhuo/TropiCycloneNet/blob/de9cf0e949bdee6e32cadf2605063b7bc6d33115/TCNM/losses.py"
+  },
+  "K5.py": {
+   "path": "TCNM/models_prior_unet.py",
+   "sha256": "3f2bb7bdc26abd8b126e0d466c32bd99d63aa00b7a6612b0e5193bd4193022b5",
+   "clean": "36961ad52634dcc5eec6ea9eeafb12ba6deb571b3e4e252eccf3728099575bee",
+   "lines": 294,
+   "url": "https://github.com/xiaochengfuhuo/TropiCycloneNet/blob/de9cf0e949bdee6e32cadf2605063b7bc6d33115/TCNM/models_prior_unet.py"
+  },
+  "K6.py": {
+   "path": "scripts/evaluate_model_Me.py",
+   "sha256": "6c7c4ce13c71c66c8c024a6886f2240e7582790100d5d2e14ad46a979e7ef75d",
+   "clean": "fbc7ffd523a6867522805ad0fb262f808418d2752efa2c5b48cb5ea8807acb27",
+   "lines": 223,
+   "url": "https://github.com/xiaochengfuhuo/TropiCycloneNet/blob/de9cf0e949bdee6e32cadf2605063b7bc6d33115/scripts/evaluate_model_Me.py"
+  },
+  "K7.py": {
+   "path": "scripts/train_github.py",
+   "sha256": "c7bc31eb65331dfb97ce6540a60a6e35f75cbc3bb97f1d5eae38056fc7a5ac65",
+   "clean": "2c12b07af9ce0d68ac6febecc27c3211e207ed88eb882a294b809dde750b79fa",
+   "lines": 502,
+   "url": "https://github.com/xiaochengfuhuo/TropiCycloneNet/blob/de9cf0e949bdee6e32cadf2605063b7bc6d33115/scripts/train_github.py"
+  },
+  "K8.py": {
+   "path": "scripts/visual_evaluate_model_Me.py",
+   "sha256": "a3825d48213797952a5b5d07ed69a6edc0aa67c8a91a453866a58959eef132b2",
+   "clean": "648e9181133e90cb6500b440971043cfcf562ee58216321445daadf8767988bd",
+   "lines": 189,
+   "url": "https://github.com/xiaochengfuhuo/TropiCycloneNet/blob/de9cf0e949bdee6e32cadf2605063b7bc6d33115/scripts/visual_evaluate_model_Me.py"
+  }
+ },
+ "pictures": {
+  "A": {
+   "n": 6,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12219760.1/41467_2025_61087_Fig6_HTML.jpg",
+   "source_sha256": "60b1a8afe5ae2af1d1f68ddddd13cb60ebd7a4c0051540947ea3594ed756935c",
+   "png_sha256": "f664a8c0e4564bd0bf2e62811758e39079d4dce87a15ad7e849ab7f4f9f11499",
+   "size": [
+    800,
+    439
+   ]
+  },
+  "B": {
+   "n": 5,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12219760.1/41467_2025_61087_Fig5_HTML.jpg",
+   "source_sha256": "cfb1a5faccc1804c4f7ae610d86e8bc34a9f48c0ec3d66acd8e58774c7efb980",
+   "png_sha256": "b8c8e2e08cb29a70352a155cb0a8f70f69e86c3bd5870d6df7a20e649f10971e",
+   "size": [
+    800,
+    725
+   ]
+  },
+  "C": {
+   "n": 4,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12219760.1/41467_2025_61087_Fig4_HTML.jpg",
+   "source_sha256": "4e65b639a34126f82e14103b5c047fcd6072f3e18f6ac0d2fcccf0f7e9097cd5",
+   "png_sha256": "0b972daa8d05184b52664d647c9c2464e7f242a844bc8bc0ce5448d22fb0660a",
+   "size": [
+    800,
+    432
+   ]
+  }
+ },
+ "locked_records": {
+  "TRACK": {
+   "sha256": "10e6008126b88efc46487e3b49fae3cc619631cf4876bb76d2a746bab107afdf",
+   "region": {
+    "file": "inputs/TRACK.png",
+    "source": "inputs/source-A.png",
+    "xyxy": [
+     410,
+     127,
+     536,
+     235
+    ],
+    "locator": "A",
+    "context": "FENGSHEN, second trajectory row, fourth column. Entire satellite-backed comparison. Red reference, green prediction, blue MMSTN, yellow Ours. The upper comparison band is already cut at the source boundary.",
+    "source_sha256": "f664a8c0e4564bd0bf2e62811758e39079d4dce87a15ad7e849ab7f4f9f11499",
+    "file_sha256": "10e6008126b88efc46487e3b49fae3cc619631cf4876bb76d2a746bab107afdf"
+   }
+  },
+  "WIND": {
+   "sha256": "ed21d9f1d629bd91e9d04d73c968551474417550e2c418b15ca7abdfee873c83",
+   "region": {
+    "file": "inputs/WIND.png",
+    "source": "inputs/source-A.png",
+    "xyxy": [
+     427,
+     333,
+     532,
+     404
+    ],
+    "locator": "A",
+    "context": "FENGSHEN, second wind row, fourth column. Complete plot area and frame, x 0 to 12.5 in 6 h indices, y 0 to 100 m/s. Same key as the trajectory panel. Axes reset as native type. No date or run correspondence established.",
+    "source_sha256": "f664a8c0e4564bd0bf2e62811758e39079d4dce87a15ad7e849ab7f4f9f11499",
+    "file_sha256": "ed21d9f1d629bd91e9d04d73c968551474417550e2c418b15ca7abdfee873c83"
+   }
+  }
+ },
+ "article": {
+  "pmcid": "PMC12219760",
+  "title": "Benchmark dataset and deep learning method for global tropical cyclone forecasting.",
+  "doi": "10.1038/s41467-025-61087-4",
+  "journalTitle": "Nat Commun",
+  "pubYear": "2025",
+  "isOpenAccess": "Y"
+ },
+ "repo": "https://github.com/xiaochengfuhuo/TropiCycloneNet/tree/de9cf0e949bdee6e32cadf2605063b7bc6d33115",
+ "originals": [
+  {
+   "label": "Fig. 2",
+   "url": "https://www.nature.com/articles/s41467-025-61087-4/figures/2",
+   "sha256": "b69f257c9de76c29673134338926caec914b99f0bb6e74c044d5d36b2cfb22c6"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "DIGITS": {
+    "sha256": "fd607847bab1394c261b2ebcfcb430e51252384df7b51102f0a0b2270a758212",
+    "region": {
+      "file": "inputs/DIGITS.png",
+      "source": "inputs/source-B.png",
+      "xyxy": [
+        557,
+        563,
+        678,
+        602
+      ],
+      "locator": "B",
+      "context": "B panel c, right grid, row 3 columns 2 to 4. Task-IL reference linked to the 1,000-unit VAE setting by the arrow from B-b left. Pixel appearance only. No assigned class labels, lineage to a run, image-to-feature correspondence or BI-R output is implied.",
+      "source_sha256": "03b2a6e6d7fc595a3140ec84646c556aabf732098d9e16898332552d546b0fe0",
+      "file_sha256": "fd607847bab1394c261b2ebcfcb430e51252384df7b51102f0a0b2270a758212"
+    }
+  }
+}

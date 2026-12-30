@@ -1,0 +1,190 @@
+# Native linework and one controlled example. All coordinates are in thousandths of the print width.
+mechanism = ("At step t let z be 1 when the membrane potential V exceeds 1 and 0 otherwise. Both neurons start at zero and receive the same drive. For this example S(t+1) = 0.5 S(t) + 2 x(t) - 0.1 [z1(t) + z2(t)]. Each neuron updates V(t+1) = b V(t) + (1-b) S(t) - z(t), with b = exp(-dt / membrane time constant). The binary input x is one at steps 2, 14, 17 and 20. At step 3 both neurons have V = 0 and S = 2. At step 4 neuron 2 therefore reaches 1.20 when b = 0.4 or 0.40 when b = 0.8. Only the first crosses threshold. The colored ticks show test times. Lines join discrete samples. The layer records z(t) at index t+1 after a leading zero. The readout applies weight 0.7 to recorded spikes of neuron 1 for A and 1.0 to neuron 2 for B, with no cross terms. Each output filters its input through a synaptic state retaining 0.5 and then a nonspiking membrane retaining 0.8. The peak is taken over all 37 recorded steps before the two classes are compared. Peaks are shown to two decimals in arbitrary model units. The change of winning class is specific to this constructed comparison. A different readout can give a different prediction.")
+regions = {
+ "HOM":["A",[311,26,510,115],"Panel C, upper left. Homogeneous raster, all visible neurons and times. Original axis ticks registered separately. A population reference only, unrelated to the worked calculation."],
+ "GAM":["A",[311,141,510,230],"Panel C, lower left. Gamma raster, all visible neurons and times. Original lower time axis in seconds registered separately. A population reference only, unrelated to the worked calculation."]
+}
+choice = ("This is a calculated two-neuron example of one recurrent layer and a nonspiking readout [K6.py:L55-L74]. The binned input follows the representation in [K3.py:L53-L73]. We chose the weights and retentions to isolate one control from the supported per-neuron parameters [K4.py:L188-L206]. Only the membrane time constant of neuron 2 changes. We use the forward updates in [K2.py:L7-L13], [K4.py:L220-L244] and [K4.py:L102-L118] and the temporal peak rule in [K5.py:L238-L245]. No checkpoint, trained weights, ground truth or accuracy claim is involved. The upper-right rasters show how spike patterns are displayed across neurons. They are untouched plot areas from A.png panel C, left column, Homogeneous [311,26,510,115] and Gamma [311,141,510,230]. The paired source scale is in seconds. Their run and the identity of the varied parameter are unknown. Neither raster is used in the calculation.")
+ink='#192B32'
+frame='#6A797F'
+guide='#A7B3B6'
+first='#005864'
+firstP='#CDE8E5'
+second='#BE481D'
+secondP='#F8DCCD'
+slate='#4D636F'
+ash='#EDF0F2'
+def ln(x,y,X,Y,c=ink,w=1.4): return ['line',x,y,X,Y,c,w]
+def ar(x,y,X,Y): return ['arrow',x,y,X,Y]
+def txt(x,y,w,s,f=18,align='left',b=False):return ['label',x,y,w,s,f,align,b]
+def ct(x,y,w,s,f=18,b=False):return txt(x-w/2,y,w,s,f,'center',b)
+def dot(x,y,r,fill=ink,c='none',w=0):return ['oval',x,y,r,r,fill,c,w]
+def rect(x,y,w,h,c='none',edge=frame,l=1.2):return ['box',x,y,w,h,c,edge,l]
+def poly(points,c=ink,w=2,fill='none',z=False):
+    d=''
+    for j,(a,b) in enumerate(points):
+        d+=(' M ' if j==0 else ' L ')+str(round(a,3))+' '+str(round(b,3))
+    return ['path',fill,c,w,d+(' Z' if z else '')]
+def trace(data,x,y,width,gain,c,w=3,fill='none'):
+    pts=[(x+width*i/(len(data)-1),y-gain*row) for i,row in enumerate(data)]
+    out=[]
+    if fill!='none':
+        out+=[poly([(x,y)]+pts+[(x+width,y)],'none',0,fill,True)]
+    return out+[poly(pts,c,w)]
+def band(x,y,u,n,g,c=first):
+    return [ln(x,y,x+u,y,guide,1)]+[ln(x+i*u/36,y-g,x+i*u/36,y,c,3.8) for i in n]
+def dashes(x,y,u,c=frame,sz=7,t=1.2):
+    n=max(1,int(u/(sz*1.65)))
+    return [['path','none',c,t,''.join(['M '+str(round(x+i*u/n,2))+' '+str(round(y,2))+' L '+str(round(x+(i+.62)*u/n,2))+' '+str(round(y,2))+' ' for i in range(n)])]]
+def xaxis(x,y,w,steps=[0,12,24,36],title=''):
+    out=[ln(x,y,x+w,y,frame,1.1)]
+    for i in steps:
+        X=x+i*w/36
+        out+=[ln(X,y,X,y+4,frame,1.2),ct(X,y+5,32,str(i),16)]
+    if title:
+        out+=[ct(x+w/2,y+23,155,title,17)]
+    return out
+def group(x,y,items):return ['group',x,y,items]
+def calc(beta):
+    inp=[2,14,17,20]
+    # v_i(0) = s_i(0) = z_record(0) = j_i(0) = u_i(0) = 0.
+    s=[0.0]
+    v=[[0.0],[0.0]]
+    z=[[0],[0]]
+    j=[[0.0],[0.0]]
+    u=[[0.0],[0.0]]
+    times=[[],[]]
+    for t in range(36):
+        out=[int(p[t]>1.0) for p in v]
+        # The recurrent input and feedforward input are identical for both neurons.
+        s.append(.5*s[t] + 2.0*int(t in inp) - .1*sum(out))
+        for i,b in enumerate([.4,beta]):
+            v[i].append(b*v[i][t]+(1-b)*s[t]-out[i])
+            z[i].append(out[i])
+            if out[i]: times[i].append(t)
+            j[i].append(.5*j[i][t]+[.7,1.0][i]*z[i][t])
+            u[i].append(.8*u[i][t]+.2*j[i][t])
+    return dict(s=s,v=v,z=z,u=u,j=j,events=times,x=inp,retention=beta)
+fast=calc(.4)
+mixed=calc(.8)
+def raster(key,x,y,w,showtime=True,name=True):
+    f=w/199
+    h=89*f
+    out=[['image',key,x,y,w,h]]
+    if name:out+=[ct(x+w/2,y-28,w,('Homogeneous' if key=='HOM' else 'Gamma'),18,True)]
+    for i,h0 in [(0,88.5),(20,53),(40,18)]:
+        Y=y+h0*f
+        out+=[ln(x-4,Y,x,Y,slate,1),txt(x-32,Y-10,24,str(i),16,'right')]
+    if showtime:
+        for i,q in [(0,'0'),(2,'0.4'),(4,'0.8')]:
+            X=x+(.5+33*i)*f
+            out+=[ln(X,y+h,X,y+h+4,frame,1),ct(X,y+h+4,37,q,16)]
+    return out
+def membrane(x,y,w,h,tr,i,base=False):
+    c=[first,second][i]
+    f=[firstP,secondP][i]
+    out=trace(tr['v'][i],x,y,w,h,c,3.2,f)
+    out+=dashes(x,y-h,w,slate)
+    out+=[ln(x,y,x+w,y,frame,1.1)]
+    for z in tr['events'][i]:
+        X=x+z*w/36
+        out+=[dot(X,y-tr['v'][i][z]*h,4.6,c,'white',1)]
+    if base:
+        out+=[txt(x-37,y-h-10,30,'1',16,'right'),txt(x-37,y-10,30,'0',16,'right')]
+    return out
+def peak_marker(x,y,c,r=5.5):
+    if c==first:
+        return rect(x-r*.77,y-r*.77,1.54*r,1.54*r,c,'white',.9)
+    return poly([(x-r,y),(x,y-r),(x+r,y),(x,y+r)],'white',.9,c,True)
+def peakpair(x,y,u,h,tr):
+    out=[ln(x-4,y-h*.5,x+u,y-h*.5,'#D5DCDF',1.0),txt(x-35,y-h*.5-10,27,'0.5',16,'right')]
+    for i,c in [(1,second),(0,first)]:
+        row=tr['u'][i]
+        z=max(row)
+        k=row.index(z)
+        out+=trace(row,x,y,u,h,c,2.8)
+        out+=[peak_marker(x+k*u/36,y-h*z,c,6.2)]
+    out+=[ln(x,y,x+u,y,guide,1.2)]
+    return out
+# Schematic cell bodies represent the two point neurons of a chosen symmetric recurrent layer.
+def path(d,c=ink,t=2.0,f='none'):return ['path',f,c,t,d]
+def soma(x,y,c,f,i):
+    q=[path('M -31 -17 Q -34 -25 -33 -33 M -33 -29 Q -37 -33 -42 -34 M -43 -17 Q -51 -18 -56 -24 M -45 -17 Q -49 -15 -55 -16 M -40 15 Q -47 16 -53 11 M -39 17 Q -51 20 -54 27 M -51 23 L -57 24 M -31 22 Q -33 30 -38 34 M -31 25 Q -27 27 -24 32 M -14 -14 Q -17 -27 -12 -34 M -15 -27 L -21 -32',c,1.55),
+    path('M -57 0 Q -30 0 -23 -5 C -29 -11 -36 -14 -48 -17 Q -42 -18 -33 -15 L -49 -30 Q -39 -26 -29 -16 C -21 -10 -18 -8 -15 -17 Q -14 -26 -6 -31 Q -11 -22 -8 -19 C 1 -24 12 -19 18 -11 Q 25 -2 47 -1 L 47 1 Q 23 2 17 12 C 12 19 3 20 -6 17 Q -12 18 -17 31 Q -15 16 -11 14 C -21 7 -29 19 -33 27 Q -32 21 -28 15 Q -36 17 -45 16 Q -32 14 -21 6 Q -31 1 -57 0 Z',c,1.9,f),
+    ct(1,-13,31,str(i),20,True)]
+    return group(x,y,q)
+def circuit():
+    q=[txt(24,18,354,'Recurrent spiking classifier',22,'left',True),txt(420,21,105,'Readout',18,'right')]
+    q+=[ct(67,84,109,'Input spikes',18)]+band(31,151,67,mixed['x'],26,ink)
+    q+=[ct(117,111,48,'× 2',17),ar(98,139,138,139),dot(164,139,22,ash,slate,1.6),ct(164,126,35,'S',21,True)]
+    q+=[ln(186,139,209,139,'black',2),ln(209,96,209,182,'black',2),dot(209,139,3,'black')]
+    q+=[ct(77,177,122,'Synaptic',17),ct(77,197,121,'state S',17),ln(123,184,146,160,frame,1.2)]
+    for i,(Y,C,F) in enumerate([(96,first,firstP),(182,second,secondP)]):
+        q+=[ar(209,Y,232,Y),soma(292,Y,C,F,i+1)]
+        q+=[poly([(339,Y),(350,Y),(350,Y-14),(356,Y-14),(356,Y),(384,Y)],'black',2.0),ar(384,Y,460,Y),dot(384,Y,3.2,'black'),ct(424,Y-28,70,['× 0.7','× 1.0'][i],18)]
+        q+=[dot(489,Y,23,'white',C,2.2),ct(489,Y-14,37,['A','B'][i],22,True)]
+        yr=51 if i==0 else 229
+        q+=[ln(384,Y,384,yr,'black',1.9),ln(384,yr,164,yr,'black',1.9),ar(164,yr,164,114 if i==0 else 164)]
+    q+=[ct(457,218,142,'Spike feedback',17),ct(200,62,66,'× (−0.1)',16),ct(200,196,66,'× (−0.1)',16)]
+    return q
+def ref():
+    x=540
+    q=[txt(x+14,18,268,'Population spike rasters',22,'left',True),txt(x+214,21,222,'Separate reference',18,'right')]
+    q+=raster('HOM',x+38,91,181)+raster('GAM',x+259,91,181)
+    q+=[ct(765,210,414,'Each row tracks one neuron over time (s).',17)]
+    return q
+def headings():
+    q=[txt(24,254,214,'Retention alters firing',21,'left',True),txt(24,279.5,200,'(calculated values)',16),txt(250,264,403,'Membrane potential of neuron 2',21,'left',True)]
+    q+=[txt(24,299,202,'Weights held fixed',18),txt(24,326,210,'Neuron 1 retains 40%',18)]
+    q+=band(250,349,396,mixed['x'],25,ink)
+    q+=[ct(272,294,105,'Single spike',17),ct(437,294,99,'Burst',17),txt(554,314,92,'Input',18,'right',True)]
+    q+=[txt(703,264,270,'Class readout',21,'left',True),txt(703,298,273,'Choose the class with the\nhigher peak potential.',18)]
+    return q
+def format_value(a):
+    v=int(round(a*100))
+    return str(v//100)+'.'+('0' if (v%100)<10 else '')+str(v%100)
+def decisionpanel(i,Y):
+    q=[]
+    tr=[fast,mixed][i]
+    x=250
+    w=396
+    q+=membrane(x,Y,w,60,tr,1,True)
+    pY=Y-60*tr['v'][1][4]
+    pX=x+4*w/36
+    if i==1:
+        q+=[dot(pX,pY,4.2,'white',second,1.8)]
+    q+=[ln(pX+5,pY-4,pX+19,pY-15,slate,1.1),txt(pX+24,pY-28,132,format_value(tr['v'][1][4])+('   Spike' if 4 in tr['events'][1] else '   No spike'),17)]
+    if i==1:
+        t=tr['events'][1][0]
+        q+=[ln(x+t*w/36+5,Y-tr['v'][1][t]*60-4,518,Y-88,slate,1.1),txt(522,Y-99,139,'Spike after burst',17)]
+    b=tr['retention']
+    q+=[txt(24,Y-97,208,['Same time constant','Longer time constant'][i],19,'left',True)]
+    q+=[rect(25,Y-62,178*b,14,second,'none',0),rect(25+178*b,Y-62,178*(1-b),14,'#96A7AD','none',0)]
+    q+=[rect(25,Y-35,10,10,second,'none',0),txt(44,Y-40,183,str(round(100*b))+'% of prior potential',17),
+        rect(25,Y-11,10,10,'#96A7AD','none',0),txt(44,Y-16,183,str(round(100*(1-b)))+'% of synaptic state',17)]
+    for j,c in enumerate([first,second]):
+        u=Y+39+j*28
+        q+=band(x,u,w,tr['events'][j],18,c)
+        q+=[txt(91,u-20,145,'Neuron '+str(j+1)+' spikes',17,'right')]
+    outY=Y+43
+    q+=[ln(653,Y+30,659,Y+30,ink,1.4),ln(659,Y+30,659,Y+58,ink,1.4),ln(653,Y+58,659,Y+58,ink,1.4)]
+    q+=[ar(659,outY,714,outY)]
+    q+=peakpair(727,outY,166,195,tr)
+    peaks=[max(r) for r in tr['u']]
+    winner=peaks.index(max(peaks))
+    for j,c in enumerate([first,second]):
+        u=outY-195*peaks[j]
+        q+=[peak_marker(904,u,c,6.2),txt(916,u-11,64,'AB'[j]+' '+format_value(peaks[j]),17,'left',winner==j)]
+    q+=[txt(900,Y+20,83,'Class '+'AB'[winner],20,'center',True)]
+    return q
+def build():
+    q=[rect(8,8,984,800),ln(8,252,992,252,frame,1.35),ln(535,8,535,252,frame,1.25),ln(681,252,681,808,frame,1.2),ln(8,559,992,559,guide,1.2)]
+    q+=[ln(21,367,661,367,guide,1.2),ln(699,367,975,367,guide,1.2)]
+    q+=circuit()+ref()+headings()
+    for i,Y in enumerate([475,673]):
+        q+=decisionpanel(i,Y)
+    q+=xaxis(250,750,396,[0,6,12,18,24,30,36],'Time step')
+    q+=xaxis(727,750,166,[0,12,24,36],'Time step')
+    q+=[dot(31,760,4.3,second),txt(43,749,196,'Spike above 1',17),txt(43,773,205,'Subtract 1 next step.',17)]
+    return ['board',816,q]
+scene=build()

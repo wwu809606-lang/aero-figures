@@ -1,0 +1,22 @@
+Question
+How can adjusting only one phase pattern control the reconstruction at several focus distances when a waveguide alters the light field?
+
+One reading
+A waveguide model predicts the light at each focus. The mismatch with several desired images steers the same phase pattern on every pass.
+
+What would change if the learned operations were removed?
+The physical guide would still act on the wave. Its input would bypass the learned complex field transform, its output would lack the complex multiplier and the propagated fields would keep their native magnitudes. This is a change of dependency. The available files establish no quantitative effect of that ablation.
+
+Evidence decision, before drawing
+First choice is the intact last row of A(c), in separate native, unscaled crops of the three labelled views of the same scene. Left, middle and right are 1.0 m [430,495,522,586], 1.5 m [524,495,616,586], and 3.0 m [618,495,709,586]. The near letter blocks, central bird and upper right animal remain locatable as sharpness moves. At a width of about 95–112 layout units a viewer can still see this shift. The three conditions register with the finite reciprocal dioptres in K6. Reserve a separate reference lane directly at those focus positions, without incoming or outgoing process arrows. Keep the learned physical waveguide row identity in view. No supplied image exists for the fourth, zero-dioptre setting. Viewer distance and propagation distance must stay distinct. No claim of matching runs, input pixels, camera capture, calibration, RGB composition, network training or measured performance.
+
+Strong rival is A(a), column 3, with all three model rows. The cat, striped fur and the drawing to its left make this an excellent model comparison, but each image carries a dB label of unspecified meaning. The column cannot exemplify the focus constraint or a phase update. A(b) is a detail comparison whose magnifications require context missing at this size. I will retain A(c) for the two studies.
+
+Drawing decision
+Draw a section of the guide with a grating at each contact. A representative folded propagation term is derived from the green setting in K6 and the phase factor in K7. Slab and paths are explanatory, never a claim that only one term survives. Integrate the learned complex operations into their own sites, distinguishing the per-plane magnitude change at fixed angle from the phase-only optimizer step at unit radius. Place the target on the comparison side. Keep propagation and feedback black arrows. Show one updated state, its return, and the end handoff to 8-bit phase encoding.
+
+A. Build the loop into an arch. The phase mosaic under the input grating feeds upward. The waveguide spans the top left and releases a field down the other side. Use the space between these legs for local views of the changes. At right register the four focus conditions vertically and pair predicted and target amplitudes. Align the three genuine views in their own column on the same rows. Close the update along the bottom back to one mask.
+B. Build around a fan from a single complex field to four distinct depths. A horizontal forward chain with an explicit spectral operation leads to a shared amplitude correction distributed over the four planes. Position them horizontally, above the registered external views. Put the phase mosaic and a single-pixel phase rotation alongside the joint residual on the left. Let that local operation close the vertical loop. The layouts compete on whether the guide or the matching at multiple depths best explains why phase must be solved iteratively.
+
+Checks
+Read first without text. Verify the leg receiving the gradient, field versus amplitude, correction order, the retained angle, the absence of a projected fourth photograph and short keyed links between evidence and its named focus. Check labels, images, native vector objects and speaker notes in actual renders. Repeat after reflow. Sources are code.txt, inventory.json and A.png in the staged workspace. No lookups. The current native session is the author. This interface exposes no model-list tool or local turn-effort record inside the supplied workspace. I will keep the same session without asserting an independently verified runtime.

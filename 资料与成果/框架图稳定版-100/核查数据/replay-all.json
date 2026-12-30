@@ -1,0 +1,70 @@
+{
+  "reproduced": {
+    "Q48-6": {
+      "mode": "studies",
+      "matching_files": 15,
+      "manifest_sha256": "10320b1740703781b29239bd5afaf23276de7c6e503ef213e3ffa819f3527a88"
+    },
+    "E-6": {
+      "mode": "figure",
+      "matching_files": 8,
+      "manifest_sha256": "fb66b2124c3ffbe24e1c310b4f1576fcf0f5e15b0cf577293169dd6baf8fdeda"
+    },
+    "Z-6": {
+      "mode": "figure",
+      "matching_files": 8,
+      "manifest_sha256": "c7a548c2fd6431ee6b0c19083015da2460c373582ed20151523a74cf49d0578a"
+    },
+    "Q01-8": {
+      "mode": "figure",
+      "matching_files": 8,
+      "manifest_sha256": "fb91ba2d9955019be0be6f15bd1604a19c09d4d20ce9f6669a27f7a7fabb63ff"
+    },
+    "Q16-7": {
+      "mode": "figure",
+      "matching_files": 8,
+      "manifest_sha256": "2de05c2cd80ba68f694fd1d19c19ddf5132acf4c81bcd4d4eb3fdcbe1ef7450f"
+    },
+    "Q23-7": {
+      "mode": "figure",
+      "matching_files": 8,
+      "manifest_sha256": "663565d90aa14f351bc1e05576c42f4e0f4a00b7204ee7e2eba025b912ac1a27"
+    },
+    "Q29-7": {
+      "mode": "figure",
+      "matching_files": 8,
+      "manifest_sha256": "8735bab37924eba7001f7ea59401fc21e056c7f0d53dbe601e29e4d6665895e5"
+    },
+    "Q32-12": {
+      "mode": "figure",
+      "matching_files": 8,
+      "manifest_sha256": "6212dc7d8e911f263949a8a5042ec6aecb94363acc01ebf7b6719f4c703cf324"
+    },
+    "Q37-10": {
+      "mode": "figure",
+      "matching_files": 8,
+      "manifest_sha256": "6dabfb5c44fa3d84e902a70aa6c715d09713569e94fbb7eebae2fc9dc431ce3a"
+    },
+    "Q39-9": {
+      "mode": "figure",
+      "matching_files": 8,
+      "manifest_sha256": "42d89cb2f16ece4de99a18ff7a52c438f63cd1ba651a3abeec7cd138123aec07"
+    },
+    "Q41-8": {
+      "mode": "figure",
+      "matching_files": 8,
+      "manifest_sha256": "2c8cf1c28471177e0939b77d75a39ed6e90c11f1270ec4768bce528554c08ced"
+    },
+    "Q48-7": {
+      "mode": "figure",
+      "matching_files": 8,
+      "manifest_sha256": "fcf110c06dbade6affc8c6e4564ead85e444c8b3450185a308dbb392eb43c9d7"
+    },
+    "Q22-10": {
+      "mode": "figure",
+      "matching_files": 8,
+      "manifest_sha256": "74beb7bfed958404b775ce1e3fce2da55534432d2fe3e6f3b67e770d8d9d17bd"
+    }
+  },
+  "errors": {}
+}

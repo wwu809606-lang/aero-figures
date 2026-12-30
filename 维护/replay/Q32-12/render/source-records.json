@@ -1,0 +1,36 @@
+{
+  "TRACK": {
+    "sha256": "10e6008126b88efc46487e3b49fae3cc619631cf4876bb76d2a746bab107afdf",
+    "region": {
+      "file": "inputs/TRACK.png",
+      "source": "inputs/source-A.png",
+      "xyxy": [
+        410,
+        127,
+        536,
+        235
+      ],
+      "locator": "A",
+      "context": "FENGSHEN, second trajectory row, fourth column. Entire satellite-backed comparison. Red reference, green prediction, blue MMSTN, yellow Ours. The upper comparison band is already cut at the source boundary.",
+      "source_sha256": "f664a8c0e4564bd0bf2e62811758e39079d4dce87a15ad7e849ab7f4f9f11499",
+      "file_sha256": "10e6008126b88efc46487e3b49fae3cc619631cf4876bb76d2a746bab107afdf"
+    }
+  },
+  "WIND": {
+    "sha256": "ed21d9f1d629bd91e9d04d73c968551474417550e2c418b15ca7abdfee873c83",
+    "region": {
+      "file": "inputs/WIND.png",
+      "source": "inputs/source-A.png",
+      "xyxy": [
+        427,
+        333,
+        532,
+        404
+      ],
+      "locator": "A",
+      "context": "FENGSHEN, second wind row, fourth column. Complete plot area and frame, x 0 to 12.5 in 6 h indices, y 0 to 100 m/s. Same key as the trajectory panel. Axes reset as native type. No date or run correspondence established.",
+      "source_sha256": "f664a8c0e4564bd0bf2e62811758e39079d4dce87a15ad7e849ab7f4f9f11499",
+      "file_sha256": "ed21d9f1d629bd91e9d04d73c968551474417550e2c418b15ca7abdfee873c83"
+    }
+  }
+}

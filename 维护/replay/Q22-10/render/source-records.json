@@ -1,0 +1,53 @@
+{
+  "KEY": {
+    "sha256": "19c5f86485b43111df2e532dc15d8db01ce32674cb081f7d5938dcff5a978708",
+    "region": {
+      "file": "inputs/KEY.png",
+      "source": "inputs/source-A.png",
+      "xyxy": [
+        760,
+        15,
+        766,
+        118
+      ],
+      "locator": "A",
+      "context": "Row a, original display key at right of the ψ-NN field. Original endpoint ticks +1, −1 and midpoint 0 reinstated as editable labels.",
+      "source_sha256": "19f4fc2a3a98f87e43a60ba37a999363fc7caf524ad6122585a30e90ac822538",
+      "file_sha256": "19c5f86485b43111df2e532dc15d8db01ce32674cb081f7d5938dcff5a978708"
+    }
+  },
+  "PSI": {
+    "sha256": "d8ae095ac042a506512503ac89798fc377def7e577e9a8e60ebf61b4fce30a68",
+    "region": {
+      "file": "inputs/PSI.png",
+      "source": "inputs/source-A.png",
+      "xyxy": [
+        654,
+        13,
+        754,
+        120
+      ],
+      "locator": "A",
+      "context": "Row a, top right ψ-NN spatial estimate. The original axes cover −1 to 1. No training instance can be assigned.",
+      "source_sha256": "19f4fc2a3a98f87e43a60ba37a999363fc7caf524ad6122585a30e90ac822538",
+      "file_sha256": "d8ae095ac042a506512503ac89798fc377def7e577e9a8e60ebf61b4fce30a68"
+    }
+  },
+  "REF": {
+    "sha256": "9dffbea8b991f849cb2600f4e351e7158a9c8c34b35fbaaa13804df77436c3d0",
+    "region": {
+      "file": "inputs/REF.png",
+      "source": "inputs/source-A.png",
+      "xyxy": [
+        243,
+        75,
+        366,
+        193
+      ],
+      "locator": "A",
+      "context": "Row a, Exact spatial reference. Original field frame X1 and X2 from −1 to 1. The reference is not numerical input.",
+      "source_sha256": "19f4fc2a3a98f87e43a60ba37a999363fc7caf524ad6122585a30e90ac822538",
+      "file_sha256": "9dffbea8b991f849cb2600f4e351e7158a9c8c34b35fbaaa13804df77436c3d0"
+    }
+  }
+}

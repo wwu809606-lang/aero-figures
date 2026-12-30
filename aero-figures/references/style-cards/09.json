@@ -1,0 +1,341 @@
+[
+  {
+    "index": 57,
+    "id": "plot.lines",
+    "terms": [
+      "multi-series line plot",
+      "multiple line plot",
+      "multiple line chart",
+      "multi-line chart",
+      "overlaid curves",
+      "compare curves",
+      "line chart",
+      "line plot",
+      "lift curves",
+      "lift curve comparison",
+      "多条折线",
+      "多折线图",
+      "折线图",
+      "多条曲线",
+      "多曲线对比",
+      "多工况曲线",
+      "升力曲线",
+      "升力系数曲线",
+      "不同线型"
+    ],
+    "mode": "data",
+    "keep": [
+      "Use shared axes and inward ticks. Start near 0.65 pt for black axes, 1.1 pt for traces and 8 pt for ticks at placement size.",
+      "Distinguish series by dark ink plus open or filled markers, shape or dashes. Place a compact key away from turning points. Give any isolated condition its own symbol."
+    ],
+    "replace": [
+      "Use true sampled coordinates, units, conditions, averaging convention and uncertainty. Connect only supported ordered samples within each series.",
+      "Retain unequal ranges, genuine gaps and turning points. Thin only the displayed markers if necessary."
+    ],
+    "avoid": [
+      "Never join an isolated measurement to a different condition or imply that a special symbol marks the optimum.",
+      "Do not smooth past a measured peak or distinguish near-coincident traces by hue alone."
+    ],
+    "check": "At print size in greyscale follow both series through their closest approach and recover the correct next sample for each from its marker or stroke.",
+    "family": "09",
+    "group": "09",
+    "role": "多条折线辨识",
+    "primary": [
+      "J-09C"
+    ],
+    "alternates": [],
+    "status": "selected",
+    "template": {
+      "module": "plot_styles",
+      "function": "lines",
+      "guide": "references/plot-templates.md"
+    }
+  },
+  {
+    "index": 58,
+    "id": "plot.scatter",
+    "terms": [
+      "scatter plot",
+      "scatterplot",
+      "scatter and fit",
+      "scatter with fit",
+      "fitted curve",
+      "regression curve",
+      "scatter and regression",
+      "sigmoid fit",
+      "response fit",
+      "散点图",
+      "散点与拟合",
+      "散点拟合",
+      "散点和拟合",
+      "散点加拟合",
+      "拟合曲线",
+      "回归曲线",
+      "散点回归",
+      "散点对比"
+    ],
+    "mode": "data",
+    "keep": [
+      "Use discrete open marks for observations and a continuous black stroke for a single fit. Keep outlying points visible against the line.",
+      "When showing a transformed abscissa, align the two views on a common response scale. Use a small calibrated key only for a measured third variable and bracket a supported interval with thin limits."
+    ],
+    "replace": [
+      "Use the observed pairs, units, fitted model, weights, fit domain and any actual threshold or uncertainty rule.",
+      "Label the transformation and its reference separately. Keep training and held-out observations distinguishable."
+    ],
+    "avoid": [
+      "Do not assume a sigmoid, a unit response range or the paper's centring offset.",
+      "Do not connect unordered observations, hide scatter behind the fit or extend an unlabelled fit beyond its support."
+    ],
+    "check": "At print size select an off-curve observation and confirm that the visible sign of its vertical residual matches the recorded value minus the fitted value at that coordinate.",
+    "family": "09",
+    "group": "09",
+    "role": "散点与拟合",
+    "primary": [
+      "J-09D"
+    ],
+    "alternates": [],
+    "status": "selected",
+    "template": {
+      "module": "plot_styles",
+      "function": "scatter",
+      "guide": "references/plot-templates.md"
+    }
+  },
+  {
+    "index": 59,
+    "id": "plot.convergence",
+    "terms": [
+      "optimization convergence",
+      "optimisation convergence",
+      "convergence history",
+      "convergence curve",
+      "convergence plot",
+      "objective history",
+      "objective versus iteration",
+      "best-so-far curve",
+      "evaluation budget curve",
+      "优化收敛史",
+      "优化收敛曲线",
+      "迭代收敛",
+      "收敛历程",
+      "收敛曲线",
+      "目标函数历史",
+      "目标函数随迭代",
+      "最优值随迭代",
+      "优化迭代曲线"
+    ],
+    "mode": "data",
+    "keep": [
+      "Use a wide panel near 2 to 1 with a shared horizontal budget axis. Keep early changes and late plateaus visible with distinct markers and strokes.",
+      "For positive values spanning orders of magnitude use a logarithmic ordinate with labelled decades. End each trace at its actual stopping point and keep the key off the trajectories."
+    ],
+    "replace": [
+      "Use recorded evaluation or iteration indices, objective definition and direction, feasible status, stopping conditions and any restarts.",
+      "Identify raw values, running best or aggregated runs. Use comparable budgets and disclose changing replicate counts."
+    ],
+    "avoid": [
+      "Never force monotonicity, append a terminal plateau or discard nonpositive values to enable a log scale.",
+      "An optimization history cannot establish grid convergence or equal computational cost per iteration."
+    ],
+    "check": "At print size recover the earliest-ending trace's final budget and objective from the axes and verify both against its last eligible log entry.",
+    "family": "09",
+    "group": "09",
+    "role": "优化收敛史",
+    "primary": [
+      "J-09A"
+    ],
+    "alternates": [],
+    "status": "selected",
+    "template": {
+      "module": "plot_styles",
+      "function": "convergence",
+      "guide": "references/plot-templates.md"
+    }
+  },
+  {
+    "index": 60,
+    "id": "plot.box",
+    "terms": [
+      "box plot",
+      "boxplot",
+      "box-and-whisker",
+      "box and whisker",
+      "box whisker plot",
+      "grouped box plots",
+      "箱线图",
+      "箱型图",
+      "箱形图",
+      "盒须图",
+      "箱须图",
+      "箱线对比",
+      "箱线分布",
+      "离群点和箱须"
+    ],
+    "mode": "data",
+    "keep": [
+      "Align open boxes on a common numeric scale with equal category spacing. Start with a box width near half the centre spacing.",
+      "Use dark outlines, distinct median strokes, capped black whiskers and separate plus signs for outliers. Keep short upright group names or turn the plot horizontally."
+    ],
+    "replace": [
+      "Use project observations by independent unit, group sizes, units, missing or failed cases, quantile convention and declared whisker rule.",
+      "Retain tied quartiles and zero-width intervals. Add paired evidence separately if the question concerns within-unit changes."
+    ],
+    "avoid": [
+      "Do not assume a whisker convention from the reference, treat whiskers as confidence bounds or hide outliers.",
+      "Do not rank paired differences from marginal boxes alone."
+    ],
+    "check": "At print size identify the upper whisker for one group and verify its endpoint and the count of observations above it against the declared rule.",
+    "family": "09",
+    "group": "09",
+    "role": "箱线图",
+    "primary": [
+      "J-09I"
+    ],
+    "alternates": [],
+    "status": "selected",
+    "template": {
+      "module": "plot_styles",
+      "function": "box",
+      "guide": "references/plot-templates.md"
+    }
+  },
+  {
+    "index": 61,
+    "id": "plot.uncertainty",
+    "terms": [
+      "error bar",
+      "errorbar",
+      "uncertainty interval",
+      "uncertainty band",
+      "uncertainty plot",
+      "confidence band",
+      "confidence interval",
+      "standard deviation band",
+      "prediction interval",
+      "min-max range",
+      "误差棒",
+      "误差条",
+      "误差带",
+      "不确定性",
+      "不确定度",
+      "置信区间",
+      "置信带",
+      "标准差带",
+      "均值加减标准差",
+      "极差棒",
+      "预测区间"
+    ],
+    "mode": "data",
+    "keep": [
+      "For sparse settings use a centre mark with short capped vertical bars at each true abscissa. Leave room between caps and any short black annotation.",
+      "For dense histories align a solid centre trace and two dark boundary lines or sparse hatching on white. Keep the upper and lower limits distinct in grey."
+    ],
+    "replace": [
+      "Name the centre, interval type, independent unit, number of replicates, units and any coverage probability. Derive both endpoints from the actual data or supplied estimates.",
+      "Preserve asymmetric intervals and missing limits. State the denominator if showing any relative comparison."
+    ],
+    "avoid": [
+      "The primary bars span the minimum to maximum of ten trials. The alternate band represents plus or minus one standard deviation. Neither establishes a confidence level.",
+      "Do not copy the percentages, pastel band or assume an absent error bar means zero spread."
+    ],
+    "check": "At print size read both endpoints at one specified setting and reproduce them using the declared sampling unit and interval calculation.",
+    "family": "09",
+    "group": "09",
+    "role": "不确定性",
+    "primary": [
+      "J-09F"
+    ],
+    "alternates": [
+      "N-stat-conv"
+    ],
+    "status": "selected",
+    "template": {
+      "module": "plot_styles",
+      "function": "uncertainty",
+      "guide": "references/plot-templates.md"
+    },
+    "by_original": {
+      "J-09F": {
+        "keep": [
+          "Place short capped bars at the true, unevenly spaced settings. Distinguish the two centre traces by dark ink and marker shape.",
+          "Keep any black ratio labels clear of the lower caps."
+        ],
+        "replace": [
+          "Use actual replicate counts, estimator, units and interval endpoints. Define any ratio's numerator and denominator."
+        ],
+        "avoid": [
+          "The source bars span ten trials' minima and maxima. Do not relabel that range as confidence or copy the percentages."
+        ],
+        "check": "At print size read both caps at one setting and verify them against the declared interval calculation for that series."
+      },
+      "N-stat-conv": {
+        "keep": [
+          "Use a black mean trace along the acquisition sequence. Replace the pale band with two distinguishable dark boundary lines on white.",
+          "Give any documented horizontal reference a different dash pattern."
+        ],
+        "replace": [
+          "Recompute the centre and spread across independent runs at each index. State units, run counts and the standard deviation convention."
+        ],
+        "avoid": [
+          "The reference shows one standard deviation on either side of the mean. Do not infer confidence or count shots within a burst as independent runs."
+        ],
+        "check": "At print size read the upper and lower limits at one burst or iteration and verify their offsets from the mean against the run-level standard deviation."
+      }
+    }
+  },
+  {
+    "index": 62,
+    "id": "plot.history",
+    "terms": [
+      "time history",
+      "time histories",
+      "time series plot",
+      "time-series plot",
+      "time trace",
+      "time signal",
+      "zoomed time window",
+      "time series inset",
+      "signal and spectrum",
+      "time-domain waveform",
+      "时程曲线",
+      "时程图",
+      "时程与局部",
+      "时间历程",
+      "时间序列图",
+      "时序曲线",
+      "时域波形",
+      "时域信号",
+      "时程放大",
+      "时程和频谱",
+      "时程与频谱"
+    ],
+    "mode": "data",
+    "keep": [
+      "Keep the full record visible. Enclose a precise time window with a thin rectangle and connect two matching corners to an enlarged view beside it.",
+      "Reuse the record identities and a common key. If needed, align a side distribution on the signal ordinate or place comparable spectra in one row with shared frequency limits."
+    ],
+    "replace": [
+      "Use calibrated timestamps, origin, sampling rate, physical units, actual window bounds and the same samples in both views. Mark any changed ordinate limits.",
+      "For spectra or densities specify the source interval, normalization and estimator. For spectra include frequency units, windowing, averaging and sidedness."
+    ],
+    "avoid": [
+      "Do not bridge dropouts, silently smooth the enlargement, cover excursions with the inset or align unrelated clocks by eye.",
+      "Do not transfer the paper's peaks or confuse probability density, signal amplitude and spectral power."
+    ],
+    "check": "At print size match a local extremum in the enlargement to the identical timestamp and amplitude in the boxed record and source samples.",
+    "family": "09",
+    "group": "09",
+    "role": "时程与局部",
+    "primary": [
+      "J-09G"
+    ],
+    "alternates": [],
+    "status": "selected",
+    "template": {
+      "module": "plot_styles",
+      "function": "history",
+      "guide": "references/plot-templates.md"
+    }
+  }
+]

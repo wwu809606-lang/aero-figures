@@ -1,0 +1,44 @@
+[
+  {
+    "no_title": true,
+    "images": [
+      "1914b8efbb2f455ee55814bc05c754fc0060822f4050d0c1c0b078dc2e1d703a",
+      "06ed7578964b55ae68483363758ae217d337c6e93ce9569a46c3ddcf2d6a492b",
+      "f754908aab97872cac2a98669c06ad9974649f9a22e8a8226b74f90509c83a2f"
+    ],
+    "labels": [
+      "Flow at frame 0",
+      "Damaged field",
+      "Shared field scale",
+      "0",
+      "0.3",
+      "0.6",
+      "0.95",
+      "Recovered field",
+      "Compare only where the flow is known",
+      "Schematic",
+      "Observed values",
+      "Masked prediction",
+      "Decoded field",
+      "Apply mask",
+      "Mismatch norm E",
+      "Scaled gradient of E at z",
+      "Clean estimate",
+      "Neural field",
+      "Positions",
+      "Latent diffusion",
+      "One row per frame",
+      "Reverse",
+      "step",
+      "Updated state",
+      "Proposal",
+      "Current state z",
+      "Initial",
+      "code",
+      "Repeat until the last step",
+      "Final code"
+    ],
+    "native": 230,
+    "charts": 0
+  }
+]

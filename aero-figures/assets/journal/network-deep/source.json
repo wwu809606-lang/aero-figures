@@ -1,0 +1,53 @@
+{
+  "title": "Finite-Time Lyapunov Exponents of Deep Neural Networks",
+  "authors": [
+    "L. Storm",
+    "H. Linander",
+    "J. Bec",
+    "K. Gustavsson",
+    "B. Mehlig"
+  ],
+  "journal": "Physical Review Letters",
+  "volume": "132",
+  "article": "057301",
+  "year": 2024,
+  "doi": "10.1103/PhysRevLett.132.057301",
+  "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.132.057301",
+  "pdf_url": "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevLett.132.057301/fulltext",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": "The APS publication notice on page 1 links to CC BY 4.0. The caption and article contain no separate credit or exclusion for this panel.",
+  "page": 1,
+  "fig": "1(a)",
+  "rect": [
+    328,
+    570,
+    470,
+    632
+  ],
+  "rect_convention": "PDF points from top-left, x0 y0 x1 y1, one-based page",
+  "credit": "Cropped from Fig. 1(a) in L. Storm, H. Linander, J. Bec, K. Gustavsson and B. Mehlig, “Finite-Time Lyapunov Exponents of Deep Neural Networks,” Physical Review Letters 132, 057301 (2024), https://doi.org/10.1103/PhysRevLett.132.057301. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+  "note": "Publisher PDF, printed page 057301-1. The crop excludes the letter label, formulas above and below the network, and adjacent panel (b). Original graphical elements, input/output labels, arrows, aspect ratio and colors preserved. This is an example with two inputs, L hidden layers of five neurons each and one output, not a specification of a target model.",
+  "source_file": "source.pdf",
+  "crop_pdf": "network.pdf",
+  "crop_png": "network.png",
+  "png_dpi": 1152,
+  "full_panel": {
+    "rect": [
+      326.0,
+      552.0,
+      476.0,
+      644.0
+    ],
+    "pdf": "panel.pdf",
+    "png": "panel.png",
+    "png_dpi": 864,
+    "note": "Full panel (a) preserving all original layer indices and formulas."
+  },
+  "previous_record_sha256": "9e19732c7cd20cb765753abf4f6e4510a36c3fb37ba87fe1ceed402cd872d5fe",
+  "sha256": "b7857d01e6bf9c131e76f85da21016b4c63abc1fc6bc8c941d54a432e21aa46f",
+  "asset": "network-deep",
+  "category": "schematic",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "dark"
+}

@@ -1,0 +1,308 @@
+{
+  "E02": {
+    "family": "plot",
+    "aspects": [
+      "layout",
+      "colour",
+      "details"
+    ],
+    "task": "phase response of measurements, fits and theory",
+    "check": "Locate a raw point, the processed trace and the theory at one phase and check the reference lift, trigger and smoothing lag.",
+    "doi": "https://doi.org/10.1017/jfm.2025.220",
+    "figure": 4,
+    "page": 12,
+    "source": "https://arxiv.org/pdf/2408.10675#page=12",
+    "version": "arXiv manuscript",
+    "sha256": "2e995d999668998e01394eaaa35d16e8c843d7fd46731aa886ed494385f322f6",
+    "print_palette": {
+      "pitch": "#005B56",
+      "surge": "#113B79",
+      "quasi_steady": "#000000"
+    }
+  },
+  "E03": {
+    "family": "plot",
+    "aspects": [
+      "layout",
+      "colour",
+      "details"
+    ],
+    "task": "time history across an event with and without control",
+    "check": "Recover onset and exit from the trigger record, check the normalization of one peak and distinguish the event band from uncertainty.",
+    "doi": "https://doi.org/10.1103/physrevfluids.8.064701",
+    "figure": 11,
+    "page": 14,
+    "source": "https://arxiv.org/pdf/2302.02902#page=14",
+    "version": "arXiv manuscript",
+    "sha256": "975dc5df0e53fd7f3202ebabe2af4f6e8b91648dcd9a0e868ffa8e66426cc88f",
+    "print_palette": {
+      "uncontrolled": [
+        "#056F80",
+        "#125599",
+        "#113B79"
+      ],
+      "controlled": [
+        "#813B00",
+        "#A32319",
+        "#711229"
+      ],
+      "window": "#000000",
+      "window_facecolor": "none"
+    }
+  },
+  "E04": {
+    "family": "plot",
+    "aspects": [
+      "layout",
+      "colour",
+      "details"
+    ],
+    "task": "measurement and predicted profiles at ordered stations",
+    "check": "Read a signed discrepancy at a matched station and chord location. Check pressure axis orientation, surface branch, case identity and the worst station.",
+    "doi": "https://doi.org/10.2514/1.j062664",
+    "figure": 15,
+    "page": 23,
+    "source": "https://arxiv.org/pdf/2305.06560#page=23",
+    "version": "arXiv manuscript",
+    "sha256": "f7ad5924891db350c13b8d8939132c05dde061ec0e7e7e6e72eef6d7ab68fac1",
+    "print_palette": {
+      "measured": "#000000",
+      "reference_model": "#113B79",
+      "candidate": "#A32319"
+    }
+  },
+  "E05": {
+    "family": "plot",
+    "aspects": [
+      "layout",
+      "colour",
+      "details"
+    ],
+    "task": "aggregate error with local error maps",
+    "check": "Recompute one aggregate with its weights and mask. Trace the associated inset to the same reference, case and reduction level. Check the common range.",
+    "doi": "https://doi.org/10.1103/physrevfluids.9.014602",
+    "figure": 5,
+    "page": 7,
+    "source": "https://link.aps.org/pdf/10.1103/PhysRevFluids.9.014602#page=7",
+    "version": "journal PDF",
+    "sha256": "b228715a300e2d0dafd02ffa9e323f9568b178b3f1b87b031fdd431a8f3fc68b",
+    "print_palette": {
+      "curve": [
+        "#000000",
+        "#632276"
+      ],
+      "magnitude": [
+        "#090D18",
+        "#12356A",
+        "#056F80"
+      ]
+    }
+  },
+  "V01": {
+    "family": "field",
+    "aspects": [
+      "layout",
+      "colour",
+      "details"
+    ],
+    "task": "surface pressure, streamlines and span stations",
+    "check": "Trace a station and a streamline to the surface mesh and vector definition. Read low and high pressure using the same limits and view for every case.",
+    "doi": "https://doi.org/10.2514/1.j062664",
+    "figure": 11,
+    "page": 20,
+    "source": "https://arxiv.org/pdf/2305.06560#page=20",
+    "version": "arXiv manuscript",
+    "sha256": "be67118760f2ae2b18b9486c72fbb91cd2c0f5865a7ffb0f9fbab52c1e1f1a11",
+    "print_palette": {
+      "low_to_high": [
+        "#B62D1E",
+        "#751C19",
+        "#15131A",
+        "#113B79",
+        "#125CB3"
+      ],
+      "lines": "#000000"
+    }
+  },
+  "V02": {
+    "family": "field",
+    "aspects": [
+      "layout"
+    ],
+    "task": "measured and computed planes at matching phases",
+    "check": "Check the same physical location at a named phase in both sources. Verify timing, plane, sign, vector scale and missing coverage.",
+    "doi": "https://doi.org/10.1038/nature21727",
+    "figure": 2,
+    "page": 23,
+    "source": "https://eprints.whiterose.ac.uk/139716/1/Smart%20wing%20rotation%20and%20trailing-edge%20vortices%20enable%20high%20frequency%20mosquito%20flight.pdf#page=23",
+    "version": "White Rose author manuscript",
+    "sha256": "93aa1211aebceebee458e204c99b916b9da7de2c7cdd936f6d3f9dbcd5e0761f"
+  },
+  "V03": {
+    "family": "field",
+    "aspects": [
+      "layout"
+    ],
+    "task": "two fields overlaid on matched sections",
+    "check": "Identify the scalar and isoline quantities independently. Check negative contour identification, section coordinate, event time and sign convention.",
+    "doi": "https://doi.org/10.1017/jfm.2026.11364",
+    "figure": 4,
+    "page": 5,
+    "source": "https://arxiv.org/pdf/2603.02472#page=5",
+    "version": "arXiv manuscript",
+    "sha256": "031f6400c169a0a4c05ee1ac0c153ac274f9d39dc6fba5b1f39bc10c17f72139"
+  },
+  "V05": {
+    "family": "field",
+    "aspects": [
+      "layout"
+    ],
+    "task": "mean field versus modal structure across conditions",
+    "check": "Check quantity, scale and units by row, plus modality, sign convention and registration of modes across cases. Verify that a mode is not labelled as a snapshot.",
+    "doi": "https://doi.org/10.1103/physrevfluids.6.l102701",
+    "figure": 1,
+    "page": 5,
+    "source": "https://purehost.bath.ac.uk/ws/files/226494838/PRFluids_Airfoil_With_Vibrating_Flag_Revised.pdf#page=5",
+    "version": "Bath author manuscript",
+    "sha256": "e245afb9fba89933c898a29200157f9a37ea5e13562c44235d9b4c2fb02761f6"
+  },
+  "G04": {
+    "family": "mesh",
+    "aspects": [
+      "layout",
+      "colour",
+      "details"
+    ],
+    "task": "grid resolution at a localized flow feature",
+    "check": "Recover the inset bounds on the parent mesh. Recount actual cells and displayed strides separately. Check wall spacing and the two field scales where applicable.",
+    "doi": "https://doi.org/10.1017/jfm.2025.10741",
+    "figure": 1,
+    "page": 3,
+    "source": "https://arxiv.org/pdf/2509.17306#page=3",
+    "version": "arXiv manuscript",
+    "sha256": "bff18f146471c4a2bcd109375f534a61c49c7b15d03f551c62aecbbd809f1782",
+    "print_palette": {
+      "mesh": "#242424",
+      "solid": "#000000",
+      "signed": [
+        "#125CB3",
+        "#15131A",
+        "#B62D1E"
+      ],
+      "gradient": [
+        "#056F80",
+        "#124D79",
+        "#12356A",
+        "#090D18"
+      ]
+    }
+  },
+  "G05": {
+    "family": "mesh",
+    "aspects": [
+      "layout",
+      "details"
+    ],
+    "task": "domain mesh, wake enlargement and probe",
+    "check": "Locate the probe on the correct plane using its source coordinates. Check outer boundaries, zoom, sample location and instantaneous, mean or fluctuating definitions.",
+    "doi": "https://doi.org/10.1017/jfm.2025.10423",
+    "figure": 2,
+    "page": 5,
+    "source": "https://arxiv.org/pdf/2412.19386#page=5",
+    "version": "arXiv manuscript",
+    "sha256": "325ca3878e1d27b923012aacd166f63a40e04fa402b82c267702e469f52d6ab3"
+  },
+  "S03": {
+    "family": "statistics",
+    "aspects": [
+      "layout",
+      "colour",
+      "details"
+    ],
+    "task": "stratified cumulative distribution of prediction error",
+    "check": "Recompute the fraction at one common threshold from actual units including ties and zeros. Identify the stratum, denominator, exclusions and band definition. Verify the upper tail.",
+    "doi": "https://doi.org/10.2514/1.j063440",
+    "figure": 10,
+    "page": 20,
+    "source": "https://arxiv.org/pdf/2312.05320#page=20",
+    "version": "arXiv manuscript",
+    "sha256": "fc40c2785a5fe26035b28b2e98f1d58a02a61821d6ac5e99b35b1ad33acdb8c8",
+    "print_palette": {
+      "methods": [
+        "#991339",
+        "#005288"
+      ],
+      "band_facecolor": "none",
+      "band_alpha": 1
+    }
+  },
+  "C01": {
+    "family": "mixed",
+    "aspects": [
+      "layout",
+      "colour",
+      "details"
+    ],
+    "task": "load histories linked to field snapshots",
+    "check": "Follow one extremum to the correct row and frame. Verify actual time residual, trigger, case, mask, field levels and row key. Check colour meaning across panels.",
+    "doi": "https://doi.org/10.1017/jfm.2024.592",
+    "figure": 4,
+    "page": 5,
+    "source": "https://arxiv.org/pdf/2403.00263#page=5",
+    "version": "arXiv manuscript",
+    "sha256": "4ca65272112bec72e6cec4dc571cf64348b06b50bee917334b7b0d476b521674",
+    "print_palette": {
+      "positive_cases": [
+        "#A32319",
+        "#813B00"
+      ],
+      "negative_cases": [
+        "#113B79",
+        "#056F80"
+      ],
+      "undisturbed": "#000000",
+      "signed_field": [
+        "#125CB3",
+        "#15131A",
+        "#B62D1E"
+      ]
+    }
+  },
+  "C03": {
+    "family": "mixed",
+    "aspects": [
+      "layout",
+      "colour",
+      "details"
+    ],
+    "task": "flight sequence, trajectory and telemetry",
+    "check": "Match an event to a recorded frame and telemetry sample using run, origin, offset and units. Separate different takes and check trajectory direction, attitude convention and actual drift.",
+    "doi": "https://doi.org/10.1038/s41586-024-07755-9",
+    "figure": 4,
+    "page": 8,
+    "source": "https://arxiv.org/pdf/2407.18180#page=8",
+    "version": "arXiv manuscript",
+    "sha256": "62421bda31e3fa9dd9e5ead54c3eb021705c99dd2a91eacc61ced00bff742a38",
+    "print_palette": {
+      "roll": "#813B00",
+      "pitch": "#056F80",
+      "yaw": "#113B79",
+      "zero": "#000000"
+    }
+  },
+  "C06": {
+    "family": "mixed",
+    "aspects": [
+      "layout",
+      "details"
+    ],
+    "task": "Case rows linking a response trace, a matched undisturbed field when available and event-indexed field snapshots",
+    "check": "Follow one marked event to its run and field, then back. Try a neighbouring row and a swapped event. Verify time residual, reference eligibility, mask and common scale. An event need not be a peak or fixed time.",
+    "doi": "https://doi.org/10.1038/s41467-023-42213-6",
+    "figure": 2,
+    "page": 3,
+    "source": "https://www.nature.com/articles/s41467-023-42213-6/figures/2",
+    "version": "Fukami et al., Nature Communications 14, 6480 (2023), page 3 extracted intact. © The Author(s) 2023. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "f3128b1da4789bb71fd8b38d98d1d121fd73c5e62cf2afb951595b01099883d3"
+  }
+}

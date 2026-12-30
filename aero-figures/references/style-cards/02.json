@@ -1,0 +1,579 @@
+[
+  {
+    "index": 5,
+    "id": "wing.oblique",
+    "terms": [
+      "oblique half-wing",
+      "oblique half wing",
+      "oblique wing view",
+      "oblique view of a wing",
+      "isolated wing",
+      "finite half-wing",
+      "finite wing",
+      "semi-span wing",
+      "3D wing geometry",
+      "半翼斜视",
+      "斜视半翼",
+      "机翼斜视",
+      "斜视机翼",
+      "孤立半翼",
+      "孤立机翼",
+      "有限翼",
+      "有限半翼",
+      "三维半翼",
+      "三维机翼外形",
+      "翼尖端面"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Look down obliquely along the diagonal from an exposed root at upper left to a visible finite tip at lower right. Keep both edges continuous through any planform break.",
+      "Resolve the end face or rounded cap with a dark contour. Place a compact orientation triad clear of the outline if needed."
+    ],
+    "replace": [
+      "Project the actual half-span, side, taper, sweep, section stack, edge breaks and tip closure. Change the camera to expose the correct end."
+    ],
+    "avoid": [
+      "Calling a periodic cut a free tip or transferring a transport wing's kink to a rectangular wing.",
+      "Using grey highlights as the only cue to end thickness or reading lengths from perspective."
+    ],
+    "check": "At print size follow both edges from the documented root to the same physical tip and identify the actual closure without help from shading.",
+    "family": "02",
+    "group": "02a",
+    "role": "孤立斜视半翼",
+    "primary": [
+      "N-geo-crm"
+    ],
+    "alternates": [
+      "R-B1",
+      "N-geo-clamp",
+      "J-02I"
+    ],
+    "status": "selected",
+    "specialist": "N-geo-crm",
+    "template": {
+      "module": "geometry_views",
+      "function": "wing_oblique",
+      "guide": "references/geometry-templates.md"
+    },
+    "by_original": {
+      "N-geo-crm": {
+        "keep": [
+          "Set the broad root high at left and expose the narrow end face low at right. Keep the trailing-edge break legible and the triad clear."
+        ],
+        "replace": [
+          "Use the actual wing side, sweep, taper, edge breaks and tip closure. Adapt the camera to expose that tip."
+        ],
+        "avoid": [
+          "Copying a transport wing's kink onto a straight edge or replacing a finite tip with a periodic cut."
+        ],
+        "check": "At print size follow both edges from the root to the same tip and distinguish the end face from the upper surface by its contour."
+      },
+      "R-B1": {
+        "keep": [
+          "Use the uncluttered oblique view and rounded near corner to reveal the end profile along the broad spanwise surface."
+        ],
+        "replace": [
+          "Use the project's chord distribution and cap geometry. Identify the root with a short black cue if the ends look alike."
+        ],
+        "avoid": [
+          "Inferring root from apparent width on a constant-chord wing or relying on a bright bevel to convey thickness."
+        ],
+        "check": "At print size identify the rounded end independently of highlights and match its side to the project view."
+      },
+      "N-geo-clamp": {
+        "keep": [
+          "Anchor the oblique view on the visible root fixture and place the isolated black flow arrow beside the swept wing."
+        ],
+        "replace": [
+          "Project the actual attachment, wing side, tunnel and wing axes from the recorded coordinate transform."
+        ],
+        "avoid": [
+          "Transferring the clamp to a free wing or swapping the vertical and span axes without correcting handedness."
+        ],
+        "check": "At print size follow the wing from the fixture to its free end and match the signed span direction to the root axes."
+      },
+      "J-02I": {
+        "keep": [
+          "Keep the chord and semi-span as distinct references. Anchor the local surface frame on its section, separate from the global and wing origins."
+        ],
+        "replace": [
+          "Use the project section cut, local surface directions, frame origins and transforms."
+        ],
+        "avoid": [
+          "Collapsing the surface and wing axes onto one origin or tracing the shaded body as measured geometry."
+        ],
+        "check": "At print size locate the surface-frame origin on its section and distinguish it from both the global and wing origins."
+      }
+    }
+  },
+  {
+    "index": 6,
+    "id": "wing.planform",
+    "terms": [
+      "wing planform",
+      "half-wing planform",
+      "swept planform",
+      "swept wing plan view",
+      "wing top view",
+      "top view of the wing",
+      "plan view of a wing",
+      "wing taper ratio",
+      "机翼平面形状",
+      "机翼平面图",
+      "机翼俯视",
+      "半翼俯视",
+      "后掠俯视",
+      "后掠翼俯视",
+      "后掠半翼",
+      "机翼顶视",
+      "翼根弦",
+      "翼尖弦",
+      "根梢比"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Use the alternate only as a cue for a flat overhead projection with clean leading and trailing edges.",
+      "Supply the missing orientation with a root or symmetry line, a flow arrow and an explicit half-span or full-span indication."
+    ],
+    "replace": [
+      "Build the outline from the project's root and tip chords, span stations and sweep datum in a common scale."
+    ],
+    "avoid": [
+      "Enlarging the ambiguous low-resolution silhouette or inferring the flow direction from its slant.",
+      "Measuring quarter-chord sweep on the leading edge or doubling a half-span without labelling it."
+    ],
+    "check": "At print size identify the root, free tip and flow arrow and verify the sign of sweep on the specified reference line against the planform coordinates.",
+    "family": "02",
+    "group": "02a",
+    "role": "后掠俯视",
+    "primary": [],
+    "alternates": [
+      "R-B2"
+    ],
+    "status": "gap",
+    "template": {
+      "module": "geometry_views",
+      "function": "wing_planform",
+      "guide": "references/geometry-templates.md"
+    }
+  },
+  {
+    "index": 7,
+    "id": "wing.inflow",
+    "terms": [
+      "wing inflow",
+      "inflow over a wing",
+      "wing with freestream",
+      "wing with inflow",
+      "freestream direction on a wing",
+      "swept wing model",
+      "clamped half-wing",
+      "wing root clamp",
+      "wing in a wind tunnel",
+      "机翼来流",
+      "来流与机翼",
+      "带来流的斜视机翼",
+      "带来流的机翼",
+      "带来流的半翼",
+      "机翼与来流",
+      "半翼来流",
+      "翼根夹具",
+      "带来流的斜视半翼",
+      "固支半翼",
+      "风洞半翼",
+      "后掠翼来流"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Use the root attachment to anchor the oblique wing. Leave white space beside its leading edge for a single black freestream arrow.",
+      "When sweep matters, start solid and dashed frame directions at the same root origin. Place the angle mark between the two span references."
+    ],
+    "replace": [
+      "Use the real support or symmetry boundary, projected velocity, local and tunnel frames, wing side and sweep definition."
+    ],
+    "avoid": [
+      "Importing a clamp onto a free aircraft or using the freestream arrow as a span axis.",
+      "Equating projected sweep with angle of attack or copying a constant-chord model onto a tapered wing."
+    ],
+    "check": "At print size distinguish the free arrow from every root-based axis and verify its projected direction relative to the actual leading edge.",
+    "family": "02",
+    "group": "02a",
+    "role": "带来流的斜视机翼",
+    "primary": [
+      "N-geo-clamp"
+    ],
+    "alternates": [],
+    "status": "selected",
+    "template": {
+      "module": "geometry_views",
+      "function": "wing_inflow",
+      "guide": "references/geometry-templates.md"
+    }
+  },
+  {
+    "index": 8,
+    "id": "wing.thickness",
+    "terms": [
+      "wing thickness",
+      "exposed wing section",
+      "wing cross section",
+      "wing cross-section",
+      "wing section cut",
+      "wing cut face",
+      "wing cutaway section",
+      "wing and flap section",
+      "propeller wing geometry",
+      "机翼厚度",
+      "翼型厚度可见",
+      "可见翼型厚度",
+      "机翼剖切",
+      "机翼切面",
+      "机翼横截面",
+      "翼根剖面",
+      "襟翼剖面",
+      "襟翼间隙",
+      "桨翼构型"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Expose a near-side cut across the chord while the upper surface recedes diagonally. Carry the rounded nose continuously into the spanwise leading edge.",
+      "Pick out the cut perimeter in dark ink on white and keep any real flap gap open."
+    ],
+    "replace": [
+      "Intersect the project geometry with the stated cut plane. Retain only installed devices and propulsors that explain that section."
+    ],
+    "avoid": [
+      "Adding a propeller or flap for depth, exaggerating thickness or passing a cut for a physical wingtip.",
+      "Using a tinted cut face that closes the slot or suggests a scalar field."
+    ],
+    "check": "At print size trace the near cut from the nose along both surfaces to their real aft endpoints and compare every visible gap with the section at that station.",
+    "family": "02",
+    "group": "02a",
+    "role": "可见翼型厚度",
+    "primary": [
+      "J-02G"
+    ],
+    "alternates": [],
+    "status": "selected",
+    "template": {
+      "module": "geometry_views",
+      "function": "wing_thickness",
+      "guide": "references/geometry-templates.md"
+    }
+  },
+  {
+    "index": 9,
+    "id": "wing.twist",
+    "terms": [
+      "wing twist",
+      "geometric twist",
+      "spanwise twist",
+      "section twist",
+      "twist distribution",
+      "spanwise sections",
+      "wing washout",
+      "wing wash-in",
+      "wing station chords",
+      "机翼扭转",
+      "几何扭转",
+      "展向扭转",
+      "截面扭转",
+      "扭转角",
+      "扭转分布",
+      "机翼扭度",
+      "展向截面",
+      "截面和扭转",
+      "展向翼型",
+      "翼尖洗出"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Link ordered section outlines by both wing edges. Let a dashed spanwise reference pass through corresponding chord stations.",
+      "Show the near chord and its angular datum most strongly. Repeat the construction at distant sections with thinner black strokes."
+    ],
+    "replace": [
+      "Use the real station locations, section profiles, chord lengths, twist axis, reference plane and signed local rotations.",
+      "For angle comparison add registered section views in local coordinates."
+    ],
+    "avoid": [
+      "Fixing the number of stations to four or reading twist magnitude from apparent perspective slopes.",
+      "Using tip elevation, sweep or a whole-wing pitch change as local twist."
+    ],
+    "check": "At print size identify the chord and zero direction at two named stations and verify their relative rotation against the prescribed local angles.",
+    "family": "02",
+    "group": "02b",
+    "role": "截面和扭转",
+    "primary": [
+      "J-02F"
+    ],
+    "alternates": [
+      "N-span-twist",
+      "N-geo-fourviews"
+    ],
+    "status": "selected",
+    "specialist": "J-02F",
+    "template": {
+      "module": "geometry_views",
+      "function": "wing_twist",
+      "guide": "references/geometry-templates.md"
+    },
+    "by_original": {
+      "J-02F": {
+        "keep": [
+          "Join ordered profiles by both wing edges. Emphasize the near chord and angle arc, with thinner black chords and zero directions farther out."
+        ],
+        "replace": [
+          "Use actual stations, reference axis, chord endpoints and signed section angles. Add registered local views for quantitative comparisons."
+        ],
+        "avoid": [
+          "Using the spanwise pivot line as the zero-angle ray or measuring twist from projected chord slopes."
+        ],
+        "check": "At print size identify the chord and zero direction at two stations and verify the signed twist difference against the local section definitions."
+      },
+      "N-span-twist": {
+        "keep": [
+          "Place rotation arcs around the reference axis at separated stations. Keep straight chord and dihedral arrows visually distinct."
+        ],
+        "replace": [
+          "Use the actual pivot line, active shape variables and permitted rotation senses."
+        ],
+        "avoid": [
+          "Calling a vertical tip translation twist or presenting design freedoms as measured deformation."
+        ],
+        "check": "At print size trace one twist arc to its local axis and distinguish it from the straight displacement arrows."
+      },
+      "N-geo-fourviews": {
+        "keep": [
+          "Link the oblique wing, plan, section overlay and front elevation with consistent dark root and tip marks. Reserve the overlay for twist."
+        ],
+        "replace": [
+          "Register the project's root and tip profiles in the declared section frame and retain their identities in all views."
+        ],
+        "avoid": [
+          "Reading twist from the leading-edge slope in the front view or reversing root and tip in the overlay."
+        ],
+        "check": "At print size follow the tip from plan to the section overlay and verify the sign of its chord rotation relative to the root."
+      }
+    }
+  },
+  {
+    "index": 10,
+    "id": "wing.dihedral",
+    "terms": [
+      "wing dihedral",
+      "dihedral angle",
+      "sweep and dihedral",
+      "dihedral and sweep",
+      "wing anhedral",
+      "nonplanar wing",
+      "quarter-chord curve",
+      "quarter chord sweep",
+      "wing sweep angle",
+      "上反角",
+      "下反角",
+      "后掠角",
+      "后掠及上反",
+      "非平面翼",
+      "四分之一弦线",
+      "四分之一弦后掠",
+      "机翼正视图",
+      "机翼前视图"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Register front view above plan view on the same spanwise scale. Use matching dark points and one connected reference line through corresponding stations.",
+      "Place offsets against dashed zero lines. Separate the small root section below when a twist datum also needs definition."
+    ],
+    "replace": [
+      "Use the project's chord fraction, axis senses, station positions, projected offsets and any piecewise breaks."
+    ],
+    "avoid": [
+      "Reading fore-aft change in the front view or height in the plan view.",
+      "Assuming quarter chord by default or confusing a station increment with total offset."
+    ],
+    "check": "At print size project one outboard point vertically between the two views and verify that its fore-aft and height offsets belong to the same project station.",
+    "family": "02",
+    "group": "02b",
+    "role": "后掠及上反角",
+    "primary": [
+      "J-02D"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 11,
+    "id": "wing.wingbox",
+    "terms": [
+      "wingbox",
+      "wing box",
+      "wing-box",
+      "wing spar",
+      "front spar",
+      "rear spar",
+      "middle spar",
+      "wing skins",
+      "spar layout",
+      "wing internal structure",
+      "翼盒",
+      "翼梁",
+      "前梁",
+      "后梁",
+      "中梁",
+      "机翼蒙皮",
+      "上下蒙皮",
+      "机翼内部结构",
+      "翼盒结构",
+      "翼梁布置"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Open the near root section and let the structure recede towards the tip. Use thin section outlines and heavier dark spar edges on white.",
+      "Land separate short leaders on the upper skin, lower skin and each relevant web. Keep spar terminations visible through the planform break."
+    ],
+    "replace": [
+      "Use the actual skin boundaries, spar count, web positions, rib stations and spanwise extents."
+    ],
+    "avoid": [
+      "Copying a third spar or extending a local member to the tip.",
+      "Mistaking the outer section guides for ribs or obscuring the interior with a transparent colour wash."
+    ],
+    "check": "At print size follow the shortest depicted spar from its first to last structural station and match both endpoints to the structural model.",
+    "family": "02",
+    "group": "02b",
+    "role": "翼盒或翼梁",
+    "primary": [
+      "N-span-spar"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 12,
+    "id": "wing.ffd",
+    "terms": [
+      "wing FFD",
+      "FFD cage",
+      "FFD control points",
+      "free-form deformation",
+      "free form deformation",
+      "wing control points",
+      "deformation lattice",
+      "wing shape variables",
+      "axial control points",
+      "机翼自由变形",
+      "自由形变",
+      "自由变形法",
+      "FFD控制点",
+      "FFD 控制点",
+      "FFD控制框",
+      "机翼变形控制点",
+      "机翼控制点",
+      "展向控制点",
+      "机翼变形网格",
+      "机翼设计变量"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Register a thin control lattice to the oblique wing and a visible reference axis. Separate axial and local controls by marker shape or size.",
+      "Use arcs for twist and straight arrows for translations at their actual stations. For a dense cage distinguish primary and interpolated nodes with two dark marker styles."
+    ],
+    "replace": [
+      "Map the actual cage connectivity, control classes, constraints and enabled motion directions to the project surface."
+    ],
+    "avoid": [
+      "Treating a cage node as a sensor, a surface mesh vertex or a measured deformation.",
+      "Copying every example degree of freedom or merging near and far nodes at the tip."
+    ],
+    "check": "At print size select one active point and identify its lattice station, control class and permitted motion, then verify all three against the design definition.",
+    "family": "02",
+    "group": "02b",
+    "role": "变形控制点",
+    "primary": [
+      "N-span-twist"
+    ],
+    "alternates": [
+      "N-geo-cage"
+    ],
+    "status": "selected",
+    "template": {
+      "module": "geometry_views",
+      "function": "wing_ffd",
+      "guide": "references/geometry-templates.md"
+    },
+    "by_original": {
+      "N-span-twist": {
+        "keep": [
+          "Run the lattice along the curved wing and distinguish axial controls from local points. Put each motion arrow at its controlling station."
+        ],
+        "replace": [
+          "Use the true reference axis, control families, constraints and active motion directions."
+        ],
+        "avoid": [
+          "Assigning every example motion to every control or treating an axial translation as section rotation."
+        ],
+        "check": "At print size select one local control and distinguish its allowed displacement from the motion of the reference axis."
+      },
+      "N-geo-cage": {
+        "keep": [
+          "Expose the control cage above and below the wing. Contrast large primary nodes with smaller intermediate markers on thin dark connections."
+        ],
+        "replace": [
+          "Use actual cage rows, node classes and interpolation links. Adjust the projection until near and far nodes separate."
+        ],
+        "avoid": [
+          "Reading cage nodes as surface sensors or assigning a motion direction from node colour alone."
+        ],
+        "check": "At print size follow one outboard cage line through an intermediate node between two primary nodes without a projected overlap."
+      }
+    }
+  },
+  {
+    "index": 13,
+    "id": "wing.panels",
+    "terms": [
+      "wing panel method",
+      "wing panels",
+      "panel method wake",
+      "surface and wake panels",
+      "wake panels",
+      "wake sheet",
+      "collocation points",
+      "vortex lattice",
+      "vortex-lattice",
+      "panel normal",
+      "机翼面元",
+      "翼面离散",
+      "机翼面元法",
+      "翼面与尾迹离散",
+      "尾迹面元",
+      "尾迹离散",
+      "尾迹面",
+      "涡格法",
+      "面元法向",
+      "配置点",
+      "配点法"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Bound the near airfoil and wing edges in heavier black. Use fine lines for surface panels, dots for collocation sites and a distinct dark lattice downstream of the trailing edge.",
+      "Hatch one chosen panel and draw its normal from the associated point. Keep the freestream arrow separate."
+    ],
+    "replace": [
+      "Use the solver's actual panel topology, collocation rule, normal orientation and wake attachment. State any schematic subset."
+    ],
+    "avoid": [
+      "Treating an open spanwise truncation as a physical tip or the wake sheet as a CFD volume mesh.",
+      "Adding a computed wake shape without supporting coordinates."
+    ],
+    "check": "At print size follow one surface strip to its trailing-edge segment and verify that the corresponding wake strip starts on that same segment.",
+    "family": "02",
+    "group": "02b",
+    "role": "翼面与尾迹离散",
+    "primary": [
+      "J-02H"
+    ],
+    "alternates": [],
+    "status": "selected"
+  }
+]

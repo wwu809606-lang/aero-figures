@@ -1,0 +1,344 @@
+[
+  {
+    "key": "airfoil",
+    "code": "A1",
+    "role": "Geometric orientation only. Use real coordinates for a named or dimensioned airfoil.",
+    "print_width": "15–45 mm",
+    "png": "journal/airfoil/airfoil.png",
+    "pdf": "journal/airfoil/airfoil.pdf",
+    "source": "journal/airfoil/source.json",
+    "digests": {
+      "png": "b591743af1e6dbd6856698fca26c281d98b8d48d794295a1e31c52bccf12886f",
+      "pdf": "58aba75317a754be68d0e00be4edf2f485a93e9262ed94c44ad609fa0f13bfad",
+      "source": "26e0c300c69a1e7243b5b772833d7a10459bf2061a21c4b848283da4f16292ec"
+    },
+    "library_png_sha256": "c10d1c67d051392ee732a02af5f20d8fe0aebe0ebef49b1fd7eb31895e08abf7",
+    "library_id": "R-A1",
+    "source_width_mm": 21.75
+  },
+  {
+    "key": "plane",
+    "code": "C1",
+    "role": "Glider heading and relative orientation only. Place sensing points from the project definitions.",
+    "print_width": "15–30 mm",
+    "png": "journal/plane/plane.png",
+    "pdf": "journal/plane/plane.pdf",
+    "source": "journal/plane/source.json",
+    "digests": {
+      "png": "ef693b931f79ef702baef4df2ca70e29908d974471cbc754ccda376b9a57c0f4",
+      "pdf": "0bc804821ac99343f555fdb4173f2cc2884cf7cbdb0a8e40e45c3f2e11067b10",
+      "source": "24ac83a789187beff967a349d1283cd1661854a81c274f20f9d5f401d9f594de"
+    },
+    "legacy_only": true
+  },
+  {
+    "key": "memory",
+    "code": "P4",
+    "role": "A stored object or case memory. State what is read or written.",
+    "print_width": "6–8 mm",
+    "png": "journal/memory/memory.png",
+    "pdf": "journal/memory/memory.pdf",
+    "source": "journal/memory/source.json",
+    "digests": {
+      "png": "9a9344fd3ae7abb393ea239faf2e5abd2b0137085894b67f8c5dbef7f191a4f7",
+      "pdf": "c324f3f7a0613e6965badc2db5fbdd0458b8e3fea1232bf18fbc068ab18dfa56",
+      "source": "b617e0be96d6dad8d8ee90d76ea4e4475d095dc6098aa296c198d0c1ad5b4a97"
+    },
+    "library_png_sha256": "48a53d82d63b09b5b1041a19ee61c25116733a726a0f862cb223c0475e32c919",
+    "library_id": "R-P4",
+    "source_width_mm": 9.98
+  },
+  {
+    "key": "skill",
+    "code": "P3",
+    "role": "Skill selection only. Label whether it is selection or dispatch.",
+    "print_width": "7–10 mm",
+    "png": "journal/skill/skill.png",
+    "pdf": "journal/skill/skill.pdf",
+    "source": "journal/skill/source.json",
+    "digests": {
+      "png": "1b444590465a15c711e6334d202fd195dac78ca9ffec5905784c2640b56146f7",
+      "pdf": "846e7f6cad51ca439233e6e0aa8c284827c4ac5c93f725e9b64d9abc8f94cb49",
+      "source": "262af6755ebed27a0976cb416a614d7b65f02950ea7b2a34fdad7980254c67af"
+    },
+    "library_png_sha256": "327ca7b086a9491f5b8ba75e3b6ef6e42d90df816697fb2775c4904677e644e6",
+    "library_id": "R-P3",
+    "source_width_mm": 9.31
+  },
+  {
+    "key": "document",
+    "code": "P10",
+    "role": "A retrieved document, never a verification result.",
+    "print_width": "7–12 mm",
+    "png": "journal/document/document.png",
+    "pdf": "journal/document/document.pdf",
+    "source": "journal/document/source.json",
+    "digests": {
+      "png": "b7237b03e5bd0066f5583d376dd03e67daeee58d55d808589756f058386b9274",
+      "pdf": "a92ceb284dab7c95508d52f95f1ab96e9ac8ee414927875c8ad3f8e60e939a97",
+      "source": "53c04f39b13f45bf7b480268868c8fbfbed1e24f8ffba21825d2e3e84a68b769"
+    },
+    "library_png_sha256": "68855e224e4077bad9dc43063fa9b769c98e73509d8c1e5bd54ab9d77e8f4ad7",
+    "library_id": "R-P10",
+    "source_width_mm": 11.96
+  },
+  {
+    "key": "report",
+    "code": "P8",
+    "role": "Drafting a report or manuscript.",
+    "print_width": "7–10 mm",
+    "png": "journal/report/report.png",
+    "pdf": "journal/report/report.pdf",
+    "source": "journal/report/source.json",
+    "digests": {
+      "png": "5bf216beb43f34bac2fdf1f682e1adc70c60c390f0c3aaac4b5f63c379b3767d",
+      "pdf": "1f5f221e2a240a8c75a3e46c9502ead957c08cadadd71ce1ada4346e7e7345d4",
+      "source": "7e295d485335ba45cce803be9d0a7e10b5f94c855b7190b72d7a85f1b938f3d3"
+    },
+    "library_png_sha256": "292d90314781fba79fb40f455f174e8019fb1d45e6be71f8875c43cc4424f6b7",
+    "library_id": "R-P8",
+    "source_width_mm": 4.69
+  },
+  {
+    "key": "log",
+    "code": "P9",
+    "role": "A trace or log. Supply the role explicitly.",
+    "print_width": "7–10 mm",
+    "png": "journal/log/log.png",
+    "pdf": "journal/log/log.pdf",
+    "source": "journal/log/source.json",
+    "digests": {
+      "png": "5c980d9b88159144576fb29b56a7ad23803aaa76eaf0bc6ef8950fcd9a323dbf",
+      "pdf": "9af1bc2dec04366f6462ea2b408e19e5ad2f88033a0268dfa19db1c2580d056b",
+      "source": "a0959433054eb24bfcc188341cc648dd3737097ee8a89060b85f10f860b7128a"
+    },
+    "library_png_sha256": "3028c578e170e8be6167d6f0e0e8e7ec823711ce885e32636e98a1d6ddc70294",
+    "library_id": "R-P9",
+    "source_width_mm": 3.99
+  },
+  {
+    "key": "network-deep",
+    "code": "D1",
+    "role": "Two inputs, five nodes per hidden layer, one output. Only a matching or explicitly representative schematic.",
+    "print_width": "55–65 mm",
+    "png": "journal/network-deep/network-deep.png",
+    "pdf": "journal/network-deep/network-deep.pdf",
+    "source": "journal/network-deep/source.json",
+    "digests": {
+      "png": "b7857d01e6bf9c131e76f85da21016b4c63abc1fc6bc8c941d54a432e21aa46f",
+      "pdf": "0da23534347d8406b7a96845a60d4b24ea9e01cc3821ad78ce44c5384d17f7ab",
+      "source": "a2a684167f2869368c9424b4189d95035d7a58bb0e92e08bd1080ae1b308eb23"
+    },
+    "library_png_sha256": "2ab77d4580f5b3dc5b779346b35e44072d1e1968806bbdbd9ac77347740a9faa",
+    "library_id": "R-D1",
+    "source_width_mm": 50.09
+  },
+  {
+    "key": "network",
+    "code": "D2",
+    "role": "Vertical network with 4,4,4,1 units. Label the bottom-to-top direction. Omit for a non-matching model.",
+    "print_width": "35–45 mm",
+    "png": "journal/network/network.png",
+    "pdf": "journal/network/network.pdf",
+    "source": "journal/network/source.json",
+    "digests": {
+      "png": "58af38c1a755f54c5875cb74639bb9d28a762003292487912960be62b385a0af",
+      "pdf": "eca184cfbd9be227eb79cf265f7b78491e1caa183100d693adc12d0bdbe5661a",
+      "source": "6d9459cbb6145766e5b965b373884bd8c72baf92ea9c3aeeb8c9da5d5e4fd92d"
+    },
+    "library_png_sha256": "492f361c8e8fc2788ffe278731e34d11325817722269e21bd220adc1a498b844",
+    "library_id": "R-D2",
+    "source_width_mm": 41.98
+  },
+  {
+    "key": "wing-swept",
+    "code": "B2",
+    "role": "Swept half-wing plan view only. Use a flow direction and symmetry datum. Low-resolution source.",
+    "print_width": "≤ 8 mm",
+    "png": "journal/wing-swept/wing-swept.png",
+    "pdf": "journal/wing-swept/wing-swept.pdf",
+    "source": "journal/wing-swept/source.json",
+    "digests": {
+      "png": "b7ae5ddf2deb70a647e883ae42f4861b7348e5c76b70a9efb95a169755e82517",
+      "pdf": "ba55aeab885a6cc835264a07768aea8485053c49a21c7f9b4a3a3e256980d4f4",
+      "source": "57d1171b4d9de49c91eee7642630ab9c77ecae559dfc3a4c0ce571ac37ea5e28"
+    },
+    "legacy_only": true
+  },
+  {
+    "key": "uav-oblique",
+    "code": "J-03B",
+    "role": "Oblique Black Swift S2 with a V-tail and slender boom. The original is about 380 pixels wide. Keep it small and never substitute a conventional tail.",
+    "print_width": "39.51 mm (source width only)",
+    "png": "journal/uav-oblique/uav-oblique.png",
+    "pdf": "journal/uav-oblique/uav-oblique.pdf",
+    "source": "journal/uav-oblique/source.json",
+    "digests": {
+      "png": "15dc1af64fafb0f1b2f89372ecce3a21498d601d14546f188ebb9f33de937f6c",
+      "pdf": "bce4de12b371fde3edb190ae3e0d4dc003332449fe218adeed8aa05222395404",
+      "source": "d1c9dacaa6d7e50388fb28b0a8012703edff732923f75780e0977d9b8341dfad"
+    },
+    "library_id": "J-03B",
+    "source_width_mm": 39.51
+  },
+  {
+    "key": "jet-plan",
+    "code": "J-03D",
+    "role": "Plan-view jet heading toward the upper right. Check tail separation at print size. Heading only, never sensor positions or tail geometry.",
+    "print_width": "12.17 mm (source width only)",
+    "png": "journal/jet-plan/jet-plan.png",
+    "pdf": "journal/jet-plan/jet-plan.pdf",
+    "source": "journal/jet-plan/source.json",
+    "digests": {
+      "png": "b033e6bcd12421053662c22d6fa4403bd99d1539a9147daf6c3f9dc237637a1b",
+      "pdf": "bde73aea0d38df62600b4c02d4a78ba298be9da57dd46b4fe0905a23aa3c7ed7",
+      "source": "5799e8f3f93813364856930d77bd83e3a54db32cb4ff96a91cb757fc7a8dbf77"
+    },
+    "library_id": "J-03D",
+    "source_width_mm": 12.17
+  },
+  {
+    "key": "airliner-side",
+    "code": "J-03F",
+    "role": "Side-view passenger aircraft for a flight or transport operation. Never locate measurements or infer geometry.",
+    "print_width": "13.05 mm (source width only)",
+    "png": "journal/airliner-side/airliner-side.png",
+    "pdf": "journal/airliner-side/airliner-side.pdf",
+    "source": "journal/airliner-side/source.json",
+    "digests": {
+      "png": "a775d70dc3e2b391f26c13276e348faff101f6ee53f92030fe5daf8a2191ce92",
+      "pdf": "1190028861fc171448e62c15d0e2f057a623db79f145fca8ff892c6ee3288ccb",
+      "source": "511cae2df981c41bb9c4938fee9b7893498989e4a713f8aa1756b597e1cef44d"
+    },
+    "library_id": "J-03F",
+    "source_width_mm": 13.05
+  },
+  {
+    "key": "tunnel-prandtl",
+    "code": "J-11F",
+    "role": "The cited Prandtl-500 tunnel only. Preserve the paired views, dimensions in metres and original panel letter. Do not label it as another apparatus.",
+    "print_width": "86.08 mm (source width only)",
+    "png": "journal/tunnel-prandtl/tunnel-prandtl.png",
+    "pdf": "journal/tunnel-prandtl/tunnel-prandtl.pdf",
+    "source": "journal/tunnel-prandtl/source.json",
+    "digests": {
+      "png": "46bb0cb5548182043f33dd1319c225a31fa0474c945e78259540b8f913ec82ba",
+      "pdf": "42bbac53fb0cf31c7a865ac175a173ba1e7f7641b2e8cf61518c74f447d821ba",
+      "source": "099eec180ac5de2dba0d629b1aa865dd43bbb4780b6a09d32f1723ca4b06ab58"
+    },
+    "library_id": "J-11F",
+    "source_width_mm": 86.08
+  },
+  {
+    "key": "network-local",
+    "code": "J-06I",
+    "role": "Single input and output with three hidden layers of four units each. Keep local connectivity distinct from fully connected layers.",
+    "print_width": "20.81 mm (source width only)",
+    "png": "journal/network-local/network-local.png",
+    "pdf": "journal/network-local/network-local.pdf",
+    "source": "journal/network-local/source.json",
+    "digests": {
+      "png": "894513402de9e9ba851f4f06092b95c132535af68717e6e7d676b8c5c390147e",
+      "pdf": "2a4f12f5f860291fd97c4dc654fbb5a0fd42bea25bd4479f5ab135357df24ed7",
+      "source": "f91110f081ad664b0b474cb1e3e147961c0502ec5a6a422430ea0446743fba8a"
+    },
+    "library_id": "J-06I",
+    "source_width_mm": 20.81
+  },
+  {
+    "key": "model",
+    "code": "J-07I",
+    "role": "A tested language model. State its role separately. A model icon alone cannot establish agency or tool use.",
+    "print_width": "4.69 mm (source width only)",
+    "png": "journal/model/model.png",
+    "pdf": "journal/model/model.pdf",
+    "source": "journal/model/source.json",
+    "digests": {
+      "png": "a9f7a3c85add9fa912debe239b7ff03007b452471018a8a2ad835c116181d7c9",
+      "pdf": "e4abc6a71b6eb54668b347b68cd335990e4102781e3ca8636ac38772a6c9e2b5",
+      "source": "c128eaa0f403bebb55135d9418510251219f6c6bdab8b772c5a2a71978ee5dd0"
+    },
+    "library_id": "J-07I",
+    "source_width_mm": 4.69
+  },
+  {
+    "key": "agent-state",
+    "code": "J-07J",
+    "role": "A single five-node interaction state. Retain the original state variable and undirected links. This does not encode temporal or tool-call direction.",
+    "print_width": "34.22 mm (source width only)",
+    "png": "journal/agent-state/agent-state.png",
+    "pdf": "journal/agent-state/agent-state.pdf",
+    "source": "journal/agent-state/source.json",
+    "digests": {
+      "png": "5f8ed06aac2b82ed3ff4913fb7cef4c03dfd6d70c482fb02ab45a273f4ee52fc",
+      "pdf": "460148846a2cb232e7e70a09719ca05eaf4d7850a87e2703c2cacbf5d605732b",
+      "source": "1277b57739af756b86def492ed7457d7d3ef461c9ac1d8b1c0d621bf70e6e7e3"
+    },
+    "library_id": "J-07J",
+    "source_width_mm": 34.22
+  },
+  {
+    "key": "moderator",
+    "code": "J-07K",
+    "role": "Model moderator scoring against a reference answer. Identify it as a model. Never imply a human or independent reviewer. Keep this bitmap near its original size.",
+    "print_width": "18.7 mm (source width only)",
+    "png": "journal/moderator/moderator.png",
+    "pdf": "journal/moderator/moderator.pdf",
+    "source": "journal/moderator/source.json",
+    "digests": {
+      "png": "5cf32babcc2b8cb1f0e3445ac202d50d05ddd8377efb863974919f9e6c3bee3f",
+      "pdf": "a7cee877298f717017c084f83ae61d2ad1b8150a38cfa8aabed738d3cb659eb6",
+      "source": "a4e23920a35611c27a40bd1d789ddb44d4396b0c7f68048241d950fd4bbafa0b"
+    },
+    "library_id": "J-07K",
+    "source_width_mm": 18.7
+  },
+  {
+    "key": "airfoil-motion",
+    "code": "J-01J",
+    "role": "Small-amplitude section pitching and heaving with a schematic wake. The dotted quantities denote rates. Keep the pivot and both motions. Never use as measured vortices.",
+    "print_width": "74.08 mm (source width only)",
+    "png": "journal/airfoil-motion/airfoil-motion.png",
+    "pdf": "journal/airfoil-motion/airfoil-motion.pdf",
+    "source": "journal/airfoil-motion/source.json",
+    "digests": {
+      "png": "90c81281764be59b78666e3e8692c57a8352a99e3ebb9b23792a52ee4a0e5001",
+      "pdf": "06b04b6187408e29cb9262a311ddc1556edd8bf419f56b59083990f5ad83d369",
+      "source": "7295b92dd633049145d3ea8e3f89e14d51ff8e7551ee5532bb71370de5ae2d21"
+    },
+    "library_id": "J-01J",
+    "source_width_mm": 74.08
+  },
+  {
+    "key": "network-dense",
+    "code": "N-dense-chem",
+    "role": "Illustrative 5 to 4 to 1 scalar readout with 24 dense connections and solid nodes. Confirm topology, style and direction. No claim about actual model width.",
+    "print_width": "10.77 mm (source width only)",
+    "png": "journal/network-dense/network-dense.png",
+    "pdf": "journal/network-dense/network-dense.pdf",
+    "source": "journal/network-dense/source.json",
+    "digests": {
+      "png": "8a154b35c58dedc2070d0020b82532292c3f95a55cc2df38822f7dc6a42aa249",
+      "pdf": "a006daf31626a9a6cf9e866f0e3ab3e0b8048a02cb95e1675e78521b093b7375",
+      "source": "bd7bed41532831e02c69fb1aa5b35662ac3aee1e59a694302d4c3bd199ad1664"
+    },
+    "library_id": "N-dense-chem",
+    "source_width_mm": 10.77
+  },
+  {
+    "key": "past-runs",
+    "code": "N-team-runs",
+    "role": "Previous experiment records with fixed Run 1 to Run 3 labels. No evidence of a memory update. Omit when run identifiers or fixed lettering are out of scope.",
+    "print_width": "20.46 mm (source width only)",
+    "png": "journal/past-runs/past-runs.png",
+    "pdf": "journal/past-runs/past-runs.pdf",
+    "source": "journal/past-runs/source.json",
+    "digests": {
+      "png": "e0a1b42f201d20c8839f2451dc1fbaba263fe312b5129dc3b1b2d700b375bb71",
+      "pdf": "ace14ca0f764e9389048edbfd12efda452d985f4b5dc306eb33a02fd8fca11ad",
+      "source": "c97585ec8d3ee193316459a86c98045a1d488a0164eff202bfc4173208a51eb3"
+    },
+    "library_id": "N-team-runs",
+    "source_width_mm": 20.46
+  }
+]

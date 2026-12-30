@@ -1,0 +1,195 @@
+mechanism="A model scores the possible workplaces for residents of H. Softmax turns the scores into shares of one observed total. If one weight rises, the other destinations receive smaller shares even if their individual scores stay fixed. The drawing explains conditional allocation during evaluation."
+regions={
+ 'OBS':['C',[0,28,223,242],'C(a), Observed Flows. Full geographic field, original orientation, no quantitative link scale supplied.'],
+ 'DG':['C',[226,28,449,242],'C(b), DG estimate. Full geographic field at the same scale as C(a). Supplied comparison, not the illustrated calculation.']
+}
+rule='#617681'
+dark='#263D4A'
+keys=['A','B','H']
+k=[5,3,2]
+count=80
+total=sum(k)
+assert count%total==0 and total==10
+units=count//total
+amounts=[units*v for v in k]
+color=['#C55929','#2465A6','#147867']
+shade=['#F8D9BD','#CFDFF3','#C6E8DE']
+tints=['#FBEBDD','#E4EEF9','#DFF2EB']
+def group(x,y,m):return ['group',x,y,m]
+def line(x,y,u,v,c=rule,t=1.2):return ['line',x,y,u,v,c,t]
+def rect(x,y,w,h,f='none',s=rule,t=1.15):return ['box',x,y,w,h,f,s,t]
+def circle(x,y,r,f,s='none',t=0):return ['oval',x,y,r,r,f,s,t]
+def label(x,y,w,text,sz=18,b=False,a='center'):return ['label',x,y,w,text,sz,a,b]
+def arrow(x,y,u,v):return ['arrow',x,y,u,v]
+def path(d,f='none',s='none',t=0):return ['path',f,s,t,d]
+def point(x,y):return str(round(x,3))+' '+str(round(y,3))
+def poly(p):
+ return 'M '+' L '.join([point(x,y) for x,y in p])+' Z '
+def stroke(p):
+ return 'M '+' L '.join([point(x,y) for x,y in p])+' '
+def centroid(points):
+ a=b=c=0
+ for i,(x,y) in enumerate(points):
+  u,v=points[(i+1)%len(points)]
+  f=x*v-u*y
+  a+=f
+  b+=(x+u)*f
+  c+=(y+v)*f
+ return b/(3*a),c/(3*a)
+def inner(x,y,p):
+ cnt=0
+ for i,(a,b) in enumerate(p):
+  u,v=p[(i+1)%len(p)]
+  if (b>y)!=(v>y) and x<a+(u-a)*(y-b)/(v-b):
+   cnt+=1
+ return cnt%2
+top=[(77,0),(84,15),(78,29),(92,54),(110,58),(115,73),(122,85)]
+bottom=[(122,85),(130,101),(145,107),(150,119),(142,136),(157,146),(150,166),(156,180)]
+mid=[(122,85),(139,81),(153,88),(167,78),(199,77),(203,85),(225,85),(240,79)]
+areas=[top+mid[1:]+[(240,0)],bottom+[(240,180)]+list(reversed(mid[1:])),[(0,0)]+top+bottom[1:]+[(0,180)]]
+centres=[centroid(z) for z in areas]
+home=centres[2]
+
+# Clip the street blocks to the constructed tile and keep labels clear in both registered views.
+def streetplans(scale):
+ g=[]
+ sites=[(centres[i][0]+dx/scale,centres[i][1]+dy/scale,r,h) for i,dx,dy,r,h in [(0,22,0,11,11.2),(1,22,0,11,11.2),(2,0,-35,11,11.2),(0,-20,-20,13,11),(1,-5,26,13,11),(2,-26,0,13,11)]]
+ def crop(q,i,b,side):
+  result=[]
+  for j,p in enumerate(q):
+   v=q[j-1]
+   if (p[i]<b)!=(v[i]<b):
+    a=(b-v[i])/(p[i]-v[i])
+    result.append([v[r]+a*(p[r]-v[r]) for r in range(2)])
+   if side*(p[i]-b)>=0:result.append(p)
+  return result
+ for j,zone in enumerate(areas):
+  g.append(path(poly([(x*scale,y*scale) for x,y in zone]),tints[j]))
+  dx,dy=[(10,7.5),(13,8.5),(10,7.1)][j]
+  slope=[-.34,.28,.15][j]
+  blocks=['','']
+  for i in range(-15,16):
+   for h in range(-20,21):
+    x=120+i*dx-h*dy*slope
+    y=90+i*dx*slope+h*dy
+    if not inner(x,y,zone):continue
+    if (i*31+h*13)%37 in (0,3,4):continue
+    a=((i+24)%6==0)
+    d=((h+27)%8==0)
+    r=dx/2-(1.9 if a else .8)
+    s=dy/2-(1.75 if d else .7)
+    u=[(-r,r)]
+    if (i*91+h*53)%7<2:u=[(-r,-.6),(.6,r)]
+    for left,right in u:
+     q=[(x+l-b*slope,y+b+l*slope) for l,b in [(left,-s),(right,-s),(right,s),(left,s)]]
+     q=crop(crop(crop(crop(q,0,.5,1),0,239.5,-1),1,.5,1),1,179.5,-1)
+     if len(q)<3 or not all(inner(cx,cy,zone) for cx,cy in q):continue
+     if any(abs(cx-x)<rx/scale+r and abs(cy-y)<ry/scale+s for cx,cy,rx,ry in sites):continue
+     blocks[1 if (i*3+h*17)%7<2 else 0]+=poly([(u*scale,v*scale) for u,v in q])
+  for n,b in enumerate(blocks):
+   if b:g.append(path(b,shade[j] if n==0 else ['#F2CBA9','#BFD5EA','#AFDCCC'][j]))
+ for border in (top+bottom[1:],mid):
+  outline=stroke([(x*scale,y*scale) for x,y in border])
+  g.extend([path(outline,'none','white',3.6),path(outline,'none','#748891',1)])
+ g.append(rect(0,0,240*scale,180*scale,'none',rule,1.25))
+ return g
+def town(scale,after=False):
+ g=streetplans(scale)
+ pos=[(x*scale,y*scale) for x,y in centres]
+ xh,yh=pos[2]
+ for j,(x,y) in enumerate(pos[:2]):
+  w=amounts[j]*.45625 if after else 1.9
+  g.extend([line(xh,yh,x,y,'white',w+2.8),line(xh,yh,x,y,color[j] if after else dark,w)])
+ if after:
+  local=amounts[2]*.45625
+  g.extend([circle(xh-26,yh,26,'none','white',local+2.8),circle(xh-26,yh,26,'none',color[2],local)])
+ for j,(x,y) in enumerate(pos):
+  g.extend([circle(x,y,5.8,color[j],'white',2.2),label(x+[22,22,0][j]-13,y+[0,0,-35][j]-12,26,keys[j],20,True)])
+  if after:g.append(label(x+[-20,-5,-26][j]-18,y+[-20,26,0][j]-12,36,str(amounts[j]),19,True))
+ return g
+def icon(x,y,j,w=36,h=30):
+ return [rect(x-w/2,y-h/2,w,h,shade[j],color[j],1.3),label(x-w/2,y-11.5,w,keys[j],19,True)]
+def people(x,y,dx,dy,cols,rows,fill):
+ return [['repeat',cols,dx,0,[['repeat',rows,0,dy,[circle(x,y-3.55,2.55,fill),path('M '+point(x-5,y+5)+' Q '+point(x-4.9,y)+' '+point(x-1,y)+' L '+point(x+1,y)+' Q '+point(x+4.9,y)+' '+point(x+5,y+5)+' Z',fill)]]]]]
+def vribbon(x,y,u,v,w,width,fill):
+ h=(v-y)*.53
+ return path('M '+point(x,y)+' C '+point(x,y+h)+' '+point(u,v-h)+' '+point(u,v)+' L '+point(u+width,v)+' C '+point(u+width,v-h)+' '+point(x+w,y+h)+' '+point(x+w,y)+' Z',fill)
+choice="""The schematic uses invented values and geography to isolate one origin. Its three areas are the entire candidate set, including H itself [K1.py:L46-L60] [K1.py:L74-L84] [K2.py:L135-L142]. Area features include log outbound commuter counts [K5.py:L109-L127] [K2.py:L125-L134]. The two area vectors and centroid distance are concatenated [K1.py:L33-L37] [K1.py:L62-L72]. The streets are illustrative. The map is one tile. Supplied commuter totals for these three candidates need not equal the outbound feature aggregated from the full table. Distances indicate separation only.
+
+The shared model has five hidden layers of width 256 and ten of width 128 at factory defaults. The three input marks indicate two feature vectors and a distance. The converging lines denote mixing, without specifying individual weights. Each horizontal rule represents a hidden layer. The short rules are half as wide. The repeated stacks use the same parameters for all pairs [K5.py:L136-L138] [K3.py:L59-L111] [K3.py:L113-L160]. Training uses observed OD flows and negative log likelihood [K2.py:L51-L67] [K4.py:L35-L37]. Fitting is outside this evaluation view.
+
+Suppose the exponentiated scores for A, B and H are 5, 3 and 2. Softmax divides each weight by the sum of all three. One person symbol stands for one commuter. With 80 observed departures across these candidates, 8 commuters correspond to each unit. This yields expected flows of 40, 24 and 16, drawn with proportional widths. The green loop denotes residents of H who also work in H. The calibrated widths apply only to this constructed tile. The observed row sum sets the total [K4.py:L59-L74]. Expected counts need not be integers.
+
+C.png (a) and (b) show observed flows and DG estimates for comparison at network scale. DG is also the label in the code [K2.py:L31-L33]. These are full map fields with new editable role labels. Their link colors have no supplied calibration. No run, geography, year, or mapping to the illustrated row is established. The evaluation code also computes overlap [K4.py:L140-L148] [K2.py:L98-L124]. It does not identify the run that produced these maps."""
+def reference():
+ p=[rect(764,11,224,632),label(770,25,212,'Across home areas',21,True)]
+ for name,role,y in [('OBS','Observed flows',86),('DG','Estimated flows (DG)',373)]:
+  p+=[label(770,y,212,role,19),['image',name,776,y+32,200,200*214/223]]
+ return p
+centers=[477,583,689]
+unit=32
+left=141
+def score():
+ p=[label(423,22,319,'Log outflow and area attributes',18),label(315,46,119,'Home–work\nfeatures',18),label(315,96,119,'Centroid\ndistance',18)]
+ p.extend([path('M 320 47 L 311 47 L 311 142 L 320 142','none',dark,1.6),arrow(277,94,307,94)])
+ p+=[rect(300,161,435,91,'#F3F6F7',rule),label(303,173,141,'Shared neural\nnetwork',18,True),label(302,222,143,'15 hidden layers',17),label(301,263,144,'Weights\nexp(score)',17.5)]
+ for j,cx in enumerate(centers):
+  p+=icon(cx-21,68,2)+icon(cx+21,68,j)
+  w=math.dist(centres[j],home)*.555
+  if w:
+   p+=[line(cx-w/2,117,cx+w/2,117,dark,2),circle(cx-w/2,117,4.8,color[2]),circle(cx+w/2,117,4.8,color[j])]
+  else:p+=[circle(cx-10,117,5,color[j]),label(cx-1,106,20,'0')]
+  p+=[arrow(cx,130,cx,157)]
+  p+=perceptron(cx,206,j)
+  p.append(label(cx-25,258,50,str(k[j]),20,True))
+ return p
+# Maintain an exact one-to-one correspondence between weight units and eight-person columns.
+def normalize():
+ p=[label(17,338,118,'Softmax',19,True),label(16,369,120,' + '.join([str(q) for q in k])+' = '+str(total),17),label(17,395,118,'Share',19)]
+ for j,cx in enumerate(centers):
+  u=left+sum(k[:j])*unit
+  w=unit*k[j]
+  x=cx-k[j]*8
+  for i in range(k[j]):
+   p+=[vribbon(x+16*i,292,u+unit*i,378,14.7,unit-2,shade[j])]
+  p+=[['repeat',k[j],16,0,[rect(x,285,14.7,14,color[j],'none',0)]]]
+  for i in range(k[j]):
+   gap=1.5 if i==0 else 0
+   endgap=1.5 if i+1==k[j] else 0
+   p+=[rect(u+i*unit+gap,378,unit-2-gap-endgap,11,color[j],'none',0)]
+  p+=[label(u-10,395,w+18,str(k[j])+'/'+str(total),21,True),arrow(u+w/2-1,427,u+w/2-1,448)]
+ return p
+def distribute():
+ y=458
+ p=[label(14,463,115,'Observed\ntotal',18),label(28,512,76,str(count),31,True),label(16,559,112,'commuters\nfrom H',18)]
+ p+=[arrow(91,531,126,531),path('M 137 458 L 130 458 L 130 605 L 137 605','none',dark,1.5)]
+ for j in range(3):
+  u=left+sum(k[:j])*unit
+  w=unit*k[j]
+  p+=[rect(u+1,y,w-4,147,tints[j],'none',0)]
+  # The two open ends on the top rule keep adjacent groups distinct without color.
+  p+=[path(stroke([(u+1,y+5),(u+1,y),(u+w-3,y),(u+w-3,y+5)]),'none',color[j],1.85)]
+  p+=people(u+unit/2-1,y+11,unit,17.8,k[j],units,color[j])
+  p+=[label(u-10,y+154,w+18,str(amounts[j])+(' to '+keys[j] if j<2 else ' in H'),19,True)]
+ p.append(arrow(466,531,493,531))
+ return p
+def artwork():
+ p=[rect(12,11,738,632)]
+ p+=reference()
+ p+=[label(17,25,258,'One home area (schematic)',20,True),group(26,62,town(1)),label(17,252,260,'From H to A, B or H',18)]
+ p+=score()+normalize()+distribute()
+ p.extend([label(487,391,258,'Estimated flows from H',21,True),group(496,427,town(1,True)),label(488,612,256,'Line widths scale with flow',18)])
+ return ['board',654,p]
+def perceptron(cx,cy,j):
+ # Three input groups, fifteen layers with a 2:1 change of width, one output.
+ p=[]
+ for x in [-23,0,23]:
+  for u in [-24,0,24]:
+   p.append(line(cx+x,cy-34,cx+u,cy-21,'#728897',1.05))
+ for x,c in zip([-23,0,23],[color[2],color[j],dark]):p.append(circle(cx+x,cy-34,4.5,c,'white',1.2))
+ p.extend([path(poly([(cx-25,cy-11),(cx+25,cy-11),(cx+12.5,cy-5),(cx-12.5,cy-5)]),'#BCCDD3'),['repeat',5,0,2.55,[rect(cx-25,cy-22,50,1.65,dark,'none',0)]],['repeat',10,0,2.55,[rect(cx-12.5,cy-5,25,1.65,rule,'none',0)]]])
+ for x in [-12,0,12]:
+  p.append(line(cx+x,cy+19,cx,cy+35,'#728897',1.1))
+ p.append(circle(cx,cy+35,4.3,dark))
+ return p
+scene=artwork()

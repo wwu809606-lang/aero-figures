@@ -1,0 +1,65 @@
+{
+ "id": "Q41",
+ "originals": {
+  "T08-read": {
+   "verdict": "PASS",
+   "story": "从一张随机相位图出发，波导模型预测四个焦平面的振幅，再根据预测与目标的整体误差反复只调整相位，得到用于多焦面显示的 8 位空间光调制器相位图。",
+   "issues": "无实质问题，光路、四个焦面的联合拟合和相位更新回路都能顺着箭头读通，右侧三个实图按焦距与示意图对齐，无穷远一行明确留空。",
+   "repair": ""
+  },
+  "T08-science": {
+   "verdict": "PASS",
+   "story": "固定波导模型参数，用同一张相位图计算四个焦平面的振幅，按共同尺度与目标振幅比较，再用联合误差更新相位图并将结果编码为八位调制图。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "final": {
+  "read": {
+   "verdict": "PASS",
+   "story": "从一张随机相位图出发，波导模型预测四个焦平面的振幅，再根据预测与目标的整体误差反复只调整相位，得到用于多焦面显示的 8 位空间光调制器相位图。",
+   "issues": "无实质问题，光路、四个焦面的联合拟合和相位更新回路都能顺着箭头读通，右侧三个实图按焦距与示意图对齐，无穷远一行明确留空。",
+   "repair": ""
+  },
+  "science": {
+   "verdict": "PASS",
+   "story": "固定波导模型参数，用同一张相位图计算四个焦平面的振幅，按共同尺度与目标振幅比较，再用联合误差更新相位图并将结果编码为八位调制图。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "checks": {
+  "time": 1798559280.147019,
+  "k": "Q41",
+  "n": "8",
+  "id": "01a2c269-30d6-78d1-920e-b346efbaf9ea",
+  "actual": {
+   "record": "rollout-2026-12-29T23-26-43-01a2c269-30d6-78d1-920e-b346efbaf9ea.jsonl",
+   "model": "gpt-6.3-astra",
+   "turns": 2,
+   "efforts": [
+    "persistent"
+   ]
+  },
+  "final_seen": true,
+  "author_audit": "d3afba9847c5263d21716aea1d8c7e065bd74b92c09a161fb792987fdae68127",
+  "labels": 39,
+  "native": 524,
+  "images": 3,
+  "matched": [
+   "FAR",
+   "MID",
+   "NEAR"
+  ],
+  "dimensions_mm": [
+   178.0,
+   127.63
+  ],
+  "no_title": true,
+  "shape_texts": 39,
+  "inspect": [],
+  "pdf": "bf139d5fdcc011ae38b66e07bac702cbad6ff22f30a9992331bd98ac4bcd3d77",
+  "pptx": "fd04ca18465c82274768c84d6f76450a6c26975712a21e0be23095665e7dc97b"
+ },
+ "verified_previews": true
+}

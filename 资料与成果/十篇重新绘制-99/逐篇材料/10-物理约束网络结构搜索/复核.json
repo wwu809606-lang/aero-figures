@@ -1,0 +1,65 @@
+{
+ "id": "Q22",
+ "originals": {
+  "T10-read": {
+   "verdict": "PASS",
+   "story": "镜像点使共享权重网络的两项特征互换，先求和再读出就能在训练前保证上下对称，随后用边界误差和域内的拉普拉斯残差训练网络以逼近参考场。",
+   "issues": "镜像点、特征互换和等和读出清楚，训练回路完整；色标只到 ±1，边界公式在角点给出 ±2，图中无法区分超出色标的幅值，但不影响对称机制的判读。",
+   "repair": ""
+  },
+  "T10-science": {
+   "verdict": "PASS",
+   "story": "将纵坐标取反会交换两路共享权重的隐藏特征，求和后读出值保持不变，因此网络在训练前就满足镜像对称，训练再通过拉普拉斯方程残差和四条边的误差拟合解。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "final": {
+  "read": {
+   "verdict": "PASS",
+   "story": "镜像点使共享权重网络的两项特征互换，先求和再读出就能在训练前保证上下对称，随后用边界误差和域内的拉普拉斯残差训练网络以逼近参考场。",
+   "issues": "镜像点、特征互换和等和读出清楚，训练回路完整；色标只到 ±1，边界公式在角点给出 ±2，图中无法区分超出色标的幅值，但不影响对称机制的判读。",
+   "repair": ""
+  },
+  "science": {
+   "verdict": "PASS",
+   "story": "将纵坐标取反会交换两路共享权重的隐藏特征，求和后读出值保持不变，因此网络在训练前就满足镜像对称，训练再通过拉普拉斯方程残差和四条边的误差拟合解。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "checks": {
+  "time": 1798559144.0089338,
+  "k": "Q22",
+  "n": "10",
+  "id": "01a2c269-3827-70c3-915a-f636a10f263e",
+  "actual": {
+   "record": "rollout-2026-12-29T23-26-45-01a2c269-3827-70c3-915a-f636a10f263e.jsonl",
+   "model": "gpt-6.3-astra",
+   "turns": 2,
+   "efforts": [
+    "persistent"
+   ]
+  },
+  "final_seen": true,
+  "author_audit": "d7af520622d6efbd57bf38aacf3c023f2e700ca18642b99b5be8998881ebaf16",
+  "labels": 53,
+  "native": 140,
+  "images": 3,
+  "matched": [
+   "KEY",
+   "PSI",
+   "REF"
+  ],
+  "dimensions_mm": [
+   178.0,
+   93.45
+  ],
+  "no_title": true,
+  "shape_texts": 53,
+  "inspect": [],
+  "pdf": "d869727ae0fa4a869f0beba55d170d2b862d1f49120501c71589c8177088eda6",
+  "pptx": "1dfb55eeffa95329ffccf1dbc9f66351eab8281bf20351214c0b98a68836d909"
+ },
+ "verified_previews": true
+}

@@ -1,0 +1,16 @@
+Research question
+How do optical and terrain cues become a mapped region, and how can pixels with the same assigned class differ in confidence?
+
+Plain reading
+A model combines imagery with relief, relates positions in each window and adds multiscale features. Where windows overlap it blends the probabilities before choosing a class and measuring how decisive the choice was.
+
+First evidence choice, before composition
+Use A.png cell (b), upper sinuous tongue, original half-open rectangle [385,15,545,75]. At about 300–340 board units the broad strip retains the entering body, the bend, the two margins, the right tip and nearby terrain. The predicted and reference contours part visibly there. Maintain the five source keys in their actual colours. This is a comparison at the class-map end, never a raw input, a direct export or an example of entropy confidence. There is no georegistration between this crop and the original artwork. Keep it adjacent to the class readout with a physical gap and no computational arrow. Alternative: A(d), [2,191,199,342], a clearer isolated blue region but mostly coincident outlines. The enlarged (b) tip better poses the question of assigning pixels near a boundary. The full (b) would add another tip with no further explanatory role.
+
+Construction
+Use a new editable plan view of a winding mountain tongue, with coherent surface texture, relief lines and a characteristic bend. Carry the same geometry through the explanation and the two readouts. Draw every explanatory map, gate, operator and transfer as native marks. Do not purport to recover an unannotated sensor image, the identity of the class or the actual attention map. The map pair must differ because one encodes a binary choice and the other encodes the difference in certainty. Hold the scene orientation and footprint fixed. Derive any numerical chart from the code.
+
+Study A will follow paired input sheets through separate channel gates, a sum and two spatial residual updates into a shared probability field. It will place the comparison by the mapped mask and the confidence readout alongside the fork. Study B will enlarge a margin site within a bigger patch, use the patch as the spatial scaffold for attention and local scales, and work two example probabilities on a common axis to explain their different readouts. The comparison sits at the edge of the class derivation. Judge in print, then without text, on object continuity, information at the junctions, the separability of measured and illustrative marks, and whether each residual or readout has its true source. Preserve the better structure and recompose where needed.
+
+Counterfactuals
+Without the terrain stream one summand vanishes. Without the SETR residual contribution the multiscale stage would see fused inputs alone. If only the class were kept two different probabilities on one side of the decision boundary would become indistinguishable. None of these dependencies establishes an accuracy change. No link between A and an executed model is given. Sources and limits in PROJECT.md apply throughout.

@@ -1,0 +1,53 @@
+{
+  "FAR": {
+    "sha256": "56d2305e6df30e17a54a936b45d31fc46c7f21164db91d2b21282eaf42d64cb8",
+    "region": {
+      "file": "inputs/FAR.png",
+      "source": "inputs/source-A.png",
+      "xyxy": [
+        618,
+        495,
+        709,
+        586
+      ],
+      "locator": "A",
+      "context": "A(c) learned physical waveguide model, row 3 column 3, Focus 3.0 m. Full 91 by 91 scene, excluding inter-cell white gutters. Distance registration only.",
+      "source_sha256": "7c0cf1f4d727fa91f0d3fb228768e811d49bbd8c9c6f3623c2c6c49ed718fb4e",
+      "file_sha256": "56d2305e6df30e17a54a936b45d31fc46c7f21164db91d2b21282eaf42d64cb8"
+    }
+  },
+  "MID": {
+    "sha256": "9d5226ffd9d4770041c63cb27e8563b971b785c44ced3f33946c89d0a56f3aba",
+    "region": {
+      "file": "inputs/MID.png",
+      "source": "inputs/source-A.png",
+      "xyxy": [
+        524,
+        495,
+        615,
+        586
+      ],
+      "locator": "A",
+      "context": "A(c) learned physical waveguide model, row 3 column 2, Focus 1.5 m. Full 91 by 91 scene, excluding inter-cell white gutters. Distance registration only.",
+      "source_sha256": "7c0cf1f4d727fa91f0d3fb228768e811d49bbd8c9c6f3623c2c6c49ed718fb4e",
+      "file_sha256": "9d5226ffd9d4770041c63cb27e8563b971b785c44ced3f33946c89d0a56f3aba"
+    }
+  },
+  "NEAR": {
+    "sha256": "ba087f7a2f24afdbd65c4de07c79bf9381fa5b2799653eb1c353363ec119e520",
+    "region": {
+      "file": "inputs/NEAR.png",
+      "source": "inputs/source-A.png",
+      "xyxy": [
+        430,
+        495,
+        521,
+        586
+      ],
+      "locator": "A",
+      "context": "A(c) learned physical waveguide model, row 3 column 1, Focus 1.0 m. Full 91 by 91 scene, excluding inter-cell white gutters. Distance registration only.",
+      "source_sha256": "7c0cf1f4d727fa91f0d3fb228768e811d49bbd8c9c6f3623c2c6c49ed718fb4e",
+      "file_sha256": "ba087f7a2f24afdbd65c4de07c79bf9381fa5b2799653eb1c353363ec119e520"
+    }
+  }
+}

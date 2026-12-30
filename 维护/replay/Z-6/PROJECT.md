@@ -1,0 +1,11 @@
+# Project
+Inferred aim: forecast several plausible weather fields from one history. A moist band can occupy different places across draws. Reusing every random draw removes this source of variation (K5:68-76,85-87; K3:17-53).
+
+K8:95-107 splits history, targets and separate future forcings. Trace one possible composition only. No launcher, selected overrides, checkpoint or run is supplied. Method.__call__ needs sampler settings. Training instead noises known targets and weights squared error (K1:19-35,48-105; K9:18-25).
+
+For a shared variable, InputsAndResiduals normalizes context and models the standardized change (K11:54-87). From template-shaped spherical noise, a fixed solver may add noise, evaluates a learned denoiser at current and intermediate states, then mixes the current state with the intermediate estimate. The terminal branch takes the first estimate (K3:17-53; K10:156-170). Noise-conditioned grid features pass through sparse mesh attention and back with retained grid features. A scaled skip completes the estimate (K2:70-114,128-134; K7:236-248; K1:48-105).
+
+Restore units and add the latest value only for shared variables. Roll the history with predictions and forcings, returning predictions separately in sample-indexed chunks (K11:54-87; K4:48-71; K5:85-87). A.h–j show geographic specific humidity in kg/kg. Plot conversion, variable selection and run linkage are unknown. Different initial conditions could also change patterns. No causal gain follows.
+
+## Independent figure decision
+How can repeated sampling yield different humidity fields for one forecast time? The solver updates a noisy target, potentially a normalized change. Register the reconstructed fields with A.png, GenCast samples 1–3 at 15 days, 700 hPa, valid 12 October 2019 06 UTC. Take h [122,146,208,232], i [213,146,301,232], j [304,146,392,232] with original shared bar [116,253,582,280], labeled ticks 0.002–0.012 kg/kg. These parallel endpoints show broken patches, a broad eastern mass and a sweeping band against the same coast. No temporal correspondence is implied. A.b–d at one day retain nearly the same curl and obscure spread. A.a is verification, e/k averages, f/l another configuration, g/m spectra and n–q derived tracks. B.a–c and C.a–h summarize performance, outside the returned field.

@@ -1,0 +1,36 @@
+{
+  "GAM": {
+    "sha256": "b460c9021192408adcd428e01bc1d6dda6881da0aa23c4f6055d103795e02e73",
+    "region": {
+      "file": "inputs/GAM.png",
+      "source": "inputs/source-A.png",
+      "xyxy": [
+        311,
+        141,
+        510,
+        230
+      ],
+      "locator": "A",
+      "context": "Panel C, lower left. Gamma raster, all visible neurons and times. Original lower time axis in seconds registered separately. A population reference only, unrelated to the worked calculation.",
+      "source_sha256": "fffded35cb1305d2ca2d0b75668d95729c4201759450f871b81dc18e47d91364",
+      "file_sha256": "b460c9021192408adcd428e01bc1d6dda6881da0aa23c4f6055d103795e02e73"
+    }
+  },
+  "HOM": {
+    "sha256": "61a8074a94894384f9dde2941bccfdfd25684e2f66caf8a4b17a158c57961ed2",
+    "region": {
+      "file": "inputs/HOM.png",
+      "source": "inputs/source-A.png",
+      "xyxy": [
+        311,
+        26,
+        510,
+        115
+      ],
+      "locator": "A",
+      "context": "Panel C, upper left. Homogeneous raster, all visible neurons and times. Original axis ticks registered separately. A population reference only, unrelated to the worked calculation.",
+      "source_sha256": "fffded35cb1305d2ca2d0b75668d95729c4201759450f871b81dc18e47d91364",
+      "file_sha256": "61a8074a94894384f9dde2941bccfdfd25684e2f66caf8a4b17a158c57961ed2"
+    }
+  }
+}

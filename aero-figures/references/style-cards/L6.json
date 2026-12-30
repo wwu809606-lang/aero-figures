@@ -1,0 +1,231 @@
+[
+  {
+    "index": 88,
+    "id": "network.field_reconstruction",
+    "terms": [
+      "sensor to field",
+      "sensor-to-field",
+      "sparse sensor reconstruction",
+      "flow field reconstruction",
+      "flow-field reconstruction",
+      "reduced-order reconstruction",
+      "sparse measurements to full field",
+      "从传感器到流场",
+      "传感器到流场",
+      "稀疏观测重构",
+      "稀疏传感器重构",
+      "测点重构流场",
+      "流场重构",
+      "流场重建",
+      "降阶重构"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Register the observed domain and output domain at opposite ends of one horizontal centreline. Mark sparse input sites on the physical object.",
+      "Place the sensor map and a narrow reduced-state column before an expanding reconstruction operator with a tall output edge.",
+      "Keep short black labels under the corresponding stages. Use open black nodes and links only for verified topology."
+    ],
+    "replace": [
+      "Use the true sensor ordering, state dimension, reconstruction basis or decoder and output support.",
+      "For a design-only view show the target grid and variable. Use a reconstructed field only in a sourced result view."
+    ],
+    "avoid": [
+      "Do not infer node counts from the reference, confuse a basis expansion with a trained decoder or transfer the example wake.",
+      "Avoid shaded wedges, coloured node fills and invented input samples."
+    ],
+    "check": "At print width, distinguish the measured sites, reduced state and full output support and identify exactly which operator expands the state.",
+    "family": "L6",
+    "group": "L6",
+    "role": "从传感器到流场",
+    "primary": [
+      "K-892"
+    ],
+    "alternates": [
+      "J-06C",
+      "K-1185"
+    ],
+    "status": "selected",
+    "specialist": "K-892",
+    "by_original": {
+      "K-892": {
+        "keep": [
+          "Align marked sensor sites, a compact estimator, a narrow reduced state and a widening reconstruction operator on one centreline.",
+          "Register the input and output domains. Use black open nodes for verified connections and an unfilled expansion outline."
+        ],
+        "replace": [
+          "Use the actual sensor order, state dimension, reconstruction basis and output support. Show only the target grid and variable on a roadmap."
+        ],
+        "avoid": [
+          "Do not infer hidden widths, treat a fixed basis as a learned decoder or reproduce the example wake."
+        ],
+        "check": "At print width, point to the measured sites, reduced state and operator that expands it onto the output domain."
+      },
+      "J-06C": {
+        "keep": [
+          "Flank the convolutional encoder and decoder with registered field stacks. Taper the central dense layers to the latent state.",
+          "Branch the optional scalar head below the bottleneck. Keep links black and mark only the distinct role with a dark symbol."
+        ],
+        "replace": [
+          "Use the true field channels, reshape operations, latent dimension and any verified auxiliary head. Use domain outlines on a roadmap."
+        ],
+        "avoid": [
+          "This example consumes fields. Do not assume sparse sensing, a mandatory lift branch or transfer the pictured vorticity."
+        ],
+        "check": "At print width, match the input and output field orientation and locate the bottleneck from which any auxiliary prediction branches."
+      },
+      "K-1185": {
+        "keep": [
+          "Flank a U-shaped resolution path with stacked input channels and output fields. Link matching resolutions horizontally across the bottleneck.",
+          "Set training targets beyond the predictions and connect the loss below. Distinguish skip and resampling routes with black line styles."
+        ],
+        "replace": [
+          "Use the actual input masks and boundary channels, merge operations, predicted variables and training targets. Use unfilled domains on a roadmap."
+        ],
+        "avoid": [
+          "Do not relabel boundary inputs as sparse sensors, insert a reduced-order basis or pass targets into inference."
+        ],
+        "check": "At print width, trace a skip to its merge and distinguish each predicted output from the separate training target."
+      }
+    }
+  },
+  {
+    "index": 89,
+    "id": "layout.unet",
+    "terms": [
+      "U-Net",
+      "UNet",
+      "U-Net architecture",
+      "UNet architecture",
+      "U-Net layout",
+      "encoder-decoder with skip connections",
+      "convolutional encoder-decoder",
+      "U-shaped network",
+      "卷积编码解码",
+      "卷积编码器解码器",
+      "U-Net架构",
+      "U-Net结构",
+      "U-Net网络",
+      "UNet结构",
+      "U形网络",
+      "U型网络",
+      "跳跃连接",
+      "跨层跳连"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Stack input channels at far left. Step down in resolution to a central bottleneck and back up to aligned output channels at right.",
+      "Connect matching encoder and decoder levels horizontally across the U. Differentiate resampling and skip merges with black line styles and a compact key.",
+      "When showing training, put targets in a separate right column and link them to predictions below the stack."
+    ],
+    "replace": [
+      "Use the implemented levels, spatial and channel dimensions, merge operators, inputs, outputs and training objective.",
+      "Use actual masks or grid outlines for a method diagram and reserve field values for verified results."
+    ],
+    "avoid": [
+      "Do not invent symmetric skips, assume concatenation where the model adds, or route targets through inference.",
+      "Avoid tiny copied dimension labels, filled pastel blocks and the paper's pressure or velocity maps."
+    ],
+    "check": "At print width, trace every skip to the intended merge at the labelled resolution and follow inference without entering the target column.",
+    "family": "L6",
+    "group": "L6",
+    "role": "卷积编码解码",
+    "primary": [
+      "K-1185"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 90,
+    "id": "layout.transformer",
+    "terms": [
+      "vision transformer",
+      "ViT",
+      "patch embedding",
+      "patch tokenization",
+      "patch tokenisation",
+      "patch attention",
+      "transformer architecture",
+      "positional embedding",
+      "patch reconstruction",
+      "注意力与切块",
+      "注意力和切块",
+      "视觉Transformer",
+      "视觉变换器",
+      "图像分块",
+      "切块嵌入",
+      "位置嵌入",
+      "切块注意力",
+      "Transformer架构",
+      "Transformer结构"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Pair the input grid with an ordered strip of patches. Register one token position per patch and show where positional information joins.",
+      "Span the token columns with stacked projection, attention and decoding stages. Align the output strip with its reassembled grid.",
+      "Keep a separate narrow detail for the internal attention block and its residual routes. Arrange the stack in normal reading order."
+    ],
+    "replace": [
+      "Use the model's patch stride, flattening order, embeddings, actual attention and normalization sequence, residual joins and output mapping.",
+      "Use outlined tiles with position keys for design and actual scaled arrays only for quantitative evidence."
+    ],
+    "avoid": [
+      "Do not assume nine patches, one-to-one outputs, a decoder or a particular normalization order.",
+      "Avoid the paper's multicolour field examples, tinted bars and ambiguous reversed arrows."
+    ],
+    "check": "At print width, follow a corner patch to the correct token position and verify the output strip reassembles in the documented spatial order.",
+    "family": "L6",
+    "group": "L6",
+    "role": "注意力与切块",
+    "primary": [
+      "K-1234"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 91,
+    "id": "layout.multiphysics",
+    "terms": [
+      "multi-physics inputs",
+      "multiphysics network",
+      "multivariable field prediction",
+      "multi-resolution inputs",
+      "shared encoder multiple decoders",
+      "multi-head field prediction",
+      "multi-output architecture",
+      "跨物理量的输入输出",
+      "跨物理量",
+      "多物理量输入输出",
+      "多物理量预测",
+      "多分辨率输入",
+      "共享编码器",
+      "多解码器",
+      "多输出网络",
+      "多头场预测"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Group inputs by resolution in a compact grid at left. Align their preprocessing with one shared trunk at centre.",
+      "Split a single vertical branch into parallel heads. Pair each head horizontally with its own labelled output domain in a stacked column.",
+      "Place training targets beyond that column and separate loss links from forward arrows using black dashes."
+    ],
+    "replace": [
+      "Use the real input supports, registration or resampling, shared layers, branch ownership, output variables, grid dimensions and loss dependencies.",
+      "Represent domains with unfilled grids for design. Give quantitative volumes their own calibrated keys for different units."
+    ],
+    "avoid": [
+      "Do not duplicate shared computation, treat target data as inputs or assume each variable has a separate head.",
+      "Avoid copying the reference's four terrain-flow outputs, layer counts, pale volumes or losses."
+    ],
+    "check": "At print width, trace any output back through its true head to the common trunk without crossing a loss link or confusing input resolutions.",
+    "family": "L6",
+    "group": "L6",
+    "role": "跨物理量的输入输出",
+    "primary": [
+      "N-deep-terrain"
+    ],
+    "alternates": [],
+    "status": "selected"
+  }
+]

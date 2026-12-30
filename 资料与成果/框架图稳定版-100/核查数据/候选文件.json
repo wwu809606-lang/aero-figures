@@ -1,0 +1,1281 @@
+{
+  "Q01": {
+    "input_root": "rev98/pack/Q01",
+    "images": [
+      "B",
+      "C",
+      "D"
+    ],
+    "sheet": "Q01.png",
+    "code_lines": 733,
+    "files": {
+      "code.txt": {
+        "sha256": "a42b8ee445f261cb2ec754d0d81dc368e25fde28fb6bbce72e85812d7e46c6dc",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true
+      },
+      "B.png": {
+        "sha256": "4a93b1b66f1747ca11f03d74fe05324df0d4ac0f15f748d3c666783a7994e1e3",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          750,
+          881
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "C.png": {
+        "sha256": "10818c388d97098ef63d69fd1a24322b1fd220510761e0f8687baad91584bce8",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          674,
+          242
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "D.png": {
+        "sha256": "a9a4d59f2294d824759ad451fefa5fa8785a4c4cb0ffe38bf0cbdda0d0917d0b",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          675,
+          769
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      }
+    },
+    "not_supplied": [
+      "A.png",
+      "E.png"
+    ],
+    "literal_lines_ignore_case": {
+      "DG": [
+        133,
+        139,
+        240,
+        242
+      ],
+      "CPC": [
+        192,
+        193,
+        200,
+        211,
+        212,
+        213,
+        216,
+        220,
+        221,
+        222,
+        224,
+        225,
+        263,
+        578,
+        585,
+        586
+      ],
+      "DeepGravity": []
+    },
+    "image_letter_set_matches_lock": true,
+    "static_code_check": {
+      "sections": 5,
+      "numbered_lines": 723,
+      "comment_tokens": 0,
+      "nonempty_standalone_strings": 0
+    }
+  },
+  "Q16": {
+    "input_root": "rev98/pack/Q16",
+    "images": [
+      "A"
+    ],
+    "sheet": "Q16.png",
+    "code_lines": 1343,
+    "files": {
+      "code.txt": {
+        "sha256": "bcee85fe82e8327fd4f682d62d8d734dc7cced73d36ed0668c0df1fd5535cb30",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true
+      },
+      "A.png": {
+        "sha256": "e2b104de4e209b492d164c7212d6730a60e6abf09844c9288b541c88309cde45",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          790,
+          542
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      }
+    },
+    "not_supplied": [],
+    "literal_lines_ignore_case": {
+      "DeepLabV3Plus": [
+        140,
+        143
+      ],
+      "ViTEncoder": [
+        1072,
+        1106
+      ],
+      "Band ratio": [],
+      "95% confidence band": []
+    },
+    "image_letter_set_matches_lock": true,
+    "static_code_check": {
+      "sections": 20,
+      "numbered_lines": 1303,
+      "comment_tokens": 0,
+      "nonempty_standalone_strings": 0
+    }
+  },
+  "Q22": {
+    "input_root": "rev98/pack/Q22",
+    "images": [
+      "A",
+      "B",
+      "C"
+    ],
+    "sheet": "Q22.png",
+    "code_lines": 1099,
+    "files": {
+      "code.txt": {
+        "sha256": "7a2fecf84c04576d84d6fd7443fe2d0852491906fe1a7e540fe62be5735a1c25",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true
+      },
+      "A.png": {
+        "sha256": "19f4fc2a3a98f87e43a60ba37a999363fc7caf524ad6122585a30e90ac822538",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          798,
+          861
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "B.png": {
+        "sha256": "296de890564b6cd7e3c93a0e6bca7cf5a30acfacbb3d803fcf2bf9d52fd509d5",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          682,
+          424
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "C.png": {
+        "sha256": "b3e9ad876ddc75b4551e037bdc54d98cbca411bbb84e30b360bf4dd81b1f733c",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          682,
+          203
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      }
+    },
+    "not_supplied": [],
+    "literal_lines_ignore_case": {
+      "\\Psi": [
+        28
+      ],
+      "PINN_post": [
+        34,
+        819,
+        1027
+      ]
+    },
+    "image_letter_set_matches_lock": true,
+    "static_code_check": {
+      "sections": 13,
+      "numbered_lines": 1073,
+      "comment_tokens": 0,
+      "nonempty_standalone_strings": 0
+    }
+  },
+  "Q23": {
+    "input_root": "rev98/pack/Q23",
+    "images": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F"
+    ],
+    "sheet": "Q23.png",
+    "code_lines": 1663,
+    "files": {
+      "code.txt": {
+        "sha256": "29d7efb93a12d7b53889a415dbe3b9f5cb05c44c32b767664700ac489e23aaeb",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true
+      },
+      "A.png": {
+        "sha256": "1034cd2da6a2c169f3d35332ac2797bbfe801909457e5ef98001d1d094fe817a",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          683,
+          627
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "B.png": {
+        "sha256": "f2498744e27dce9bf167f7e43c9d527fcceeda0d92c2d3628661bb2e4dbfb7ac",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          683,
+          347
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "D.png": {
+        "sha256": "47ff778be77b75f10c8b48250e33e2067e72b908903ac57bbf053b8d75437de9",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          684,
+          689
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "E.png": {
+        "sha256": "6414d1315387441dcde70f97db2ee8da6ed9b18f8114f5d6557791f433878a16",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          684,
+          794
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "F.png": {
+        "sha256": "727853497cf6f4de11fbcae0a7e65fee506cbf93fa5f095c9e2ffbbf4bd8f0a0",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          683,
+          246
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      }
+    },
+    "not_supplied": [
+      "C.png"
+    ],
+    "literal_lines_ignore_case": {
+      "CoNFiLD": [],
+      "ConditionalNeuralField": [
+        415,
+        416,
+        417,
+        650,
+        964,
+        965
+      ],
+      "InpaintingOperator": [
+        449
+      ]
+    },
+    "image_letter_set_matches_lock": true,
+    "static_code_check": {
+      "sections": 8,
+      "numbered_lines": 1647,
+      "comment_tokens": 0,
+      "nonempty_standalone_strings": 0
+    }
+  },
+  "Q29": {
+    "input_root": "rev98/pack/Q29",
+    "images": [
+      "A",
+      "B",
+      "C"
+    ],
+    "sheet": "Q29.png",
+    "code_lines": 1373,
+    "files": {
+      "code.txt": {
+        "sha256": "dc925429aeeb39157959dc0d93849c49ea5f5ea7526ad94f5f3299da93f7407f",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true
+      },
+      "A.png": {
+        "sha256": "899f53d34e090cecb67d07ff7f6634b9189b33fedc30f9dd71dac9d00d834cbf",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          671,
+          141
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "B.png": {
+        "sha256": "03b2a6e6d7fc595a3140ec84646c556aabf732098d9e16898332552d546b0fe0",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          735,
+          643
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "C.png": {
+        "sha256": "57cff388c79bc0f7c37308e670a829e4bf6c38f8908716341faa53adef191eeb",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          752,
+          515
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      }
+    },
+    "not_supplied": [],
+    "literal_lines_ignore_case": {
+      "Brain-Inspired Replay": [
+        181
+      ],
+      "BI-R": [
+        12,
+        113,
+        181,
+        185,
+        191,
+        197,
+        202,
+        207,
+        252,
+        253,
+        296
+      ],
+      "replay-through-feedback": [
+        185,
+        221,
+        253,
+        255
+      ],
+      "distillation": [
+        207,
+        242,
+        253,
+        255
+      ]
+    },
+    "image_letter_set_matches_lock": true,
+    "static_code_check": {
+      "sections": 6,
+      "numbered_lines": 1361,
+      "comment_tokens": 0,
+      "nonempty_standalone_strings": 0
+    }
+  },
+  "Q32": {
+    "input_root": "rev98/pack/Q32",
+    "images": [
+      "A",
+      "B",
+      "C"
+    ],
+    "sheet": "Q32.png",
+    "code_lines": 1813,
+    "files": {
+      "code.txt": {
+        "sha256": "0cbc6471d239eba667233a0b572142ad42276c18f7a82ac9c0084d0337055f17",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true
+      },
+      "A.png": {
+        "sha256": "f664a8c0e4564bd0bf2e62811758e39079d4dce87a15ad7e849ab7f4f9f11499",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          800,
+          439
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "B.png": {
+        "sha256": "b8c8e2e08cb29a70352a155cb0a8f70f69e86c3bd5870d6df7a20e649f10971e",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          800,
+          725
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "C.png": {
+        "sha256": "0b972daa8d05184b52664d647c9c2464e7f242a844bc8bc0ce5448d22fb0660a",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          800,
+          432
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      }
+    },
+    "not_supplied": [],
+    "literal_lines_ignore_case": {
+      "TCNM": [
+        604,
+        605,
+        1135,
+        1136,
+        1137,
+        1138,
+        1139,
+        1140,
+        1633,
+        1634,
+        1635,
+        1636
+      ],
+      "MMSTN": [
+        1214,
+        1215
+      ],
+      "MALIKSI": [
+        1649,
+        1697
+      ],
+      "Ours": []
+    },
+    "image_letter_set_matches_lock": true,
+    "static_code_check": {
+      "sections": 8,
+      "numbered_lines": 1797,
+      "comment_tokens": 0,
+      "nonempty_standalone_strings": 0
+    }
+  },
+  "Q37": {
+    "input_root": "rev98/pack/Q37",
+    "images": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "sheet": "Q37.png",
+    "code_lines": 1150,
+    "files": {
+      "code.txt": {
+        "sha256": "4ce1c5220948fa2ef5603de9ca218e0044cfbe0cf8dada64153b3a72d79cfb6d",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true
+      },
+      "A.png": {
+        "sha256": "b2a0e7371591be29c6a2a862183995ef6ff58bca30512e5fe118401fddf2377f",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          666,
+          396
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "B.png": {
+        "sha256": "21edf2599ab4b5486be01b763de2d23995d868248a31cca3fe9e1d2dda68a15a",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          800,
+          594
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "C.png": {
+        "sha256": "8969634bb266fa98f19e5c0257a0ffc7354e7fb6cd99b90b5dde52442a7427ef",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          800,
+          754
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "D.png": {
+        "sha256": "43f83423dba31f10fc916df441eea4c905b5aeeb249404012a9fff3a696c9bef",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          799,
+          918
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      }
+    },
+    "not_supplied": [],
+    "literal_lines_ignore_case": {
+      "CGM-GM": [],
+      "CGM": [],
+      "cVAE": [
+        151,
+        409,
+        412,
+        633,
+        661,
+        956
+      ],
+      "Non_Ergodic": [
+        159
+      ]
+    },
+    "image_letter_set_matches_lock": true,
+    "static_code_check": {
+      "sections": 7,
+      "numbered_lines": 1136,
+      "comment_tokens": 0,
+      "nonempty_standalone_strings": 0
+    }
+  },
+  "Q39": {
+    "input_root": "rev98/pack/Q39",
+    "images": [
+      "A"
+    ],
+    "sheet": "Q39.png",
+    "code_lines": 1356,
+    "files": {
+      "code.txt": {
+        "sha256": "c25e777b44546a3a7860b8d6d20ca6a91571ab1967aa64efb010fc4b42488c67",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true
+      },
+      "A.png": {
+        "sha256": "fffded35cb1305d2ca2d0b75668d95729c4201759450f871b81dc18e47d91364",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          800,
+          526
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      }
+    },
+    "not_supplied": [],
+    "literal_lines_ignore_case": {
+      "Manis": [
+        16,
+        17
+      ],
+      "Allen": [
+        7,
+        17
+      ],
+      "Gamma": [
+        9,
+        405,
+        687
+      ],
+      "RSNN": [
+        701,
+        1004,
+        1007
+      ]
+    },
+    "image_letter_set_matches_lock": true,
+    "static_code_check": {
+      "sections": 8,
+      "numbered_lines": 1340,
+      "comment_tokens": 0,
+      "nonempty_standalone_strings": 0
+    }
+  },
+  "Q41": {
+    "input_root": "rev98/pack/Q41",
+    "images": [
+      "A"
+    ],
+    "sheet": "Q41.png",
+    "code_lines": 977,
+    "files": {
+      "code.txt": {
+        "sha256": "d040588ddc5132a3741e2624e52ada6a6c95986e91f1013409a7ddee4ba69b64",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true
+      },
+      "A.png": {
+        "sha256": "7c0cf1f4d727fa91f0d3fb228768e811d49bbd8c9c6f3623c2c6c49ed718fb4e",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          709,
+          586
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      }
+    },
+    "not_supplied": [],
+    "literal_lines_ignore_case": {
+      "physical_waveguide": [
+        719
+      ],
+      "learned physical waveguide": [],
+      "freespace": [
+        503,
+        718,
+        723,
+        724,
+        777
+      ]
+    },
+    "image_letter_set_matches_lock": true,
+    "static_code_check": {
+      "sections": 10,
+      "numbered_lines": 957,
+      "comment_tokens": 0,
+      "nonempty_standalone_strings": 0
+    }
+  },
+  "Q48": {
+    "input_root": "rev98/pack/Q48",
+    "images": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "sheet": "Q48.png",
+    "code_lines": 1196,
+    "files": {
+      "code.txt": {
+        "sha256": "584dc54d9ac613febae55cb69759e4aa3c4f3472c96e25ea7c1e262fc4a2f5ae",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true
+      },
+      "A.png": {
+        "sha256": "cb9e5c5161404c1fa0eeef2556917e0aa1f985d5594a2b030dcbd06523246a72",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          722,
+          780
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "B.png": {
+        "sha256": "3b11685452de116c92a450eda954c4ac5ad34f82f10606b8dfeb2f1b085eb42f",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          721,
+          809
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "C.png": {
+        "sha256": "3efba48f094637b1cec40d157a8e79ace7dbadb145698cb33da8de3b492840fb",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          719,
+          545
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "D.png": {
+        "sha256": "ca7f2afb41981fe1c4ee0f7ccd56802cf438881e1955426d774b8556bb871005",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "size": [
+          721,
+          870
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      }
+    },
+    "not_supplied": [],
+    "literal_lines_ignore_case": {
+      "VsLFM": [],
+      "VsNet": [
+        9,
+        12,
+        964,
+        986,
+        1053,
+        1091
+      ],
+      "VSRECONNET": [
+        210,
+        490,
+        507,
+        508,
+        513,
+        540
+      ],
+      "DAO": [],
+      "HyLFM": [
+        191,
+        209,
+        261,
+        522,
+        539
+      ]
+    },
+    "image_letter_set_matches_lock": true,
+    "static_code_check": {
+      "sections": 15,
+      "numbered_lines": 1166,
+      "comment_tokens": 0,
+      "nonempty_standalone_strings": 0
+    }
+  },
+  "E": {
+    "input_root": "rev97/focused/E",
+    "images": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "sheet": "E.png",
+    "code_lines": 527,
+    "files": {
+      "code.txt": {
+        "sha256": "0ac5449cee314c479903e5b26c6015e548e35fb0a385908f30136b43d968a31b",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "original_studios_lock": true
+      },
+      "A.png": {
+        "sha256": "d8b4338ecdb9f1a411b41955647ad9dd748ed9ac7b0ff36553544791b2c57b91",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "original_studios_lock": true,
+        "size": [
+          672,
+          783
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "B.png": {
+        "sha256": "dffe09cf24db2861dfaf90332036caf2660af38ca439e91b5b70db5be9f81efd",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "original_studios_lock": true,
+        "size": [
+          798,
+          324
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "C.png": {
+        "sha256": "e74f1cfa917ac11b19ffca6a95e2a9443f7588e3d20dcda65f29ecff6eaa2a26",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "original_studios_lock": true,
+        "size": [
+          798,
+          404
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "D.png": {
+        "sha256": "90ce8fd56126f567c14089632e0db4e1cb3e3646a734c732ecd6d7045821ce48",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "original_studios_lock": true,
+        "size": [
+          749,
+          716
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "E.png": {
+        "sha256": "de6373b96e0a2a900ffbe352a3ea55037fe526e94362b7ff5466c62c60262cbd",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "original_studios_lock": true,
+        "size": [
+          794,
+          411
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "F.png": {
+        "sha256": "e383531c73879bf1cb82bc2aff90b8c6ae9576766abff4f220d798e952cd604f",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "original_studios_lock": true,
+        "size": [
+          748,
+          657
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      }
+    },
+    "literal_lines_ignore_case": {
+      "/global/homes/": [
+        278,
+        407,
+        408
+      ],
+      "/pscratch/": [
+        32,
+        36,
+        40,
+        43
+      ],
+      "LEM_dense": [
+        12,
+        46,
+        60,
+        61,
+        197,
+        200
+      ]
+    },
+    "image_letter_set_matches_lock": true,
+    "source_names_as_listed_in_rev97": {
+      "A": "rev96/trial/pack/E/E.png",
+      "B": "rev96/trial/pack/E/C.png",
+      "C": "rev96/trial/pack/E/B.png",
+      "D": "rev96/trial/pack/E/D.png",
+      "E": "rev96/trial/pack/E/A.png",
+      "F": "rev96/trial/pack/E/F.png"
+    },
+    "excerpt_headers": 48
+  },
+  "Z": {
+    "input_root": "rev97/focused/Z",
+    "images": [
+      "A",
+      "B",
+      "C"
+    ],
+    "sheet": "Z.png",
+    "code_lines": 388,
+    "files": {
+      "code.txt": {
+        "sha256": "343e860faffdf33cf5a74c986934046126f0d83a48e451f46b7360fb477fba27",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "original_studios_lock": true
+      },
+      "A.png": {
+        "sha256": "d629a31ee71f4a286a4321ad133f4f77ed28b211566f05c0111194313b85ad81",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "original_studios_lock": true,
+        "size": [
+          721,
+          526
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "B.png": {
+        "sha256": "6171f9c0c1b4aeb3eaa951c0e3ae0b7d7b58495da240c200a860af5686235583",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "original_studios_lock": true,
+        "size": [
+          721,
+          165
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      },
+      "C.png": {
+        "sha256": "56064b813ad3772bf9fcda454844f7008c5fb2dfc84c95d51b0dac3957db1aee",
+        "catalog_lock": true,
+        "source_manifest": true,
+        "studio_file": true,
+        "studio_lock": true,
+        "original_studios_lock": true,
+        "size": [
+          720,
+          652
+        ],
+        "mode": "RGB",
+        "chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ],
+        "trailing": 0,
+        "frames": 1
+      }
+    },
+    "literal_lines_ignore_case": {
+      "GenCast": [],
+      "graphcast": [
+        25,
+        27,
+        28
+      ],
+      "_grid2mesh_gnn": [
+        147,
+        157
+      ],
+      "_mesh_gnn": [
+        148,
+        158
+      ],
+      "_mesh2grid_gnn": [
+        149,
+        159
+      ]
+    },
+    "image_letter_set_matches_lock": true,
+    "source_names_as_listed_in_rev97": {
+      "A": "rev96/trial/pack/Z/A.png",
+      "B": "rev96/trial/pack/Z/B.png",
+      "C": "rev96/trial/pack/Z/C.png"
+    },
+    "excerpt_headers": 29
+  }
+}

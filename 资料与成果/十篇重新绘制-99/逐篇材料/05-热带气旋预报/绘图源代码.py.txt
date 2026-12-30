@@ -1,0 +1,177 @@
+# Native scene for the supplied local renderer. Run with python3 -B preview.py N
+# after saving a new copy as designN.py. All paths and coordinates are local.
+# The two small raster crops are scientific evidence. All other marks are editable vectors.
+regions={
+"TRACK":["A",[410,127,536,235],"FENGSHEN, second trajectory row, fourth column. Entire satellite-backed comparison. Red reference, green prediction, blue MMSTN, yellow Ours. The upper comparison band is already cut at the source boundary."],
+"WIND":["A",[427,333,532,404],"FENGSHEN, second wind row, fourth column. Complete plot area and frame, x 0 to 12.5 in 6 h indices, y 0 to 100 m/s. Same key as the trajectory panel. Axes reset as native type. No date or run correspondence established."]}
+dark="#193C50"
+sea="#086E79"
+smoke="#648492"
+paper="#F4F9F9"
+rust="#BB481D"
+salmon="#F8E2D5"
+rule="#6C858E"
+def box(x,y,w,h,fill="none",edge=rule,t=1.25):
+    return ["box",x,y,w,h,fill,edge,t]
+def label(x,y,w,s,n=18,a="left",b=False):
+    return ["label",x,y,w,s,n,a,b]
+def line(x,y,u,v,c=dark,t=1.6):
+    return ["line",x,y,u,v,c,t]
+def arrow(x,y,u,v):
+    return ["arrow",x,y,u,v]
+def dot(x,y,r=4.5,fill=dark,c="white",t=1.2):
+    return ["oval",x,y,r,r,fill,c,t]
+def path(s,c=dark,t=1.5,f="none"):
+    return ["path",f,c,t,s]
+def pts(points,c,t=1.5,f="none",close=False):
+    return path("M "+" L ".join([str(round(a,3))+" "+str(round(b,3)) for a,b in points])+(" Z" if close else ""),c,t,f)
+def star(x,y,r,c):
+    return pts([(x+(r if i%2==0 else 0.42*r)*math.sin(i*math.pi/5),y-(r if i%2==0 else 0.42*r)*math.cos(i*math.pi/5)) for i in range(10)],c,0,c,True)
+# An eight-sheet stack with original schematic contours.
+def fields(x,y,w,count=8):
+    h=w*.68
+    z=[]
+    for i in reversed(range(count)):
+        xx=x+i*w*.053
+        yy=y-i*w*.068
+        z+=[box(xx,yy,w,h,"#D5E6EA" if i else paper,smoke,1)]
+    def iso(size):
+        return [(x+w*(.478+size*(.91+.105*math.cos(3*t+.2))*math.cos(t)),y+h*(.51+size*(.78+.18*math.sin(t*2+.35))*math.sin(t))) for t in [i*math.pi/30 for i in range(60)]]
+    for rad in [.459,.35,.24,.125]:
+        z.append(pts(iso(rad),sea,1.15,"none",True))
+    z += [["group",x,y,[path("M 1 14 Q 18 2 37 2",smoke,1.1),path("M 73 21 Q 62 9 47 2",smoke,1.1),path("M 48 49 Q 65 46 73 34",smoke,1.1)]]]
+    return z
+# Unequal illustrative masses and one draw. No estimated probabilities.
+def bank(x,y,w):
+    bins=[0,.16,.26,.47,.58,.83,1]
+    z=[]
+    for i,(a,b) in enumerate(zip(bins,bins[1:])):
+        c=rust if i==2 else "white"
+        z.append(box(x+w*a,y,w*(b-a),19,c,smoke,1.2))
+    z+=[dot(x+w*.384,y+9.5,4,"white",rust,1.1)]
+    return z
+def storm(cx,cy,r):
+    z=[]
+    def arm(phi,bend,ri,rf,dw,colour,shift=0):
+        def side(t,out):
+            a=phi+t*bend
+            irr=1+.045*math.cos(3*a+phi)+.014*math.sin(7*a+2*phi)+.012*math.sin(12*a+.7*phi)
+            d=ri+(rf-ri)*t**1.32+out*dw*(.74+.17*math.sin(7*t)+.07*math.sin(17*t))*math.sin(math.pi*t)**.82
+            return [cx+r*(d*math.cos(a)*irr+shift*t*t),cy+.85*r*d*math.sin(a)*irr]
+        return pts([side(i/74,1) for i in range(75)]+[side(i/74,0) for i in reversed(range(75))],"none",0,colour,True)
+    arms=[(-1.45,1.06,5.05),(1.01,.83,4.93),(3.0,1.04,5.25)]
+    for phi,sz,bend in arms:
+        z+=[arm(phi,bend,.128,sz,.32,"#D3E8E9"),arm(phi+.01,bend-.14,.104,sz-.05,.185,"#97C8CB"),arm(phi+.021,bend*.91,.11,sz-.12,.056,"#438F97")]
+        z+=[arm(phi+.09,bend*.71,.108,.65,.068,"#217981"),arm(phi+.49,bend*.80,.2,sz-.17,.031,"#F3F9F8"),arm(phi+1.71,bend*.62,.505,sz+.093,.025,"#80B5B9")]
+        z+=[arm(phi+1.61,bend*.46,.442,sz-.085,.031,"#F8FCFC"),arm(phi+2.17,bend*.43,.57,sz+.082,.019,"#68A3AB")]
+    z+= [dot(cx,cy,r*.163,sea,"white",1.5)]
+    return z
+def branch(cx,cy,hist,draws,r):
+    z=storm(cx,cy,r)
+    for k,tr in enumerate(draws):
+        bright=k==len(draws)-1
+        c=rust if bright else smoke
+        z+= [pts([(cx,cy)]+tr,"white",5.8 if bright else 3.7),pts([(cx,cy)]+tr,c,3.7 if bright else 1.9)]
+        for a,b in tr:z += [dot(a,b,6.4 if bright else 4.8,c if bright else "white","white" if bright else c,1.7)]
+    z += [pts(hist+[(cx,cy)],"white",6.1),pts(hist+[(cx,cy)],dark,3.6)]
+    for a,b in hist:z.append(dot(a,b,5.7,dark,"white",1.4))
+    z+=[dot(cx,cy,10,"white",dark,2.5),dot(cx,cy,5,dark,"none",0)]
+    return z
+def rails(dx,dy,step):
+    z=[]
+    for j in range(12):
+        x=dx+step*j
+        color=sea if j==0 else (smoke if j<8 else rust)
+        fill=sea if j==0 else ("#DEE8EC" if j<8 else salmon)
+        z+=[pts([(x,dy),(x+step*.7,dy-6),(x+step*.7,dy+17),(x,dy+23)],color,1.2,fill,True)]
+    return z
+choice=(
+    "One cyclone history can yield several sampled futures. Each path has a simultaneous pressure and wind sequence. "
+    "The upper-right schematic follows one sample in rust. Its coordinates are illustrative. Each vertical column ties a location to its pressure and wind. The horizontal spacing does not encode elapsed time. The shaded interval is the second forecast step. The three changes are redrawn below at 1.26 times their original size. "
+    "The symbols Δlon, Δlat, Δp and Δv denote increments in longitude, latitude, pressure and wind speed. Positions, profiles, weather contours and categorical weights are schematic. "
+    "The comparison at upper left is from A.png, Fengshen, fourth column, second track and wind rows. Half-open crops in source pixels are (410,127) to (536,235) for track and (427,333) to (532,404) for wind. Wind axes use the full printed frame, 0 to 12.5 time indices at 6 h and 0 to 100 m/s. "
+    "Red and green denote reference and prediction. Blue is MMSTN. Gold retains the source label Ours. The source assigns no coverage level. "
+    "These panels are related by layout only. Their timestamps, model identity and checkpoint cannot be verified. "
+    "The plotting excerpt uses a satellite backdrop and can select the closest path after observing the future [K8.py:L53-L62] [K8.py:L116-L142]. "
+    "It does not produce both overlays or the wind panel. No source image serves as a network input here."
+)
+mechanism=(
+    "The illustrated configuration follows the training defaults [K7.py:L22-L66]. The sampling call follows [K8.py:L94-L115]. This is a code path, independent of the source image comparison. "
+    "Observed GPH maps and environmental attributes provide a shared Transformer feature [K2.py:L187-L200] [K3.py:L38-L55]. "
+    "One LSTM encodes past changes with observed maps. Its context sets six categorical weights. A draw selects one decoder for the full continuation [K5.py:L127-L139] [K5.py:L187-L192] [K5.py:L210-L215]. "
+    "A 3D U-Net supplies maps 2 through 12 [K1.py:L56-L91]. Map 1 is retained exactly. Maps 2–8 cover the observed period and 9–12 cover the forecast period. A separate LSTM uses changes and maps 1 through 8 to initialize generation with context and noise [K5.py:L194-L225]. "
+    "For steps 1 through 4 the decoder adds the previous joint change embedding to the embedding of map 8 through 11 respectively. The updated state and predicted change feed the next step [K5.py:L82-L103]. "
+    "The caller converts changes back to states from the last observation [K8.py:L106-L115]. A sampled decoder may recur across draws. The illustrated route assumes the sampled index is visited. The index loop can skip nonconsecutive IDs [K5.py:L239-L261]."
+)
+def route(points):
+    return [line(x,y,u,v,"black",2.2) for (x,y),(u,v) in zip(points[:-2],points[1:-1])]+[arrow(points[-2][0],points[-2][1],points[-1][0],points[-1][1])]
+# Preserve the full printed data frame. Anchor type to original pixel centres.
+def wind_axis(x,y,w):
+    z=[]
+    g=w/105
+    z += [["image","WIND",x,y,w,71*g]]
+    for a in [0,50,100]:
+        v=y+(.5+70*(1-a/100))*g
+        z.extend([label(x-42,v-10,34,str(a),16,"right"),line(x-5,v,x,v,smoke,1.1)])
+    v=y+70.5*g
+    for i in [0,4,8,12]:
+        xx=x+g*(.5+104*i/12.5)
+        z += [line(xx,v,xx,v+4,smoke,1.1),label(xx-13,v+4,26,str(i),16,"center")]
+    z.append(label(x-13,v+26,w+27,"Time index (6 h)",16,"center"))
+    return z
+def comparison():
+    z=[label(560,24,255,"Fengshen",23,"left",True),label(741,27,231,"Forecast comparison",18,"right"),label(560,54,199,"Track on satellite image",17),label(796,54,175,"Wind speed (m/s)",17,"center")]
+    z += [["image","TRACK",560,79,201,173]]
+    z += wind_axis(801,90,169)
+    z+= [dot(566,275,5,"#FF1C10","none",0),label(578,264,91,"Reference",17),star(677,275,8,"#55F722"),label(690,264,93,"Prediction",17),box(789,269,16,11,"#62A6CA","none",0),label(812,264,77,"MMSTN",17),box(892,269,16,11,"#DCB33E","none",0),label(913,264,63,"“Ours”",17)]
+    return z
+def overview():
+    z=[label(29,24,216,"Tropical cyclone",23,"left",True),label(29,52,180,"8 observed states",18),label(311,24,217,"Sampled forecasts",23,"right",True),label(312,52,216,"4 steps per sample",18,"right")]
+    xx=[118,140,162,184,206,228,250,274,335,400,460,522]
+    yy=[139,144,144,140,135,129,124,124,148,171,180,171]
+    z+=[path("M 335 148 L 400 171 L 400 278 L 335 278 Z","none",0,"#FAEDE3")]
+    for x,ystart in [(335,148),(400,171)]:
+        z.append(line(x,ystart,x,278,"#BC9A7E",1.2))
+    z+=[line(335,278,400,278,"#BC9A7E",1.2),line(335,278,103,311,smoke,1.15),line(400,278,545,311,smoke,1.15)]
+    z+=branch(274,124,list(zip(xx[:7],yy[:7])),[[(335,104),(400,91),(460,94),(522,108)],[(335,125),(400,121),(460,130),(522,148)],list(zip(xx[8:],yy[8:]))],82)
+    z += [label(29,128,80,"Track",17),label(29,204,83,"Pressure p",17),label(29,240,83,"Wind v",17)]
+    for profile in ([209,212,211,217,215,214,213,209,207,215,216,220],[258,256,252,245,241,244,249,252,255,249,244,246]):
+        for a,b,c in [(0,8,dark),(7,12,rust)]:
+            z.append(pts(list(zip(xx[a:b],profile[a:b])),c,2.2))
+        for i in range(12):
+            z.append(dot(xx[i],profile[i],4.6,dark if i<8 else rust))
+    z+=[label(29,268,113,"Schematic",17),line(118,278,140,278,rust,2.8),dot(129,278,4.7,rust),label(150,267,107,"One sample",17)]
+    return z
+# Magnify the exact displacement and two profile increments from the shaded interval.
+def step_detail(x,y,k):
+    z=[box(x-18,y-31,160,169,"#FAEDE3","#BC9A7E",1.1)]
+    for p,q,ty in [(0,23,"Δlat"),(54,62,"Δp"),(97,91,"Δv")]:
+        z+=[line(x,y+p*k,x+65*k,y+p*k,smoke,1.25),line(x+65*k,y+p*k,x+65*k,y+q*k,smoke,1.6),line(x,y+p*k,x+65*k,y+q*k,rust,3.4),dot(x,y+p*k,6,rust),dot(x+65*k,y+q*k,6,rust),label(x+65*k+13,y+((p+q)*k/2)-11,46,ty,18)]
+    z +=[label(x+9,y-27,64,"Δlon",18,"center")]
+    return z
+def model():
+    z=[label(29,324,492,"One decoder per sample",23,"left",True),label(563,324,250,"One forecast step",23,"left",True),label(805,324,164,"Joint change",22,"center",True)]
+    z+=fields(37,433,74)
+    z += [label(28,361,154,"8 weather maps (GPH)",16),arrow(143,404,183,404),arrow(138,464,197,464),label(154,431,220,"Past changes\n+ environment",18,"center"),arrow(264,428,264,416),arrow(264,479,264,492)]
+    for y,s in [(374,"Choice encoder"),(495,"State encoder")]:
+        z += [box(186,y,156,39,paper,sea,1.4),label(186,y+8,156,s,18,"center",True)]
+    z += [arrow(345,394,381,394),label(359,411,185,"Weighted draw\nfrom six decoders",17,"center")]
+    z+=bank(387,384.5,134)
+    z+=[arrow(530,394,613,394),label(369,486,170,"Initial state\nwith noise",18,"center"),arrow(345,511,398,511),arrow(506,511,613,511)]
+    z+=[box(617,379,152,144,paper,sea,1.7),label(617,440,152,"LSTM decoder",19,"center",True),arrow(772,454,805,454)]
+    z+=route([(746,379),(746,359),(640,359),(640,377)])
+    z+=[label(628,391,130,"Recurrent state",17,"center")]
+    z+=step_detail(827,393,1.26)
+    z+=[arrow(74,494,74,548),label(22,552,102,"3D U-Net",18,"center",True)]
+    z+=route([(74,516),(134,516),(134,587),(152,587)])
+    z+=route([(74,581),(74,621),(213,621),(213,608)])
+    z+=rails(155,578,21.5)
+    z+=[label(108,630,340,"1 retained, 7 reconstructed, 4 forecast",17,"center")]
+    z+= [line(155,561,321,561,smoke,1.3),line(155,561,155,566,smoke,1.3),line(321,561,321,566,smoke,1.3),arrow(251,561,251,537)]
+    z+= [line(178,606,405,606,smoke,1.2),line(178,602,178,606,smoke,1.2),line(405,602,405,606,smoke,1.2)]
+    z+= [line(305,620,385,620,smoke,1.2),line(305,611,305,620,smoke,1.2),line(385,611,385,620,smoke,1.2),line(385,620,438,620,"black",2.2),line(438,620,438,579,"black",2.2),arrow(438,579,608,579),label(409,546,132,"Maps 8–11",18,"center")]
+    z+= [box(611,557,164,44,"white",sea,1.3),label(611,567,164,"Add embeddings",18,"center"),arrow(693,554,693,527)]
+    z+=route([(889,534),(889,579),(779,579)])
+    z+=[label(779,589,193,"Feed back the change",17,"center"),arrow(693,625,693,604),label(552,630,341,"Start with the last observed change",17,"center")]
+    return z
+scene=["board",680,[box(12,12,976,656),line(455,12,455,311,rule,1.25),line(12,311,988,311,rule,1.25),line(546,311,546,668,rule,1.25),["group",443,0,overview()],["group",-533,0,comparison()]]+model()]

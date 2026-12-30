@@ -1,0 +1,981 @@
+[
+  {
+    "index": 36,
+    "id": "agent.tools",
+    "terms": [
+      "tool call",
+      "tool invocation",
+      "function calling",
+      "tool use",
+      "tool-using agent",
+      "planner and tools",
+      "agent tools",
+      "API request",
+      "tool response",
+      "document retrieval",
+      "documentation search",
+      "工具调用",
+      "调用工具",
+      "函数调用",
+      "规划器调用",
+      "规划与工具",
+      "工具请求",
+      "请求与返回",
+      "调用与回传",
+      "文档检索",
+      "接口查询",
+      "工具回传",
+      "设备调用"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "For capability overviews, centre the planner between physical devices and software services. Align each named interface with its endpoint.",
+      "For one call, put the caller above a left-to-right operation. Separate the outgoing request and the returned item with labelled black arrows."
+    ],
+    "replace": [
+      "Use real calling permissions, operation names, arguments, receiving tools and returned evidence.",
+      "For document search, show how the query meets the index and which retrieved item reaches the caller. Add execution only if the system performs it."
+    ],
+    "avoid": [
+      "Equating a tool inventory or a manual lookup with physical execution.",
+      "Inventing a return for a one-way command or placing the same generic label on both directions."
+    ],
+    "check": "At print size, follow one request to a specific endpoint and identify its actual response or documented one-way termination without consulting the caption.",
+    "family": "07",
+    "group": "07a",
+    "role": "计划与工具调用",
+    "primary": [
+      "R-E9"
+    ],
+    "alternates": [
+      "M-S2",
+      "R-E1",
+      "R-P10",
+      "R-P3"
+    ],
+    "status": "selected",
+    "specialist": "M-S2",
+    "by_original": {
+      "R-E9": {
+        "keep": [
+          "Centre the planner between equipment and software services. Align each named interface with its endpoint."
+        ],
+        "replace": [
+          "Show only tools, devices and access directions that the project planner actually supports."
+        ],
+        "avoid": [
+          "Reading available interfaces as completed experiments or inferring an internal world model from the planner."
+        ],
+        "check": "At print size, trace one planner interface to its correct endpoint without switching to an adjacent service."
+      },
+      "M-S2": {
+        "keep": [
+          "Place the planner above the query and document index. Use distinct black dashed arrows for the request and the return."
+        ],
+        "replace": [
+          "Identify the requested API information, actual search method and retrieved documentation."
+        ],
+        "avoid": [
+          "Treating a manual lookup as device execution or the returned text as a measurement."
+        ],
+        "check": "At print size, trace the query to the search junction and the selected document back to the planner."
+      },
+      "R-E1": {
+        "keep": [
+          "Place planning, tool selection, use and observation around a clockwise loop with short black labels."
+        ],
+        "replace": [
+          "Identify the selected tool, its input and the observation that informs the next decision."
+        ],
+        "avoid": [
+          "Equating tool selection with execution or the observation loop with a simulated rollout."
+        ],
+        "check": "At print size, follow tool choice through use and observation to the next planning step."
+      },
+      "R-P10": {
+        "keep": [
+          "Preserve the upright rectangular page and evenly spaced black rules with clear white margins."
+        ],
+        "replace": [
+          "Name the retrieved document outside the page and identify its recipient in the surrounding workflow."
+        ],
+        "avoid": [
+          "Presenting a retrieved page as verified data or a complete retrieval mechanism."
+        ],
+        "check": "At print size, distinguish the page outline from its internal rules and read the adjacent document label."
+      },
+      "R-P3": {
+        "keep": [
+          "Keep a single stem splitting into three downward arrows above separate open circles."
+        ],
+        "replace": [
+          "State whether the project selects one skill or dispatches to several. Use actual options when the count matters."
+        ],
+        "avoid": [
+          "Inferring three executed calls from a selection symbol or duplicating an existing branch diagram."
+        ],
+        "check": "At print size, distinguish each arrow tip from its circle and determine the selection rule from the adjacent label."
+      }
+    }
+  },
+  {
+    "index": 37,
+    "id": "agent.team",
+    "terms": [
+      "multi-agent collaboration",
+      "multiagent collaboration",
+      "agent collaboration",
+      "agent team",
+      "agent roles",
+      "division of labour",
+      "division of labor",
+      "parallel agents",
+      "debug agents",
+      "task delegation",
+      "multi-agent coordination",
+      "智能体协作",
+      "多智能体协同",
+      "多智能体分工",
+      "智能体分工",
+      "科研团队分工",
+      "协作分工",
+      "并行调试",
+      "并行智能体",
+      "调试智能体",
+      "任务分配",
+      "任务委派"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "For conditional work, align the producer and destination on one row. Drop the specialist branch below and route a short conditional bypass above.",
+      "For hierarchical work, place the supervisor over a framed specialist group with supporting workers and memory beside it."
+    ],
+    "replace": [
+      "Map the actual roles, handoff artifact, trigger, parallel tasks and merge recipient.",
+      "Distinguish who assigns a task from who executes it and who receives the result."
+    ],
+    "avoid": [
+      "Drawing an optional specialist as a mandatory sequential stage.",
+      "Reading a cluster of worker roles as independent reviewers or inferring simultaneous execution from alignment."
+    ],
+    "check": "At print size, trace a single assignment from its owner to the recipient of its product and verify whether any bypass skips exactly the optional work.",
+    "family": "07",
+    "group": "07a",
+    "role": "协作分工",
+    "primary": [
+      "R-E7"
+    ],
+    "alternates": [
+      "R-E4",
+      "N-team-robin"
+    ],
+    "status": "selected",
+    "specialist": "R-E4",
+    "by_original": {
+      "R-E7": {
+        "keep": [
+          "Put the optional debugging team below the code agent and route a dashed bypass above to the same recipient."
+        ],
+        "replace": [
+          "Identify the branch condition, delegated work and recipient of the processed artifact."
+        ],
+        "avoid": [
+          "Making debugging compulsory or describing parallel debugging as independent verification."
+        ],
+        "check": "At print size, follow the direct and debugging routes to the same recipient and read the condition for each."
+      },
+      "R-E4": {
+        "keep": [
+          "Place a supervisor above a framed group of specialists. Keep workers and context memory alongside that group."
+        ],
+        "replace": [
+          "Use actual assignments, specialist exchanges, worker responsibilities and reporting links."
+        ],
+        "avoid": [
+          "Treating internal specialists as outside reviewers or inferring parallel execution from their positions."
+        ],
+        "check": "At print size, trace a supervisor assignment into the specialist group and distinguish the worker links from memory access."
+      },
+      "N-team-robin": {
+        "keep": [
+          "Align the overview, experiment loop and role descriptions in three tiers. Place laboratory work between proposal and analysis."
+        ],
+        "replace": [
+          "Map each actual contributor to proposal or analysis using consistent dark outlines and short role labels."
+        ],
+        "avoid": [
+          "Copying the three example roles or assigning laboratory work to an agent without evidence."
+        ],
+        "check": "At print size, match each role to its side of the experiment and trace analysis feedback to the next proposal."
+      }
+    }
+  },
+  {
+    "index": 38,
+    "id": "agent.memory",
+    "terms": [
+      "agent memory",
+      "memory read",
+      "memory write",
+      "read and write memory",
+      "memory retrieval",
+      "memory update",
+      "session memory",
+      "long-term memory",
+      "consolidated memory",
+      "memory access",
+      "智能体记忆",
+      "记忆读取",
+      "读取记忆",
+      "写入记忆",
+      "记忆写入",
+      "记忆读写",
+      "读写记忆",
+      "记忆检索",
+      "记忆更新",
+      "会话记忆",
+      "长期记忆",
+      "累积记忆",
+      "记忆回写"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Place the orchestrator beside separate memory and execution rows. Keep session records and consolidated knowledge in distinct positions.",
+      "Draw separate, black, oppositely directed arrows for real reads and writes. Place a short verb next to each."
+    ],
+    "replace": [
+      "Identify the reader, writer, stored object, retention scope and permitted access for each store.",
+      "Route execution requests and returned work separately from persistence operations."
+    ],
+    "avoid": [
+      "Adding a write path to a read-only library or equating transient context with a permanent record.",
+      "Copying a solver escalation branch when the project has a single solver."
+    ],
+    "check": "At print size, follow the arrowheads to identify which actor can write to each store and verify that no execution return is mistaken for a save.",
+    "family": "07",
+    "group": "07a",
+    "role": "记忆读取与写入",
+    "primary": [
+      "R-E6"
+    ],
+    "alternates": [
+      "R-P4"
+    ],
+    "status": "selected",
+    "by_original": {
+      "R-E6": {
+        "keep": [
+          "Separate the memory row from the solver row. Draw distinct read and save arrows between the orchestrator and memory."
+        ],
+        "replace": [
+          "Use the actual storage scopes, access rights and any documented condition for escalating a task."
+        ],
+        "avoid": [
+          "Treating returned solver output as a memory update or giving a read-only store a save path."
+        ],
+        "check": "At print size, follow read and save in opposite directions and distinguish both from the task and result arrows."
+      },
+      "R-P4": {
+        "keep": [
+          "Preserve the open top ellipse and two curved dividers of the black storage cylinder."
+        ],
+        "replace": [
+          "Name the stored collection externally. Add access links only where the project documents them."
+        ],
+        "avoid": [
+          "Interpreting three bands as separate memory systems or inferring a write from the cylinder alone."
+        ],
+        "check": "At print size, distinguish the cylinder's two dividers from incoming links and read the name of the stored collection."
+      }
+    }
+  },
+  {
+    "index": 39,
+    "id": "agent.review",
+    "terms": [
+      "agent review",
+      "review agent",
+      "critic agent",
+      "meta-review",
+      "meta review",
+      "AI review",
+      "human approval",
+      "human correction",
+      "human-in-the-loop",
+      "independent verification",
+      "independent review",
+      "智能体评审",
+      "评审智能体",
+      "审核智能体",
+      "检查和评审",
+      "元评审",
+      "内部评审",
+      "人工审批",
+      "人工批准",
+      "人工审核",
+      "人工纠正",
+      "独立审核",
+      "独立复核",
+      "独立复算"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Place internal reflection and meta-review roles inside the team boundary, separate from the supervisor and worker pool.",
+      "For human decisions, take a dashed black approval or correction path from the person to the precise handoff under review."
+    ],
+    "replace": [
+      "Name the reviewed artifact, reviewer, authority and revision destination. Mark only the decisions that can actually block work.",
+      "If independent verification is required, establish its separate inputs, execution, evidence and authority from the project before selecting a suitable view."
+    ],
+    "avoid": [
+      "Treating either internal meta-review or human approval as proof of independent recomputation.",
+      "Letting a feedback line touch an entire stage when the decision applies to one tool choice or plan."
+    ],
+    "check": "At print size, point to the reviewer, the exact handoff they can influence and where a correction goes. Reject any independence claim supported only by an internal role label.",
+    "family": "07",
+    "group": "07a",
+    "role": "检查和评审",
+    "primary": [
+      "R-E4"
+    ],
+    "alternates": [
+      "N-team-pheno",
+      "J-07K"
+    ],
+    "status": "selected",
+    "by_original": {
+      "R-E4": {
+        "keep": [
+          "Keep reflection and meta-review inside the specialist group. Show human feedback entering separately."
+        ],
+        "replace": [
+          "Identify the internal reviewers, the artifact under discussion and the roles receiving their feedback."
+        ],
+        "avoid": [
+          "Presenting internal meta-review as independent verification or a separate recomputation."
+        ],
+        "check": "At print size, locate the meta-reviewer inside the team and trace its exchange with the reflection role."
+      },
+      "N-team-pheno": {
+        "keep": [
+          "Route dashed human approval or correction arrows to specific handoffs along a vertical process."
+        ],
+        "replace": [
+          "Mark the actual decisions open to correction and the person with authority before execution."
+        ],
+        "avoid": [
+          "Adding approval at every step or treating a human decision as independent recomputation."
+        ],
+        "check": "At print size, trace each human input to the exact transition it can change before tool execution."
+      },
+      "J-07K": {
+        "keep": [
+          "Keep the white gavel legible against the compact black silhouette. Place an upright model label beside it."
+        ],
+        "replace": [
+          "Identify the scoring model, answer being assessed and comparison standard in the surrounding view."
+        ],
+        "avoid": [
+          "Enlarging the bitmap or implying a human judge, independent replication or binding approval."
+        ],
+        "check": "At print size, distinguish the gavel from its base and verify that the label explicitly identifies a model evaluator."
+      }
+    }
+  },
+  {
+    "index": 40,
+    "id": "agent.research",
+    "terms": [
+      "AI Scientist",
+      "automated research",
+      "research automation",
+      "autonomous research",
+      "research agent",
+      "scientific agent",
+      "experiment and write-up",
+      "automated experimentation",
+      "AI scientist workflow",
+      "科研智能体",
+      "科学智能体",
+      "科研自动化",
+      "自动化科研",
+      "自主科研",
+      "实验与撰稿",
+      "实验和写作",
+      "构思到撰稿",
+      "分析实验与撰稿",
+      "实验分析与写作",
+      "AI科学家"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Set idea selection, experiment work and writing in neighbouring columns. Give the widest column to the operations that produce records.",
+      "Align log writes with their originating experiments. Carry the selected artifact into the next operation using the same identifiable mark."
+    ],
+    "replace": [
+      "Use project stages, selection criteria, recorded artifacts, analysis steps and manuscript destination.",
+      "For a roadmap show the rule and handoff type only. Include a read, revision or review path only where the workflow establishes one."
+    ],
+    "avoid": [
+      "Copying winning branches, scores or coloured result markers into a design view.",
+      "Inferring automatic log reads or a revision loop from a write marker or final AI review box."
+    ],
+    "check": "At print size, identify which operation creates a record and trace the actual product passed into writing, without relying on a coloured winner.",
+    "family": "07",
+    "group": "07a",
+    "role": "分析实验与撰稿",
+    "primary": [
+      "N-curator-P8-07"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 41,
+    "id": "agent.planning",
+    "terms": [
+      "world model",
+      "internal rollout",
+      "mental simulation",
+      "model-based planning",
+      "model based planning",
+      "planning agent",
+      "agent planning",
+      "think and act",
+      "imagined trajectory",
+      "policy rollout",
+      "规划智能体",
+      "智能体规划",
+      "规划与推演",
+      "内部推演",
+      "模型推演",
+      "内部预演",
+      "世界模型",
+      "策略推演",
+      "想象轨迹",
+      "思考与行动"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Put the policy and world model inside the agent frame and the environment outside it.",
+      "Route a short internal rollout back to the state update and a larger external loop from the policy through the environment to observations."
+    ],
+    "replace": [
+      "Use the actual prediction model, policy choice, simulated return, executed action and observed state.",
+      "Assign distinct black line patterns and short upright labels to imagined and executed paths."
+    ],
+    "avoid": [
+      "Presenting a simulated observation as a measurement or making every thought an external call.",
+      "Adding a learned world model to an agent that only prepares a text plan."
+    ],
+    "check": "At print size in monochrome, trace a complete rollout without leaving the agent and a separate executed action that reaches the environment.",
+    "family": "07",
+    "group": "07b",
+    "role": "规划与推演",
+    "primary": [
+      "N-agents-think"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 42,
+    "id": "agent.environment",
+    "terms": [
+      "agent-environment",
+      "agent environment interaction",
+      "environment interaction",
+      "experimental environment",
+      "agent and environment",
+      "action observation loop",
+      "state action loop",
+      "physical environment",
+      "reinforcement learning agent",
+      "智能体与环境",
+      "智能体环境交互",
+      "环境交互",
+      "实验环境交互",
+      "物理环境交互",
+      "强化学习智能体",
+      "动作与观测",
+      "状态与动作",
+      "实验装置反馈",
+      "环境响应"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Place the physical apparatus and decision mechanism on opposite sides of a clear interface.",
+      "Align separately named state and response paths toward the agent when distinct. Return the action below them with a black arrow."
+    ],
+    "replace": [
+      "Identify the actual apparatus or simulator, observation source, policy input, issued command and affected actuator.",
+      "Use only the algorithm structures and independently available signals supported by the project."
+    ],
+    "avoid": [
+      "Copying the source pumps, search tree or network as generic decoration.",
+      "Calling a simulation a laboratory observation or relabelling every response as a reward."
+    ],
+    "check": "At print size, trace a command to the affected element and follow the measured or simulated signal back to the correct policy input.",
+    "family": "07",
+    "group": "07b",
+    "role": "实验环境交互",
+    "primary": [
+      "N-stat-alpha"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 43,
+    "id": "agent.feedback",
+    "terms": [
+      "multi-step feedback",
+      "multistep feedback",
+      "stepwise feedback",
+      "process supervision",
+      "outcome supervision",
+      "step-level feedback",
+      "intermediate feedback",
+      "process reward",
+      "retrieval feedback",
+      "多步反馈",
+      "逐步反馈",
+      "逐步监督",
+      "过程监督",
+      "结果监督",
+      "中间反馈",
+      "逐步奖励",
+      "检索反馈",
+      "过程奖励",
+      "步骤级反馈"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Align the same task and successive action depths across the comparison. Keep alternatives at a given depth vertically aligned.",
+      "Distinguish feedback at terminal answers from feedback at intermediate choices by the location of outlined marks."
+    ],
+    "replace": [
+      "Supply the project actions, branching rules, feedback source, supervision sites and continuation rule.",
+      "For a roadmap show where feedback is solicited. Use signed outcomes only in a results view with corresponding records."
+    ],
+    "avoid": [
+      "Turning the two example trees into purported observations or assuming the two supervision schemes visit identical branches.",
+      "Relying on red and green fills or inferring a human evaluator from the marks."
+    ],
+    "check": "At print size in monochrome, identify the earliest supervised decision in each scheme and distinguish an unscored action from one receiving feedback.",
+    "family": "07",
+    "group": "07b",
+    "role": "多步反馈",
+    "primary": [
+      "N-agents-feedback"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 44,
+    "id": "agent.reward",
+    "terms": [
+      "reward path",
+      "reward and action",
+      "reward-driven planning",
+      "reward graph",
+      "reward-guided",
+      "state transition graph",
+      "action path",
+      "reward node",
+      "valuepath",
+      "奖励路径",
+      "奖励与行动",
+      "奖励与动作",
+      "奖励驱动",
+      "奖励节点",
+      "奖励规划",
+      "状态转移图",
+      "奖励路径规划",
+      "动作路径",
+      "高奖励节点"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Lay out open state circles with the available transitions visible before highlighting any path.",
+      "Set the start and reward labels beside their own states. Use heavier black directed segments over lighter-weight black connectivity only for a supported path."
+    ],
+    "replace": [
+      "Use the actual transition graph, allowable directions, actions and reward definition.",
+      "Distinguish a specified target path from an observed trajectory. In a roadmap show the objective and feasible transitions without scores or an achieved path."
+    ],
+    "avoid": [
+      "Transplanting the example rewards or inferring an optimal policy, reasoning trace or successful run from a highlighted route.",
+      "Treating line crossings as extra states or silently reversing one-way transitions."
+    ],
+    "check": "At print size, follow the feasible links from the start and verify each emphasized step against an allowed action in the source graph.",
+    "family": "07",
+    "group": "07b",
+    "role": "奖励与行动",
+    "primary": [
+      "N-agents-plan"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 45,
+    "id": "agent.model",
+    "terms": [
+      "LLM icon",
+      "LLM role",
+      "language model icon",
+      "language model role",
+      "model icon",
+      "model role",
+      "agent icon",
+      "chatbot icon",
+      "robot head",
+      "LLM图标",
+      "大语言模型图标",
+      "语言模型角色",
+      "模型角色",
+      "模型图标",
+      "智能体图标",
+      "机器人头像",
+      "机器人图标",
+      "大模型图标",
+      "大模型角色"
+    ],
+    "mode": "component",
+    "keep": [
+      "Preserve the square black head, open eyes, loop antenna and smile as one compact silhouette on white.",
+      "Keep a single short role label outside the face and clear of the antenna."
+    ],
+    "replace": [
+      "Name the actual language model function or recipient. Place tool access and decision rights on the relevant links."
+    ],
+    "avoid": [
+      "Using a face by itself to assert autonomous execution, human review or a physical robot.",
+      "Multiplying heads to suggest unverified model instances."
+    ],
+    "check": "At print size, the antenna and both eye openings remain distinct and the adjacent role label identifies one model function.",
+    "family": "07",
+    "group": "07c",
+    "role": "模型角色",
+    "primary": [
+      "J-07I"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 46,
+    "id": "agent.communication",
+    "terms": [
+      "team communication",
+      "agent communication",
+      "inter-agent communication",
+      "communication between agents",
+      "agent handshake",
+      "cooperation icon",
+      "collaboration icon",
+      "agent messaging",
+      "团队通信",
+      "团队通讯",
+      "智能体通信",
+      "智能体间通信",
+      "智能体通讯",
+      "智能体握手",
+      "协作图标",
+      "协同图标",
+      "智能体消息传递",
+      "团队沟通"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Balance two matching silhouettes around one central handshake. Leave visible white gaps at both sides of the gesture.",
+      "Keep the finer central contour legible against the heavier heads in one dark ink."
+    ],
+    "replace": [
+      "Use this motif only for cooperation. For a message exchange identify the real sender, recipient, payload and direction on separate black connectors."
+    ],
+    "avoid": [
+      "Inferring team size, command hierarchy, bidirectional transport or consensus from the handshake.",
+      "Letting a connector cross the fingers or treating cooperation as independent verification."
+    ],
+    "check": "At print size, the handshake reads separately from both heads. If transport is claimed, a reader can trace its direction without using the handshake.",
+    "family": "07",
+    "group": "07c",
+    "role": "团队通信",
+    "primary": [
+      "J-07B"
+    ],
+    "alternates": [
+      "J-07J"
+    ],
+    "status": "selected",
+    "by_original": {
+      "J-07B": {
+        "keep": [
+          "Balance two dark agent heads around the finer handshake contour. Leave white space on either side of the hands."
+        ],
+        "replace": [
+          "Name the collaborating roles or shared task in a short external label."
+        ],
+        "avoid": [
+          "Inferring the team size, communication direction or agreement from the gesture."
+        ],
+        "check": "At print size, distinguish the handshake from both heads without using a directional arrow to explain it."
+      },
+      "J-07J": {
+        "keep": [
+          "Preserve the single interaction state with a central hub, four undirected spokes and three signal marks."
+        ],
+        "replace": [
+          "Use the project graph for different connectivity. Retain the state variable and time meaning when quoting the source."
+        ],
+        "avoid": [
+          "Converting the links into directed calls or interpreting one snapshot as a sequence."
+        ],
+        "check": "At print size, distinguish the signal marks from the links and identify the time represented by the state label."
+      }
+    }
+  },
+  {
+    "index": 47,
+    "id": "agent.tool_icon",
+    "terms": [
+      "tool icon",
+      "toolbox icon",
+      "toolkit icon",
+      "tool call icon",
+      "tool invocation symbol",
+      "function call icon",
+      "API call icon",
+      "tool glyph",
+      "工具图标",
+      "工具箱",
+      "工具集图标",
+      "工具调用图标",
+      "工具调用符号",
+      "调用工具图标",
+      "函数调用图标",
+      "接口调用符号",
+      "工具调用图元",
+      "工具调用小图"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "A compact toolbox with a clear handle may denote available tools. There is no selected standalone invocation symbol.",
+      "For an invocation use a short labelled request to a specific endpoint and a separate return path where applicable."
+    ],
+    "replace": [
+      "Name the actual tool or service, caller, requested operation and returned artifact. Use the retrieval pattern only for a genuine lookup."
+    ],
+    "avoid": [
+      "Treating the toolbox as evidence that a call ran or that an experiment completed.",
+      "Enlarging the low-resolution source bitmap or assuming a request also proves a response."
+    ],
+    "check": "At print size, cover the toolbox. If a call is claimed, the caller, operation and destination must still be identifiable from the remaining marks.",
+    "family": "07",
+    "group": "07c",
+    "role": "工具调用",
+    "primary": [],
+    "alternates": [
+      "R-P11",
+      "M-S2"
+    ],
+    "status": "gap",
+    "by_original": {
+      "R-P11": {
+        "keep": [
+          "Use the small handled toolbox only as a reference for available tools. The standalone call symbol remains unselected."
+        ],
+        "replace": [
+          "Name the available tool set. Establish any actual call with a separately documented operation."
+        ],
+        "avoid": [
+          "Enlarging the low-resolution bitmap or treating the toolbox as proof of invocation."
+        ],
+        "check": "At print size, verify that the toolbox denotes availability and that any claimed invocation remains clear when it is covered."
+      },
+      "M-S2": {
+        "keep": [
+          "Use the separate documentation request and return as a process reference. No standalone call icon was selected."
+        ],
+        "replace": [
+          "Identify the planner, lookup target and retrieved API information if a full retrieval path is needed."
+        ],
+        "avoid": [
+          "Cropping one document into a universal call symbol or inferring a hardware response."
+        ],
+        "check": "At print size, trace the outbound request and returning document independently of any tool icon."
+      }
+    }
+  },
+  {
+    "index": 48,
+    "id": "agent.database",
+    "terms": [
+      "knowledge base",
+      "case memory",
+      "memory store",
+      "memory bank",
+      "knowledge repository",
+      "vector store",
+      "vector database",
+      "database icon",
+      "memory icon",
+      "知识库",
+      "记忆库",
+      "案例库",
+      "资料库",
+      "记忆存储",
+      "向量数据库",
+      "向量库",
+      "数据库图标",
+      "记忆图标",
+      "资料与记忆库"
+    ],
+    "mode": "component",
+    "keep": [
+      "Preserve the black cylindrical outline, open top ellipse and two curved dividers on white.",
+      "Put one short store name outside the silhouette and terminate real access paths at its perimeter."
+    ],
+    "replace": [
+      "Identify the actual retrievable collection, its contents and who has access.",
+      "Keep a read-only reference collection distinct from writable experience records."
+    ],
+    "avoid": [
+      "Using storage tiers as a count of databases or layers of intelligence.",
+      "Implying a write, retrieval, memory update or persistence from the symbol alone."
+    ],
+    "check": "At print size, distinguish the two dividers from incident links and identify the stored object from its adjacent label.",
+    "family": "07",
+    "group": "07c",
+    "role": "资料与记忆库",
+    "primary": [
+      "R-P4"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 49,
+    "id": "agent.log",
+    "terms": [
+      "experiment log",
+      "experimental log",
+      "run log",
+      "run history",
+      "previous runs",
+      "experiment records",
+      "past experiments",
+      "log icon",
+      "实验日志",
+      "试验日志",
+      "运行日志",
+      "历次实验",
+      "历史实验记录",
+      "实验记录",
+      "试验记录",
+      "运行记录",
+      "日志图标",
+      "历史运行"
+    ],
+    "mode": "component",
+    "keep": [
+      "Stagger record sheets along one diagonal, exposing a separate header and a sliver of each prior sheet.",
+      "Keep the front page fully visible with black rules of varied length. Keep connectors outside the header strip."
+    ],
+    "replace": [
+      "Bind the stack to actual prior records, their producer and any reader.",
+      "The source has fixed Run 1 through Run 3 headings. If count, lettering or identifier rules conflict, use a compatible project representation and leave the source intact."
+    ],
+    "avoid": [
+      "Implying exactly three runs, inventing run IDs or treating a stack as proof of memory updates.",
+      "Using a log as a manuscript or displaying outcomes on a design roadmap."
+    ],
+    "check": "At print size, distinguish every exposed header and verify that any visible run designations are accurate and permitted in the figure.",
+    "family": "07",
+    "group": "07c",
+    "role": "实验日志",
+    "primary": [
+      "N-team-runs"
+    ],
+    "alternates": [
+      "R-P9"
+    ],
+    "status": "selected",
+    "by_original": {
+      "N-team-runs": {
+        "keep": [
+          "Offset three sheets diagonally so the front record and the two rear headers remain visible."
+        ],
+        "replace": [
+          "Match the prior records to the project. Omit the fixed Run 1 through Run 3 component if its count or lettering conflicts."
+        ],
+        "avoid": [
+          "Inventing run identifiers or treating historical records as proof of a new write."
+        ],
+        "check": "At print size, read each exposed header and confirm that every displayed run designation is valid and permitted."
+      },
+      "R-P9": {
+        "keep": [
+          "Keep the diagonal pencil clear of the open corner of one rounded outline."
+        ],
+        "replace": [
+          "Attach a short log-writing label to the operation that creates the actual record."
+        ],
+        "avoid": [
+          "Reading a writing mark as historical run records, manuscript drafting or review."
+        ],
+        "check": "At print size, distinguish the pencil tip from the outline and identify the log write from its adjacent label."
+      }
+    }
+  },
+  {
+    "index": 50,
+    "id": "agent.write",
+    "terms": [
+      "manuscript drafting",
+      "report drafting",
+      "draft report",
+      "paper writing",
+      "manuscript writing",
+      "write-up icon",
+      "report writing",
+      "writing icon",
+      "drafting icon",
+      "撰稿",
+      "撰写报告",
+      "报告撰写",
+      "报告起草",
+      "论文写作",
+      "论文撰写",
+      "文稿起草",
+      "撰写论文",
+      "写作图标",
+      "撰稿图标",
+      "报告生成"
+    ],
+    "mode": "component",
+    "keep": [
+      "Preserve a single rounded sheet with short horizontal rules and a diagonal pencil crossing the opening on the right.",
+      "Keep the pencil tip separate from the writing strokes and attach the label outside the page."
+    ],
+    "replace": [
+      "Name the specific draft or report and its authoring step. Show the source material and destination when part of a workflow."
+    ],
+    "avoid": [
+      "Using the pencil as proof of peer review, acceptance or publication.",
+      "Pairing it with a log unless recording observations and preparing a draft are distinct operations."
+    ],
+    "check": "At print size, the pencil tip and page remain separable and the associated handoff names a draft rather than a run log.",
+    "family": "07",
+    "group": "07c",
+    "role": "撰稿",
+    "primary": [
+      "R-P8"
+    ],
+    "alternates": [],
+    "status": "selected"
+  }
+]

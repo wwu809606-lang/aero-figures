@@ -1,0 +1,500 @@
+{
+  "recorded_sessions": [
+    {
+      "label": "97-draw-E",
+      "sid": "01a2c22a-786a-77b2-b287-a80732b46fb4",
+      "session_sha256": "f2c9fa757ef24202f3d0a03e0bbdc82fa31a343e54fdd68542eb51a32e3635e8",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/ultra"
+      ],
+      "calls": 16,
+      "distinct_images": 17,
+      "unmatched": 0,
+      "approved_figures": 6,
+      "identity_terms_in_tool_text": [],
+      "first": "2026-12-29T14:18:13.824Z",
+      "last": "2026-12-29T14:22:15.813Z",
+      "briefs": [
+        "624f25400f322e9993a73d31f655232ccae2a5ca93ae175dda3b97f7d87a5c1e"
+      ]
+    },
+    {
+      "label": "97-edit-E",
+      "sid": "01a2c231-095d-79c2-b0a1-1bf04de6dc09",
+      "session_sha256": "c591236937e9b1f304df3f4f2e864c75f7929dad5a94450986c9a94cf8074ea0",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/ultra"
+      ],
+      "calls": 15,
+      "distinct_images": 15,
+      "unmatched": 0,
+      "approved_figures": 6,
+      "identity_terms_in_tool_text": [],
+      "first": "2026-12-29T14:25:25.240Z",
+      "last": "2026-12-29T14:31:29.561Z",
+      "briefs": [
+        "ec89e0f59fabe513622d622d1555d3adc8ee840d388305cb9ec65ea7631b4034"
+      ]
+    },
+    {
+      "label": "97-focus-E",
+      "sid": "01a2c23c-3712-7ea2-b350-b5c86e8bf092",
+      "session_sha256": "5dfa9461283011ed33ba7a9b7632174f4cba2149604460a4b2b2f33ced44e85e",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/ultra"
+      ],
+      "calls": 32,
+      "distinct_images": 20,
+      "unmatched": 0,
+      "approved_figures": 6,
+      "identity_terms_in_tool_text": [],
+      "first": "2026-12-29T14:37:36.688Z",
+      "last": "2026-12-29T14:44:04.720Z",
+      "briefs": [
+        "109d084b440c8cd4476caaad52b9f2984f577ce93db0612dbdc0acd686c2d7d3"
+      ]
+    },
+    {
+      "label": "97-draw-Z",
+      "sid": "01a2c22a-7be7-7781-b93e-99b4be98d140",
+      "session_sha256": "9d4290ec9234f915fa2411d94af79017ec0388e82b4893136bbd265f93ad99fd",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/ultra"
+      ],
+      "calls": 15,
+      "distinct_images": 11,
+      "unmatched": 0,
+      "approved_figures": 3,
+      "identity_terms_in_tool_text": [],
+      "first": "2026-12-29T14:18:14.729Z",
+      "last": "2026-12-29T14:22:17.070Z",
+      "briefs": [
+        "bc1cebcf60ec2525816d9bbb630cb366f5729b97d26920218a8193f799725fc8"
+      ]
+    },
+    {
+      "label": "97-edit-Z",
+      "sid": "01a2c231-03fb-79b0-b730-50dabe7afa91",
+      "session_sha256": "aaa163b9bfc6b44e5dd1f4712e1eb602582bbe758c9a22d0efe3805c9c93a118",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/ultra"
+      ],
+      "calls": 21,
+      "distinct_images": 16,
+      "unmatched": 0,
+      "approved_figures": 3,
+      "identity_terms_in_tool_text": [
+        "GenCast"
+      ],
+      "first": "2026-12-29T14:25:23.255Z",
+      "last": "2026-12-29T14:34:36.741Z",
+      "briefs": [
+        "24428be3406437b3dc4c22cfc501553b4d50aa64237c75519f59a5930f3d1978"
+      ]
+    },
+    {
+      "label": "97-focus-Z",
+      "sid": "01a2c23c-3aa8-78c2-99d4-a858b5789809",
+      "session_sha256": "c13bca3ac031cea5a5f28e071d07d09544ecfa0b6687238446abdaf61ef111f6",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/ultra"
+      ],
+      "calls": 25,
+      "distinct_images": 19,
+      "unmatched": 0,
+      "approved_figures": 3,
+      "identity_terms_in_tool_text": [
+        "GenCast"
+      ],
+      "first": "2026-12-29T14:37:37.606Z",
+      "last": "2026-12-29T14:44:51.559Z",
+      "briefs": [
+        "08b7bb322c10fe9eee4d46a1dfea9d4d4a897f54375532547ab31b45f8c10826"
+      ]
+    },
+    {
+      "label": "99-Q01",
+      "sid": "01a2c268-f541-7f93-887f-b60b8dc9c0d7",
+      "session_sha256": "3310932246f22da757e4ceb5d1edbf5d4a5f61a42ed812ae8980d0a621ccefef",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/persistent"
+      ],
+      "calls": 30,
+      "distinct_images": 50,
+      "unmatched": 0,
+      "approved_figures": 3,
+      "identity_terms_in_tool_text": [],
+      "first": "2026-12-29T15:26:29.024Z",
+      "last": "2026-12-29T15:42:19.943Z",
+      "briefs": [
+        "cc9c4c7a532d673b2c024149c05369ef9cb9de384759569a5b84bf008bb33e2c"
+      ]
+    },
+    {
+      "label": "99-Q16",
+      "sid": "01a2c269-1698-7460-b660-0631d9371b07",
+      "session_sha256": "870ca1912ec2332359fe09c5404f607675984065176b95a57c3c8e2ca2e74b73",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/persistent"
+      ],
+      "calls": 52,
+      "distinct_images": 47,
+      "unmatched": 0,
+      "approved_figures": 1,
+      "identity_terms_in_tool_text": [],
+      "first": "2026-12-29T15:26:37.934Z",
+      "last": "2026-12-29T15:43:43.029Z",
+      "briefs": [
+        "0973b660f5ce5723d0a7fc2a32d2c5e98faf81a26ea5d774fd718b9a9ab9c8a2"
+      ]
+    },
+    {
+      "label": "99-Q23",
+      "sid": "01a2c269-1bd2-7f20-92f4-af404b49696a",
+      "session_sha256": "d0ec851300d38bd3d037849ab2ab3c4e7261193c582db6b4548e66d1ff5c2bcd",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/persistent"
+      ],
+      "calls": 47,
+      "distinct_images": 42,
+      "unmatched": 0,
+      "approved_figures": 5,
+      "identity_terms_in_tool_text": [],
+      "first": "2026-12-29T15:26:39.416Z",
+      "last": "2026-12-29T15:44:35.251Z",
+      "briefs": [
+        "816f6b96294cdccf320ac1d96259aa4aa0ced4aef0843d1bf2be6cecf42d4e15"
+      ]
+    },
+    {
+      "label": "99-Q29",
+      "sid": "01a2c269-2194-7ea3-8245-779763d61408",
+      "session_sha256": "1ed05cbaac2b9b00e38d942ac94569620d56cf5155dcbb7b4bfb94c217f48f18",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/persistent"
+      ],
+      "calls": 52,
+      "distinct_images": 41,
+      "unmatched": 0,
+      "approved_figures": 3,
+      "identity_terms_in_tool_text": [],
+      "first": "2026-12-29T15:26:40.351Z",
+      "last": "2026-12-29T15:46:51.154Z",
+      "briefs": [
+        "32ceccd37114d7fa63058a378f0ffcbf8481911b0c5caac6d0e1f4372ba21f08",
+        "7feb5e6eb8f62f55da828e597fc646878fd9df11262cdac083a40d8501de4c03"
+      ]
+    },
+    {
+      "label": "99-Q32",
+      "sid": "01a2c269-2534-74c1-9ad4-d95f8647d08b",
+      "session_sha256": "7039253e6b31ad70329ae9c2ed472b507b823d7f54999ebb3117d70a5ab73d7e",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/persistent"
+      ],
+      "calls": 48,
+      "distinct_images": 89,
+      "unmatched": 0,
+      "approved_figures": 3,
+      "identity_terms_in_tool_text": [],
+      "first": "2026-12-29T15:26:41.501Z",
+      "last": "2026-12-29T15:45:21.561Z",
+      "briefs": [
+        "8dea6c5ff91cb33c71799d880d4c58656ad5f70ba02435d5e308bb0ada4efec0"
+      ]
+    },
+    {
+      "label": "99-Q37",
+      "sid": "01a2c269-29a6-73e3-85da-0e037c54f87c",
+      "session_sha256": "f2e80a2d03db642c1c7844b35b45e44052aab196de0cc9e836fad21e8146bfe5",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/persistent"
+      ],
+      "calls": 52,
+      "distinct_images": 59,
+      "unmatched": 0,
+      "approved_figures": 4,
+      "identity_terms_in_tool_text": [
+        "cgm-gm"
+      ],
+      "first": "2026-12-29T15:26:42.411Z",
+      "last": "2026-12-29T15:48:19.401Z",
+      "briefs": [
+        "dc6b58eb12dc22367ec52b092614a421bed6ef416f182bbe24e0e2f5768acc73"
+      ]
+    },
+    {
+      "label": "99-Q39",
+      "sid": "01a2c269-2d44-7e23-8039-5f7ba383fd3a",
+      "session_sha256": "a482fe554a36a34ab1139f50416ec79947d1309003004d8b7ac91563a98b6cf0",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/persistent",
+        "gpt-6.3-astra/ultra"
+      ],
+      "calls": 49,
+      "distinct_images": 31,
+      "unmatched": 0,
+      "approved_figures": 1,
+      "identity_terms_in_tool_text": [],
+      "first": "2026-12-29T15:26:43.329Z",
+      "last": "2026-12-29T15:46:34.685Z",
+      "briefs": [
+        "327a3013b47b36423cd77a2dc04de89179c17b69dcb09daea8af25704ffc6cd4",
+        "c74e9dcea4300eb9e42df889e9017c3f62c06daaa658dd2d200b7c2daaacc599",
+        "cfcc65d48ba8a671b116ec6da4e4f14e31f7dc0166c3dbad754f034b651f8942"
+      ]
+    },
+    {
+      "label": "99-Q41",
+      "sid": "01a2c269-30d6-78d1-920e-b346efbaf9ea",
+      "session_sha256": "3dca68015464bf3c44bf729b3e76336b117be8a708d410a7b6a138d0ab606548",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/persistent"
+      ],
+      "calls": 42,
+      "distinct_images": 27,
+      "unmatched": 0,
+      "approved_figures": 1,
+      "identity_terms_in_tool_text": [],
+      "first": "2026-12-29T15:26:44.234Z",
+      "last": "2026-12-29T15:47:51.194Z",
+      "briefs": [
+        "3679d07ccfe031ac97f66df6b0e5b120b43c270f82db864b9cf3f88fab806b1d"
+      ]
+    },
+    {
+      "label": "99-Q48",
+      "sid": "01a2c269-345d-7061-b332-e38a2de5816d",
+      "session_sha256": "4ddd03f91dab1bd6edcbdf6a260cd5fb132860fa00daa8690a621e2086bdffc9",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/persistent"
+      ],
+      "calls": 65,
+      "distinct_images": 62,
+      "unmatched": 0,
+      "approved_figures": 4,
+      "identity_terms_in_tool_text": [],
+      "first": "2026-12-29T15:26:45.196Z",
+      "last": "2026-12-29T15:44:12.456Z",
+      "briefs": [
+        "6381b60da0fecd21df5100b2e7e0624f5e5b4c748488092d20df3dd673a15a0b"
+      ]
+    },
+    {
+      "label": "99-Q22",
+      "sid": "01a2c269-3827-70c3-915a-f636a10f263e",
+      "session_sha256": "e12fba262d382128fc4dfb7c5e40affd317e4b06a1090ba6dca8c35bfa400875",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/persistent"
+      ],
+      "calls": 56,
+      "distinct_images": 38,
+      "unmatched": 0,
+      "approved_figures": 3,
+      "identity_terms_in_tool_text": [],
+      "first": "2026-12-29T15:26:46.375Z",
+      "last": "2026-12-29T15:45:41.355Z",
+      "briefs": [
+        "7d7930f9fe27350cfbae49ad04aa8c52a622092e7fccfa5b4b8f9e9d121df8a0"
+      ]
+    },
+    {
+      "label": "99-Q39e",
+      "sid": "01a2c27b-89a6-7f60-9ba0-55e382985c27",
+      "session_sha256": "ad8810acff853836aec7bdc23ee85db0cdb905908e06e48fb796dae5cad72887",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/persistent"
+      ],
+      "calls": 7,
+      "distinct_images": 3,
+      "unmatched": 0,
+      "approved_figures": 0,
+      "identity_terms_in_tool_text": [],
+      "first": "2026-12-29T15:46:46.625Z",
+      "last": "2026-12-29T15:47:24.452Z",
+      "briefs": [
+        "2d6b9749221c7dae8370b91ebc5cbb39ad307cc8195c6f2f9512f53905782e7f"
+      ]
+    },
+    {
+      "label": "99-read",
+      "sid": "01a2c278-6a99-7121-8b61-597d22cbcf3d",
+      "session_sha256": "e87ac7eb71788600d5d6b995501f5cabb14865ef3fe863808a2ef99e847ac90e",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/persistent"
+      ],
+      "calls": 26,
+      "distinct_images": 12,
+      "unmatched": 0,
+      "approved_figures": 0,
+      "identity_terms_in_tool_text": [],
+      "first": "2026-12-29T15:43:22.958Z",
+      "last": "2026-12-29T15:48:36.658Z",
+      "briefs": [
+        "4fb96b95966e8e4cc559482f7a0c1fdd9319989990ee1d40e8ff1ea6ac89e641",
+        "0b45cc902aa4049716a53b61ec056fb99abb750cc0a9caf4531632bad32482e7",
+        "5011349ec953e35d12ff310a7b5bc244cf7f699766bd6b06dc83fefa9bdb940f",
+        "47dbd7042405e1c87705abc83d9a4192250a63dd575143987da8c99361fc9a1a",
+        "a1343bf2013c04bd8c6c814b2349c8ad24415b75d461b90cb016ec6697800821",
+        "153f28da04affe65a792ce524c4a5c02e5d2793f774d4df03910770b06a80ead",
+        "3c26a66da7dce5d578a41dd7ffeef8652ab4a2999da5b5f041caa701b02c9dcd"
+      ]
+    },
+    {
+      "label": "99-science",
+      "sid": "01a2c278-7194-7790-9b30-3815296dff8e",
+      "session_sha256": "c7ac78c3bacf54495f1fec86d90d512e9287a1a93131109574881a3345061700",
+      "inherited_sha256": "a875e6514b30b63b490a8140f959c528e7995409e084893b2121227971ac163d",
+      "model": [
+        "gpt-6.3-astra/persistent"
+      ],
+      "calls": 52,
+      "distinct_images": 38,
+      "unmatched": 0,
+      "approved_figures": 0,
+      "identity_terms_in_tool_text": [
+        "cgm-gm"
+      ],
+      "first": "2026-12-29T15:43:24.233Z",
+      "last": "2026-12-29T15:49:15.961Z",
+      "briefs": [
+        "8966119ae80634cbc7639c691b40cca8efb80e0955c8aeae2623ed464bc0b8aa",
+        "0b45cc902aa4049716a53b61ec056fb99abb750cc0a9caf4531632bad32482e7",
+        "5011349ec953e35d12ff310a7b5bc244cf7f699766bd6b06dc83fefa9bdb940f",
+        "47dbd7042405e1c87705abc83d9a4192250a63dd575143987da8c99361fc9a1a",
+        "a1343bf2013c04bd8c6c814b2349c8ad24415b75d461b90cb016ec6697800821",
+        "153f28da04affe65a792ce524c4a5c02e5d2793f774d4df03910770b06a80ead",
+        "3c26a66da7dce5d578a41dd7ffeef8652ab4a2999da5b5f041caa701b02c9dcd"
+      ]
+    }
+  ],
+  "earlier_reviewers": [
+    {
+      "id": "01a2c22f-5f30-7240-bef3-fa018f98a4b0",
+      "role": "read-E",
+      "model": "gpt-6.1-terra",
+      "verdict": "REVISE",
+      "tool_calls": 0,
+      "attached": 1,
+      "answer": "392664bbead9aa27ebd9b016073de8f53a577413e985bc814144854c87ca599c"
+    },
+    {
+      "id": "01a2c22f-5f30-7f00-8b1c-5bdb2292ffd6",
+      "role": "science-E",
+      "model": "gpt-6.1-terra",
+      "verdict": "REVISE",
+      "tool_calls": 0,
+      "attached": 7,
+      "answer": "7a1ace44e5321ac9e2a4256a504ae30f3f6e48a376952ab5d2ae1343355462db"
+    },
+    {
+      "id": "01a2c23a-e2b5-7cb0-9b86-11d0dccf895c",
+      "role": "read-edit-E",
+      "model": "gpt-6.1-terra",
+      "verdict": "REVISE",
+      "tool_calls": 0,
+      "attached": 1,
+      "answer": "6bf623432891d930a8713a0858ba7b14324e5bedeb706b5ff02a8197e052c204"
+    },
+    {
+      "id": "01a2c23a-e2b5-7eb1-8af6-468892fb59c7",
+      "role": "science-edit-E",
+      "model": "gpt-6.1-terra",
+      "verdict": "REVISE",
+      "tool_calls": 0,
+      "attached": 7,
+      "answer": "41b74df2a31c44dc3fb4d50c00f0b4e9d475064c75f78844ba9a2cd0a2ad1507"
+    },
+    {
+      "id": "01a2c242-8e6e-7841-83b4-453dec0b1727",
+      "role": "read-focus-E",
+      "model": "gpt-6.1-terra",
+      "verdict": "REVISE",
+      "tool_calls": 0,
+      "attached": 1,
+      "answer": "46f028e0897bac298abc0be05a349e7f3d7cb724060255d86d4aba55d87e83e8"
+    },
+    {
+      "id": "01a2c242-8e84-71e2-99c5-a5ecd2dd8b85",
+      "role": "science-focus-E",
+      "model": "gpt-6.1-terra",
+      "verdict": "PASS",
+      "tool_calls": 0,
+      "attached": 7,
+      "answer": "a387b5c270abcbc09f3bbf849c7fbbf42d56df08c97fe0dc0581637f643181e4"
+    },
+    {
+      "id": "01a2c22f-5f30-7d83-95e8-003f001093de",
+      "role": "read-Z",
+      "model": "gpt-6.1-terra",
+      "verdict": "REVISE",
+      "tool_calls": 0,
+      "attached": 1,
+      "answer": "b0dc4030a4e2fab7ba360446718d61e36e185d62b3baf43bed7146d8c5e11b34"
+    },
+    {
+      "id": "01a2c22f-98eb-7b71-9f68-5869a1940589",
+      "role": "science-Z",
+      "model": "gpt-6.1-terra",
+      "verdict": "REVISE",
+      "tool_calls": 0,
+      "attached": 4,
+      "answer": "2d8b2fdeb98613e62d7e7f2f4bf0f3de8d84082b6bc0f97aa67d9c74a73018c6"
+    },
+    {
+      "id": "01a2c23a-e2b5-7032-8d7e-5882d0b33c36",
+      "role": "read-edit-Z",
+      "model": "gpt-6.1-terra",
+      "verdict": "REVISE",
+      "tool_calls": 0,
+      "attached": 1,
+      "answer": "acd1ce36b2c2567532fe10a2e3509115b866a173f60a7cea20e7b455b33f556d"
+    },
+    {
+      "id": "01a2c23b-1e90-7663-99d3-b5b87ffac5a9",
+      "role": "science-edit-Z",
+      "model": "gpt-6.1-terra",
+      "verdict": "PASS",
+      "tool_calls": 0,
+      "attached": 4,
+      "answer": "998d8827812e920e170009d38c2a2ef9188a6e3de9cacddb1c66fe7edb90a5ca"
+    },
+    {
+      "id": "01a2c243-658c-76c1-885c-814edbf3b5af",
+      "role": "read-focus-Z",
+      "model": "gpt-6.1-terra",
+      "verdict": "REVISE",
+      "tool_calls": 0,
+      "attached": 1,
+      "answer": "f9947ce4054690c87ae1a7cc264a990a3e3764d308bbb54c2703c3d933bfa583"
+    },
+    {
+      "id": "01a2c243-659b-7310-b373-eef56305783a",
+      "role": "science-focus-Z",
+      "model": "gpt-6.1-terra",
+      "verdict": "REVISE",
+      "tool_calls": 0,
+      "attached": 4,
+      "answer": "1311d0b85687f362d2d172872daf694e7e827ecfb932504c04e1cad359725023"
+    }
+  ],
+  "known_target_matches": 0
+}

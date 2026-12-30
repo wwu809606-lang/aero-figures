@@ -1,0 +1,98 @@
+# Independent visual review
+
+Read the actual baseline, units and direction before alleging a reversal or sign error. A decrease can leave the quantity positive. Record a missing reference as ambiguity if it matters. Refer a dispute about the source to the science reader and keep the visual finding about what can be seen.
+
+Inspect the delivered master for [actual framework insets](subfigures.md#framework-insets) separately from panel boundaries. Match every declared picture to its operation, visible feature and source. Report missing, misclassified or extra pictures even if the layout passes.
+
+A roadmap, architecture, mechanism, method or mixed figure with one of these primary tasks needs both independent readings. Either reviewer can veto release. Quantitative primaries keep their own protocol.
+
+## Test the drawing independently
+
+For a [framework](framework-design.md), compare the strongest local view with one plausible new schematic. Inspect each generated subject against the project locator, the saved prompt and the intended role. Check exact overlays, perspective and consistency across views. A reference image is needed only for a visual adaptation. Reject made-up mechanisms or a decorative specimen that displaces the central explanation.
+
+For each requested owner_trace recover the path from that detail through every local parent to a main view with colour hidden. In level_change describe the specific new fact and the visual difference between a locator and a data path. Test whether the strongest omitted view is needed. Veto an unlocatable detail or unjustified omission.
+
+When the template requests it, fill `checks.hierarchy.levels` with the main path and how actual children can be assigned to each parent at thumbnail size without hue. In `checks.hierarchy.accents` trace every accent across the full page. Identify its unique meaning, the lookup it improves and any conflicting occurrence. For monochrome work describe the structural distinctions. Fail a flat set of peers or an accent that implies a false group. See [levels and colour](hierarchy.md#levels-and-colour).
+
+In each requested `views.*.substitution` test the loss of a role-defining feature, such as common starting conditions or matching locations. A different example doing the same job is valid. Check every member of a series. Apply [the visual role tests](subfigures.md#existing-results-in-a-framework).
+
+After saving the first observation, for [subject decisions](subject-view.md) record in checks.function what action survives without prose (`wordless`), where the same object or feature reappears (`correspondence`) and the specific ambiguity requiring retained words or the reason short identifiers suffice (`text_need`). Check actual landmarks, crop and surrounding context. Challenge any claimed exemption independently. Veto a missing pictorial subject hidden behind a correct equation, a decorative image, or paragraphs substituting for a drawable operation. Exact labels may remain essential.
+
+When `checks.function.replacements` is requested, examine every [replacement](visual-accuracy.md). Identify the retired marks, the remaining ambiguity in the best alternative and where the supported words now appear. Verify that the marks and obsolete links are gone. Do not require an illustration for an accepted replacement. Apply the wordless test to the surviving graphics.
+
+## Separate the readers
+
+The scientific reader follows [review-cycle.md](review-cycle.md). After disclosure, inspect `proof/comparison.pdf`. In the verdict figure row, `exemplars` uses exactly the one-based positions of scores of 4 as string keys. Each entry names a staged `reference`, specific locations `there` and `here`, and a distinct `feature` that lets readers do the same work. Clean lint and shared frames cannot justify full marks. Explain each 3 in `referee.md`.
+
+For the visual reviewer run `python3 -B scripts/visual_review.py JOB NEW_DIR` after proof. Use a fresh independent context each round, separate from the author, scientific reader and past reviewers. The reviews may run concurrently. Give only the isolated copy and this guidance. Check for disclosures. Withhold scientific readings, ratings, verdicts and prior reports. Supply user constraints only after full release. Return only `visual-review.json`, copied unchanged to JOB. The coordinator verifies independence, order and observations. Digests bind files only.
+
+## Observe before disclosure
+
+1. Inspect `proof/structure-gray.png` first, then `proof/small.png` at thumbnail size. Record the first observation immediately. For a framework, complete the blind stages below before opening any other material. Record the dominant subject, visible operation or relationship, and the cue or confusion before text. Keep this observation unchanged. If headings, borders or an interchangeable icon dominate and the operation needs a paragraph, veto. Test fine details at print size with essential labels restored.
+2. Now use `python3 -B scripts/review_brief.py NEW_DIR visual` for the unsigned template. Inspect the master, placed crops and actual sources. Cover repeated wording and swap the most similar views mentally. If only titles distinguish their jobs, require repair. Recheck each repair from `visual-recheck.json` when supplied.
+3. Read the original and caption, checking the version. Compare equal widths in `proof/comparison.pdf` and each selected pair in `proof/style-comparison.pdf` with `proof/styles.json`. In `checks.transfer.task` name the same decision the marks support on both sides. Identify the largest remaining difference, its effect and whether it is fixable within the brief. A shared topic or palette is insufficient. If no exemplar supports the task, request a closer one. A roadmap must never import results.
+4. Inspect `proof/layout.json` against the actual page. In `checks.typography_spacing.tighten` locate the largest potentially reclaimable space even with no flags. Try shortening shared text, closing the gap or enlarging the limiting primary subject. Never enlarge an auxiliary picture simply to fill a gap. State which reading would be lost. For **each** view with nonempty `spacing.views[KEY].flags`, address the flagged conditions in `views[KEY].tighten` with the local position, proposed adjustment and specific loss. Require revision when the current spacing materially impairs the reading at final width. Record lesser improvements as optional. Protect genuine scale, alignment, separation and readable type. Percentages alone settle nothing.
+
+## Framework composition
+
+The same independent visual reader makes both observations when a print check is needed. Keep them separate from the scientific reading. The coordinator runs each release step without supplying hints.
+
+1. Start with only the grey and colour thumbnails in VISUAL_DIR. Write `first-look.json` with `reviewer`, `incidental` (a fleeting mark such as a panel letter, or null), `first` (what dominates unaided and why), `first_role` and `point`. The last three must describe the same dominant cue or confusion. Use fractional [x,y] from the top left on that cue. A border glanced at first does not settle dominance. Choose `main_relation`, `central_subject`, `support`, `prose`, `frames` or `unclear` honestly.
+2. Run `python3 -B scripts/visual_review.py JOB VISUAL_DIR --release`. This freezes the first answer. A main relation or central subject goes directly to full review. For any other role, share only the newly released `proof/colour.png` and the printed blank form. Withhold plan, caption, reference, view keys, constraints and other readings. Inspect the whole page at the supplied physical width, without enlargement or coaching.
+3. For that extra stage only, return `print-look.json` using the supplied reviewer, packet digest and width. Point `main_point` at the decisive feature in the same coordinate convention. Give separate, concrete observations for `feature` (visible landmark), `unaided_relation` (what connects, changes or corresponds), `with_support` (which competing reading the visible marks rule out and how) and `without_support` (what still establishes the relationship after masking the support or distraction). If no supporting image exists, test the distracting cue itself. State `dominant_role` and whether another reading remains `competing`. Set `verified` true only for an unaided main relation or central subject with no competitor in either test. Otherwise set it false, retain the failure and require revision. Leave unrecoverable fields null on failure. Repeat the same release command to freeze the print record before disclosing evidence.
+4. After full release run the visual brief. Preserve the returned reviewer, `checks.function.first`, `composition.first_role`, `point`, `incidental` and any frozen `recovery` fields exactly. Confirm the reading on the actual master. A contradiction, dependence on the brief, or support that still dominates requires revision. A missing or malformed response goes back to its author. Never upgrade a frozen response. Earlier packets without a blind print stage retain the original main-role requirement.
+
+Use the three entries below. Each needs a decision and its own visible test.
+
+| Entry | Passing decisions | Visible test |
+|---|---|---|
+| division | shared_datum, continuous_path, distinct_questions | Trace across the strongest seam or repeated row. Name the shared quantity, handoff or separate questions. Would swapping columns leave the logic equally arbitrary? |
+| wording | local_labels, essential_notation | Identify the densest wording and the relation recoverable after covering its prose. Preserve indispensable equations and conditions. |
+| inset | subordinate, central_subject, absent | Locate the competing example, its owner, the feature lost on reduction and the main path without it. Include drawn examples as well as images. Use absent only when there is no inset or registered image. |
+
+In `first_view` give the original owning view key. For `main_relation` or `central_subject` with enabled main crops, the named main crop must contain the frozen `point`. If none does, return `revise` without moving the point. Use the actual support key for a support reading. For prose, frames or confusion outside all enabled crops, use null and retain the print check. For `recovery.main_view` locate the print landmark in an enabled main crop containing `main_point`. Check both points in whole-page coordinates against `plan.json` subfigure crops, including main views absent from the picture list. Never reuse the supporting mark as the main landmark. At each requested `overlap`, independently identify the actual `mark`, its `owner` key and visible `reason`. Follow the stroke or outline through the overlap. Reject unresolved ownership, an unsupported main attribution or a print point confined to support.
+
+In `inset.view` name the most salient registered picture by view key. Check its owner and inspect the rest in the per-view entries. Use null for absence. A central picture must itself have been the first central subject in a main view and carry the principal inference. Never promote a support view. Set `inset.competing` false only when no support competes at print width. A blind recovery cannot overrule failed picture, endpoint, handoff or other review checks.
+
+If the template includes `handoff`, choose the most confusable declared `relation` key. In the rendered figure locate its precise `origin`, what is `carried`, the actual `receiver` and the `wrong` interpretation a visible feature excludes. For aligned comparisons use the matched pair and common datum. Check `placement` examples for interrupted contacts or strokes traversing words or unrelated evidence. When `crossing` appears, inspect the entire rendering including every suspect path. The diagnostic examples are a short locator list. In `inspection` identify the actual marks and explain the effect of the contact. Set `clear` true only when the crossings are unambiguous. An annotation may legitimately enter an image. Reject any actual ambiguity, including a branch that lands only on an enclosing panel with multiple possible recipients.
+
+When `inset.set_test` appears, record `correspondence` across the illustrated cases and the `removal` test for the group and its least necessary member. Include shared calibration. For multiple files forming one image, describe the assembled object. Resolve dominant galleries and illegible reductions. For both tests set `verified` to true only after the actual marks support the interpretation. Otherwise return a required repair.
+
+For each file in `composition.trials`, open the actual variant alongside the selected PDF at the same width. In the corresponding template entry describe the changed relation in `change`, its specific cost and whether content and frames survived in `tradeoff`, then set `passed` only for a genuine comparison. A less effective alternative can still be a valid comparison. Reject unexplained content loss, tiny nudges or row swaps presented as distinct designs.
+
+Require `revise` with a required issue, location, change and retest for an unjustified division, prose carrying the argument, dominant supporting picture or an unreadable reduction. Keep useful inner frames. The same rule applies when an automated cue is missing. Real matched data panels may share a grid. Do not convert geometry or size cues into aesthetic scores. See [layout tests](framework-design.md#framework-layout-tests).
+
+## Close visual repairs independently
+
+After full release, inspect `visual-recheck.json` if present. It contains only required visual repairs. Match each item's original one-based `number` to `repairs["recheck.N"]` in the template. Preserve gaps in the numbers. Record the new location, specific evidence and boolean `passed` for each. A scientific answer cannot close a visual defect. If the defect remains, return a required issue instead of approving.
+
+## Separate readability, craft and repairs
+
+Current explanatory pass forms require two independent observations at target width.
+
+- In `readability`, locate the limiting mark in `location`, describe the actual discrimination in `test` and set `passed` only if the necessary distinctions survive. A letter, gap or small thumbnail label alone proves no failure.
+- In `craft`, give a precise `location`, a visible design choice in `feature` and its specific effect on comparison, emphasis, grouping or tracing in `effect`. Grade `strong` when the design makes a difficult distinction especially clear, `adequate` when it supports the task routinely, or `weak` when it adds avoidable friction. Use `grade` for this judgment alone. Give fresh evidence beyond legibility, style adjectives and repeated checklist text.
+- In `issues`, use `optional` for polish. Reserve `required` for a reproducible misreading, lost information, unreadability, materially damaged composition or another substantive failed requirement. Name the visible cause and consequence, change and print retest. A weak grade alone cannot veto. A strong grade cannot clear a blocker.
+
+## One short report
+
+Use the same six `checks` for observations and vetoes. Each has `reference` (one plan reference path), `there` and `here` (locations), distinct `evidence` (what is visible), `gap` (difference and consequence or tested failure ruled out) and boolean `passed`. Include the three extra strings above in their specified checks. Use concise observations, without repeating the plan.
+
+- **function** — For architectures hold the local elements fixed and change their arrangement. Can a reader see the difference and trace each consequential branch to a consumer? Reject a named assembly represented only by a local component, an example or explanatory text. Can marks carry the distinguishing operation after long text is covered?
+- **fidelity** — Check the weakest projection, source landmark, observer, direction and detail link. A caption cannot repair a false depiction.
+- **hierarchy** — Follow a critical handoff to its consumer. Test competing pairings, false endpoints and ownership inside thin closed stage frames.
+- **typography_spacing** — Reject spacing, scaling or wording that obscures the decisive detail at print width. Check short upright black labels at print width.
+- **coherence** — Compare line weights, illustration detail, negative space and emphasis in colour and grey. Require strong contrast on white paper or a meaningful shared background. Colour must distinguish real identities.
+- **transfer** — Veto an avoidable loss of legibility, specificity or visual hierarchy against the same-task original. Distinguish genuine evidence limits and user exclusions from design choices.
+
+Key `views` by every enabled view. Give `mark` (a distinct visible feature at print size), `loss` (what removing it changes), boolean `passed` and any required `tighten`. Trace every subject from the actual source through `draw.py` and placement. Compare `figure_form.panel_choices[KEY].depiction.basis` with what was actually drawn.
+
+- For `schematic`, check every placement in `plan.illustrations`. For ImageGen use `prompt` to verify the source-defined brief or the inspected reference and intended change for adaptations. For journal art use `source` to check the exact extract, reuse conditions and credit. In `projection` compare the source landmark, actual pixels or vector and final placement. Reject unverifiable provenance, invented details or a scripted subject hidden behind an approved insert. A filename or tool label proves nothing.
+- For `formal`, inspect each principal structure with node names hidden. Can the geometry alone distinguish its closest substitute? Reject a token inset surrounded by a page of routine boxes. Verify the encoding and swap against the source. Then trace the exact symbolic structure to its source. Check the proposed probe on the printed entries or edges. Cover the output and routine labels. Reject generic handoffs posing as internal structure or a dominant grid of captions obscuring the science.
+- For `relation`, verify that only layout and connections were composed. For `direct` or `derived`, trace the quantity to actual project evidence in `mark`. Veto an explanatory subject disguised as data, layout, an overlay or a criterion.
+
+Use `style_matches` keyed by `VIEW/CARD` for every binding with a preview. Include exact `original` ID, `there`, `here`, `retained` relationship, `changed` project content, `gap` and boolean `passed`. Use `style_exceptions` for bindings without previews and unmatched roles (`VIEW/ID` or `VIEW/unmatched`). Give `source` from `evidence_files`, `here`, `basis`, `risk` and boolean `passed`. Give distinct observations across pairs. Use empty objects when absent.
+
+Include `reviewer`, `independent` and `blind_to_science` (both true), plan `id`, `sha256` (master), `packet_sha256`, `comparison_sha256` and `references` (all plan reference paths to SHA-256 digests). Set `verdict` to `pass` or `revise`. List `issues` with `severity` (required or optional), `location`, `problem`, `change` and `retest`. An empty list is valid on pass.
+
+Any material defect requires a failed relevant check, a required repair and revision, regardless of scores. A rejection may stop at that repair plus identity and digests. A pass requires full positive evidence. The coordinator checks it against the art, archives rejection with `workflow.py revise` before editing and accepts only with both reviews. Every visual veto requires visible change and fresh reinspection. Preserve history and disclose remaining limitations.

@@ -1,0 +1,33 @@
+# Acceptance protocol
+
+After the sealed readings compare `proof/styles.json` and every page of `proof/style-comparison.pdf` when selected. Confirm actual substitutions and remaining differences against project evidence. Check missed visible roles. A materially wrong or absent comparison calls for a fresh plan and review. No score clears an independent veto.
+
+For explanatory plans apply [the independent scientific reading](scientific-content.md#independent-reading) before a numerical decision. A high total cannot compensate for a missing central distinction, a weak alternative or a title standing in for evidence.
+
+Read [subfigures.md](subfigures.md) before planning and reviewing. Inventory real scientific views, including a simple algorithm, a simulation or measurement field, paired results and other relevant objects. Record the decisions in plan.subfigures for all new R2, A2, P2, F1 and mixed diagrams. Select by scientific need. Inspect each evidence crop and require an independent per-view verdict.
+
+Freeze the input checksum, unit conventions, question and intended reading order. Identify one or more comparable examples from the project or literature. Name the transferable feature and what cannot be inherited. Do not import data or redraw a reference paper's results as your own. Geometry with a deliberately enlarged angle needs a scale note or a separate construction. For a local edit honour the requested scope.
+
+Reject a missing or substituted font, undeclared image, substituted illustration, unexplained text outlines, cropped mark, unreadable comparison, changed numerical definition, unsupported claim or irreproducible file. Do not override a technical rejection by scoring. Check tick text, math, labels, legend, symbols and diagram annotations in the actual file. A clean font list cannot prove that arbitrary paths are not outlined letters. Compare extracted strings with intended labels, inspect source and render. Check data series against independent recomputations and the project record. Check diagram edges against the described system.
+
+View at intended placement (e.g. 89 or 178 mm at 100% print scale), reduced overview and greyscale. Verify margins, smallest labels, units, line crossings, contrast, correct arrow direction, linked panels and the strongest counterexample. Rebuild in a clean directory. Compare page dimensions, visible content and data; account for timestamps if checking byte identity.
+
+Rate each category 0–4. Zero is absent or misleading, 1 needs reconstruction, 2 has a visible defect, 3 is usable with a named caveat and 4 meets a specific exemplar feature. Record evidence per figure for (1) question and emphasis, (2) disciplinary accuracy and labels, (3) composition and reading order, (4) colour semantics and monochrome legibility, (5) legibility at placement size. Default internal target is at least 17/20 with no category below 3. For a miss, identify its cause, revise and repeat the failed checks plus structural regression. State remaining limits. A self-assessment is not an editorial decision.
+
+The five ratings are internal checks. They cannot certify journal quality or overrule a visual veto. For explanatory work require [the independent visual comparison](visual-review.md) and per-4/4 exemplar evidence. A pass on identity in grey need not justify visual emphasis, and a correct forced choice need not settle local ambiguity. Mark the relevant dimension failed whenever the representation remains materially weaker in a way the available evidence and user constraints permit fixing.
+
+## Mandatory source and appearance check
+
+Inspect each panel. Return an unexplained coloured background behind a label or stage, a decorative dark stripe along its left edge or a shadowed card for revision. Inspect the actual shapes even after a clean preflight. Keep a colour only when it identifies a variable, status, object or trace and has an unambiguous meaning.
+
+Each new figure must have its own identifiable editable source. Save the layout script, relevant quantitative helpers, data references, fonts and actual command. For illustration use only a registered original or ImageGen asset. Preserve the accepted file and provenance. Rebuild placement without regenerating the subject. Judge recognizability and faithful action at print size. Veto unresolved medium violations, a text-dominated subject or avoidable frame-internal whitespace even if the numeric score passes. In an empty folder rebuild using only the delivered dependencies and compare to the delivered master. Require the matching [editable PowerPoint](editable.md) and a title-free master PDF for every new drawing. Check ordinary text boxes as well as title placeholders. Preserve text, separate paths, lines and connectors as editable objects, verify that [illustrations](illustration-workflow.md) are separate registered assets and no labels or data plots have been flattened, and run the same PDF tests on the export. A PDF alone, a screenshot or a slide with a pasted picture fails. If only a source for an existing figure is missing, do not claim to have its original script.
+
+The final visual gate requires a same-task example. Record the source, the exact feature being matched and a meaningful difference. Treat lack of a reference as a reason to withhold the style claim. Save superseded scores with the old figures.
+
+Require the independent subagent evidence in [referee.md](referee.md). A self-score can guide revision only. Reopen review after any change to the figure, claim or user criteria.
+
+Check the requested figure type and the user-selected composition in selection.md before scoring. A mismatched style requires revision even with an excellent total. For a roadmap require an independent image-only account of the research question, stage order, actual handoffs and endpoint at overview scale. Follow roadmap.md. A complete runtime cycle alone fails this task, regardless of total score.
+
+Check scientific representation before scoring. The reviewer must locate every essential operation or comparison from the plan. A method diagram made of labels, arrows and disconnected thumbnails fails if the discriminating transformation is invisible. Do not infer a mechanism from a result flag. A conventional symbol or mathematical expression can carry a transformation. Use mechanisms.md, the structure proof and the counterfactual substitution test. Any missing essential relation overrides the numerical score. Release only through workflow.py accept.
+
+For A2 apply [hierarchy.md](hierarchy.md) from plan through acceptance. Freeze the anonymous first reading before disclosing the brief. Missing visual hierarchy overrides all scores.

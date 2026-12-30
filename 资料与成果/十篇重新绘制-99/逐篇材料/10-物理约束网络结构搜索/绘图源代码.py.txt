@@ -1,0 +1,177 @@
+mechanism = "For equal boundary data at mirrored points, swapping the two hidden channels leaves their sum unchanged. The network therefore returns the same value on both sides of y = 0 for any shared weights."
+regions = {
+"REF":["A",[243,75,366,193],"Row a, Exact spatial reference. Original field frame X1 and X2 from −1 to 1. The reference is not numerical input."],
+"PSI":["A",[654,13,754,120],"Row a, top right ψ-NN spatial estimate. The original axes cover −1 to 1. No training instance can be assigned."],
+"KEY":["A",[760,15,766,118],"Row a, original display key at right of the ψ-NN field. Original endpoint ticks +1, −1 and midpoint 0 reinstated as editable labels."]}
+navy="#162F42"
+edge="#5B7280"
+blue="#08466E"
+red="#D76323"
+def box(x,y,w,h,f="none",c=edge,t=1.25):
+    return ["box",x,y,w,h,f,c,t]
+def label(x,y,w,s,n=18,b=False,d="center"):
+    return ["label",x,y,w,s,n,d,b]
+def text(x,y,s,w,n=18,b=False):
+    return label(x,y,w,s,n,b,"left")
+def line(x,y,X,Y,c=edge,t=1.4):
+    return ["line",x,y,X,Y,c,t]
+def arr(x,y,X,Y):
+    return ["arrow",x,y,X,Y]
+def oval(x,y,r,f="white",c=navy,t=2):
+    return ["oval",x,y,r,r,f,c,t]
+def mark(x,y,k,r=5):
+    return [oval(x,y,r+1.8,"white","none",0),oval(x,y,r,navy if k==1 else "white",navy,2.0)]
+def dash(x,y,X,Y,n=10,c=edge,w=1,duty=.58):
+    dx=(X-x)/n
+    dy=(Y-y)/n
+    seq=[]
+    for j in range(n):
+        seq.append("M "+str(round(x+dx*j,3))+" "+str(round(y+dy*j,3))+" L "+str(round(x+dx*(j+duty),3))+" "+str(round(y+dy*(j+duty),3)))
+    return [["path","none",c,w," ".join(seq)]]
+def curve(points,c=navy,t=2.4,f="none",closed=False):
+    s=" ".join([("M" if j==0 else "L")+" "+str(round(x,3))+" "+str(round(y,3)) for j,(x,y) in enumerate(points)])
+    return ["path",f,c,t,s+(" Z" if closed else "")]
+def fmap(k,x,y,h):
+    w=h*(123/118 if k=="REF" else 100/107)
+    mid=y+h/2
+    u=x+.75*w
+    p=[["image",k,x,y,w,h]]
+    p+=dash(x,mid,x+w,mid,17,navy,1.5)
+    p+=dash(u,mid-.3*h,u,mid+.3*h,12,navy,1.2)
+    p+=mark(u,mid-.3*h,1)+mark(u,mid+.3*h,-1)
+    return p
+def key(x,y,h):
+    w=h*6/103
+    p=[["image","KEY",x,y,w,h]]
+    for a,s in enumerate(["1","0","−1"]):
+        yy=y+a*h/2
+        p+=[line(x+w,yy,x+w+4,yy,navy,1),text(x+w+5,yy-10,s,21,16)]
+    return p
+# The two signed first-layer encodings have six units. Each window or ridge uses
+# differences of tanh units. The independent matrix check is in verify_geometry.py.
+def win(t):
+    return (math.tanh(t+.36)-math.tanh(t-.36))/(2*math.tanh(.36))
+def ridge(x,y):
+    r=x-.08
+    p=math.tanh(6*(y-.29-.30*r))-math.tanh(6*(y-.72-.38*r))
+    q=math.tanh(6*(y-.27+.01*r))-math.tanh(6*(y-.73+.22*r))
+    return (.67*p+.33*q)/2
+def raw(x,y):
+    return .5*(1+math.tanh(3.6*(.9*win(1.25*x)+ridge(x,y)+.09*ridge(x,-y)-1.33)))
+# A scalar coordinate of the last hidden affine transformation.
+# A single scale and bias give the two plotted values at the test points.
+gain=.6/(raw(.5,.6)-raw(.5,-.6))
+shift=.2-gain*raw(.5,-.6)
+def f(x,y):
+    return gain*raw(x,y)+shift
+# Contours are solved on the positive-y lobe. Reflect the sampled points for
+# the other channel or the second lobe of the sum. No bitmap enters this calculation.
+def iso(x,y,w,s,level,add):
+    level=level*gain+(2 if add else 1)*shift
+    pts=[]
+    for j in range(144):
+        a=2*math.pi*j/144
+        u,v=math.cos(a),math.sin(a)
+        lo,hi=0,1.6
+        for k in range(23):
+            d=(lo+hi)/2
+            xx,yy=.08+u*d,.48+v*d
+            z=f(xx,yy)
+            if add:z+=f(xx,-yy)
+            if z>=level and yy>0:lo=d
+            else:hi=d
+        pts.append((x+w*(1.08+u*lo)/2,y+w*(1-s*(.48+v*lo))/2))
+    return pts
+def field(x,y,w,s):
+    z=[box(x,y,w,w,"#F7F9FA",edge,1.45)]
+    for k in ([s] if s else [1,-1]):
+        cols=["#DDEDF5","#B5D9EC","#8CC5DF","#5FAACA","#378BB3","#166D98","#084E79"] if k==1 else ["#FCEAD9","#FAD3AD","#F7B17D","#F08E52","#D56B35","#B94A1C","#913311"]
+        if s==0:cols=["#DBF0EA","#B1DED4","#84CBBD","#54B29E","#2F9481","#107765","#085246"]
+        for j,b in enumerate([.16,.28,.41,.54,.68,.81,.92]):
+            z+=[curve(iso(x,y,w,k,b,s==0),cols[j],.65,cols[j],True)]
+    z+=dash(x,y+w*.5,x+w,y+w*.5,18,edge,1.15)
+    z+=dash(x+.75*w,y+.2*w,x+.75*w,y+.8*w,12,navy,1.15)
+    z+=mark(x+.75*w,y+.2*w,1)+mark(x+.75*w,y+.8*w,-1)
+    return z
+def plane_axes(x,y,w,h):
+    p=[]
+    for j,s in enumerate(["−1","1"]):
+        xx=x+j*w
+        yy=y+(1-j)*h
+        p+=[line(xx,y+h,xx,y+h+5,navy,1.2),label(xx-12,y+h+10,24,s,16)]
+        p+=[line(x-5,yy,x,yy,navy,1.2),label(x-32,yy-10,23,s,16,False,"right")]
+    p+=[label(x+w/2-19,y+h+6,38,"x",18),label(x-35,y+h/2-11,33,"y",18)]
+    return p
+def symbol(x,y,r,plus):
+    z=[line(x-r,y,x+r,y,navy,2.7)]
+    if plus:z+=[line(x,y-r,x,y+r,navy,2.7)]
+    else:z=[line(x-r,y-3.3,x+r,y-3.3,navy,2.5),line(x-r,y+3.3,x+r,y+3.3,navy,2.5)]
+    return z
+# Bars use the same affine projection as the maps. All three use one length scale.
+def bars(cx,cy,s,side,w=102):
+    p=[]
+    aa=round(f(.5,s*.6),8)
+    bb=round(f(.5,-s*.6),8)
+    x=cx-.5*w-12
+    if side==1:
+        p+=[box(x,cy-7,w*aa,14,blue,"none",0)]
+        p+=[text(x+w*aa+7,cy-11,str(round(aa,1)),36,18)]
+    if side==-1:
+        p+=[box(x,cy-7,w*bb,14,red,"none",0)]
+        p+=[text(x+w*bb+7,cy-11,str(round(bb,1)),36,18)]
+    if side==0:
+        p+=[box(x,cy-7,w*aa,14,blue,"none",0),box(x+w*aa,cy-7,w*bb,14,red,"none",0)]
+        p+=[line(x+w*aa,cy-7,x+w*aa,cy+7,"white",1.45),text(x+w+7,cy-11,str(round(aa+bb,1)),36,18)]
+    return p
+def square(x,y,w):
+    p=[box(x,y,w,w,"#F9FBFC",blue,2.5)]
+    for j in range(4):
+        for k in range(4):
+            p+=[oval(x+w*(j+1)/5,y+w*(k+1)/5,1.55,navy,"none",0)]
+    return p
+# Spatial marks, encodings and sums stay in register across the two held points.
+def assembly():
+    p=[box(9,9,982,507,"none",navy,1.5)]
+    y=81
+    h=148
+    row=269
+    footer=411
+    p+=[line(218,9,218,row,edge,1.25),line(766,9,766,row,edge,1.25),line(9,row,991,row,edge,1.25)]
+    p+=[label(12,17,204,"Laplace reference",21,True),label(10,46,207,"Symmetric about y = 0",18)]
+    p+=fmap("REF",47,y,h)+plane_axes(47,y,h*123/118,h)
+    p+=[label(224,16,535,"Neural network with shared weights (schematic)",21,True)]
+    p+=[label(226,46,159,"a = H(p, q)",19),label(390,46,194,"b = H(q, p)",19),label(589,46,169,"s = a + b",19)]
+    for x,s in [(232,1),(413,-1),(601,0)]:p+=field(x,y,h,s)
+    p+=symbol(396.5,y+h/2,9,True)
+    p+=[arr(567,y+h/2,595,y+h/2)]
+    p+=[label(225,235,343,"Changing the sign of y swaps a and b",18),label(566,235,199,"Add before readout",18)]
+    p+=[label(772,17,214,"Field comparison",21,True),label(771,46,216,"ψ-NN estimate of u",18)]
+    p+=fmap("PSI",802,y,h)+key(948,y,h)+plane_axes(802,y,h*100/107,h)
+    p+=[label(14,280,199,"Mirror points",19,True),label(221,280,352,"Illustrative feature values",19,True),label(578,280,192,"Same sum",19,True),label(773,280,206,"Readout  u = R(s)",19,True)]
+    p+=[box(130,310,61,72,"#F3F7FA",edge,1.1)]
+    for j,s in enumerate([1,-1]):
+        cy=328+36*j
+        p+=mark(29,cy,s)+[text(43,cy-12,"(x, y)" if s==1 else "(x, −y)",73,19),arr(103,cy,124,cy)]
+        p+=[label(129,cy-12,63,"(p, q)" if s==1 else "(q, p)",19),arr(196,cy,231,cy)]
+        for x,i in [(306,1),(487,-1),(675,0)]:p+=bars(x,cy,s,i)
+        p+=symbol(396.5,cy,8,True)+symbol(581,cy,8,False)
+        p+=[arr(759,cy,798,cy+s*10)]
+    p+=[label(797,333,183,"u(x, y) = u(x, −y)",21,True),label(817,364,165,"even before training",17)]
+    p+=[line(179,382,179,394,edge,1.25),line(179,394,201,394,edge,1.25),text(209,382,"p = tanh(Ax + c + By)",209,18),text(435,382,"q = tanh(Ax + c − By)",214,18)]
+    p+=[line(9,footer,134,footer,edge,1.25),line(154,footer,804,footer,edge,1.25),line(824,footer,991,footer,edge,1.25)]
+    p+=[label(16,442,256,"Adam updates the weights",19,True),arr(144,435,144,387)]
+    p+=[arr(320,455,265,455),label(317,425,214,"Training loss",19,True),label(312,461,224,"Sum of mean squares",18),arr(578,455,530,455)]
+    p+=[text(603,424,"Edges",71,18),text(603,466,"Grid",76,18),text(685,423,"u − g",64,19),text(685,465,"Δu",56,19)]
+    p+=square(784,431,60)
+    p+=[line(784,431,747,435,blue,1.5),line(796,479,747,476,navy,1.2)]
+    p+=[arr(814,361,814,424)]
+    p+=[label(847,420,141,"Boundary data",17,True),label(856,447,132,"g = x³ − 3xy²",18),label(848,474,139,"g(x, y) = g(x, −y)",17),line(844,459,866,459,blue,1.4)]
+    return ["board",525,p]
+scene=assembly()
+choice="""The two marked points have coordinates (0.5, 0.6) and (0.5, −0.6). Original material A, row a, shows the Exact reference, the upper ψ-NN estimate of u and its field key. Image A uses pixel coordinates measured from its top left. The reference occupies [243,75,366,193), the estimate [654,13,754,120) and the adjacent display key [760,15,766,118). The axes X1 and X2 are labelled x and y here. Both images provide spatial context. The network consumes coordinates. No run is tied to either image in the available source. The display scale does not bound the mathematical solution.
+
+Laplace branch. [K13.py:L4-L5] requests this task. [K12.py:L21-L58] and [K12.py:L542-L561] would select the module from a missing configuration. Symmetric boundary data motivate the even construction in [K9.py:L10-L15] and [K9.py:L25-L33]. Reflection permutes p and q because the map on y has no bias. Define H(p,q) = C(tanh(U(p)+V(q))) using shared affine layers U,V,C. Both channels are computed in one forward pass. The readout R(s) = D(tanh(s)) follows their sum. Swapping the operands preserves every component for any parameters. [K5.py:L26-L29] describes another way to enforce this relation by summing two complete outputs.
+
+The feature panels and the bars each show one scalar component. The contours are level sets of the paired hidden contributions and their sum. At the two marked points the component values are 0.8 and 0.2 in opposite order. The equal sums illustrate an identity that holds for the whole feature vector before and throughout training. It guarantees parity alone. Accuracy still depends on fitting the equation and the boundary conditions. The scale and bias of the shared affine layer C were chosen to give this arithmetic example. These numbers are illustrative and are independent of the comparison images. Darker contours denote larger hidden contributions within a panel. Only the estimate uses the adjoining original colour key.
+
+The four edges use g(x,y) = x³ − 3xy² [K12.py:L174-L182]. Automatic differentiation supplies the Laplace residual [K12.py:L212-L226]. The objective shown sums the grid mean square and the four edge mean squares. The small square distinguishes grid and boundary terms and does not prescribe a mesh size. Optional regularization is omitted. Adam updates parameters [K12.py:L337-L378]. The output is a spatial field [K12.py:L502-L525]. The diagram makes no claim about performance or evolution in physical time."""

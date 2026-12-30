@@ -1,0 +1,1395 @@
+{
+  "roadmap":{
+    "name":"技术路线图",
+    "roles":{
+      "A":{
+        "zh":"研究阶段与任务交接",
+        "en":"Stage handoff",
+        "use":"Show the deliverable of each stage as the input to the next. Repeat its name at the handoff. Omit intermediate boxes that only restate the action.",
+        "advice":"按阶段列明交接物，如原始栅格、预处理结果和风场。相邻两步若只重复同一个动作，可合并。",
+        "examples":[
+          430,
+          499
+        ],
+        "count":75,
+        "papers":73,
+        "keywords":"交接 handoff dependency study"
+      },
+      "B":{
+        "zh":"同一任务的两条处理路径",
+        "en":"Alternative workflows",
+        "use":"Trace the same input or task through competing procedures and align their comparable outputs. Omit a second route when only the operating condition changes.",
+        "advice":"用同一个输入对齐两套流程，在分歧点画出不同操作，再回到同一输出量。只换工况时改用分组图。",
+        "examples":[
+          94,
+          272,
+          333
+        ],
+        "count":29,
+        "papers":29,
+        "keywords":"对照 并行 复用 transfer comparator branches"
+      },
+      "C":{
+        "zh":"判断条件与迭代回传",
+        "en":"Decision or update",
+        "use":"Draw the decision, what it changes and where the updated state returns or branches. Key the views by the decision variable. Omit the loop if no later action uses it.",
+        "advice":"把本轮选出的样本、更新后的模型或分支条件连回实际使用它的步骤。没有回传就不画环路。",
+        "examples":[
+          72,
+          174
+        ],
+        "count":61,
+        "papers":60,
+        "keywords":"反馈 判据 决策 回路 feedback loop repair"
+      },
+      "D":{
+        "zh":"实体操作与对象状态变化",
+        "en":"Physical procedure",
+        "use":"Follow one specimen or moving part across handling or fabrication steps. Preserve a recognizable feature. Omit stages that leave the object and its location unchanged.",
+        "advice":"沿用同一试件的轮廓或标记，画清制备、转运、测试时对象的位置和状态变化。省去不改变状态的操作。",
+        "examples":[
+          50,
+          83,
+          3
+        ],
+        "count":35,
+        "papers":35,
+        "keywords":"制备 处理 实物 specimen fabrication"
+      },
+      "E":{
+        "zh":"输入样本、表征转换与输出",
+        "en":"Representation changes",
+        "use":"Follow one input through the required representation and intended output type. Maintain correspondence by shape or aligned position. Never print record IDs or computed outcomes.",
+        "advice":"同一输入经历什么表征转换，就把转换前后的对象对齐。用形状和位置保持对应，记录编号、实测值和求解结果不入图。",
+        "examples":[
+          26,
+          109,
+          269
+        ],
+        "count":130,
+        "papers":127,
+        "keywords":"表征 数据转化 representation transformation"
+      },
+      "F":{
+        "zh":"实验分组与试次时序",
+        "en":"Groups and trial timing",
+        "use":"Map conditions to exposure, trial or sampling windows. Keep the subject group or clock common. Omit a separate timeline when timing is irrelevant.",
+        "advice":"分组对照标出改变的条件，时序对照标出刺激、测量和采样时刻。无时序差别就只画分组。",
+        "examples":[
+          56,
+          161,
+          2
+        ],
+        "count":45,
+        "papers":45,
+        "keywords":"试验 分组 审核 采样 时间 trial audit group sampling protocol"
+      },
+      "G":{
+        "zh":"候选集合与逐步筛选",
+        "en":"Candidate filtering",
+        "use":"Show the source pool and intended eligibility rules on the same selection unit. Omit realized counts or survivors in a roadmap.",
+        "advice":"画清候选对象、筛选依据和下一步用途。保留相同的筛选单位，实际入选个数和优胜对象另图展示。",
+        "examples":[
+          32,
+          280,
+          378
+        ],
+        "count":10,
+        "papers":10,
+        "keywords":"筛选 screening pool eligibility"
+      },
+      "H":{
+        "zh":"研究对象与装置或局部步骤",
+        "en":"Context and detail",
+        "use":"Pair the full setup or process with a view of the relevant instrument, region or step. Match a location or step label. Omit details with no identifiable parent.",
+        "advice":"从整体布置定位测量区、装置或被展开的步骤。例如机翼和钝体的相对位置应能在 PIV 布置中对应。",
+        "examples":[
+          131,
+          328
+        ],
+        "count":59,
+        "papers":59,
+        "keywords":"装置 局部 apparatus location"
+      },
+      "R":{
+        "zh":"研究步骤与定量结果同图",
+        "en":"Protocol with results",
+        "use":"Borrow the study setup only. Move quantitative results to a separate figure.",
+        "advice":"将产生数据的步骤和对应结果用同一工况标记关联。保留结果轴、单位和适用的不确定度。研究计划图不预填结果。",
+        "examples":[
+          108,
+          420
+        ],
+        "count":51,
+        "papers":50,
+        "keywords":"结果混排 hybrid"
+      },
+      "S":{
+        "zh":"单一概念图，未见独立子图",
+        "en":"Single conceptual view",
+        "use":"Keep one self-contained view with consistent object names. Omit secondary views unless they clarify a distinct relationship.",
+        "advice":"整图已表达一个概念关系，保留主图即可。只有出现独立信息时才拆分。",
+        "examples":[
+          232
+        ],
+        "count":2,
+        "papers":2,
+        "keywords":"single standalone 单幅"
+      },
+      "X":{
+        "zh":"未见可核对的研究路线",
+        "en":"Unclear or off topic",
+        "use":"Check the caption and the source for a shared task and handoff before drawing any stages. Omit from workflow examples if the figure reports results alone.",
+        "advice":"仅有统计结果或数据去向，无法据此还原研究步骤时，留作其他图型候选。",
+        "examples":[
+          265,
+          459
+        ],
+        "count":3,
+        "papers":3,
+        "keywords":""
+      }
+    },
+    "headline":"路线图先选交接物，再画检查动作",
+    "advice":"同一试件跨阶段就画状态变化。两个方案并行就固定输入和终点。若只关心审核设计，展示错误如何产生、同一份材料如何分发，最后保留评价依据。",
+    "decision":"A study design uses specimens, intervention and comparison criteria. Even when a source mixes in results, borrow only the protocol. Keep sample identity in provenance or by matching shape, never by printing a tracking ID.",
+    "papers":485
+  },
+  "architecture":{
+    "name":"架构图",
+    "roles":{
+      "A":{
+        "zh":"系统模块与接口交接",
+        "en":"Module interfaces",
+        "use":"Show the modules in execution order and label what crosses each interface. Key the views by the exchanged quantity or call. Omit internal layers unrelated to the exchange.",
+        "advice":"先画负责计算或处理的模块，在线上标出交换量。耦合求解器可用一次时间步说明双方交接顺序。",
+        "examples":[
+          369,
+          427,
+          434,
+          12
+        ],
+        "count":16,
+        "papers":16,
+        "keywords":"接口 交接 interface handoff"
+      },
+      "B":{
+        "zh":"同任务下的替代结构",
+        "en":"Competing architectures",
+        "use":"Align alternative designs by task and input or output. Show exactly which link, block or operating state changes. Omit repeated components that do not help locate that change.",
+        "advice":"给两种结构保留一致的输入、输出与节点位置，标出被替换的模块或被屏蔽的连接。避免重复展开相同部分。",
+        "examples":[
+          77,
+          358,
+          428,
+          422
+        ],
+        "count":51,
+        "papers":46,
+        "keywords":"方案 对照 替换 alternative replacement"
+      },
+      "C":{
+        "zh":"被控对象、执行与反馈",
+        "en":"Closed control loop",
+        "use":"Show the plant, command, actuation and measured return path. Use the same state variable at measurement and feedback. Omit the return arrow when there is no physical or algorithmic feedback.",
+        "advice":"把动作落在被控对象上，将测得的状态送回实际使用它的控制器。只有前向预测时省去回路。",
+        "examples":[
+          1,
+          266,
+          313
+        ],
+        "count":41,
+        "papers":39,
+        "keywords":"闭环 控制 反馈 control feedback"
+      },
+      "D":{
+        "zh":"实体布置与功能实现",
+        "en":"Physical implementation",
+        "use":"Pair a device view with a functional diagram, physical realization or connection map. Match hardware names, ports or locations. Omit photographs that cannot be tied to a component.",
+        "advice":"标出传感器、执行器或线路在实物上的位置，用同一编号对应功能模块。例如把翼面测压点和射流位置对应到控制网络。",
+        "examples":[
+          3,
+          26,
+          438
+        ],
+        "count":82,
+        "papers":80,
+        "keywords":"硬件 传感器 实物 hardware sensor"
+      },
+      "E":{
+        "zh":"样本、内部表征与输出对象",
+        "en":"Example and output mapping",
+        "use":"Show one example entering the model and the representation or output it produces. Carry the same field coordinates, sample or time window across views. Omit illustrative outputs that imply unverified accuracy.",
+        "advice":"用同一个样本串起原始场、内部表征和输出。壁面量与预测场应标明坐标或截面关系，不能把示例输出当成精度验证。",
+        "examples":[
+          84,
+          250,
+          404
+        ],
+        "count":60,
+        "papers":58,
+        "keywords":"输入 表征 input representation"
+      },
+      "F":{
+        "zh":"多路输入汇合或多任务分流",
+        "en":"Fusion and task branches",
+        "use":"Draw separate inputs joining one computation or a shared representation feeding distinct heads. Match branches by sample or time index. Omit duplicate paths for identical channels handled together.",
+        "advice":"标明各支路输入、共同样本或时刻和汇合位置。多任务模型画清从哪里开始分别预测，功能完全相同的通道可合并。",
+        "examples":[
+          52,
+          88,
+          371
+        ],
+        "count":40,
+        "papers":39,
+        "keywords":"分流 融合 多任务 fusion branch heads"
+      },
+      "H":{
+        "zh":"整体结构与局部单元",
+        "en":"System and component detail",
+        "use":"Locate the component in its parent system and expose its internal structure. Repeat the unit name and boundary connections. Omit an inset that adds no internal detail.",
+        "advice":"先在总图定位要展开的单元，再画内部连接或部件。保持单元名称和进出端口对应，避免局部图脱离整体。",
+        "examples":[
+          220,
+          223,
+          298
+        ],
+        "count":106,
+        "papers":103,
+        "keywords":"层级 子系统 局部 component subsystem detail"
+      },
+      "L":{
+        "zh":"逐层变换与维度变化",
+        "en":"Layer sequence",
+        "use":"Draw successive layers, changes of resolution or feature width and real skip connections. Track one tensor shape. Collapse repeated layers with unchanged meaning and size.",
+        "advice":"沿同一张量标出分辨率或通道数的变化，在真实对应层之间画跨层连接。尺寸和作用相同的重复层可压缩表示。",
+        "examples":[
+          43,
+          111,
+          199
+        ],
+        "count":27,
+        "papers":25,
+        "keywords":"网络层 维度 layers dimension"
+      },
+      "R":{
+        "zh":"系统结构与实测或计算结果",
+        "en":"Architecture with evidence",
+        "use":"Link a tested component to a quantitative response, measured output or computed comparison. Key both by configuration and condition. Keep scales and units. Omit results in an architecture-only figure.",
+        "advice":"用配置和工况将结构对应到响应曲线、误差或测量图，保留量纲和比较基准。只解释架构时分开呈现结果。",
+        "examples":[
+          68,
+          205,
+          445
+        ],
+        "count":56,
+        "papers":53,
+        "keywords":"结果混排 hybrid"
+      },
+      "S":{
+        "zh":"单一拓扑或对象视图",
+        "en":"Single topology",
+        "use":"Draw a single legible network or object, keeping names consistent. Omit additional panels when no separate interface or internal structure requires explanation.",
+        "advice":"单个拓扑或构型已能说明关系就保持单图，不额外堆放同一对象的重复视图。",
+        "examples":[
+          69,
+          236,
+          339
+        ],
+        "count":12,
+        "papers":12,
+        "keywords":"single standalone 单幅"
+      },
+      "X":{
+        "zh":"缺乏明确架构关系",
+        "en":"Unclear or off topic",
+        "use":"Verify that the source actually identifies components and connections before drawing a system. Omit from architecture examples if it only describes a procedure or article outline.",
+        "advice":"仅见制备过程、文章组织等信息时，不推断组件关系，暂不作为架构选图依据。",
+        "examples":[
+          416,
+          452
+        ],
+        "count":9,
+        "papers":9,
+        "keywords":""
+      }
+    },
+    "headline":"架构图先画真实接口，再决定展开哪个模块",
+    "advice":"信号来源易混就并列器件和端口。内部结构决定方法时，从总图定位单元再展开。并行模块交接的是信息，不需要串成时间线。",
+    "decision":"Expose the interface responsible for the claim. Choose physical mounting, an alternative boundary, a signal loop or a parent component and detail. Preserve connections across frames.",
+    "papers":445
+  },
+  "mechanism":{
+    "name":"原理图",
+    "roles":{
+      "P":{
+        "zh":"运动物体与坐标、力或运动分解",
+        "en":"Body with motion or force definitions",
+        "use":"Draw the body, relevant axes, pivot and physical vectors. Anchor local and global views at the same point and define the sign. Omit forces if only kinematics are known.",
+        "advice":"将翼型、机体或运动部件与转轴、姿态、受力方向配在一起，局部视图沿用同一正方向。不可把速度箭头画成载荷。",
+        "examples":[
+          1,
+          5,
+          43,
+          158,
+          187
+        ],
+        "count":32,
+        "papers":29,
+        "keywords":"力矩 运动 测点 坐标 力分解 kinematics forces coordinates"
+      },
+      "G":{
+        "zh":"整体几何与局部剖面或投影",
+        "en":"Geometry and registered detail",
+        "use":"Pair the whole object with a section, second projection or localized feature. Tie both to the same plane, station or landmark. Omit a second view if the feature is already resolved.",
+        "advice":"选择能解释尺度或位置关系的侧视、俯视、截面或局部放大，用同一翼根、测站或壁面定位。",
+        "examples":[
+          3,
+          25,
+          269
+        ],
+        "count":30,
+        "papers":27,
+        "keywords":"几何 截面 geometry projection"
+      },
+      "A":{
+        "zh":"装置部件、作用位置与连接",
+        "en":"Assembly and physical interface",
+        "use":"Show the apparatus or assembly and the component that acts or senses. Link them by the real mount, sensor station or transmission path. Omit unrelated hardware.",
+        "advice":"总图中定位驱动器、测点或连接机构，配局部结构或作用路径。只保留参与该过程的部件。",
+        "examples":[
+          4,
+          26,
+          310
+        ],
+        "count":36,
+        "papers":36,
+        "keywords":"装置 测量 传感 setup sensor"
+      },
+      "R":{
+        "zh":"边界条件、局部作用与物理响应",
+        "en":"Physical forcing and local response",
+        "use":"Draw the source of forcing, the interaction region and response on one physical frame. Use a localized sign or direction key. Omit inferred structures without physical support.",
+        "advice":"把来流、几何边界、涡量来源或分离区及其下游影响放在同一坐标中，标明方向、符号和作用部位。",
+        "examples":[
+          31,
+          230,
+          257
+        ],
+        "count":28,
+        "papers":28,
+        "keywords":"激励 施加 forcing action"
+      },
+      "E":{
+        "zh":"同一对象的阶段演化",
+        "en":"Successive physical states",
+        "use":"Show successive states of the same object at traceable stages, phases or times. Keep orientation and state identity fixed. Omit a sequence if the cases are independent.",
+        "advice":"选能说明物理变化的相位或状态，固定观察方向与参照物。若只知道先后顺序，不自行添加等时间间隔。",
+        "examples":[
+          13,
+          197,
+          466
+        ],
+        "count":43,
+        "papers":43,
+        "keywords":"过程 时间 phase evolution"
+      },
+      "C":{
+        "zh":"条件改变与机理对照",
+        "en":"Mechanism under alternative conditions",
+        "use":"Contrast two conditions or proposed mechanisms on the same geometry or reference state. Identify what is varied. Omit a pair without a defensible common reference.",
+        "advice":"并列弱强逆压梯度、柔性与近刚性结构等可比条件，沿用同一视角，指出改变的因素。互斥情形不用时间箭头连接。",
+        "examples":[
+          16,
+          234,
+          421,
+          458,
+          14,
+          309
+        ],
+        "count":42,
+        "papers":40,
+        "keywords":"稳态 俯仰 条件 改变 perturbation condition pitching"
+      },
+      "H":{
+        "zh":"机理示意与实物、图像或场证据",
+        "en":"Schematic and physical or field evidence",
+        "use":"Pair the sketch with a photograph, measurement image or simulated field. Match specimen, location and phase, and mark the evidence type. Omit an image whose origin or registration is unknown.",
+        "advice":"用实物、测量照片或模拟场核对示意中的关键结构。保持方向与区域可比，区分示意、计算与实测，定量场保留色标。",
+        "examples":[
+          73,
+          110,
+          202
+        ],
+        "count":83,
+        "papers":80,
+        "keywords":"场证据 实物 photograph"
+      },
+      "Q":{
+        "zh":"机理或装置与量化响应",
+        "en":"Mechanism with a quantitative response",
+        "use":"Pair a mechanism or setup with a calibrated curve, comparison or response metric for the same case. Link marks by the same condition or time. Omit outcomes from a concept-only drawing.",
+        "advice":"用工况、相位或试件身份把原理图和响应曲线对应起来，保留单位、尺度和必要误差说明。纯原理图将实测或计算结果另排。",
+        "examples":[
+          306,
+          321,
+          401
+        ],
+        "count":144,
+        "papers":133,
+        "keywords":"定量 响应 quantitative"
+      },
+      "V":{
+        "zh":"独立观测或计算结果对照",
+        "en":"Standalone observations or results",
+        "use":"Compare observations or fields using the same observable, scale and sampling condition. Do not infer a causal drawing from results alone. Omit this role when only a schematic is requested.",
+        "advice":"只有曲线、场图或观测序列时按结果图处理，统一物理量、位置与工况。不能由相关性补造机理图。",
+        "examples":[
+          299,
+          348,
+          360
+        ],
+        "count":10,
+        "papers":10,
+        "keywords":"独立结果 results"
+      },
+      "S":{
+        "zh":"单一物理对象或设置",
+        "en":"Single physical view",
+        "use":"Draw the object or setup in one view with its defining dimensions, boundary or reference axis. Omit a secondary panel unless it adds an essential distinction.",
+        "advice":"单视图能说明的通道、装置或计算域只保留必要边界与方向，不重复画相同对象。",
+        "examples":[
+          342,
+          440,
+          478
+        ],
+        "count":27,
+        "papers":25,
+        "keywords":"single standalone 单幅"
+      },
+      "X":{
+        "zh":"关系不明或偏向其他主题",
+        "en":"Unclear or different subject",
+        "use":"Check for a physical cause and an identifiable body or process. Omit examples dominated by software, generic taxonomies or unverified relationships.",
+        "advice":"若主体是学习框架、算法流程或主题分类，先回看原文，无法定位物理作用关系时不作为机理图范例。",
+        "examples":[
+          118,
+          302,
+          324
+        ],
+        "count":25,
+        "papers":22,
+        "keywords":""
+      }
+    },
+    "headline":"原理图要能指出作用发生在哪里",
+    "advice":"新增自由度就补参考姿态，局部作用就补剖面，机理与观测对应就补同位置证据。只有原理依据时不画定量响应。",
+    "decision":"Choose the mechanism that distinguishes alternatives. Show the point of action and reference state. Preserve polarity and direction. Do not turn a response panel into a claimed mechanism.",
+    "papers":430
+  },
+  "method":{
+    "name":"算法与方法框架图",
+    "roles":{
+      "T":{
+        "zh":"样本输入、处理步骤与输出实例",
+        "en":"Sample through a pipeline",
+        "use":"Show one input and its intermediate and output representations. Track the same case, time or pixel through the operator. Omit examples that come from a different case.",
+        "advice":"以同一翼型同一时刻的流场、涡核识别与载荷计算串起步骤，保留坐标或特征的对应关系。",
+        "examples":[
+          2,
+          9,
+          313
+        ],
+        "count":107,
+        "papers":106,
+        "keywords":"表征 学习 流程 pipeline encoding"
+      },
+      "M":{
+        "zh":"局部对象与算法操作前后",
+        "en":"Local operation on a geometry",
+        "use":"Draw the stencil, graph, geometry or data structure before and after one operation. Keep node identities or a common coordinate frame. Omit the inset when the update cannot be shown.",
+        "advice":"选一个局部网格、节点或路径，标出哪些对象被合并、移动或重建，保留未变部分作参照。",
+        "examples":[
+          31,
+          34,
+          54,
+          457
+        ],
+        "count":54,
+        "papers":50,
+        "keywords":"操作 反例 修复 失效 约束 local defect repair failure constraint"
+      },
+      "L":{
+        "zh":"更新步骤、判据与返回路径",
+        "en":"Iteration and stopping test",
+        "use":"Connect an update to its test and route the updated state back to the consuming step. Key both by the same iterate. Omit feedback when the method runs only once.",
+        "advice":"选出本轮更新的量、判断条件和下一轮使用位置。一次性校验不用回箭头。",
+        "examples":[
+          12,
+          153,
+          176
+        ],
+        "count":85,
+        "papers":78,
+        "keywords":"反馈 优化 迭代 optimization loop search update"
+      },
+      "B":{
+        "zh":"分支模块与共用数据接口",
+        "en":"Branch inputs and handoffs",
+        "use":"Show the procedures that split, interact or transfer data. Name the shared input or transferred variable. Omit branches that exchange nothing and add no contrast.",
+        "advice":"并排标明不同处理链共享的数据、产生的中间量与下游接收步骤，避免把并行方案串成前后工序。",
+        "examples":[
+          7,
+          124
+        ],
+        "count":101,
+        "papers":98,
+        "keywords":"分支 并行 交接 branch interface"
+      },
+      "F":{
+        "zh":"加工步骤与试件成形",
+        "en":"Fabrication and specimen states",
+        "use":"Draw successive material or assembly states linked by the same part, layer or orientation. Omit production views if the study starts with an assembled specimen.",
+        "advice":"展示同一试件在加工、装配或封装前后的状态，重要层面保持同一朝向，可配对应工序实拍。",
+        "examples":[
+          36,
+          73,
+          492
+        ],
+        "count":23,
+        "papers":23,
+        "keywords":"加工 制造 fabrication"
+      },
+      "D":{
+        "zh":"装置布置与测量视角",
+        "en":"Apparatus and measurement view",
+        "use":"Pair the apparatus with a sensor position, acquisition path or second physical view. Register both to the test body and measurement plane. Omit an extra view that adds no location information.",
+        "advice":"把风洞总览与测面俯视、声学阵列或传感器安装位置配对，用模型位置、轴向和测区互相定位。",
+        "examples":[
+          91,
+          317
+        ],
+        "count":13,
+        "papers":13,
+        "keywords":"测量 装置 apparatus"
+      },
+      "C":{
+        "zh":"同一任务的方案或场景对照",
+        "en":"Matched method or setting views",
+        "use":"Compare implementations, scenarios or perspectives using the same task or physical object. Identify the changed assumption. Omit an apparent pair without a shared reference.",
+        "advice":"可选同一算法的不同实现、同一任务的仿真与实景或不同视角，明确改变的条件，不从照片推断性能。",
+        "examples":[
+          66,
+          117,
+          438
+        ],
+        "count":17,
+        "papers":17,
+        "keywords":"对比 alternative comparator"
+      },
+      "Q":{
+        "zh":"方法步骤与定量或实测验证",
+        "en":"Procedure with outcome evidence",
+        "use":"Pair the method with a measured or computed result tied to the same specimen, model or test. Keep calibration and conditions. Omit the result in a procedure-only diagram.",
+        "advice":"流程旁保留可追溯到同一模型或试件的验证图，量化比较保留坐标、单位与工况。仅展示方法时移出结果。",
+        "examples":[
+          43,
+          256,
+          241
+        ],
+        "count":37,
+        "papers":36,
+        "keywords":"验证 validation"
+      },
+      "V":{
+        "zh":"独立结果对照，缺少方法步骤",
+        "en":"Results without a procedure",
+        "use":"Use a results panel keyed by the same metric or test set. Retain scale and denominators. Omit from method diagrams when no operation is visible.",
+        "advice":"混淆矩阵或耗时分解单独归入结果图，保留相同测试集或总耗时口径。",
+        "examples":[
+          447,
+          459
+        ],
+        "count":2,
+        "papers":2,
+        "keywords":"结果 results"
+      },
+      "S":{
+        "zh":"单一流程或单对象示意",
+        "en":"Single procedure or object",
+        "use":"Show the one procedure, object or relation using its actual variable names. Keep one reading direction. Omit additional panels unless they clarify an operation.",
+        "advice":"单条流程或一个局部构造已能说明方法时，保留必要输入输出，无需再补装饰性小图。",
+        "examples":[
+          5,
+          29
+        ],
+        "count":50,
+        "papers":50,
+        "keywords":"single standalone 单幅"
+      },
+      "X":{
+        "zh":"关系不明或主题不符",
+        "en":"Unclear or unrelated",
+        "use":"Inspect the source for a shared method input. Omit the example if no reliable procedure and common object can be established.",
+        "advice":"回看原文，若只说明物理现象、概念或类别且难以确认操作步骤，暂不作方法图选材。",
+        "examples":[
+          47,
+          373
+        ],
+        "count":11,
+        "papers":11,
+        "keywords":""
+      }
+    },
+    "headline":"方法图让读者能复述一次具体操作",
+    "advice":"若创新在约束修复，画一个违规位置和修复前后。若创新在搜索，画变化量、判据和返回位置。若创新在表征，跟踪一个输入经过的中间对象。",
+    "decision":"Prefer the decisive operation to a generic stage list. A local counterexample, a change in representation and an update loop answer different questions.",
+    "papers":455
+  },
+  "plot":{
+    "name":"实验结果图",
+    "roles":{
+      "S":{
+        "zh":"单一主视图",
+        "en":"One main view",
+        "use":"Prefer one clear view when a companion adds no distinct inference.",
+        "advice":"同一主视图已能回答问题时，保留必要图例、坐标和条件，不增加重复子图。",
+        "examples":[],
+        "count":69,
+        "papers":60,
+        "keywords":"single standalone 单幅"
+      },
+      "X":{
+        "zh":"异类或难判",
+        "en":"Uncertain or outside family",
+        "use":"Inspect the original and reclassify before reuse.",
+        "advice":"本类内容关系难以确认，需放大核对或重新归类，不作为自动选材依据。",
+        "examples":[],
+        "count":32,
+        "papers":30,
+        "keywords":""
+      },
+      "C":{
+        "zh":"同一观测量分面",
+        "en":"Matched response facets",
+        "use":"Facet one observable by specimen, station or condition with the reference in each facet. A second coordinate requires a verified mapping of the same records. Merge readable overlays.",
+        "advice":"按翼型、位置或工况拆分时，每格保留同一实测与计算对照。若改用时间和迎角双横轴，必须能追溯到同一周期。少量曲线能直接辨别时合并。",
+        "examples":[
+          1,
+          10,
+          36
+        ],
+        "count":57,
+        "papers":52,
+        "keywords":"滞回 迎角 极曲线 工况 外形 hysteresis polar angle"
+      },
+      "V":{
+        "zh":"不同响应量并列",
+        "en":"Complementary response variables",
+        "use":"Align complementary force, moment or response channels by the same independent variable. Use separate units. Omit redundant conversions.",
+        "advice":"同一次试验产生升力、力矩等多个因变量时，按物理量分面，按工况配色。保留各自量纲，共用控制变量。若只是单位换算，留一幅即可。",
+        "examples":[
+          17,
+          18
+        ],
+        "count":112,
+        "papers":105,
+        "keywords":"分量 力矩 通道 channels moment"
+      },
+      "P":{
+        "zh":"沿线剖面与测站序列",
+        "en":"Profiles at multiple stations",
+        "use":"Align profiles on verified cuts or phases. Keep the normal and origin explicit. Never interpolate an implied evolution from unrelated probes.",
+        "advice":"先确认测线位置与法向，再对齐剖面的空间坐标。切片代表不同相位时改标相位。缺测站坐标就不能拼成连续空间演化。",
+        "examples":[
+          13,
+          14,
+          19
+        ],
+        "count":18,
+        "papers":15,
+        "keywords":"剖面 位置 测站 profile station"
+      },
+      "H":{
+        "zh":"多通道过程与事件",
+        "en":"Synchronized sequences",
+        "use":"Stack sequences on a known common clock or event. Mark the control change and response location. Separate asynchronous runs rather than implying lag.",
+        "advice":"需要追踪响应与驱动关系时，上下对齐事件，在同一时刻对读输入和输出。确认同步、采样率和时延，缺少公共时钟时分开陈述。",
+        "examples":[
+          38,
+          41
+        ],
+        "count":33,
+        "papers":29,
+        "keywords":"时序 相位 峰值 timing phase response"
+      },
+      "E":{
+        "zh":"预测核对与误差诊断",
+        "en":"Agreement and error diagnostics",
+        "use":"Use matched observations for identity plots or per-case errors. Add signed residuals when bias matters. Skip residuals if only aggregate scores exist.",
+        "advice":"判断模型偏差时先匹配实测与预测样本，再按条件展示一致性或误差。需要看偏差方向才加有符号残差，不能从总体均值反推逐点误差。",
+        "examples":[
+          52,
+          68,
+          102
+        ],
+        "count":21,
+        "papers":18,
+        "keywords":"误差 残差 预测 error residual prediction"
+      },
+      "M":{
+        "zh":"实物、空间位置与定量读数",
+        "en":"Object or spatial context with data",
+        "use":"Pair a spatial view or specimen with the trace it explains. Mark the measurement location, time or specimen identity. Omit context with no traceable link.",
+        "advice":"轨迹、实物或场图能解释曲线来源时，在图中标出对应的区域、时刻或试件，再给读数。无法回指曲线时省掉装饰图。",
+        "examples":[
+          31,
+          33
+        ],
+        "count":151,
+        "papers":137,
+        "keywords":"实物 轨迹 来源 空间 trajectory context"
+      },
+      "I":{
+        "zh":"全程与图内细节",
+        "en":"Overview with embedded detail",
+        "use":"Use an inset for a hidden interval or a necessary independent reference. Locate its source and state changed scales. Remove a redundant thumbnail.",
+        "advice":"主图保留完整范围，内嵌图只解释难辨区间或独立参照。标出取自何处，改变比例时重标刻度，不放重复缩略图。",
+        "examples":[
+          71,
+          80
+        ],
+        "count":7,
+        "papers":7,
+        "keywords":"放大 局部 inset zoom"
+      }
+    },
+    "headline":"实验图先确定改变的是对象、变量还是时序",
+    "advice":"换翼型就按构型分面。升力与力矩要保留各自量纲。追踪载荷原因时让运动与响应同相位。只有同步原始量才可换横轴。",
+    "decision":"Fix the sampling unit before selecting the axis or facet. Prefer an overlay for a single legible contrast and split only to expose a distinct reading.",
+    "papers":400
+  },
+  "field":{
+    "name":"流场云图",
+    "roles":{
+      "L":{
+        "zh":"流场与载荷、剖面、频谱或参数图",
+        "en":"Field and measured response",
+        "use":"Pair a field with its response trace, profile or spectrum. Mark matching times, stations or frequencies and case keys. Omit the trace if no correspondence can be established.",
+        "advice":"先在升力曲线上标出取帧时刻，或在云图上标出取线位置，再放对应涡量快照或速度剖面。无法对应的曲线另图处理。",
+        "examples":[
+          1,
+          34,
+          338,
+          403
+        ],
+        "count":124,
+        "papers":99,
+        "keywords":"剖面 载荷 频谱 profile load spectrum"
+      },
+      "G":{
+        "zh":"空间站位、截面与三维结构",
+        "en":"Spatial cuts and 3D context",
+        "use":"Show registered sections or pair an isosurface with its slices. Preserve cut orientation, station labels and the common case. Omit redundant viewpoints.",
+        "advice":"沿弦向或展向选能看出结构变化的切面，标清站位与观察方向。三维等值面只在能定位切面时保留。",
+        "examples":[
+          3,
+          60
+        ],
+        "count":26,
+        "papers":25,
+        "keywords":"切面 三维 截面 slice plane section"
+      },
+      "T":{
+        "zh":"同一流动的时刻或相位序列",
+        "en":"Time or phase sequence",
+        "use":"Draw the same quantity at selected times or phases. Keep the reference frame, scale and phase origin fixed. Drop intermediate views that show no material change.",
+        "advice":"选形成、脱落和对流等有区别的时刻，统一坐标、色标和相位零点。删去重复帧。",
+        "examples":[
+          4,
+          62
+        ],
+        "count":51,
+        "papers":42,
+        "keywords":"时刻 相位 演化 time phase"
+      },
+      "C":{
+        "zh":"同一物理量的工况或构型对照",
+        "en":"Matched physical cases",
+        "use":"Compare fields under changed geometry, forcing or operating conditions. Match the cut, normalization and colour limits. Omit cases whose changes cannot be isolated.",
+        "advice":"将有无控制、不同攻角或构型的同一场量放在相同视窗下，保持切面和归一化一致。工况混杂时单列说明。",
+        "examples":[
+          16,
+          168
+        ],
+        "count":66,
+        "papers":59,
+        "keywords":"工况 构型 condition shape"
+      },
+      "V":{
+        "zh":"同一位置的多变量或分量对照",
+        "en":"Co-located variables",
+        "use":"Show linked quantities or vector components on a shared physical plane and time base. Label units and scales per variable. Omit redundant transforms.",
+        "advice":"同一切面并列压力和马赫数，或拆开速度分量。各量独立标单位和色标，同量跨工况保持尺度一致。",
+        "examples":[
+          47,
+          84
+        ],
+        "count":57,
+        "papers":52,
+        "keywords":"多变量 分量 速度压力 导数 variables components"
+      },
+      "D":{
+        "zh":"参照场与计算场，或偏差场",
+        "en":"Field validation and error",
+        "use":"Align experiment, reference or solver fields at the same condition. Use a common scale for like variables and define any difference separately. Omit pixelwise errors without registration.",
+        "advice":"配准实验与数值结果或不同模型的视场，先并列同量原场。仅在坐标和采样匹配时增画有定义的误差场。",
+        "examples":[
+          53,
+          396,
+          339
+        ],
+        "count":75,
+        "papers":55,
+        "keywords":"验证 实验 对照 误差 validation difference reference"
+      },
+      "M":{
+        "zh":"模态空间结构与阶次或频率",
+        "en":"Modal structure",
+        "use":"Show mode shapes keyed to mode order, frequency or decomposition. Declare phase, sign and normalization. Omit apparent mode pairs without a matching criterion.",
+        "advice":"用阶次或频率对应模态图，注明归一化和相位约定。不同工况下不能仅凭相同序号认定同一模态。",
+        "examples":[
+          40,
+          55
+        ],
+        "count":10,
+        "papers":8,
+        "keywords":"模态 mode frequency"
+      },
+      "Z":{
+        "zh":"全场与局部放大",
+        "en":"Field overview and detail",
+        "use":"Locate the detail on its parent field and preserve orientation, case and units. Share the key or explicitly mark rescaling. Omit magnification if the feature already resolves.",
+        "advice":"先标出全场中近壁区、激波或尾迹的位置，再给同方向放大图。若局部更换色标，明确标注。",
+        "examples":[
+          102,
+          14
+        ],
+        "count":9,
+        "papers":8,
+        "keywords":"放大 局部 zoom inset"
+      },
+      "P":{
+        "zh":"几何、装置或网格与流场定位",
+        "en":"Setup and field location",
+        "use":"Pair a setup, body, grid or measurement sketch with the field it locates. Match geometry, section and direction. Omit a schematic that adds no spatial information.",
+        "advice":"用几何、测量布置或真实网格说明流场从哪里取得，统一方向和截面。无定位作用的装置图可省去。",
+        "examples":[
+          107,
+          207
+        ],
+        "count":29,
+        "papers":29,
+        "keywords":"测点 装置 定位 选点 setup location"
+      },
+      "S":{
+        "zh":"单幅空间场或同域叠加",
+        "en":"Single spatial field",
+        "use":"Use one field with geometry, key and any registered isolines or vectors. Omit extra panels if one view resolves the feature.",
+        "advice":"一幅云图即可说明问题时保留几何、单位和色标，必要时叠加同位置流线或矢量。",
+        "examples":[
+          56,
+          65
+        ],
+        "count":24,
+        "papers":23,
+        "keywords":"single standalone 单幅"
+      },
+      "X":{
+        "zh":"缺少可辨认的流场组合",
+        "en":"Unclear or outside field scope",
+        "use":"Inspect the original and confirm that a spatial field and its relation are visible. Do not use curve-only or unrelated figures as field templates.",
+        "advice":"仅有曲线、非流体对象或图注不足时回查原页，暂不据此设计流场子图。",
+        "examples":[
+          118,
+          476
+        ],
+        "count":29,
+        "papers":26,
+        "keywords":""
+      }
+    },
+    "headline":"云图先固定截面和参照，再选比较维度",
+    "advice":"换工况要固定物理量，换物理量要固定位置与时刻，验证计算要确保同量同尺度。时间信号只有能指回快照时才加入。",
+    "decision":"Choose a comparable slice first. Vary time, condition, observable or source deliberately. Evidence of error requires an actual aligned difference, not just a visual contrast.",
+    "papers":338
+  },
+  "mesh":{
+    "name":"网格与计算域图",
+    "roles":{
+      "B":{
+        "zh":"计算域范围、边界与工况",
+        "en":"Domain and boundary conditions",
+        "use":"Draw the body and domain together with physical extents, flow direction and boundary types. Use a common datum and reference length. Omit cell detail when only boundary placement matters.",
+        "advice":"以翼型前缘或转轴为基准标注来流、出口、远场、壁面和实际距离。只说明边界时，不必铺满网格。",
+        "examples":[
+          21,
+          31,
+          104,
+          9,
+          454
+        ],
+        "count":50,
+        "papers":45,
+        "keywords":"边界 入口 计算域 几何 尺寸 凹坑 domain boundary inflow dimple dimensions"
+      },
+      "G":{
+        "zh":"实体几何、网格与切面定位",
+        "en":"Body geometry and mesh views",
+        "use":"Relate a planform or physical body to its grid using aligned views and section locations. Preserve axes and identify the modeled portion. Omit alternate angles that reveal no new surface or plane.",
+        "advice":"从机翼平面图或三维外形定位网格切面，说明整翼、半翼或周期段。俯视和侧视应各补足一个几何关系。",
+        "examples":[
+          1,
+          12,
+          61,
+          153,
+          16
+        ],
+        "count":36,
+        "papers":33,
+        "keywords":"构型 几何 切面 geometry slice"
+      },
+      "Z":{
+        "zh":"全域网格与关键区放大",
+        "en":"Global mesh and local refinement",
+        "use":"Show the parent grid and a located crop of a wall, wake, gap or interface. Preserve case, orientation and physical aspect. Omit crops that duplicate readable detail.",
+        "advice":"全域网格中框出前缘、尾缘或交界面，再画同一网格的局部单元。放大后要能看清近壁层或过渡，注明抽线规则。",
+        "examples":[
+          3,
+          4,
+          7
+        ],
+        "count":55,
+        "papers":49,
+        "keywords":"加密 放大 近壁 前缘 尾缘 refinement zoom wall"
+      },
+      "C":{
+        "zh":"不同密度或拓扑的网格对照",
+        "en":"Matched grid alternatives",
+        "use":"Compare mesh families, refinement levels or topology in the same physical window. Retain resolution labels and a common display stride. Omit a convergence claim unless a measured response is included.",
+        "advice":"相同物理窗口对照粗细网格、结构与非结构网格或不同加密算法。标明单元量或间距，单凭疏密不判断收敛。",
+        "examples":[
+          2,
+          6,
+          477
+        ],
+        "count":30,
+        "papers":27,
+        "keywords":"密度 拓扑 对照 density topology comparison"
+      },
+      "A":{
+        "zh":"网格变形、更新或自适应过程",
+        "en":"Mesh deformation or adaptation",
+        "use":"Link original and updated grids at a common material feature or time. State the motion or adaptation rule. Omit temporal arrows between independent mesh designs.",
+        "advice":"配对原网格和运动、变形或自适应后的网格。追踪同一边界或加密带，说明时刻或触发准则。独立方案不要连成时间序列。",
+        "examples":[
+          8,
+          20,
+          178
+        ],
+        "count":30,
+        "papers":24,
+        "keywords":"自适应 变形 adaptation moving"
+      },
+      "N":{
+        "zh":"单元邻接、变量位置与网格分区",
+        "en":"Cell connectivity and partitions",
+        "use":"Expose the cell, stencil, overlap or block boundary that controls an operation. Use the same node and face symbols across views. Omit the full domain if it obscures the local rule.",
+        "advice":"选一个真实邻接单元、交错网格或分区交界，画出变量位置和共享边。若只解释离散规则，可省全域图。",
+        "examples":[
+          52,
+          64,
+          101
+        ],
+        "count":78,
+        "papers":65,
+        "keywords":"邻接 节点 分区 stencil blocks"
+      },
+      "R":{
+        "zh":"区域模型范围与嵌套子域",
+        "en":"Regional extent and nested domains",
+        "use":"Place the parent domain and any nested areas on a geographic map. Link each outline to its spacing and projection. Omit terrain layers unrelated to the domain choice.",
+        "advice":"用地形或海岸线定位父域和子域，区分嵌套边界与实际分析范围，给各层分辨率。只借鉴区域计算的定位关系。",
+        "examples":[
+          262,
+          287
+        ],
+        "count":84,
+        "papers":81,
+        "keywords":"嵌套 地图 map nesting"
+      },
+      "F":{
+        "zh":"网格或计算域与空间场",
+        "en":"Grid and spatial solution",
+        "use":"Pair the grid or a documented domain with the corresponding solution, error or adaptation indicator. Register coordinates, grid identity and time. Omit fields in setup-only diagrams.",
+        "advice":"同切面并列网格和压力、误差或加密指标场，标清对应网格、时刻和色标。只交代计算设置时移出结果场。",
+        "examples":[
+          23,
+          50,
+          476
+        ],
+        "count":39,
+        "papers":34,
+        "keywords":"解场 indicator solution"
+      },
+      "L":{
+        "zh":"网格或域设置与定量响应",
+        "en":"Grid setup and quantitative response",
+        "use":"Pair a documented setup or grid series with a load trace, profile, error or convergence metric. Link curve keys to the actual case and preserve units. Omit claims of grid independence without matched refinements.",
+        "advice":"将网格或计算域标签对应到载荷、剖面或误差曲线，保留量纲和比较条件。仅展示单套设置的响应时，不能据此声称网格无关。",
+        "examples":[
+          81,
+          231,
+          437
+        ],
+        "count":22,
+        "papers":22,
+        "keywords":"收敛 敏感性 convergence sensitivity"
+      },
+      "S":{
+        "zh":"单一网格或局部单元视图",
+        "en":"Single mesh view",
+        "use":"Show one actual mesh at the decisive location with orientation and scale. Avoid extra panels if topology and spacing are already readable.",
+        "advice":"局部网格本身足以说明拓扑时保留单幅，标清位置和方向，真实比例下检查最小单元是否可辨。",
+        "examples":[
+          17,
+          25
+        ],
+        "count":30,
+        "papers":26,
+        "keywords":"single standalone 单幅"
+      },
+      "X":{
+        "zh":"无明确计算网格或域关系",
+        "en":"Unclear or outside grid scope",
+        "use":"Check the source for a computational mesh or domain relation. Exclude physical turbulence grids, unrelated curves and field-only views without an explicit grid comparison.",
+        "advice":"实物格栅、纯流场、无关曲线或图源不明时暂不借用。先确认图中是否存在计算域、离散网格或明确的分辨率对照。",
+        "examples":[
+          241,
+          469
+        ],
+        "count":46,
+        "papers":41,
+        "keywords":""
+      }
+    },
+    "headline":"网格图按复现难点选局部",
+    "advice":"核对边界就画计算域和实体位置。判断分辨率就从全域引到近壁真实网格。解释离散方法就画单元和邻接关系。仅有几何时只能给尺寸。",
+    "decision":"Choose domain extents, a true local cut or a discrete stencil by the reproducibility problem. Geographic nesting and physical turbulence grids are not examples of near-wall CFD refinement.",
+    "papers":370
+  },
+  "statistics":{
+    "name":"统计分析图",
+    "roles":{
+      "S":{
+        "zh":"单一主视图",
+        "en":"One main view",
+        "use":"Prefer one clear view when a companion adds no distinct inference.",
+        "advice":"同一主视图已能回答问题时，保留必要图例、坐标和条件，不增加重复子图。",
+        "examples":[],
+        "count":88,
+        "papers":80,
+        "keywords":"single standalone 单幅"
+      },
+      "X":{
+        "zh":"异类或难判",
+        "en":"Uncertain or outside family",
+        "use":"Inspect the original and reclassify before reuse.",
+        "advice":"本类内容关系难以确认，需放大核对或重新归类，不作为自动选材依据。",
+        "examples":[],
+        "count":7,
+        "papers":7,
+        "keywords":""
+      },
+      "D":{
+        "zh":"同一分布按条件展开",
+        "en":"Conditional histograms or densities",
+        "use":"Compare modes and tails with the same bins and support under different conditions. Give group denominators. Use raw points with sparse samples.",
+        "advice":"要看峰位、偏态或长尾，按条件分面并保留相同分箱、归一化和有效范围。样本太少时显示原始点，不强拟合密度。",
+        "examples":[
+          12,
+          19,
+          20
+        ],
+        "count":67,
+        "papers":61,
+        "keywords":"密度 直方 分布 形态 histogram density"
+      },
+      "Q":{
+        "zh":"组间分位数与离散性",
+        "en":"Group spread and quantiles",
+        "use":"Compare quantiles or spread across groups with known replicate units. Preserve within-subject differences for paired trials. Omit density smoothing when unsupported.",
+        "advice":"要同时比较中位数和波动，按响应分面、按处理分组，交代样本单位和箱须定义。配对设计要保留配对关系，不能只放两组箱线。",
+        "examples":[
+          9,
+          35,
+          44
+        ],
+        "count":59,
+        "papers":50,
+        "keywords":"分位数 配对 箱线 离散 中位数 spread quantiles paired boxplot"
+      },
+      "A":{
+        "zh":"两个变量的联合关系",
+        "en":"Bivariate association across groups",
+        "use":"Facet point clouds or joint densities by condition with consistent axes. Use an identity line only for commensurate variables, never as a generic correlation guide.",
+        "advice":"同一变量对在多种工况下重复观测时，共用坐标和条件。只有同量纲的一致性检验才加等值线，普通相关性不得套用。",
+        "examples":[
+          10,
+          21,
+          22
+        ],
+        "count":106,
+        "papers":88,
+        "keywords":"相关 散点 association correlation scatter"
+      },
+      "B":{
+        "zh":"分组估计量与变化幅度",
+        "en":"Grouped estimates and contrasts",
+        "use":"Show group estimates by perturbation or component with explicit interval semantics. Distinguish variability from uncertainty in a mean. Avoid redundant bar panels.",
+        "advice":"将指标、扰动方向或分组作为不同层次，标明误差棒或统计量定义。无需比较分布形状时可用点和区间，不能把标准差当作置信区间。",
+        "examples":[
+          16,
+          24
+        ],
+        "count":21,
+        "papers":19,
+        "keywords":"分组 估计 区间 groups estimates"
+      },
+      "U":{
+        "zh":"随控制量变化的统计曲线",
+        "en":"Trends in ensemble statistics",
+        "use":"Plot ensemble trends against a shared time or control coordinate. State averaging and band definitions. Omit inferential ribbons for unsupported sample sizes.",
+        "advice":"要找波动从何时开始或随参数怎样变化，画共同横轴上的统计量轨迹，注明集合、窗口和带宽定义。独立样本不足时不加推断带。",
+        "examples":[
+          6,
+          14
+        ],
+        "count":30,
+        "papers":27,
+        "keywords":"趋势 时序 波动 trends time"
+      },
+      "R":{
+        "zh":"累积概率与排序诊断",
+        "en":"Cumulative or rank diagnostics",
+        "use":"Use cumulative curves for threshold probabilities or ranks for ensemble calibration. Hold bin and conditioning rules fixed. Omit a second diagnostic when it answers the same question.",
+        "advice":"看超阈概率用累积分布，看集合校准用秩直方图。跨条件保留相同阈值定义和分组规则，别把预报分组当作真实状态分组。",
+        "examples":[
+          31,
+          47,
+          85,
+          114
+        ],
+        "count":14,
+        "papers":11,
+        "keywords":"秩 校准 累积 分层 rank calibration cumulative"
+      },
+      "J":{
+        "zh":"联合分布与边缘汇总",
+        "en":"Joint and marginal summaries",
+        "use":"Show joint density plus marginals or conditional profiles from the same mask. Check detection limits and denominators. Drop the joint view for totals alone.",
+        "advice":"先画联合密度，再用边缘分布或条件剖面区分样本集中与条件变化。两者必须共用筛选条件，若只问总频数可取消联合图。",
+        "examples":[
+          75,
+          98,
+          112
+        ],
+        "count":11,
+        "papers":11,
+        "keywords":"联合 边缘 joint marginal"
+      },
+      "G":{
+        "zh":"空间位置、样本图与分布",
+        "en":"Spatial or specimen context and distribution",
+        "use":"Relate sampling coverage or specimen context to its population summary. Identify spatial weights and units. Omit the map if coverage is irrelevant.",
+        "advice":"若统计受覆盖区域或取样对象影响，把区域、样本图或观测位置与相应分布配对，声明权重与统计单位。不要由区域总量推断局部差异。",
+        "examples":[
+          110,
+          179
+        ],
+        "count":21,
+        "papers":19,
+        "keywords":"空间 位置 样本 map location"
+      },
+      "M":{
+        "zh":"多个诊断互相补充",
+        "en":"Complementary statistical diagnostics",
+        "use":"Pair diagnostics only for a specific ambiguity, such as similar marginals hiding poor pointwise agreement. Use the same cohort. Skip pairing without matched observations.",
+        "advice":"先确定一个诊断无法排除的解释，再选第二个。例如分布接近仍可能逐点错配，这时补逐点一致性。若没有同一样本索引就不能连线。",
+        "examples":[
+          8,
+          26
+        ],
+        "count":76,
+        "papers":69,
+        "keywords":"诊断 互补 diagnostics"
+      }
+    },
+    "headline":"统计图先定样本单位，再选需要保留的差异",
+    "advice":"同一对象前后比较优先保留配对，关注尾部改用分布或累积概率，关心条件差异再分层。分母、分箱和独立重复须可核对。",
+    "decision":"Select the independent unit and conditioning rule. Separate agreement, marginal shape, group uncertainty and within-pair differences. Never infer pairs from unlinked groups.",
+    "papers":384
+  },
+  "mixed":{
+    "name":"综合组图",
+    "roles":{
+      "S":{
+        "zh":"单一主视图",
+        "en":"One main view",
+        "use":"Prefer one clear view when a companion adds no distinct inference.",
+        "advice":"同一主视图已能回答问题时，保留必要图例、坐标和条件，不增加重复子图。",
+        "examples":[],
+        "count":2,
+        "papers":2,
+        "keywords":"single standalone 单幅"
+      },
+      "X":{
+        "zh":"异类或难判",
+        "en":"Uncertain or outside family",
+        "use":"Inspect the original and reclassify before reuse.",
+        "advice":"本类内容关系难以确认，需放大核对或重新归类，不作为自动选材依据。",
+        "examples":[],
+        "count":0,
+        "papers":0,
+        "keywords":""
+      },
+      "F":{
+        "zh":"空间分布与曲线读数",
+        "en":"Field and quantitative trace",
+        "use":"Link a field to a profile, integral trace or selected operating point. Mark the shared cut or condition. Do not invent snapshots from curves.",
+        "advice":"剖面线、流场快照与曲线共用测线或工况。选点必须能从主图恢复；只有曲线而无场数据时，不能凭趋势补云图。",
+        "examples":[
+          2,
+          9,
+          12,
+          94
+        ],
+        "count":69,
+        "papers":63,
+        "keywords":"云图 场量 重构 误差 曲线 选点 field error reconstruction"
+      },
+      "G":{
+        "zh":"几何、轨迹或构型与响应",
+        "en":"Configuration or path with response",
+        "use":"Join geometry or trajectory to response by case or lap. Use one shared locator when geometry is fixed. Skip a rendering that carries no identifying information.",
+        "advice":"先画能够解释响应的形态、轨迹或示意，再按同一构型或圈次组织指标。若几何只起定位作用，缩成一个共用图。",
+        "examples":[
+          4,
+          95
+        ],
+        "count":44,
+        "papers":43,
+        "keywords":"轨迹 构型 航迹 trajectory geometry"
+      },
+      "T":{
+        "zh":"时序事件与状态快照",
+        "en":"Event or phase with snapshots",
+        "use":"Match events on the signal to phase or state views. Hold the viewpoint fixed and state selection. A lone snapshot cannot support evolution.",
+        "advice":"给信号上的事件与画面一一配对，固定视向和尺度。先说明相位选取规则。只有一张瞬时图时不能据此建立时间演化。",
+        "examples":[
+          1,
+          18,
+          24
+        ],
+        "count":24,
+        "papers":23,
+        "keywords":"时序 事件 相位 分解 归因 event phase partition"
+      },
+      "I":{
+        "zh":"样品或图像阵列与量化",
+        "en":"Images and quantitative readout",
+        "use":"Match imaged specimens to their measurements. Show the sampling rule and scale. Avoid treating representative images as independent replicates.",
+        "advice":"对同一组样本先给图像，再给测量或汇总，保留样本归属、尺度与选取标准。典型图不能替代独立重复，也不能代替误差统计。",
+        "examples":[
+          20,
+          23,
+          27
+        ],
+        "count":85,
+        "papers":75,
+        "keywords":"影像 实拍 材料 images specimens"
+      },
+      "A":{
+        "zh":"装置、操作与验证",
+        "en":"Experimental setup and verification",
+        "use":"Trace an intervention from apparatus to the relevant measurement or validation view. Keep instrument and protocol aligned. Exclude outcomes in a study roadmap.",
+        "advice":"装置图交代输入、施加位置和读数端，旁边给相应操作或验证。把结果部分从单纯的研究路线图中移走。",
+        "examples":[
+          48,
+          101
+        ],
+        "count":43,
+        "papers":42,
+        "keywords":"装置 验证 apparatus validation"
+      },
+      "D":{
+        "zh":"跨层次证据组合",
+        "en":"Multi-stage or multi-scale evidence",
+        "use":"Break a dense assembly into linked claims about structure, process, characterization or performance. Trace a specimen or channel across each transition. Split unrelated evidence.",
+        "advice":"先分清各小组分别承担的结构、过程、表征或验证任务。每次只跨一个层次，用同一对象、条件或通道连接。无法建立对应关系的证据另起一图。",
+        "examples":[
+          16,
+          29,
+          30
+        ],
+        "count":149,
+        "papers":141,
+        "keywords":"多层 跨尺度 characterization scale"
+      },
+      "Q":{
+        "zh":"多种定量视图互证",
+        "en":"Linked quantitative diagnostics",
+        "use":"Align numerical views by operating point or time. Use separate axes for different quantities. Remove charts that merely repeat the same metric.",
+        "advice":"用总体趋势引出局部变化、分项或另一个量，按共同工况对齐。变量单位不同应分开标尺。重复同一指标的组合只留最易读的一幅。",
+        "examples":[
+          15,
+          17
+        ],
+        "count":24,
+        "papers":24,
+        "keywords":"指标 定量 quantitative"
+      },
+      "B":{
+        "zh":"输入、处理与中间对象",
+        "en":"Transformation and intermediate representations",
+        "use":"Follow a fixed specimen through processing or representation changes. Show the altered region or mask. If intermediates are unavailable, label only the known operation.",
+        "advice":"让同一件材料、同一输入或同一试例跨处理步骤保持可辨认。改变的边界、掩膜或结构应可见。补不出真实中间态就标操作，不虚构中间结果。",
+        "examples":[
+          57,
+          166
+        ],
+        "count":19,
+        "papers":19,
+        "keywords":"处理 掩膜 变化 transformation segmentation"
+      },
+      "C":{
+        "zh":"同类图像或场的对照",
+        "en":"Matched visual states",
+        "use":"Compare like visual states in a common frame. Verify variable and calibration before reading differences. Avoid adding an unrelated graph to force a composite.",
+        "advice":"多张图像只需比较状态时，在相同区域、视角或坐标下并列。先核实变量和色标，再判断差异。不必为凑综合组图添加曲线。",
+        "examples":[
+          5,
+          6,
+          7
+        ],
+        "count":41,
+        "papers":35,
+        "keywords":"状态 对照 states"
+      }
+    },
+    "headline":"综合图先建立跨图对应，再判断是否需要第三幅",
+    "advice":"轨迹与跟踪误差按圈次对应。分项和流场按相位对应。重构误差要与同一帧参考场对应。跨对象缺少共同索引时拆成两张。",
+    "decision":"Name the join between adjacent views. A third view must resolve a specific ambiguity such as a localized error behind a scalar score. Split unrelated claims.",
+    "papers":405
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Collision Avoidance and Geofencing for Fixed-Wing Aircraft With Control Barrier Functions",
+  "doi": "10.1109/tcst.2025.3536215",
+  "journal": "IEEE Transactions on Control Systems Technology",
+  "year": 2025,
+  "page": 1,
+  "fig": "1（左下飞机符号）",
+  "version": "作者稿 arXiv:2403.02508v3，2025-01-28",
+  "url": "https://arxiv.org/pdf/2403.02508",
+  "source": "https://arxiv.org/pdf/2403.02508",
+  "publication": "https://doi.org/10.1109/tcst.2025.3536215",
+  "rect": [
+    328,
+    353,
+    362.5,
+    377.3
+  ],
+  "subject": "喷气机俯视矢量符号",
+  "feature": "原始粗黑线明确区分座舱、后掠翼与平尾，机头朝向右上，适合航迹和姿态说明。",
+  "limit": "尾部笔画偏粗，缩小后有粘连。适合标航向，不适合说明尾翼或传感器布局。",
+  "license": "CC BY 4.0",
+  "asset": "jet-plan",
+  "library_id": "J-03D",
+  "category": "schematic",
+  "tone": "dark",
+  "authors": "Tamas G. Molnar, Suresh K. Kannan, James Cunningham, Kyle Dunlap, Kerianne L. Hobbs, Aaron D. Ames",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "https://arxiv.org/abs/2403.02508"
+  ],
+  "credit": "Figure excerpt, Fig. 1, lower left aircraft, Tamas G. Molnar, Suresh K. Kannan, James Cunningham, Kyle Dunlap, Kerianne L. Hobbs, Aaron D. Ames. Collision Avoidance and Geofencing for Fixed-Wing Aircraft With Control Barrier Functions. IEEE Transactions on Control Systems Technology (2025). https://doi.org/10.1109/tcst.2025.3536215. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Author manuscript arXiv:2403.02508v3. Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "changes": "Author manuscript arXiv:2403.02508v3. Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "source_sha256": "c327eae78814b81fde392f0fb63000f77af8bb0528eeed06abefb801acb41728",
+  "rect_units": "PDF points from upper left, page counted from 1",
+  "source_pt": [
+    34.5,
+    24.3
+  ],
+  "sha256": "b033e6bcd12421053662c22d6fa4403bd99d1539a9147daf6c3f9dc237637a1b",
+  "pdf_sha256": "bde73aea0d38df62600b4c02d4a78ba298be9da57dd46b4fe0905a23aa3c7ed7",
+  "pdf": "jet-plan.pdf",
+  "png": "jet-plan.png",
+  "use_limit": "Plan-view jet heading toward the upper right. Check tail separation at print size. Heading only, never sensor positions or tail geometry."
+}

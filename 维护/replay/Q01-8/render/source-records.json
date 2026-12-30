@@ -1,0 +1,36 @@
+{
+  "DG": {
+    "sha256": "4f24dcf63d8fd5ad038653b488b467492df08f480fa99b67d18de7bd86db50f0",
+    "region": {
+      "file": "inputs/DG.png",
+      "source": "inputs/source-C.png",
+      "xyxy": [
+        226,
+        28,
+        449,
+        242
+      ],
+      "locator": "C",
+      "context": "C(b), DG estimate. Full geographic field at the same scale as C(a). Supplied comparison, not the illustrated calculation.",
+      "source_sha256": "10818c388d97098ef63d69fd1a24322b1fd220510761e0f8687baad91584bce8",
+      "file_sha256": "4f24dcf63d8fd5ad038653b488b467492df08f480fa99b67d18de7bd86db50f0"
+    }
+  },
+  "OBS": {
+    "sha256": "10cc86c2b16b13bfda7b8d354f50a576227ca42906e6be6de294684dd32038d2",
+    "region": {
+      "file": "inputs/OBS.png",
+      "source": "inputs/source-C.png",
+      "xyxy": [
+        0,
+        28,
+        223,
+        242
+      ],
+      "locator": "C",
+      "context": "C(a), Observed Flows. Full geographic field, original orientation, no quantitative link scale supplied.",
+      "source_sha256": "10818c388d97098ef63d69fd1a24322b1fd220510761e0f8687baad91584bce8",
+      "file_sha256": "10cc86c2b16b13bfda7b8d354f50a576227ca42906e6be6de294684dd32038d2"
+    }
+  }
+}

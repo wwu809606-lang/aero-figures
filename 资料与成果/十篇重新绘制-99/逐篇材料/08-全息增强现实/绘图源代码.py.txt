@@ -1,0 +1,349 @@
+# Native editorial master. The only raster content is three independently registered
+# source cells. All optical sections, target landmarks, operations and type are editable.
+# Front-facing grating scale from K6. Model direction points toward negative x.
+mechanism="A single phase-only spatial light modulator pattern is adjusted to match several target amplitudes. The forward model combines complex transformations at the couplers, physical propagation and a shared correction of magnitude at each focus. Its parameters stay fixed during phase fitting. Diagrams of fields and rays are schematic. A(c) is registered by nominal focus only. The run that produced it is unknown."
+regions={
+    "NEAR":["A",[430,495,521,586],"A(c) learned physical waveguide model, row 3 column 1, Focus 1.0 m. Full 91 by 91 scene, excluding inter-cell white gutters. Distance registration only."],
+    "MID":["A",[524,495,615,586],"A(c) learned physical waveguide model, row 3 column 2, Focus 1.5 m. Full 91 by 91 scene, excluding inter-cell white gutters. Distance registration only."],
+    "FAR":["A",[618,495,709,586],"A(c) learned physical waveguide model, row 3 column 3, Focus 3.0 m. Full 91 by 91 scene, excluding inter-cell white gutters. Distance registration only."]
+}
+navy="#263C53"
+ink="#172832"
+hair="#748892"
+frame="#657780"
+teal="#006D76"
+dark="#00525C"
+amber="#B25218"
+orange="#DA7830"
+tangerine="#F4B36A"
+two=2*math.pi
+
+def L(x,y,u,v,c=ink,t=1.35):
+    return ["line",x,y,u,v,c,t]
+
+def A(x,y,u,v):
+    return ["arrow",x,y,u,v]
+
+def F(x,y,w,h,c=frame,t=1.2,fill="none"):
+    return ["box",x,y,w,h,fill,c,t]
+
+def O(x,y,rx,ry,c="none",s=ink,t=1.5):
+    return ["oval",x,y,rx,ry,c,s,t]
+
+def N(x,y,w,words,s=18,b=False,a="center"):
+    return ["label",x,y,w,words,s,a,b]
+
+def pic(id,x,y,w):
+    return ["image",id,x,y,w,w]
+
+def seq(pts,fill="none",stroke=ink,wt=1.5,close=False):
+    data=" ".join(("M " if j==0 else "L ")+str(round(p[0],4))+" "+str(round(p[1],4)) for j,p in enumerate(pts))
+    if close:
+        data+=" Z"
+    return ["path",fill,stroke,wt,data]
+
+def P(pts,fill,stroke="none",wt=0):
+    return seq(pts,fill,stroke,wt,True)
+
+def Q(x,y,a,b,u,v,c=teal,t=2):
+    return ["path","none",c,t,"M "+str(x)+" "+str(y)+" Q "+str(a)+" "+str(b)+" "+str(u)+" "+str(v)]
+
+def point(cx,cy,r,ang):
+    a=math.radians(ang)
+    return [cx+r*math.cos(a),cy-r*math.sin(a)]
+
+def arc(cx,cy,r,b,e,c=amber,wt=2,n=28):
+    return seq([point(cx,cy,r,b+(e-b)*i/n) for i in range(n+1)],"none",c,wt)
+
+def poly(pts,c=ink,t=1.4):
+    return [L(a,b,u,v,c,t) for (a,b),(u,v) in zip(pts,pts[1:])]
+
+def arrow(pts):
+    return poly(pts[:-1],"black",2.2)+[A(pts[-2][0],pts[-2][1],pts[-1][0],pts[-1][1])]
+
+def tick(x,y,b=3,c=ink):
+    return [O(x,y,b,b,c,"none",0)]
+
+def key(x,y,c,word,w):
+    return [F(x,y+4,14,14,c,1.2,c),N(x+20,y,w,word,17,False,"left")]
+
+def gain_sheet(x,y,w,h,skew,m,n,index):
+    # Separate illustrative complex masks for the two couplers.
+    def at(u,v):
+        return [x+u*w+skew*v,y-v*h]
+    gain=["#FCE9D4","#F0B171","#EDA967","#F6C996","#F9DDBD","#E99348","#FDF1E4"]
+    z=[P([at(0,0),at(1,0),[x+w,y+3],[x,y+3]],amber),
+       P([at(1,0),at(1,1),[x+w+skew,y-h+3],[x+w,y+3]],amber)]
+    for i in range(m):
+        for j in range(n):
+            u,v=i/m,j/n
+            di,dj=1/m,1/n
+            k=(i*i+5*j+i*2-j*i+index*(4*i+3*j+1))%7
+            z += [P([at(u,v),at(u+di,v),at(u+di,v+dj),at(u,v+dj)],gain[k],"white",.72)]
+            a=((i*j*.21+.25*i-.38*j)+index*(.93-i*.45))*math.pi
+            s=.62+.064*k
+            cx,cy=at(u+di/2,v+dj/2)
+            u,v=cx+s*(.41*math.cos(a)*w/m+math.sin(a)*skew/n*.39),cy-s*math.sin(a)*.39*h/n
+            z += [L(cx,cy,u,v,"#85370D",1.4)]+tick(cx,cy,1.05,"#85370D")
+    z += [seq([at(0,0),at(1,0),at(1,1),at(0,1)],"none",amber,1.5,True)]
+    return z
+
+def glass(x,y,th,depth=14):
+    # A representative folded term, n=2. The beam width is illustrative.
+    d=depth
+    x0=x
+    pitch=384
+    sine=521.16/1.81822298/pitch
+    step=th*sine/math.sqrt(1-sine*sine)
+    inc=x0+th*.774
+    oc=inc+24.152/5.06*th
+    x1=oc+.781*th
+    down=y+th
+    z=[P([(x0,y),(x0+d,y-d*.64),(x1+d,y-d*.64),(x1,y)],"#D5E9E9",dark,1.35),
+       P([(x1,y),(x1+d,y-d*.64),(x1+d,down-d*.64),(x1,down)],"#B5DADA",dark,1.35),
+       F(x0,y,x1-x0,th,dark,1.5,"#EFF8F8")]
+    for i,clr in enumerate(["#DCEEF0","#E2F1F2","#E7F4F5","#E9F5F5"]):
+        h=th/14
+        z+=[P([(x0,y+h*i),(x1,y+h*i),(x1,y+h*(i+1)),(x0,y+h*(i+1))],clr)]
+    # A broad wave bundle reflected at both interfaces.
+    pts=[(inc+i*step,down if i%2==0 else y) for i in range(5)]
+    # Parallel folded rays in section, with short wavefronts normal to the carrier.
+    for r,c in [(.344,"#CCEBE9"),(.301,"#B3E2E1"),(.253,"#99DCD8"),(.195,"#82D3CE"),(.132,"#69C8C5"),(.080,"#54C1BE")]:
+        for (a,b),(u,v) in zip(pts,pts[1:]):
+            z += [P([(a-r*th,b),(u-r*th,v),(u+r*th,v),(a+r*th,b)],c)]
+    for side in [-1,1]:
+        z += [seq([(a+side*th*.268,b) for a,b in pts],"none","#2A9C9F",1.05)]
+    for j,((a,b),(u,v)) in enumerate(zip(pts,pts[1:])):
+        for k in range(1,9):
+            dx=(.067 if k in [1,8] else .119)*th
+            cx=a+(u-a)*k/9
+            cy=b+(v-b)*k/9
+            dy=dx*(u-a)/(v-b)
+            z += [L(cx-dx,cy+dy,cx+dx,cy-dy,"#DAF5F3",1.35)]
+        z += [L(a,b,u,v,teal,1.55)]
+        if j in [0,3]:
+            z += [A(a+(u-a)*.29,b+(v-b)*.29,a+(u-a)*.70,b+(v-b)*.70)]
+    z+=[F(x0,y,x1-x0,th,dark,1.65)]
+    for mid,k in [(inc,6.50),(oc,6.918)]:
+        w=th*k/5.06
+        l,r=mid-w/2,mid+w/2
+        z += [F(l,down,w,8,dark,1.2,"#EEFFFF")]
+        for i in range(int(w/4.4)):
+            z+=[L(l+1+i*4.4,down+7,l+4+i*4.4,down+1,dark,1.5)]
+    return z
+
+def field(x,y,h,up):
+    z=[]
+    if up:
+        w0,w1=35,57
+    else:
+        w0,w1=43,51
+    z += [P([(x-w0,y),(x+w0,y),(x+w1,y+h),(x-w1,y+h)],"#F0FAF9")]
+    for s in [-1,1]:
+        z+=[L(x+s*w0,y,x+s*w1,y+h,"#79BBB8",1.15)]
+    for i in range(5):
+        s=i/4
+        cx=x
+        yy=y+s*h
+        w=w0+(w1-w0)*s
+        b=((12+12*s) if up else (-24+24*s))
+        z+=[Q(cx-w,yy,cx,yy+b,cx+w,yy,teal,1.8)]
+    return z
+
+def phasegrid(x,y,w,h,skew,m,n,encoded=False):
+    # One illustrative phase tile. Encoding reproduces the invert-and-swap transform in K10.
+    def at(u,v):
+        return [x+u*w+skew*v,y-v*h]
+    def phase(i,j):
+        if i==6 and j==2:
+            return 78/360
+        return ((i*17+13*j+23*i*j+11*j*j+47*i*i+3)%97)/97-.5
+    z=[]
+    edge=5
+    palette=["#223855","#31476C","#435884","#61799E","#8597B6","#AEBBD0","#D1DAE6","#EFF2F5"]
+    z += [P([at(0,0),at(1,0),[x+w,y+edge],[x,y+edge]],navy),P([at(1,0),at(1,1),[x+w+skew,y-h+edge],[x+w,y+edge]],"#485F72")]
+    for i in range(m):
+        for j in range(n):
+            u,v=i/m,j/n
+            di,dj=1/m,1/n
+            if encoded:
+                f=phase(n-1-j,m-1-i)
+                q=round((1-((f+.5)%1))*255)
+                col="#"+"0123456789ABCDEF"[q//16]+"0123456789ABCDEF"[q%16]
+                col=col+col[1:]+col[1:]
+            else:
+                f=phase(i,j)
+                k=int((f+.5)*8)
+                col=palette[k]
+            z += [P([at(u,v),at(u+di,v),at(u+di,v+dj),at(u,v+dj)],col,"#F8FBFF",.55)]
+            if not encoded:
+                cx,cy=at(u+di*.5,v+dj*.5)
+                a=two*f
+                cx2=cx+math.cos(a)*w/m*.37+math.sin(a)*skew/n*.37
+                cy2=cy-math.sin(a)*h/n*.37
+                c="white" if k<4 else ink
+                z += [L(cx,cy,cx2,cy2,c,1.55)]+tick(cx,cy,1.22,c)
+    z += [seq([at(0,0),at(1,0),at(1,1),at(0,1)],"none",navy,1.6,True)]
+    return z
+
+def magnitude(cx,cy,r,ang,r0,r1):
+    a,b=point(cx,cy,r0*r,ang)
+    c,d=point(cx,cy,r1*r,ang)
+    z=[P([(cx,cy)]+[point(cx,cy,r*.32,ang*j/20) for j in range(21)],"#CDE8E6"),
+       L(cx-r*.23,cy,cx+r*1.05,cy,"#8EA3B0",1.25),
+       L(cx,cy+r*.23,cx,cy-r*1.05,"#8EA3B0",1.25),
+       arc(cx,cy,r*.32,0,ang,teal,1.65)]
+    if r0<r1:
+        z+=[L(cx,cy,c,d,orange,3.2),L(cx,cy,a,b,teal,3.2)]
+    else:
+        z+=[L(cx,cy,a,b,teal,3.2),L(cx,cy,c,d,orange,3.2)]
+    return z+[O(a,b,4.5,4.5,"white",teal,2.3),O(c,d,4.6,4.6,orange,amber,1.25)]+tick(cx,cy,2.6,ink)
+
+def focal_plane(x,y,scale,shear,focus):
+    def xy(u,v):
+        return [x+scale*u/100,y+scale*v/100+shear*(1-u/100)]
+    def outline(coords,col,st="none",wt=0):
+        cmds=[]
+        for k in coords:
+            cmd=k[0]
+            vals=k[1:]
+            cmd+=" "+" ".join(str(round(t,4)) for i in range(0,len(vals),2) for t in xy(vals[i],vals[i+1]))
+            cmds.append(cmd)
+        return ["path",col,st,wt," ".join(cmds)]
+    def circ(cx,cy,rx,ry,fill,edge="none",thick=0):
+        a,b=xy(cx,cy)
+        return O(a,b,rx*scale/100,ry*scale/100,fill,edge,thick)
+    def area(pts,c,st="none",wt=0):
+        return P([xy(a,b) for a,b in pts],c,st,wt)
+    def stroke(pts,c,wt=1):
+        return seq([xy(a,b) for a,b in pts],"none",c,wt)
+    pv=["#F2F5FA","#D1DBE9","#A2B4CC","#708EAC","#365071","#1B324C"]
+    z=[area([(0,0),(100,0),(100,100),(0,100)],pv[0],pv[4],1.5)]
+    # Original vectors indicate landmarks and focal emphasis, never measured amplitude.
+    bird=[("M",30,74),("L",39,56),("C",41,48,45,43,52,39),("C",55,32,65,31,68,39),("L",79,43),("L",67,43),("C",66,57,58,64,45,65),("L",31,76),("Z",)]
+    wing=[("M",37,62),("C",45,41,53,43,58,44),("C",54,55,47,59,37,62),("Z",)]
+    elephant=[("M",66,25),("C",62,28,59,26,60,19),("L",62,14),("L",60,13),("C",52,25,59,34,69,28),("L",70,33),("L",74,33),("L",75,27),("L",82,27),("L",84,33),("L",88,33),("L",90,24),("C",93,14,85,10,75,13),("C",67,9,64,15,66,25),("Z",)]
+    ear=[("M",70,15),("C",80,10,84,19,75,24),("C",72,26,69,18,70,15),("Z",)]
+    fish=[("M",60,80),("C",66,71,76,71,83,77),("L",91,72),("L",89,86),("L",83,82),("C",74,90,64,86,60,80),("Z",)]
+    fly=[("M",20,24),("C",11,8,5,21,13,26),("C",10,32,16,33,20,28),("C",27,29,29,25,26,22),("C",42,6,21,6,20,24),("Z",)]
+    if focus==0:
+        z += [outline(elephant,pv[2]),outline(bird,pv[1])]
+    else:
+        z+=[outline(elephant,pv[5] if focus==3 else pv[2]),outline(bird,pv[5] if focus==2 else pv[2])]
+        if focus==2:
+            z+=[outline(wing,pv[3]),circ(61,39,1.65,1.65,"white"),stroke([(44,66),(46,70),(58,70)],pv[4],1.25)]
+        if focus==3:
+            z+=[outline(ear,pv[3]),circ(69,19,1.35,1.35,"white"),stroke([(89,17),(93,22),(93,28)],pv[5],1.15)]
+    z+=[outline(fish,pv[3] if focus==2 else pv[1]),outline(fly,pv[2] if focus==2 else pv[1])]
+    if focus==2:
+        z+=[circ(67,79,1.25,1.25,"white"),stroke([(72,74),(74,86)],pv[0],.95),stroke([(78,75),(80,84)],pv[0],.95)]
+    if focus==1:
+        for j in range(3):
+            v=59+j*11.5
+            z+=[area([(13,v),(24,v),(24,v+10),(13,v+10)],pv[5]),
+                area([(24,v),(27,v-2),(27,v+8),(24,v+10)],pv[3])]
+    else:
+        z+=[outline([("M",11,66),("C",11,54,28,55,28,66),("L",28,84),("C",28,96,11,96,11,84),("Z",)],pv[1])]
+    return z
+
+def richnet(x,y,w,h):
+    # Symbol for the encoder, skips, bottleneck and decoder.
+    z=[]
+    c="#A94914"
+    for j in range(5):
+        gap=(w*.475-j*w*.088)
+        by=y+j*h*.135
+        hh=(.56-.071*j)*h
+        for s in [-1,1]:
+            u=x+s*gap
+            z+=[P([(u-2.6,by+3),(u+2.6,by),(u+2.6,by+hh),(u-2.6,by+hh+3)],tangerine if s<0 else orange,c,1.05)]
+            if j<4:
+                z+=[L(u-3*s,by+hh*.6+2,u-(w*.088-3)*s,by+hh*.6+4,c,1.05)]
+        if j>0:
+            z += [L(x-gap+3,by+1,x+gap-3,by+1,c,1.0)]
+    z+=[F(x-3,y+h*.805,6,h*.22,c,.9,amber)]
+    return z
+
+def phasemove(cx,cy,r):
+    p,q=point(cx,cy,r,12),point(cx,cy,r,78)
+    a,b=point(cx,cy,r,53)
+    ta=(-math.sin(math.radians(53)),-math.cos(math.radians(53)))
+    nr=(-ta[1],ta[0])
+    z=[P([(cx,cy)]+[point(cx,cy,r,12+66*j/32) for j in range(33)],"#DEE6F0"),
+        O(cx,cy,r,r,"none",navy,1.6),L(cx-r-3,cy,cx+r+5,cy,"#AAB7C3",1.14),
+        L(cx,cy+r+3,cx,cy-r-3,"#AAB7C3",1.14),
+        L(cx,cy,p[0],p[1],"#8197AC",2.5),L(cx,cy,q[0],q[1],navy,3.1),
+        arc(cx,cy,r,13,48,navy,2.85)]
+    z+=[P([(a+ta[0]*6,b+ta[1]*6),(a-5*ta[0]+4*nr[0],b-5*ta[1]+4*nr[1]),(a-5*ta[0]-4*nr[0],b-5*ta[1]-4*nr[1])],navy)]
+    z+=[O(p[0],p[1],4.2,4.2,"white",navy,1.8),O(q[0],q[1],4.8,4.8,navy,"none",0)]
+    return z+tick(cx,cy,2.7,ink)
+
+def waveguide():
+    z = [F(12,12,537,515),N(27,20,230,"Waveguide model",23,True,"left")]
+    z += key(265,24,teal,"Fixed optics",111)+key(407,24,orange,"Learned",103)
+    z += glass(29,72,78)
+    z += [N(158,161,244,"Internal reflections",19,True)]
+    z += gain_sheet(41,251,83,36,16,6,3,0)+gain_sheet(411,227,89,39,16,6,3,1)
+    z += richnet(90,177,87,33)
+    z += [A(90,175,90,159),A(465,159,465,185)]
+    z += [N(141,196,133,"In-coupler",18,True),N(135,218,144,"Mask + U-Net",17),
+        N(284,196,123,"Out-coupler",18,True),N(280,218,131,"Complex gain",17),
+        A(90,276,90,257),A(465,233,465,250)]
+    z += field(90,281,57,True)+field(465,269,50,False)
+    z += [N(153,288,117,"Converging\nillumination",17),N(283,288,128,"Undo lens\nphase",17),A(90,387,90,362)]
+    z += phasegrid(27,459,109,67,25,7,5)
+    # The schematic pixel (6, 2) has the angle of the filled marker in the phase update.
+    def at(a,b):
+        return 27+109*a/7+25*b/5,459-b*67/5
+    z += [seq([at(6,2),at(7,2),at(7,3),at(6,3)],"none","white",3.9,True),
+          seq([at(6,2),at(7,2),at(7,3),at(6,3)],"none",navy,2.1,True)]
+    z += [N(17,469,157,"One phase map",19,True),N(17,492,157,"Random start",17)]
+    z += [N(174,344,228,"Propagate to four planes",18)]
+    z += [L(465,323,465,341,"black",2.1),L(411,341,519,341,"black",2.1)]
+    for x in (411,447,483,519):
+        z += [A(x,341,x,376)]
+    z += [F(192,381,341,128,amber,1.4,"#FFFBF6")]
+    z += magnitude(221,472,78,44,.52,1.05)
+    z += [N(305,388,215,"Shared U-Net",20,True),N(298,415,229,"Adjust amplitude",18),N(310,438,205,"Preserve phase",18),
+            O(325,485,4.5,4.5,"white",teal,2.3),N(335,474,67,"Input",17,False,"left"),
+            O(411,485,4.6,4.6,orange,amber,1.1),N(421,474,87,"Output",17,False,"left")]
+    return z
+
+def focal_stack(w=100):
+    z=[F(565,12,423,515),L(800,12,800,527,frame,1.1),
+       N(570,20,223,"Target amplitudes T",21,True),N(601,48,110,"Schematic",17),N(709,48,75,"Focus",17),
+       N(801,20,186,"Reported views",21,True),N(805,49,179,"Learned physical\nwaveguide model",17)]
+    for i,(y,f,k,ID) in enumerate(zip([128,237,346,455],["∞","3.0 m","1.5 m","1.0 m"],[0,3,2,1],["","FAR","MID","NEAR"])):
+        z += focal_plane(614,y-48,84,13,k)
+        z += [N(705,y-12,83,f,20,True),L(588,y,611,y,navy,1.55)]
+        if ID:
+            z += [pic(ID,894-w/2,y-w/2,w),L(780,y,894-w/2-10,y,hair,1.15)]
+        else:
+            z += [L(882,y,906,y,hair,1.6)]
+    z += [L(588,128,588,540,"black",2.2)]
+    return z
+
+def phase_optimization():
+    z = [F(12,553,165,152),N(15,560,159,"After fitting",17),N(17,673,155,"8-bit SLM map",18,True)]
+    z += phasegrid(59,663,59,75,13,5,7,True)
+    z += [A(92,517,92,550)]
+    z += [F(194,553,794,152),F(633,568,339,121,frame,1.25)]
+    z += phasemove(265,628,44)
+    z += arrow([(265,577),(265,540),(176,540),(176,425.5),(153,425.5)])
+    z += [A(352,632,316,632),N(345,602,195,"Update phase only",19,True),N(349,635,180,"Adam step",18),
+          A(628,632,536,632),N(519,602,125,"Gradient",17)]
+    z += arrow([(588,540),(775,540),(775,565)])
+    z += arrow([(410,509),(410,591),(629,591)])
+    z += [N(413,560,216,"Predicted amplitudes R",17),N(641,578,323,"Fit all four focal planes",21,True),
+          N(645,612,315,"Minimize mean[(sR − T)²]",19),N(645,645,315,"One scale s for all planes",17)]
+    return z
+scene=["board",717,waveguide()+focal_stack()+phase_optimization()]
+choice="""Find one spatial light modulator (SLM) phase pattern whose reconstructed amplitudes match a target at every focus. The folded drawing keeps the two learned coupler operations at the interfaces and the return at the actual adjustable pixel. The final map is encoded after the loop.
+
+This is the selectable learned waveguide, focal-stack, single-channel, joint-loss branch of the implementation. The command-line defaults select free space and an RGB target. No launcher, trained checkpoint or matching experiment is given [K4.py:L13-L39] [K6.py:L19-L32] [K8.py:L12-L25]. One target stack provides a selected channel converted to linear amplitude and cropped to the working region [K2.py:L97-L120]. Initial phase is random. The update changes the phase map, not network weights [K4.py:L34-L37] [K1.py:L14-L35].
+
+The complex unit field is cropped and multiplied by converging illumination. A per-pixel amplitude and phase mask precedes an input U-Net that maps magnitude, angle, real and imaginary components to a new complex field [K5.py:L19-L39] [K5.py:L50-L64]. The transfer spectrum of the guide sums masked pupil terms before inverse transformation [K7.py:L29-L75] [K8.py:L47-L81]. The folded ray illustrates the index-2 term at the green setting. With thickness 5.06 mm, the transverse run of one leg is thickness times q / sqrt(1 − q²), where q = 521.16 / (1.81822298 × 384) [K6.py:L62-L77] [K7.py:L37-L59]. Ray width and wavefront spacing are schematic. The displayed direction is toward negative x. This section does not specify a measured light path. A learned complex exit gain precedes division by the illumination phase and propagation to each plane. A shared U-Net sets the field magnitude while retaining its angle. Intensity is resampled before amplitude readout [K7.py:L99-L117] [K8.py:L79-L97] [K3.py:L47-L63].
+
+The focus settings in dioptres are 0, 1/3, 2/3 and 1. Their reciprocals label nominal focus distances in metres. The signed propagation distances are computed separately [K6.py:L67-L84]. The blue silhouettes are an illustrative target stack drawn from landmarks visible in A(c). Darker detail indicates intended focus, with no quantitative brightness meaning. Right-hand RGB views are unchanged cells of A(c), learned physical waveguide model, bottom row columns 3, 2 and 1 at 3.0, 1.5 and 1.0 m respectively. The dash marks the missing infinity view. Links only register a focus setting. The image montage has no recoverable run identity or proof of acquisition mode. No view is asserted to be the optimizer input or its output. The crop records retain the source and exact pixels. Top-left half-open bounds for FAR, MID, NEAR are (618,495,709,586), (524,495,615,586), (430,495,521,586). A separate file-based evaluation produces one-channel amplitudes [K9.py:L18-L38].
+
+R and T are the reconstructed and target amplitudes over the cropped regions. With s = mean(RT) / mean(R²) held constant during differentiation, the joint mean square loss supplies a phase gradient to Adam [K1.py:L7-L35]. The memory-efficient alternative uses separate scales. The unit circle shows one illustrative pixel rotating at fixed magnitude, with all pixels adjustable. This is distinct from a radial change at fixed angle in the shared image-plane correction. The grayscale tile encodes the illustrated phase values after wrapping, inversion, 8-bit quantization and transposition [K10.py:L67-L77]. No run or gain in performance is inferred."""

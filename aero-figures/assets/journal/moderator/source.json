@@ -1,0 +1,44 @@
+{
+  "title": "AgentClinic: a multimodal benchmark for tool-using clinical AI agents",
+  "doi": "10.1038/s41746-026-02674-7",
+  "journal": "npj Digital Medicine",
+  "year": 2026,
+  "page": 2,
+  "fig": "1 左侧工作流的 Moderator 智能体图形",
+  "version": "期刊版，PMC 开放存档",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13324710.1/PMC13324710.1.pdf",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13324710.1/PMC13324710.1.pdf#page=2",
+  "publication": "https://doi.org/10.1038/s41746-026-02674-7",
+  "rect": [
+    262,
+    241,
+    315,
+    300
+  ],
+  "subject": "负责判分的智能体",
+  "feature": "黑色人物剪影用反白法槌标出判定职责，白底没有多余连线。",
+  "limit": "原文用语言模型核对模拟诊断与标准答案，须标明是模型。源图为位图，建议按原尺寸使用。",
+  "license": "CC BY 4.0",
+  "asset": "moderator",
+  "library_id": "J-07K",
+  "category": "schematic",
+  "tone": "dark",
+  "authors": "Samuel Schmidgall, Rojin Ziaei, Carl Harris, Ji Woong Kim, Eduardo Pontes Reis, Jeffrey Jopling, Michael Moor",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13324710.1/PMC13324710.1.pdf#page=12"
+  ],
+  "credit": "Figure excerpt, Fig. 1, Moderator icon, Samuel Schmidgall, Rojin Ziaei, Carl Harris, Ji Woong Kim, Eduardo Pontes Reis, Jeffrey Jopling, Michael Moor. AgentClinic: a multimodal benchmark for tool-using clinical AI agents. npj Digital Medicine (2026). https://doi.org/10.1038/s41746-026-02674-7. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "changes": "Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "source_sha256": "ec7067473b7e4e3f5d0adfd79c646ea86502a7339ecfa20af6f7b92e34c250e0",
+  "rect_units": "PDF points from upper left, page counted from 1",
+  "source_pt": [
+    53.0,
+    59.0
+  ],
+  "sha256": "5cf32babcc2b8cb1f0e3445ac202d50d05ddd8377efb863974919f9e6c3bee3f",
+  "pdf_sha256": "a7cee877298f717017c084f83ae61d2ad1b8150a38cfa8aabed738d3cb659eb6",
+  "pdf": "moderator.pdf",
+  "png": "moderator.png",
+  "use_limit": "Model moderator scoring against a reference answer. Identify it as a model. Never imply a human or independent reviewer. Keep this bitmap near its original size."
+}

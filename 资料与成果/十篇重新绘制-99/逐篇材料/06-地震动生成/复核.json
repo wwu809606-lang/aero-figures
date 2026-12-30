@@ -1,0 +1,64 @@
+{
+ "id": "Q37",
+ "originals": {
+  "T06-science": {
+   "verdict": "PASS",
+   "story": "训练时用实测相位重建波形，生成时仅依据震源与台站条件从递归先验逐帧采样，解码幅度谱并用 Griffin–Lim 估计相位，再由整段合成波形计算平滑傅里叶幅度谱。",
+   "issues": "无实质问题",
+   "repair": ""
+  },
+  "T06-read": {
+   "verdict": "PASS",
+   "story": "在缺少当地记录时，模型依据震源和台站信息逐步采样并生成时频幅值，估计相位后合成东西向地震动波形，再计算各台站的整段傅里叶幅度谱以比较空间差异。",
+   "issues": "无实质问题，约 30 秒处的时频图和波形通过重叠窗口对应起来，训练与生成所用的相位来源区分清楚，左侧参考图也注明了频率未知。",
+   "repair": ""
+  }
+ },
+ "final": {
+  "read": {
+   "verdict": "PASS",
+   "story": "在缺少当地记录时，模型依据震源和台站信息逐步采样并生成时频幅值，估计相位后合成东西向地震动波形，再计算各台站的整段傅里叶幅度谱以比较空间差异。",
+   "issues": "无实质问题，约 30 秒处的时频图和波形通过重叠窗口对应起来，训练与生成所用的相位来源区分清楚，左侧参考图也注明了频率未知。",
+   "repair": ""
+  },
+  "science": {
+   "verdict": "PASS",
+   "story": "训练时用实测相位重建波形，生成时仅依据震源与台站条件从递归先验逐帧采样，解码幅度谱并用 Griffin–Lim 估计相位，再由整段合成波形计算平滑傅里叶幅度谱。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "checks": {
+  "time": 1798559300.342245,
+  "k": "Q37",
+  "n": "10",
+  "id": "01a2c269-29a6-73e3-85da-0e037c54f87c",
+  "actual": {
+   "record": "rollout-2026-12-29T23-26-41-01a2c269-29a6-73e3-85da-0e037c54f87c.jsonl",
+   "model": "gpt-6.3-astra",
+   "turns": 2,
+   "efforts": [
+    "persistent"
+   ]
+  },
+  "final_seen": true,
+  "author_audit": "f0ed6784f731c60c549b77da05c82af33b96aa10b39e9890d9d9f454c5df7613",
+  "labels": 69,
+  "native": 222,
+  "images": 2,
+  "matched": [
+   "KEY",
+   "MAP"
+  ],
+  "dimensions_mm": [
+   178.0,
+   168.04
+  ],
+  "no_title": true,
+  "shape_texts": 69,
+  "inspect": [],
+  "pdf": "fc6ccde2cef8d5d5177e8e9cecf317d89c5021bed05099f650950e35b028d2d3",
+  "pptx": "0188b38ad7ad8e381e6ddbb4cf80f39dc95f975c7cee7eabd9ca8faf6995e3c4"
+ },
+ "verified_previews": true
+}

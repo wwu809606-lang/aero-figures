@@ -1,0 +1,197 @@
+{
+ "revision": "2c11ce6df1bcfcf630d05f162d5795d7fa4fdb43",
+ "sources": {
+  "K1.py": {
+   "path": "Module/GroupVis.py",
+   "sha256": "1b5b3ce5b46fe4ffb8f51982ff647978a9c0bedb47e21767a93d8fed457e87a1",
+   "clean": "38a975ba60de08b177e402a5690313a6ef8e84e3a5a4a3a99c8774c8c8667e67",
+   "lines": 85,
+   "url": "https://github.com/ZitiLiu/Psi-NN/blob/2c11ce6df1bcfcf630d05f162d5795d7fa4fdb43/Module/GroupVis.py"
+  },
+  "K2.py": {
+   "path": "Module/PINN.py",
+   "sha256": "e101b135f26cbbdce63cb744964f173d7dd64f800dae199f38b8cc4880d4509e",
+   "clean": "d70ce5e75112f104b9c7da2a8530f68fc1b0e1b02eae58cdd482db0bb9461638",
+   "lines": 29,
+   "url": "https://github.com/ZitiLiu/Psi-NN/blob/2c11ce6df1bcfcf630d05f162d5795d7fa4fdb43/Module/PINN.py"
+  },
+  "K3.py": {
+   "path": "Module/PINN_post_flow.py",
+   "sha256": "44d79d37d0d416a1b1c52716d65ea842f7d775a61aec58dcc1bd4182ec881a79",
+   "clean": "d64651616f3270fc420db10f4118f5c5fe9b5b394c6783ea7bed980d6aceddbd",
+   "lines": 32,
+   "url": "https://github.com/ZitiLiu/Psi-NN/blob/2c11ce6df1bcfcf630d05f162d5795d7fa4fdb43/Module/PINN_post_flow.py"
+  },
+  "K4.py": {
+   "path": "Module/PINN_post_minus.py",
+   "sha256": "26f25bd0c5deb2581495e493337d8f54602eb126b0f8be9dc938ffd9a7d4fdc6",
+   "clean": "3f0492dc567a5efade2c2266487fe707400bc9d90197e7182617f1853f1f2b10",
+   "lines": 29,
+   "url": "https://github.com/ZitiLiu/Psi-NN/blob/2c11ce6df1bcfcf630d05f162d5795d7fa4fdb43/Module/PINN_post_minus.py"
+  },
+  "K5.py": {
+   "path": "Module/PINN_post_plus.py",
+   "sha256": "6269d6722a5098061773db3634f0ed7b2da8bf60ce12a402619e887ae92313bc",
+   "clean": "91bcb4e9125d1bf1389716576197972acbba8165f8c86fd484539d7b2464e274",
+   "lines": 29,
+   "url": "https://github.com/ZitiLiu/Psi-NN/blob/2c11ce6df1bcfcf630d05f162d5795d7fa4fdb43/Module/PINN_post_plus.py"
+  },
+  "K6.py": {
+   "path": "Module/PINN_post_poisson.py",
+   "sha256": "fa2e9bbf59afe2dfba514dccdb5c2a68fa95473baa7f5d078301a95352376c18",
+   "clean": "75a45307f3672794eef3f31305bb3786d92cce145779b99e6316adf070863b63",
+   "lines": 29,
+   "url": "https://github.com/ZitiLiu/Psi-NN/blob/2c11ce6df1bcfcf630d05f162d5795d7fa4fdb43/Module/PINN_post_poisson.py"
+  },
+  "K7.py": {
+   "path": "Module/PsiNN_burgers.py",
+   "sha256": "b94f098915b6e2a595d9aba2cffd40663d517de80ef7480c1915b94b3db845aa",
+   "clean": "c8982cd93afe61700becaed5231e88d5c1f0152c8d7156b1704be246629d797c",
+   "lines": 35,
+   "url": "https://github.com/ZitiLiu/Psi-NN/blob/2c11ce6df1bcfcf630d05f162d5795d7fa4fdb43/Module/PsiNN_burgers.py"
+  },
+  "K8.py": {
+   "path": "Module/PsiNN_flow.py",
+   "sha256": "76bfb419bb5c205ca9efa42b2e5f3c4fd8596e713f20b2e9810c6a0ff5184a76",
+   "clean": "a12ace79fde5f6f48bfc96d17dd5861c12ab3069fbd3286bc7b89a0f5074c84d",
+   "lines": 43,
+   "url": "https://github.com/ZitiLiu/Psi-NN/blob/2c11ce6df1bcfcf630d05f162d5795d7fa4fdb43/Module/PsiNN_flow.py"
+  },
+  "K9.py": {
+   "path": "Module/PsiNN_laplace.py",
+   "sha256": "d4bf601129679722d12c118bea494fc4036f483743012f88fdaf1e2fd0c37b0b",
+   "clean": "82593f1900d051dc2313facedf01f2a8d58a4542c2a597f0a0d86adabc4b18f9",
+   "lines": 33,
+   "url": "https://github.com/ZitiLiu/Psi-NN/blob/2c11ce6df1bcfcf630d05f162d5795d7fa4fdb43/Module/PsiNN_laplace.py"
+  },
+  "K10.py": {
+   "path": "Module/PsiNN_poisson.py",
+   "sha256": "80d36babad9e26a19e21a5cd92d90ad128d86d1d55aa61d0c0c836f64a2fa6a2",
+   "clean": "5a1155b1c67375014115afa0942fffa43bce19940fbe05afa3687c6d58f3782f",
+   "lines": 32,
+   "url": "https://github.com/ZitiLiu/Psi-NN/blob/2c11ce6df1bcfcf630d05f162d5795d7fa4fdb43/Module/PsiNN_poisson.py"
+  },
+  "K11.py": {
+   "path": "Module/SingleVis.py",
+   "sha256": "7575dd90e5c10c1cc9199ad402b46c807b3e005db70ea1269b96a0a13e3d0dfe",
+   "clean": "4635c9a5b1001e863db0f7265803acc934cc178efbf8207b180a2d482225eedf",
+   "lines": 113,
+   "url": "https://github.com/ZitiLiu/Psi-NN/blob/2c11ce6df1bcfcf630d05f162d5795d7fa4fdb43/Module/SingleVis.py"
+  },
+  "K12.py": {
+   "path": "Module/Training.py",
+   "sha256": "f5cd0959a5bbe1ede7206bdf973411b9389401b91617ecb12aecab95799e25cf",
+   "clean": "41e5bbdbf17543ef8bafa49b9312f46c8cd368bc99874f12cf2e30b610ec8a24",
+   "lines": 571,
+   "url": "https://github.com/ZitiLiu/Psi-NN/blob/2c11ce6df1bcfcf630d05f162d5795d7fa4fdb43/Module/Training.py"
+  },
+  "K13.py": {
+   "path": "Panel.py",
+   "sha256": "e601be04f20fcd32870da95f7481f48b1f6483d44bd0f66d0f55c9d01965ac69",
+   "clean": "b48c9babe2b22ce7c1742609afb423b3820c6aede710e6ca331cc9255178d5e2",
+   "lines": 13,
+   "url": "https://github.com/ZitiLiu/Psi-NN/blob/2c11ce6df1bcfcf630d05f162d5795d7fa4fdb43/Panel.py"
+  }
+ },
+ "pictures": {
+  "A": {
+   "n": 4,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12572318.1/41467_2025_64624_Fig4_HTML.jpg",
+   "source_sha256": "0a36ba02e6660e3c4f9dc68405185b402bc5a500127b8e0c7573fe373263aefa",
+   "png_sha256": "19f4fc2a3a98f87e43a60ba37a999363fc7caf524ad6122585a30e90ac822538",
+   "size": [
+    798,
+    861
+   ]
+  },
+  "B": {
+   "n": 6,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12572318.1/41467_2025_64624_Fig6_HTML.jpg",
+   "source_sha256": "656e98b4cd46a8ce3acdf51fd066ed0c1b406e16967d05268b1ebecbb794e8ab",
+   "png_sha256": "296de890564b6cd7e3c93a0e6bca7cf5a30acfacbb3d803fcf2bf9d52fd509d5",
+   "size": [
+    682,
+    424
+   ]
+  },
+  "C": {
+   "n": 7,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12572318.1/41467_2025_64624_Fig7_HTML.jpg",
+   "source_sha256": "9a4e96bfbb850ed9b6bd6a2fda4c7e5798964fc74a2b1f37b6b48a20c4a1d260",
+   "png_sha256": "b3e9ad876ddc75b4551e037bdc54d98cbca411bbb84e30b360bf4dd81b1f733c",
+   "size": [
+    682,
+    203
+   ]
+  }
+ },
+ "locked_records": {
+  "KEY": {
+   "sha256": "19c5f86485b43111df2e532dc15d8db01ce32674cb081f7d5938dcff5a978708",
+   "region": {
+    "file": "inputs/KEY.png",
+    "source": "inputs/source-A.png",
+    "xyxy": [
+     760,
+     15,
+     766,
+     118
+    ],
+    "locator": "A",
+    "context": "Row a, original display key at right of the ψ-NN field. Original endpoint ticks +1, −1 and midpoint 0 reinstated as editable labels.",
+    "source_sha256": "19f4fc2a3a98f87e43a60ba37a999363fc7caf524ad6122585a30e90ac822538",
+    "file_sha256": "19c5f86485b43111df2e532dc15d8db01ce32674cb081f7d5938dcff5a978708"
+   }
+  },
+  "PSI": {
+   "sha256": "d8ae095ac042a506512503ac89798fc377def7e577e9a8e60ebf61b4fce30a68",
+   "region": {
+    "file": "inputs/PSI.png",
+    "source": "inputs/source-A.png",
+    "xyxy": [
+     654,
+     13,
+     754,
+     120
+    ],
+    "locator": "A",
+    "context": "Row a, top right ψ-NN spatial estimate. The original axes cover −1 to 1. No training instance can be assigned.",
+    "source_sha256": "19f4fc2a3a98f87e43a60ba37a999363fc7caf524ad6122585a30e90ac822538",
+    "file_sha256": "d8ae095ac042a506512503ac89798fc377def7e577e9a8e60ebf61b4fce30a68"
+   }
+  },
+  "REF": {
+   "sha256": "9dffbea8b991f849cb2600f4e351e7158a9c8c34b35fbaaa13804df77436c3d0",
+   "region": {
+    "file": "inputs/REF.png",
+    "source": "inputs/source-A.png",
+    "xyxy": [
+     243,
+     75,
+     366,
+     193
+    ],
+    "locator": "A",
+    "context": "Row a, Exact spatial reference. Original field frame X1 and X2 from −1 to 1. The reference is not numerical input.",
+    "source_sha256": "19f4fc2a3a98f87e43a60ba37a999363fc7caf524ad6122585a30e90ac822538",
+    "file_sha256": "9dffbea8b991f849cb2600f4e351e7158a9c8c34b35fbaaa13804df77436c3d0"
+   }
+  }
+ },
+ "article": {
+  "pmcid": "PMC12572318",
+  "title": "Automatic network structure discovery of physics informed neural networks via knowledge distillation.",
+  "doi": "10.1038/s41467-025-64624-3",
+  "journalTitle": "Nat Commun",
+  "pubYear": "2025",
+  "isOpenAccess": "Y"
+ },
+ "repo": "https://github.com/ZitiLiu/Psi-NN/tree/2c11ce6df1bcfcf630d05f162d5795d7fa4fdb43",
+ "originals": [
+  {
+   "label": "Fig. 3",
+   "url": "https://www.nature.com/articles/s41467-025-64624-3/figures/3",
+   "sha256": "ae1d0736294bf03d9d4ccc522c9aa1ace2970005f3f3851c4ae51595aaf00cea"
+  }
+ ]
+}

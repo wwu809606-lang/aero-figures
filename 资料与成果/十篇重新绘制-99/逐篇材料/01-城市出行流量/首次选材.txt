@@ -1,0 +1,16 @@
+Question
+How can a model tell where people from one residential area work when only their combined commuter count is supplied at allocation time? The area inputs include attributes and logged outbound counts, and the model also has the distances to possible workplaces.
+
+Reading to recover
+One network scores each home–work pair. The destinations compete for shares of the same observed total. Increasing one weight reduces the shares left for the others even if their scores do not change. Removing the joint step would leave independent scores with no unit-sum constraint. There is no causal or accuracy claim.
+
+Choice of visual evidence before drawing
+Use the two full map fields from C.png, (a) OBS at [0,28,223,242] and (b) DG at [226,28,449,242]. Keep the same scale, orientation, coast and peripheral links. At 170 and 234 pixels the upper-left focus and two lower fans are legible in both. Redraw the role labels as native text. These are a separate network-scale comparison. There are no calibrated link units or known ties to the worked row. No computational arrow may enter or leave the measured pictures. Place them as neighbours of the predicted workplace distribution, in a thin common frame with explicit extent and roles. A competitor, C(c), loses the dense links of the same subject at this size and would change the question to a contest between models. B and D show overlap diagnostics, not destinations or commuters. They cannot stand in for an origin–destination row.
+
+Native explanatory material
+Make one schematic tile containing home H plus A and B. Include H as a possible workplace. Use stable geography and destination identity. Show what enters the shared neural scoring function. Use visibly countable weights equal to exponentiated hypothetical scores 5, 3, 2. When combined, these give 5/10, 3/10, 2/10. A known 80 commuters yields 40, 24 and 16. Make the data boundary between these invented values and C explicit. Aim for a drawing whose graphic division still makes sense when text is removed. Reserve fitting details and other code paths for notes.
+
+Two complete studies
+A. Emphasize partition. Upper left, a custom neighbourhood plan with H and both possible outside workplaces. Upper middle, matching area pairs and centroid distances through a shared scoring function to weight units. Under both, a block of 80 commuters breaks into registered streams with widths proportional to the softmax shares. Directly identify each workplace at the end of the stream. At the right margin, stack the two real maps on the same footprint in an independent comparison frame.
+B. Emphasize geographic correspondence. Keep the tile and its centroids registered from left to right. Replace simple distances with a fan of allocated flows and a return to H on the right. Carry the observed total to the fan. Put the joint score-to-share construction between these maps. Set the two real map views side by side beside the matching outcome, avoiding a visual path from C(a) into features. Test whether this explains the geographic consequence better at print size than A and whether the shared denominator is still visible.
+Revise from the actual full and wordless proofs, retaining useful relationships. No real input records, landmark correspondences with the constructed tile, trained scores or performance gains are inferred.

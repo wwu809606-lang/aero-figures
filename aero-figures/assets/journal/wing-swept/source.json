@@ -1,0 +1,90 @@
+{
+  "title": "Linear modal instabilities around post-stall swept finite wings at low Reynolds numbers",
+  "authors": [
+    "Anton Burtsev",
+    "Wei He",
+    "Kai Zhang",
+    "Vassilios Theofilis",
+    "Kunihiko Taira",
+    "Michael Amitay"
+  ],
+  "journal": "Journal of Fluid Mechanics 944, A6 (2022)",
+  "doi": "10.1017/jfm.2022.420",
+  "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/linear-modal-instabilities-around-poststall-swept-finite-wings-at-low-reynolds-numbers/6E35A1AAD41AE70210E64222DF011502",
+  "pdf_url": "https://openaccess.city.ac.uk/id/eprint/28466/1/linear-modal-instabilities-around-post-stall-swept-finite-wings-at-low-reynolds-numbers.pdf",
+  "version": "Published version in the City Research Online repository. The institutional cover precedes the journal pages.",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/linear-modal-instabilities-around-poststall-swept-finite-wings-at-low-reynolds-numbers/6E35A1AAD41AE70210E64222DF011502",
+    "Published article, source.pdf physical page 2 (944 A6-1), copyright and CC BY 4.0 notice."
+  ],
+  "page": 8,
+  "journal_page": "944 A6-7",
+  "fig": "1 (lower right)",
+  "rect": [
+    313.8,
+    137.3,
+    357.0,
+    206.8
+  ],
+  "rect_units": "pt from top left of source PDF page 8",
+  "clip_local_pt": [
+    [
+      2.2,
+      0
+    ],
+    [
+      24.55,
+      0
+    ],
+    [
+      24.97,
+      2.92
+    ],
+    [
+      43.2,
+      2.92
+    ],
+    [
+      43.2,
+      69.5
+    ],
+    [
+      17.53,
+      69.5
+    ],
+    [
+      17.53,
+      61.4
+    ],
+    [
+      1.82,
+      61.4
+    ],
+    [
+      1.82,
+      2.8
+    ],
+    [
+      2.2,
+      2.8
+    ]
+  ],
+  "credit": "Adapted from A. Burtsev, W. He, K. Zhang, V. Theofilis, K. Taira & M. Amitay, J. Fluid Mech. 944, A6 (2022), Fig. 1, https://doi.org/10.1017/jfm.2022.420. © The Authors 2022, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped to the half-wing planform, annotations omitted.",
+  "source": "source.pdf",
+  "source_sha256": "961a42e224f02ea375dee279cbca8bc16dd6fddf9f201f36aeb77cffbfeb6a1c",
+  "pdf": "wing.pdf",
+  "png": "wing.png",
+  "pdf_xref": 267,
+  "source_image_pixels": [
+    146,
+    97
+  ],
+  "note": "Dark-grey swept half-wing, plan view only, not to scale. The authors use a NACA 0015 section. Original raster image stream preserved in the publisher PDF orientation. The nonrectangular crop excludes overlaid text, dimension arrows and axes. No redrawing or recolouring. Native image resolution is modest. The 720 dpi PNG is a rendering for small inserts. No third-party rights or attribution notice in Fig. 1. The article carries CC BY 4.0 on its first page. The arXiv preprint has a different licence and was not used for this crop.",
+  "sha256": "b7ae5ddf2deb70a647e883ae42f4861b7348e5c76b70a9efb95a169755e82517",
+  "asset": "wing-swept",
+  "category": "schematic",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "dark"
+}

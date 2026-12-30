@@ -1,0 +1,27 @@
+{
+  "mode": "studies",
+  "spec_sha256": "022fb76ac5ec3bc7ddb9360dc1274f33317169175b2c7350366b9cf3042aa394",
+  "assets": {
+    "A": "cb9e5c5161404c1fa0eeef2556917e0aa1f985d5594a2b030dcbd06523246a72",
+    "B": "3b11685452de116c92a450eda954c4ac5ad34f82f10606b8dfeb2f1b085eb42f",
+    "C": "3efba48f094637b1cec40d157a8e79ace7dbadb145698cb33da8de3b492840fb",
+    "D": "ca7f2afb41981fe1c4ee0f7ccd56802cf438881e1955426d774b8556bb871005"
+  },
+  "files": {
+    "comparison.json": "88314f433e3747f3df6683d26d1b3d84f22c4dea6a813d85728a0996d2fb9cda",
+    "left/editability.json": "ae075a1b9ce22ea0c3bae5f523a4e039f5ab19c15979ddb7f61fa2c480ae054b",
+    "left/editable.pptx": "f64fa04a0bdc539f48c76fac1227444089a1411d1134c9d1153e9ff2b7208127",
+    "left/placement.json": "823d0bf5bd7398cafbb5a6387209ebf8b73e78be34ac27215d73003ef44e5529",
+    "left/publication.pdf": "143f81c1f3deaf80b83b4f8c964ae6fc9ac5b761b433d447d323d6b515429880",
+    "left/receipt.json": "75be71f3d8109c53d06d945216815a1feefbc233ce94c58e3038b1b3c64a67fe",
+    "left.png": "4a89229f1071633e311b49716a812c749e8f911b162f95b2097dafef60238889",
+    "right/editability.json": "bf46a1567ec8a08c0c4afb5d5430769800afafa94e451c5df07d3890c17a5364",
+    "right/editable.pptx": "52fc902129c81d83a32977a7edfec743dd4b8228184b6ab4a65146735c13aeb7",
+    "right/placement.json": "575693be2fcd5d0bc4f6189defc2751856d7d4f2c7575bb3e25a76c4d486ddc4",
+    "right/publication.pdf": "e05cba27b9a5470116d842b45e52d4a9984021332cfab53cd1910855524c6a14",
+    "right/receipt.json": "a1585e50b40f140c2456bae9e3ccc1fa2f6b97201925f8509ce26261ef6872e4",
+    "right.png": "797e900dd268dc0fd226cfc3da058ecdb8372da291eaa0de41b2cde60258b7e3",
+    "source-records.json": "d07f613bf0afc9438518a49cfee0cf248826141d582c941025e35189db35182c",
+    "structure.png": "c9e207fd79e6e3cd784d256c2db46de700652db4e004969fed997e004e04bb61"
+  }
+}

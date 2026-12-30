@@ -1,0 +1,163 @@
+[
+  {
+    "index": 82,
+    "id": "layout.orthographic",
+    "terms": [
+      "aircraft three-view",
+      "aircraft three view",
+      "three-view drawing",
+      "orthographic views",
+      "three orthographic projections",
+      "aircraft multiview",
+      "plan front and side",
+      "整机多视图",
+      "飞机三视图",
+      "整机三视图",
+      "三视图",
+      "正投影视图",
+      "正投影图",
+      "俯视正视侧视",
+      "三视图与斜视图"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Give the plan and oblique views the tall upper row. Nest a shallow front view under the plan and a side view under the oblique.",
+      "Align plan and front centrelines and span. Keep the orthographic views to one scale or label exceptions and put small black axes in free corners.",
+      "Reserve a dark outlined or hatched structural overlay for the projection where its extent is measurable."
+    ],
+    "replace": [
+      "Project the same verified aircraft configuration into each view with the project's axes and visible components.",
+      "Use structure overlays only where construction data exist."
+    ],
+    "avoid": [
+      "Do not inherit the paper's missing engines, wing box, coordinate signs or shaded body.",
+      "Never stretch the side view to fill the column or use perspective for dimensions."
+    ],
+    "check": "At print width, the plan and front views have the same projected span after applying the indicated scales and share a centreline.",
+    "family": "L4",
+    "group": "L4",
+    "role": "整机多视图",
+    "primary": [
+      "N-span-uCRM"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 83,
+    "id": "layout.callout",
+    "terms": [
+      "cutaway detail",
+      "installation detail",
+      "sectional callout",
+      "detail leader",
+      "section view and detail",
+      "instrument installation",
+      "enlarged cross-section",
+      "局部剖切及引线",
+      "局部剖切",
+      "局部剖视",
+      "安装剖面",
+      "局部放大图",
+      "设备安装图",
+      "剖面引线",
+      "剖切放大"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Span the top with a side elevation locating the assembly against recognisable body features.",
+      "Lead from separate attachment points to a compact routing view below left and a wider dimensioned section below right. Hatch only cut material.",
+      "Keep leaders black and reserve one dark patterned line for the physical route. Mark local magnification beside the detail."
+    ],
+    "replace": [
+      "Use the actual mounting location, section plane, fittings, routed path, dimensions and units from the installation record.",
+      "Enlarge only the interface whose shape or clearance is otherwise unresolved."
+    ],
+    "avoid": [
+      "Do not copy the aircraft's internal hardware, millimetre dimensions or local scale.",
+      "Keep the service path distinct from dimension lines and avoid unattached leaders."
+    ],
+    "check": "At print width, follow each detail leader back to a unique feature on the parent view without switching onto a dimension line or service path.",
+    "family": "L4",
+    "group": "L4",
+    "role": "局部剖切及引线",
+    "primary": [
+      "N-craft-erica-cut"
+    ],
+    "alternates": [
+      "N-craft-lije"
+    ],
+    "status": "selected",
+    "by_original": {
+      "N-craft-erica-cut": {
+        "keep": [
+          "Span the top with the body side elevation. Lead from the installation bay to a routing detail below left and from the inlet to a section below right.",
+          "Use black leaders, hatching on cut material and a distinct dark line for the service path."
+        ],
+        "replace": [
+          "Substitute the actual installation, connection route, cutting plane, dimensions, units and local scale."
+        ],
+        "avoid": [
+          "Do not copy the source fittings or dimensions. Keep the service path separate from leader and dimension lines."
+        ],
+        "check": "At print width, trace each enlargement to its own attachment point and distinguish the routed line from the section boundaries."
+      },
+      "N-craft-lije": {
+        "keep": [
+          "Mark the outboard joint and root on a large oblique aircraft with distinct dark outline styles. Repeat each style around its enlarged view.",
+          "Place the folding detail beside the overview and the root mechanism and support section below. Keep black motion arcs local to their pivots."
+        ],
+        "replace": [
+          "Use the actual moving parts, attachment geometry, rotation axes and supported directions of motion."
+        ],
+        "avoid": [
+          "Omit the mass chart from a mechanism view. Do not transfer the prototype materials or mistake root pitching for outboard folding."
+        ],
+        "check": "At print width, match both mechanism views to the correct marked joints and identify each motion about its own axis."
+      }
+    }
+  },
+  {
+    "index": 84,
+    "id": "layout.wing",
+    "terms": [
+      "wing geometry definition",
+      "wing geometric parameters",
+      "wing four views",
+      "wing parameterization",
+      "wing parametrisation",
+      "sweep twist and dihedral",
+      "root and tip sections",
+      "机翼三维几何参数",
+      "机翼几何参数",
+      "机翼参数化",
+      "机翼四视图",
+      "半翼几何定义",
+      "后掠扭转上反",
+      "翼根翼尖截面对比"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Use a two-by-two layout with the oblique wing above the section overlay at left and the plan above the front projection at right.",
+      "Put sweep, chords and span on the plan, relative twist on registered sections, and dihedral and thickness on the front projection.",
+      "Repeat root and tip identities through dark marks and distinct line styles. Keep the reference edge, axes, leaders and upright text black."
+    ],
+    "replace": [
+      "Use the project's true sections, registration point, reference lines, angle signs, coordinate frame and span convention.",
+      "Scale the section overlay to keep both chord directions legible and identify any normalization."
+    ],
+    "avoid": [
+      "Do not exchange half-span and full span or substitute leading-edge sweep for quarter-chord sweep.",
+      "Do not assign projected sweep to twist or repeat the pale edge colour."
+    ],
+    "check": "At print width, match the same tip across all four views and identify separate construction lines for sweep, twist and dihedral.",
+    "family": "L4",
+    "group": "L4",
+    "role": "机翼三维几何参数",
+    "primary": [
+      "N-geo-fourviews"
+    ],
+    "alternates": [],
+    "status": "selected"
+  }
+]

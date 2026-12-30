@@ -1,0 +1,125 @@
+{
+ "revision": "ddddbccc6247317b228cce060ba52305aaacd0a8",
+ "sources": {
+  "K1.py": {
+   "path": "Experiment_taudist_code/time_constant_distributions.py",
+   "sha256": "e25c00f500f01b2ff2ac9183d015fbaa79495e92601322ee3d4b8d4c5c942643",
+   "clean": "362f9d2942c3518745ec06863c19f29fea9c14224854e0fa25e060f153ced12d",
+   "lines": 41,
+   "url": "https://github.com/npvoid/neural_heterogeneity/blob/ddddbccc6247317b228cce060ba52305aaacd0a8/Experiment_taudist_code/time_constant_distributions.py"
+  },
+  "K2.py": {
+   "path": "SuGD_code/SuSpike.py",
+   "sha256": "2d493b7b046ea78e2960adb7514f54c2be90c1a84dd44e7d3757bc7e62499aed",
+   "clean": "6d4ab7f3a519b7625c7768c6635857ad1c0bb6fff6deb8926a6ece09113f66ee",
+   "lines": 21,
+   "url": "https://github.com/npvoid/neural_heterogeneity/blob/ddddbccc6247317b228cce060ba52305aaacd0a8/SuGD_code/SuSpike.py"
+  },
+  "K3.py": {
+   "path": "SuGD_code/data_gen.py",
+   "sha256": "ed68b0d6d47d76b0150c8c2c4c8c1c2dc120178bf081542cdd2e4ce4c3f3749d",
+   "clean": "f655b152416ca76d961e0e6a6748975ad72324830070a00e6935bcdc0d731890",
+   "lines": 325,
+   "url": "https://github.com/npvoid/neural_heterogeneity/blob/ddddbccc6247317b228cce060ba52305aaacd0a8/SuGD_code/data_gen.py"
+  },
+  "K4.py": {
+   "path": "SuGD_code/layers.py",
+   "sha256": "e1c2670aa8d8d77d6f1909372c90e8d6e4b39ae1366ac209be1f7045265657c8",
+   "clean": "4c9b2ac9d97fa19bc9e79b9193aaa199627c8c5cf4b2edbd47c071d88cf0e62e",
+   "lines": 244,
+   "url": "https://github.com/npvoid/neural_heterogeneity/blob/ddddbccc6247317b228cce060ba52305aaacd0a8/SuGD_code/layers.py"
+  },
+  "K5.py": {
+   "path": "SuGD_code/main.py",
+   "sha256": "f38354b2809b018dae3ea78f79c05c450dee0fae27e727eccaa2b6533abd8f4b",
+   "clean": "7ff03d89b3b44c4d8a00fab1e92fc2f342c0a40dd1c27452f37b32e44927751a",
+   "lines": 306,
+   "url": "https://github.com/npvoid/neural_heterogeneity/blob/ddddbccc6247317b228cce060ba52305aaacd0a8/SuGD_code/main.py"
+  },
+  "K6.py": {
+   "path": "SuGD_code/model.py",
+   "sha256": "1028bc98fc97f4be9a4a9084ae7c016ba783fe2b3dc3875a0ad58064f3934491",
+   "clean": "fbab3b099423f8c7fe8b200813b6f16ba184813e388abb25ff6071cbc58c94d9",
+   "lines": 74,
+   "url": "https://github.com/npvoid/neural_heterogeneity/blob/ddddbccc6247317b228cce060ba52305aaacd0a8/SuGD_code/model.py"
+  },
+  "K7.py": {
+   "path": "SuGD_code/reg_loss.py",
+   "sha256": "97e036c3f422e9ee532b110607b455053fc41907299fb619e54ebe3ba3ff638c",
+   "clean": "14e32c65e8ddf9078f06bccf3503c68839f936a069ebc2c955bd37a3e2bee8b4",
+   "lines": 52,
+   "url": "https://github.com/npvoid/neural_heterogeneity/blob/ddddbccc6247317b228cce060ba52305aaacd0a8/SuGD_code/reg_loss.py"
+  },
+  "K8.py": {
+   "path": "SuGD_code/results_timescale.py",
+   "sha256": "b1d775bde06806cad168894b77e7968ace9cc6b93f8cf3c3631a0a50634a37d8",
+   "clean": "a01cc216aead1a7b4cd6cf70906e92105e7b2c09d1a89b78cee924fecbd6aa60",
+   "lines": 277,
+   "url": "https://github.com/npvoid/neural_heterogeneity/blob/ddddbccc6247317b228cce060ba52305aaacd0a8/SuGD_code/results_timescale.py"
+  }
+ },
+ "pictures": {
+  "A": {
+   "n": 3,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8490404.1/41467_2021_26022_Fig3_HTML.jpg",
+   "source_sha256": "0700589780ffa76e4e6b0e43cc50ab4a4341a879765d387828fba0dffa51e460",
+   "png_sha256": "fffded35cb1305d2ca2d0b75668d95729c4201759450f871b81dc18e47d91364",
+   "size": [
+    800,
+    526
+   ]
+  }
+ },
+ "locked_records": {
+  "GAM": {
+   "sha256": "b460c9021192408adcd428e01bc1d6dda6881da0aa23c4f6055d103795e02e73",
+   "region": {
+    "file": "inputs/GAM.png",
+    "source": "inputs/source-A.png",
+    "xyxy": [
+     311,
+     141,
+     510,
+     230
+    ],
+    "locator": "A",
+    "context": "Panel C, lower left. Gamma raster, all visible neurons and times. Original lower time axis in seconds registered separately. A population reference only, unrelated to the worked calculation.",
+    "source_sha256": "fffded35cb1305d2ca2d0b75668d95729c4201759450f871b81dc18e47d91364",
+    "file_sha256": "b460c9021192408adcd428e01bc1d6dda6881da0aa23c4f6055d103795e02e73"
+   }
+  },
+  "HOM": {
+   "sha256": "61a8074a94894384f9dde2941bccfdfd25684e2f66caf8a4b17a158c57961ed2",
+   "region": {
+    "file": "inputs/HOM.png",
+    "source": "inputs/source-A.png",
+    "xyxy": [
+     311,
+     26,
+     510,
+     115
+    ],
+    "locator": "A",
+    "context": "Panel C, upper left. Homogeneous raster, all visible neurons and times. Original axis ticks registered separately. A population reference only, unrelated to the worked calculation.",
+    "source_sha256": "fffded35cb1305d2ca2d0b75668d95729c4201759450f871b81dc18e47d91364",
+    "file_sha256": "61a8074a94894384f9dde2941bccfdfd25684e2f66caf8a4b17a158c57961ed2"
+   }
+  }
+ },
+ "article": {
+  "pmcid": "PMC8490404",
+  "title": "Neural heterogeneity promotes robust learning.",
+  "doi": "10.1038/s41467-021-26022-3",
+  "journalTitle": "Nat Commun",
+  "pubYear": "2021",
+  "isOpenAccess": "Y"
+ },
+ "repo": "https://github.com/npvoid/neural_heterogeneity/tree/ddddbccc6247317b228cce060ba52305aaacd0a8",
+ "originals": [
+  {
+   "label": "Fig. 1",
+   "url": "https://www.nature.com/articles/s41467-021-26022-3/figures/1",
+   "sha256": "5ba6ee4a9795f04ff812ca41697d79b64cccbe61a78d7110f4db9c8179930457"
+  }
+ ]
+}

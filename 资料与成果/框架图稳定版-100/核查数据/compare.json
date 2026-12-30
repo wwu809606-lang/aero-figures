@@ -1,0 +1,122 @@
+{
+ "E": {
+  "page": 2,
+  "topic": "WaveCastNet",
+  "delivered_pdf": "e0fd890fe6a69e94bb1b51f0d3d9b325746905c5f2fed57f560f8b97fbce7fd3",
+  "delivered_pptx": "802f4f5d4dbf8ae0f8632a0333400bc2ea9ce605f9978b54b2b7cecfacc16898",
+  "rendered_rgb": "2819569e8c2077109ba8020af3699bcf6b200b03b674c935725c5dd2a338a74c",
+  "rendered_text_runs": 70,
+  "media_checked": true,
+  "render_manifest": "fb66b2124c3ffbe24e1c310b4f1576fcf0f5e15b0cf577293169dd6baf8fdeda"
+ },
+ "Z": {
+  "page": 3,
+  "topic": "GenCast",
+  "delivered_pdf": "bdfc49bfc6ba6cbbd07a8028e57e1d6cfed845f6689390f714269d92ce25c106",
+  "delivered_pptx": "e579205d0ff4b94568fc16086adc21342dd4db88c41b1407bbf14dcaf022a138",
+  "rendered_rgb": "c939bb342be51b742a66e5f36dcd591bdb48e4569f273ca415cd89a0b9d4bf25",
+  "rendered_text_runs": 47,
+  "media_checked": true,
+  "render_manifest": "c7a548c2fd6431ee6b0c19083015da2460c373582ed20151523a74cf49d0578a"
+ },
+ "Q01": {
+  "page": 4,
+  "topic": "城市出行流量",
+  "delivered_pdf": "48b4b34291ff922b355d191674105db975da2d250b77f6469f6888651b12f411",
+  "delivered_pptx": "70b776bfe0acd3e60b36cbf54d7af4c368cd6915601808c78b41c0e0e6e627cb",
+  "rendered_rgb": "50e0edbf13ffc5ef0db3ddeb1880b7566d46338e57041f976896b99a3350d138",
+  "rendered_text_runs": 50,
+  "media_checked": true,
+  "render_manifest": "fb91ba2d9955019be0be6f15bd1604a19c09d4d20ce9f6669a27f7a7fabb63ff"
+ },
+ "Q16": {
+  "page": 5,
+  "topic": "冰川边界识别",
+  "delivered_pdf": "62e2f8b20b72d887d42fcb2f6c78a466356ebfec43c858899f5cac36dbf40286",
+  "delivered_pptx": "82e58c0814eeb900d174e36b75bfb3f89d1a0a69a09db49503f92ba736018b13",
+  "rendered_rgb": "32fc71715a8c8e055714e7ebf71aa3dba822de49aee804bb5fb593275d2811b4",
+  "rendered_text_runs": 44,
+  "media_checked": true,
+  "render_manifest": "2de05c2cd80ba68f694fd1d19c19ddf5132acf4c81bcd4d4eb3fdcbe1ef7450f"
+ },
+ "Q23": {
+  "page": 6,
+  "topic": "湍流场重建",
+  "delivered_pdf": "217482c5003b4736fb690243a2c7b3a6b6a9382e1445006d7d765985e2b5fcff",
+  "delivered_pptx": "16cc64dd0e95703c9c6af234d4bef6d8213537357d6c71834e8d7c4b8d1ee6bb",
+  "rendered_rgb": "5eae2932be31880771ed9e996f78126027b92365c6ce26c151c216a1bc17382d",
+  "rendered_text_runs": 30,
+  "media_checked": true,
+  "render_manifest": "663565d90aa14f351bc1e05576c42f4e0f4a00b7204ee7e2eba025b912ac1a27"
+ },
+ "Q29": {
+  "page": 7,
+  "topic": "持续学习与记忆回放",
+  "delivered_pdf": "245cf370764a4f9704c38f0a411d4db77fa3b23c85a9a8b13a93d432cd3835d4",
+  "delivered_pptx": "d3b1acfc7c7e16e4b7ccb7ab0691f1234ca73da9431c367b057efb0583ab3ff5",
+  "rendered_rgb": "a1b8e7ea4fbf14120daa494d16f89f92769f0c4a3b3e8f8da5c42811d470a2c1",
+  "rendered_text_runs": 51,
+  "media_checked": true,
+  "render_manifest": "8735bab37924eba7001f7ea59401fc21e056c7f0d53dbe601e29e4d6665895e5"
+ },
+ "Q32": {
+  "page": 8,
+  "topic": "热带气旋预报",
+  "delivered_pdf": "8f898ebd6e2d56e15de81f3415251e6b7e25a80ade5c2823c0a6afb71c5620ec",
+  "delivered_pptx": "134c6c492e5ef4363005ebbfd0803beefd37c1b4f46dae0d93c32fb102423177",
+  "rendered_rgb": "e1bc5ab2228c9ea296a1c16b6ecfc13b356eb2c3257f39f577805f367c8a5f01",
+  "rendered_text_runs": 49,
+  "media_checked": true,
+  "render_manifest": "6212dc7d8e911f263949a8a5042ec6aecb94363acc01ebf7b6719f4c703cf324"
+ },
+ "Q37": {
+  "page": 9,
+  "topic": "地震动生成",
+  "delivered_pdf": "fc6ccde2cef8d5d5177e8e9cecf317d89c5021bed05099f650950e35b028d2d3",
+  "delivered_pptx": "debae1665a51eb476c29a7515f150aa3d0ca485606a591b20fda5971a02bcc05",
+  "rendered_rgb": "1521d75e6a0ae96e93fe8bb422ffd97bc3e9bcbe2f6170b58210166f361817cf",
+  "rendered_text_runs": 69,
+  "media_checked": true,
+  "render_manifest": "6dabfb5c44fa3d84e902a70aa6c715d09713569e94fbb7eebae2fc9dc431ce3a"
+ },
+ "Q39": {
+  "page": 10,
+  "topic": "神经元异质性",
+  "delivered_pdf": "e207eef17c2ec1115e3dec2e3537a0eb5d4aa8e6b9eeac7ab8729126450503a3",
+  "delivered_pptx": "acaae9d7135d342f2432994db3bc38cbe8cc7a77c17b15f4122e752e5138c71e",
+  "rendered_rgb": "401cd19dddc5393318cfaf0fdcb3372ec99cc660e780ec958d281729c0d47e5f",
+  "rendered_text_runs": 84,
+  "media_checked": true,
+  "render_manifest": "42d89cb2f16ece4de99a18ff7a52c438f63cd1ba651a3abeec7cd138123aec07"
+ },
+ "Q41": {
+  "page": 11,
+  "topic": "全息增强现实",
+  "delivered_pdf": "bf139d5fdcc011ae38b66e07bac702cbad6ff22f30a9992331bd98ac4bcd3d77",
+  "delivered_pptx": "3c9aeed3f8c3556f531131d10fb450cc2c4d502b59508d8cc10bf8ed7578d051",
+  "rendered_rgb": "40148598399a8417fbbbfc1a48c6eccb4a3cde5f60d43924b00efdf063d88bca",
+  "rendered_text_runs": 39,
+  "media_checked": true,
+  "render_manifest": "2c8cf1c28471177e0939b77d75a39ed6e90c11f1270ec4768bce528554c08ced"
+ },
+ "Q48": {
+  "page": 12,
+  "topic": "光场显微成像",
+  "delivered_pdf": "93edcd84a115bbe2d62f379d98d970d108ee519c7309f7c0232a6491d0708b4f",
+  "delivered_pptx": "80315db6fc4aaa76c42a82c3098fde9c57ba2af3e46029d01277434eea15580f",
+  "rendered_rgb": "28f61058b031f7015c5c1c8e583f9a8d69911183b0756566c2b3d6e9af5ce6b4",
+  "rendered_text_runs": 52,
+  "media_checked": true,
+  "render_manifest": "fcf110c06dbade6affc8c6e4564ead85e444c8b3450185a308dbb392eb43c9d7"
+ },
+ "Q22": {
+  "page": 13,
+  "topic": "物理约束网络结构搜索",
+  "delivered_pdf": "d869727ae0fa4a869f0beba55d170d2b862d1f49120501c71589c8177088eda6",
+  "delivered_pptx": "1dfb55eeffa95329ffccf1dbc9f66351eab8281bf20351214c0b98a68836d909",
+  "rendered_rgb": "0d48da0df309a5818b718c30f7c6221b09a417b2b2c461f34d83a29b51bde85e",
+  "rendered_text_runs": 53,
+  "media_checked": true,
+  "render_manifest": "74beb7bfed958404b775ce1e3fce2da55534432d2fe3e6f3b67e770d8d9d17bd"
+ }
+}

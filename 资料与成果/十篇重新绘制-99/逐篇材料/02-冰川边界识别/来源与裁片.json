@@ -1,0 +1,192 @@
+{
+ "revision": "8c4eead670ef64764f8db2708bba3c8bbbfc67bb",
+ "sources": {
+  "K1.py": {
+   "path": "compile_features.py",
+   "sha256": "38af9b52434d0f6c3ac2d59fa76e0cacc6cc3b2e97758b87253156a31f9a2f90",
+   "clean": "790a72db30714d4d84dd2a69faee631f8e62e4565a8f29c0fba012fab126f8a6",
+   "lines": 90,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/compile_features.py"
+  },
+  "K2.py": {
+   "path": "configs/config.py",
+   "sha256": "1d7c8ef0f4d41d33da25c37c4b430b3ac69b7d2faa7a78879099caa06462fe65",
+   "clean": "f148aa4e2262ed49b5862963905de6fb90218598aa108113e42945d4777f492d",
+   "lines": 5,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/configs/config.py"
+  },
+  "K3.py": {
+   "path": "configs/data.py",
+   "sha256": "08665f17240696f24999929263df4274f426cf1810425e5a896d9b96ca830fb6",
+   "clean": "a98333d3a63828b1d778cc44be5ddf9da2579cdd4057c309503bfcebedb42c65",
+   "lines": 20,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/configs/data.py"
+  },
+  "K4.py": {
+   "path": "configs/finetuning.py",
+   "sha256": "03881ebc6cd887dea9a5d44d6e47e7bd440835fe541efe526851bd5a195044e3",
+   "clean": "ad43b90d306f8d04307c826f47fade68ea16a80ecba308080a725b0694e7d9d7",
+   "lines": 13,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/configs/finetuning.py"
+  },
+  "K5.py": {
+   "path": "configs/models/deeplab.py",
+   "sha256": "f6f6e6c69586fccc3616d46dd60f9fddfeec53c3201e178fe66cb8b4b88550dc",
+   "clean": "388f9e2cb3e7e0c14c82a1b556fccd161eb82967150199929b099868a43a1743",
+   "lines": 7,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/configs/models/deeplab.py"
+  },
+  "K6.py": {
+   "path": "configs/models/glavitu.py",
+   "sha256": "bb361e04a3bc783b3e1d9ed8a2fb172a70c31a2fe430f2ff63eae037f81cc236",
+   "clean": "047ce2dc8f3030dcb7754f99ef45bc2e2893762d6f94344f9847096fb4ed7747",
+   "lines": 9,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/configs/models/glavitu.py"
+  },
+  "K7.py": {
+   "path": "configs/training.py",
+   "sha256": "22c3b6ba0e7c57a9619f4744c3280262973d0f1e541211cb6ed7f8c3ff3f3004",
+   "clean": "4e53b5bbb290f0fb9ede72d5266ebf4e59ee0ab7d6383f8e494d5db6eb2fa48e",
+   "lines": 25,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/configs/training.py"
+  },
+  "K8.py": {
+   "path": "dataloaders/dataloaders.py",
+   "sha256": "31773c64bcddde0d65f22f246b7885c897cc1a970a0a056740927b8f6a9de47f",
+   "clean": "075bc54cf3f4fa39293d68fb9efd5fca0c0805bf4cfddff37f2ba2525a1fe4ec",
+   "lines": 81,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/dataloaders/dataloaders.py"
+  },
+  "K9.py": {
+   "path": "dataloaders/transformations/transformations.py",
+   "sha256": "a24a38486d83939c1b6a9bd56a34f635051d2ebecf27df1552f462b1d817f040",
+   "clean": "8f228d48b40bbdd93b3670b4749718544e06cb330a86b800afe58e68fc8d7298",
+   "lines": 142,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/dataloaders/transformations/transformations.py"
+  },
+  "K10.py": {
+   "path": "deploy.py",
+   "sha256": "1d1490aec52dcccce40221519087f10695bbb568e2974ed620216a7da32a5bdf",
+   "clean": "00e9de5749df9a2e8a1bbbf4203105208c911debfb131ed4a415493f9fc08355",
+   "lines": 191,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/deploy.py"
+  },
+  "K11.py": {
+   "path": "layers/general/layers.py",
+   "sha256": "f42ae689b308bd1fdc2a9511aa18edbc8bc5ea02bb3ff67eb11859110f7382f8",
+   "clean": "e195a3c052a5cb413d8a0ec72708e6eb4b95c2fe446a0fb58688f25f5bd85d29",
+   "lines": 189,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/layers/general/layers.py"
+  },
+  "K12.py": {
+   "path": "layers/general/resnest.py",
+   "sha256": "c38d4c4983ab1058e1619c2f056a88dbfdbc40800aafb2f35853fc8010270a65",
+   "clean": "7d200d974bf821c4132ed32bcb14df54974db5684f381d6088237eee3fa2a55d",
+   "lines": 55,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/layers/general/resnest.py"
+  },
+  "K13.py": {
+   "path": "layers/transformers/layers.py",
+   "sha256": "017e618a4098605d2830d0919e86063e9ab655398a6c017dfbce9bccb33224fe",
+   "clean": "12b77acbb7002e9a115967f0f850fed6143f9b7549739fedc4346ac5fa4e1be0",
+   "lines": 80,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/layers/transformers/layers.py"
+  },
+  "K14.py": {
+   "path": "losses/losses.py",
+   "sha256": "d5b4882f52e7ee7ba2a32712fdb7e7f776c66bec767aad3e2ad348fb5747a6b5",
+   "clean": "ca522783922c73a0fe8622a6887c97bf47d8bf7d58b61d7a8b70fe2652bbf129",
+   "lines": 69,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/losses/losses.py"
+  },
+  "K15.py": {
+   "path": "models/mapping/glavitu.py",
+   "sha256": "180becd0bb9a2d6e2a8b4e56f203ef241dd23bec46626f4974792fe9f99ec765",
+   "clean": "dc702d01fb093f3203bf4f0ef1764e1e5876572dfa7cb95a949212b4277adc87",
+   "lines": 31,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/models/mapping/glavitu.py"
+  },
+  "K16.py": {
+   "path": "models/misc/resnest.py",
+   "sha256": "d4418c1458cab97c3f538ab88eecf44f660f8f2053f6f37d5c361da1a48e87c3",
+   "clean": "0eefb746a9a0926460b44dd790869b9ff4ce3dc13f9e6a31f3d2ca50d2427504",
+   "lines": 27,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/models/misc/resnest.py"
+  },
+  "K17.py": {
+   "path": "models/misc/vit.py",
+   "sha256": "96c07ff3e450f62063c5430b2bae9e4e866faa043ef3c657cae0aaeaf5b8781c",
+   "clean": "8ac7a276a32ce931e905dc5a60560d871cb676b3e48da0b6eb7ce9e52e15165b",
+   "lines": 41,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/models/misc/vit.py"
+  },
+  "K18.py": {
+   "path": "predict.py",
+   "sha256": "abecd21c54c6279069f149764374e6bdd02f98a9c60f098265d30f829653acd3",
+   "clean": "d764a2ee8755a4588b2ae54d8638d65782aebc4011205d78e1cdbd1deff0866a",
+   "lines": 117,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/predict.py"
+  },
+  "K19.py": {
+   "path": "train.py",
+   "sha256": "11823ad955e33bb318506dd398de19d3bfeb5a3d7a23701adbb12e75733bccd1",
+   "clean": "375b533b8e70050188705b759c73bfad2375039b3f22979230a371f25aff48a3",
+   "lines": 28,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/train.py"
+  },
+  "K20.py": {
+   "path": "tta/tta.py",
+   "sha256": "bd378df97e22c7ccc082ee92377144286e14bd270176ff48df6d2e66a6d404b9",
+   "clean": "b0bad84385ba3bca449e3f92a4b87e95d497fbc628cea8d48a89183955fe8643",
+   "lines": 83,
+   "url": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/blob/8c4eead670ef64764f8db2708bba3c8bbbfc67bb/tta/tta.py"
+  }
+ },
+ "pictures": {
+  "A": {
+   "n": 2,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11695715.1/41467_2024_54956_Fig2_HTML.jpg",
+   "source_sha256": "39928cf92fe9c455bcd67467252b78757e3284ef9e7c22625120de0dd821b80f",
+   "png_sha256": "e2b104de4e209b492d164c7212d6730a60e6abf09844c9288b541c88309cde45",
+   "size": [
+    790,
+    542
+   ]
+  }
+ },
+ "locked_records": {
+  "TIP": {
+   "sha256": "6a16b2b0c43b457159d074756ef47a3491b90cc49c1c57ce630d878683a342aa",
+   "region": {
+    "file": "inputs/TIP.png",
+    "source": "inputs/source-A.png",
+    "xyxy": [
+     385,
+     15,
+     545,
+     75
+    ],
+    "locator": "A",
+    "context": "Upper tongue of A(b), including the entry, bend and separation of predicted and reference margins. The common five-item legend is transcribed. The red band belongs to that comparison only.",
+    "source_sha256": "e2b104de4e209b492d164c7212d6730a60e6abf09844c9288b541c88309cde45",
+    "file_sha256": "6a16b2b0c43b457159d074756ef47a3491b90cc49c1c57ce630d878683a342aa"
+   }
+  }
+ },
+ "article": {
+  "pmcid": "PMC11695715",
+  "title": "Globally scalable glacier mapping by deep learning matches expert delineation accuracy.",
+  "doi": "10.1038/s41467-024-54956-x",
+  "journalTitle": "Nat Commun",
+  "pubYear": "2025",
+  "isOpenAccess": "Y"
+ },
+ "repo": "https://github.com/konstantin-a-maslov/scalable_glacier_mapping/tree/8c4eead670ef64764f8db2708bba3c8bbbfc67bb",
+ "originals": [
+  {
+   "label": "Supplementary Fig. 10",
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11695715.1/41467_2024_54956_MOESM1_ESM.pdf#page=7",
+   "sha256": "3c0519a2558596d4df916e649809de5be256bcbea49c088959258db5c2bdad67"
+  }
+ ]
+}

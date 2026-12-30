@@ -1,0 +1,148 @@
+{
+ "revision": "54a98cbc86632a66b1fc44b443ea693ab598f83f",
+ "sources": {
+  "K1.py": {
+   "path": "generate_points.py",
+   "sha256": "aedb44bd7a25a0e396fc6c2009d5f168d35e78baf4f037aaefc4eef47e455ddb",
+   "clean": "86e1abc8292278be28b3b941f037d561d5330561024be208070fe8c6b96942bc",
+   "lines": 206,
+   "url": "https://github.com/paulpuren/cgm-gm/blob/54a98cbc86632a66b1fc44b443ea693ab598f83f/generate_points.py"
+  },
+  "K2.py": {
+   "path": "get_data.py",
+   "sha256": "bebb5f9192affbcfea4cc000d2ba216bf3d0b2e6c70bff32778e77c28d676c9e",
+   "clean": "cd6f40eea5b8d708833d44ebdcd277b5af9d78661eec57976b7cdc93f6450b63",
+   "lines": 111,
+   "url": "https://github.com/paulpuren/cgm-gm/blob/54a98cbc86632a66b1fc44b443ea693ab598f83f/get_data.py"
+  },
+  "K3.py": {
+   "path": "model/dvae.py",
+   "sha256": "01057ece635cf932883165195d87d1dbd751866d90361a0144f41523d1a1fcc8",
+   "clean": "5f1850c0dd2ba67182cf5d0ac8ed4324224fd187bbd6af98f41e2621cd489869",
+   "lines": 137,
+   "url": "https://github.com/paulpuren/cgm-gm/blob/54a98cbc86632a66b1fc44b443ea693ab598f83f/model/dvae.py"
+  },
+  "K4.py": {
+   "path": "model/losses.py",
+   "sha256": "41b4d436d9c2eec2c4b21cade623c3045eadb908ad6ed1072586052bb1473a3e",
+   "clean": "37b3a5ab456aaa78cbd32301a189a62ee45dd507b9fc4db246d4c42fb43a8209",
+   "lines": 35,
+   "url": "https://github.com/paulpuren/cgm-gm/blob/54a98cbc86632a66b1fc44b443ea693ab598f83f/model/losses.py"
+  },
+  "K5.py": {
+   "path": "test_best_model.py",
+   "sha256": "4f5076f40672f2b97dc8ad0413b35045ee7531469b96a3547a5bbf8995e7e0ee",
+   "clean": "a95cfd39fa323fdc8b906ae1a19fc6b8d467444ce645312f30e437c122c67fc3",
+   "lines": 223,
+   "url": "https://github.com/paulpuren/cgm-gm/blob/54a98cbc86632a66b1fc44b443ea693ab598f83f/test_best_model.py"
+  },
+  "K6.py": {
+   "path": "train_hyperopt.py",
+   "sha256": "088c5484a591ebef60f67b79ac506b3b07cfbd862121a2e8930ba3f66491104b",
+   "clean": "67d311fe50eb34dbe10036851028b99a352f064ad813c783b81653745a987a81",
+   "lines": 281,
+   "url": "https://github.com/paulpuren/cgm-gm/blob/54a98cbc86632a66b1fc44b443ea693ab598f83f/train_hyperopt.py"
+  },
+  "K7.py": {
+   "path": "utils/utils.py",
+   "sha256": "f4f82db6ab2c440f24d5dabf27b7d9ed02bebfa7a95c18fdd23da2d2011009cc",
+   "clean": "d6cb26bc5ffcbd1ce5bc60943f1a1c72cfa86de35e24a3344702ecd3065beba8",
+   "lines": 143,
+   "url": "https://github.com/paulpuren/cgm-gm/blob/54a98cbc86632a66b1fc44b443ea693ab598f83f/utils/utils.py"
+  }
+ },
+ "pictures": {
+  "A": {
+   "n": 5,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13136394.1/41467_2026_70719_Fig5_HTML.jpg",
+   "source_sha256": "28d97964ed640c0d54ea5604a93784be544db1f6fad5f7d00b130766c89cb335",
+   "png_sha256": "b2a0e7371591be29c6a2a862183995ef6ff58bca30512e5fe118401fddf2377f",
+   "size": [
+    666,
+    396
+   ]
+  },
+  "B": {
+   "n": 2,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13136394.1/41467_2026_70719_Fig2_HTML.jpg",
+   "source_sha256": "e6dc457f88b32cd9e56bd07603e7fb1f9b48f36851fdbfcaf6a0b7750b085e1d",
+   "png_sha256": "21edf2599ab4b5486be01b763de2d23995d868248a31cca3fe9e1d2dda68a15a",
+   "size": [
+    800,
+    594
+   ]
+  },
+  "C": {
+   "n": 3,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13136394.1/41467_2026_70719_Fig3_HTML.jpg",
+   "source_sha256": "0e5daed53ac51e1f5d71c5b03a8a195d24fabf8e4771801b445f69384dd8d6ef",
+   "png_sha256": "8969634bb266fa98f19e5c0257a0ffc7354e7fb6cd99b90b5dde52442a7427ef",
+   "size": [
+    800,
+    754
+   ]
+  },
+  "D": {
+   "n": 4,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13136394.1/41467_2026_70719_Fig4_HTML.jpg",
+   "source_sha256": "5a12d58f63247339bf8398a19f460593224a31bebae5abe04ce4ed0470f0849d",
+   "png_sha256": "43f83423dba31f10fc916df441eea4c905b5aeeb249404012a9fff3a696c9bef",
+   "size": [
+    799,
+    918
+   ]
+  }
+ },
+ "locked_records": {
+  "KEY": {
+   "sha256": "c83e5ca50840bb3e2d6b2940a3853dc69d8bdb216e0ac82f97d13b21e351fe5c",
+   "region": {
+    "file": "inputs/KEY.png",
+    "source": "inputs/source-B.png",
+    "xyxy": [
+     754,
+     68,
+     766,
+     261
+    ],
+    "locator": "B",
+    "context": "Panel c and its neighbours share this ln FAS bar. Tick positions at parent rows 101, 164.5 and 227.5 carry -8, -10 and -12. See B.png for printed key.",
+    "source_sha256": "21edf2599ab4b5486be01b763de2d23995d868248a31cca3fe9e1d2dda68a15a",
+    "file_sha256": "c83e5ca50840bb3e2d6b2940a3853dc69d8bdb216e0ac82f97d13b21e351fe5c"
+   }
+  },
+  "MAP": {
+   "sha256": "59b1655bef887d574e3fd9a5b056bb9a6690aac55942fc0deb7b292043423180",
+   "region": {
+    "file": "inputs/MAP.png",
+    "source": "inputs/source-B.png",
+    "xyxy": [
+     544,
+     30,
+     730,
+     296
+    ],
+    "locator": "B",
+    "context": "Panel c. CGM-GM spatial reference, full field with original border, stars, triangles and contours. The shared scale is KEY. Longitude anchors and heading are reset in type. No frequency or run is inferred.",
+    "source_sha256": "21edf2599ab4b5486be01b763de2d23995d868248a31cca3fe9e1d2dda68a15a",
+    "file_sha256": "59b1655bef887d574e3fd9a5b056bb9a6690aac55942fc0deb7b292043423180"
+   }
+  }
+ },
+ "article": {
+  "pmcid": "PMC13136394",
+  "title": "Learning earthquake ground motions via conditional generative modeling.",
+  "doi": "10.1038/s41467-026-70719-2",
+  "journalTitle": "Nat Commun",
+  "pubYear": "2026",
+  "isOpenAccess": "Y"
+ },
+ "repo": "https://github.com/paulpuren/cgm-gm/tree/54a98cbc86632a66b1fc44b443ea693ab598f83f",
+ "originals": [
+  {
+   "label": "Fig. 1",
+   "url": "https://www.nature.com/articles/s41467-026-70719-2/figures/1",
+   "sha256": "c8db517a399a357723920de6eaf01a777a2e90c67b02320767a2b6c7d4fd0f66"
+  }
+ ]
+}

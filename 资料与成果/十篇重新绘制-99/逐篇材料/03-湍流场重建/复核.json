@@ -1,0 +1,65 @@
+{
+ "id": "Q23",
+ "originals": {
+  "T03-read": {
+   "verdict": "PASS",
+   "story": "神经场将潜在编码解码为流场，只在有观测的区域计算预测误差，再用误差梯度反复修正反向扩散的结果，最终补全缺失区域的流场。",
+   "issues": "无实质问题，红圈标出同一位置的预测差异，误差修正与迭代回路清晰，左侧可按同一色标比较修复前后的流场。",
+   "repair": ""
+  },
+  "T03-science": {
+   "verdict": "PASS",
+   "story": "在图示的掩膜后验采样中，神经场将去噪估计与空间坐标解码为流场，仅在有观测处计算误差范数，再用该范数对当前潜变量的梯度修正反向扩散候选值。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "final": {
+  "read": {
+   "verdict": "PASS",
+   "story": "神经场将潜在编码解码为流场，只在有观测的区域计算预测误差，再用误差梯度反复修正反向扩散的结果，最终补全缺失区域的流场。",
+   "issues": "无实质问题，红圈标出同一位置的预测差异，误差修正与迭代回路清晰，左侧可按同一色标比较修复前后的流场。",
+   "repair": ""
+  },
+  "science": {
+   "verdict": "PASS",
+   "story": "在图示的掩膜后验采样中，神经场将去噪估计与空间坐标解码为流场，仅在有观测处计算误差范数，再用该范数对当前潜变量的梯度修正反向扩散候选值。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "checks": {
+  "time": 1798559081.168465,
+  "k": "Q23",
+  "n": "7",
+  "id": "01a2c269-1bd2-7f20-92f4-af404b49696a",
+  "actual": {
+   "record": "rollout-2026-12-29T23-26-38-01a2c269-1bd2-7f20-92f4-af404b49696a.jsonl",
+   "model": "gpt-6.3-astra",
+   "turns": 2,
+   "efforts": [
+    "persistent"
+   ]
+  },
+  "final_seen": true,
+  "author_audit": "e9b4e565b040c1bc566d428c72c7b966a4c27fcc8774972879bb343a3b32af8c",
+  "labels": 30,
+  "native": 230,
+  "images": 3,
+  "matched": [
+   "FILLED",
+   "HOLE",
+   "KEY"
+  ],
+  "dimensions_mm": [
+   178.0,
+   96.83
+  ],
+  "no_title": true,
+  "shape_texts": 30,
+  "inspect": [],
+  "pdf": "217482c5003b4736fb690243a2c7b3a6b6a9382e1445006d7d765985e2b5fcff",
+  "pptx": "f12ced153c6c6ce03c1bbc205f06736a084aa4e5da8ad78dc615d682d0419077"
+ },
+ "verified_previews": true
+}

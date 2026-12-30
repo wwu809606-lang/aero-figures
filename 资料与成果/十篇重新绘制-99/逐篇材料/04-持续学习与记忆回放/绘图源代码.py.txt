@@ -1,0 +1,196 @@
+mechanism = "For class-incremental training with class gates, the fixed copy of a single learner samples a hidden feature for an earlier class, then classifies that feature to supply a soft target. The live learner trains on this pair and on a labelled new image after fixed convolutions. A task-end copy serves the next task. In the conventional alternative the classifier learns from replayed pixels and a hard target. The separate generator learns from the replayed pixels alone."
+regions = {"DIGITS":["B",[557,563,678,602],"B panel c, right grid, row 3 columns 2 to 4. Task-IL reference linked to the 1,000-unit VAE setting by the arrow from B-b left. Pixel appearance only. No assigned class labels, lineage to a run, image-to-feature correspondence or BI-R output is implied."]}
+ink="#17272E"
+edge="#5C7178"
+hair="#9BAEB1"
+mist="#F3F6F6"
+warm=["#FFF8EB","#FAE5BE","#F3C582","#DE8839","#A34818","#73330C"]
+cool=["#F0F8F8","#D4EBEC","#93CBCD","#479EAA","#086575","#093F51"]
+ash=["#FAFBFB","#E8EEEF","#C5D1D4","#899DA3","#4D656D","#2C4049"]
+
+# Primitives in thousandths of final plate width.
+def b(x,y,w,h,f="none",s=edge,t=1.2):
+    return ["box",x,y,w,h,f,s,t]
+def e(x,y,r,f,s="none",t=0,ry=None):
+    return ["oval",x,y,r,r if ry==None else ry,f,s,t]
+def p(d,f="none",s="none",t=0):
+    return ["path",f,s,t,d]
+def l(x,y,u,v,s=ink,t=1.35):
+    return ["line",x,y,u,v,s,t]
+def a(x,y,u,v):
+    return ["arrow",x,y,u,v]
+def c(x,y,w,txt,k=18,bold=False):
+    return ["label",x-w/2,y,w,txt,k,"center",bold]
+def lab(x,y,w,txt,k=18,bold=False):
+    return ["label",x,y,w,txt,k,"left",bold]
+def group(x,y,*items):
+    return ["group",x,y,list(items)]
+def g(x,y,items):
+    return ["group",x,y,items]
+def pts(seq,close=False):
+    return " ".join((["M","L"][min(i,1)]+" "+str(round(x,3))+" "+str(round(y,3))) for i,(x,y) in enumerate(seq))+(" Z" if close else "")
+def poly(seq,f="none",s=ink,t=1.4):
+    return p(pts(seq,True),f,s,t)
+def run(path):
+    m=[l(x,y,u,v,"black",2.2) for (x,y),(u,v) in zip(path[:-2],path[1:-1])]
+    return m+[a(*path[-2],*path[-1])]
+def sq(x,y,w,h,f,s="none",t=0):
+    return b(x,y,w,h,f,s,t)
+
+# Hand-drawn, native digit exemplars. The source crop is bound separately.
+def picture(x,y,sz,col,cipher):
+    d2="M 14 26 C 20 7 49 5 48 22 C 48 32 29 41 16 51 Q 29 48 50 50"
+    d5="M 46 11 Q 32 14 21 14 L 17 32 C 28 25 50 21 46 37 C 43 52 24 57 13 47"
+    return group(x-sz/2,y-sz/2,b(0,0,sz,sz,col[0],col[4],1.4),p(d2 if cipher==2 else d5,"none",col[5],5.2))
+def filters(x,y):
+    m=[]
+    for i in range(3):
+        xx=8+i*25
+        yy=3+i*6
+        s=46-4*i
+        q=[(xx,yy),(xx+13,yy+7),(xx+13,yy+7+s),(xx,yy+s)]
+        m+=[poly(q,ash[1+i%2],ash[4])]
+        for k in (1,2):
+            m+=[l(xx+k*13/3,yy+k*7/3,xx+k*13/3,yy+k*7/3+s,ash[3],1.1)]
+            m+=[l(xx,yy+k*s/3,xx+13,yy+k*s/3+7,ash[3],1.1)]
+    return g(x-39,y-30,m)
+def normal(x,y):
+    m=[(j*1.7,-42*math.exp(-0.5*(j/8)**2)) for j in range(-23,24)]
+    return group(x,y,poly(m+[ (39,0),(-39,0)],ash[1],ash[4]),l(-43,0,43,0),e(10,-32,4,ink))
+def decode(x,y,mask=True,sz=1):
+    m=[]
+    stages=[[(0,-13),(0,0),(0,13)],[(40,14*i) for i in range(-2,3)],[(80,14*i) for i in range(-3,4)]]
+    on=[[0,1,2],[0,3],[0,2,5]] if mask else [[0,1,2],[0,1,2,3,4],list(range(7))]
+    for index in range(2):
+        for j,(xx,yy) in enumerate(stages[index]):
+            for k,(u,v) in enumerate(stages[index+1]):
+                if j in on[index] and k in on[index+1]:
+                    m+=[l(xx*sz,yy*sz,u*sz,v*sz,warm[4] if mask else ash[3],1.45 if mask else .86)]
+    for index,nodes in enumerate(stages):
+        for j,(xx,yy) in enumerate(nodes):
+            xx*=sz
+            yy*=sz
+            r=sz*5
+            if j in on[index]:
+                m+=[e(xx,yy,r,(warm[3] if mask else ash[2]) if index>0 else "white",warm[5] if mask else ink,1.35)]
+            else:
+                m+=[e(xx,yy,r,ash[1],ash[3],1.25),l(xx-r*.61,yy+r*.61,xx+r*.61,yy-r*.61,ash[3],1.2)]
+    return g(x-40*sz,y,m)
+def probs(x,y,hard=False):
+    # Equal total height for the two schematic target distributions.
+    m=[]
+    for i,d in enumerate([7,5,4]):
+        u=23*(i-1)
+        h=([9,35,12] if not hard else [0,56,0])[i]
+        if h:m+=[b(u-6,-h,12,h,warm[4] if i==1 else warm[2],warm[5],1.05)]
+        m.append(c(u,2,22,str(d),17,i==1))
+    m.append(l(-35,0,35,0,ink,1.35))
+    return g(x,y,m)
+def target(x,y,col=cool,d="2",r=23):
+    return group(x,y,e(0,0,r,col[0],col[4],1.7),c(0,-17,40,d,28,True))
+def oldhead(x,y):
+    return group(x,y,poly([(0,-23),(20,-10),(20,10),(0,23)],ash[1],ash[4]),l(6,-16,6,16,ash[3],1.2),l(13,-11,13,11,ash[3],1.2))
+def braces(x,y,h):
+    return group(x,y,p("M -7 "+str(-h)+" L 0 "+str(-h)+" L 0 "+str(h)+" L -7 "+str(h),"none",ink,1.6))
+
+# Only the visible edges of the rear planes are inked. No rasterised hidden data.
+def smallmap(x,y,sz,col,mode):
+    plane=["01320","02000","13310","00331","12220"] if mode==0 else ["12310","00131","01320","03100","12332"]
+    d=sz/5
+    m=[]
+    for k in (2,1,0):
+        u=k*d
+        v=-u
+        for i in range(5):
+            for j in range(5):
+                if k and i>0 and j<4: continue
+                n=int(plane[i][j]) if not k else (i+2*j+k)%4
+                m+=[sq(u+j*d,v+i*d,d,d,col[n+1 if n else 0])]
+        for j in range(1,5):
+            m+=[l(u+j*d,v,u+j*d,v+(d if k else sz),"white",.74)]
+            m+=[l(u+(4*d if k else 0),v+j*d,u+sz,v+j*d,"white",.74)]
+        if k:
+            m+=[p(pts([(u,v+d),(u,v),(u+sz,v),(u+sz,v+sz),(u+4*d,v+sz)]),"none",col[5],1.18)]
+        else:
+            m+=[b(0,0,sz,sz,"none",col[5],1.18)]
+    return g(x-sz*.7,y-sz*.3,m)
+
+# Three example components. The marked z sits on the selected middle component.
+def gauss(x0,base):
+    m=[]
+    for j,(cx,ht,sd) in enumerate([(-39,42,13.25),(39,38,14.65),(0,60,9.3)]):
+        col=warm if j==2 else ash
+        curve=[((cx+sd*i/12),-ht*math.exp(-.5*(i/12)**2)) for i in range(-31,32)]
+        m+=[poly(curve+[(curve[-1][0],0),(curve[0][0],0)],col[2] if j==2 else col[1],col[4] if j==2 else col[3],1.4)]
+    m+=[l(-78,0,81,0,ink,1.45),l(6,0,6,-48.75,warm[5],1.45),e(6,-48.75,4.6,warm[5],"white",1.1)]
+    for pos,v in [(-39,"7"),(0,"5"),(39,"4")]:
+        m.append(c(pos,2,28,v,18,v=="5"))
+    return g(x0,base,m)
+def framepair(x,y,u,h):
+    return group(x,y,p(pts([(8,-h),(0,-h),(0,-9)]),"none",ink,1.65),p(pts([(0,9),(0,h),(8,h)]),"none",ink,1.65),braces(u-x,0,h))
+
+# Sources of the two training pairs, plus the task-boundary return.
+def learnpair():
+    m=[b(11,11,978,496),lab(27,19,365,"Brain-inspired replay (BI-R)",24,True),lab(27,49,392,"Class-incremental training (schematic)",18)]
+    m+=[c(664,18,570,"Copy the updated model after each task",18)]
+    m+=run([(834,81),(834,50),(493,50),(493,81)])
+    m+=[b(26,82,614,214),b(26,311,614,180),b(679,82,294,409)]
+    m+=[lab(42,94,502,"The frozen copy replays earlier classes",20,True),lab(42,320,216,"New class",20,True),lab(451,322,178,"No replay in task 1",17)]
+    m+=[gauss(117,239),a(131,190.25,216,190.25),c(174,163,84,"Sample z",17),decode(269,201),a(325,201,360,201),smallmap(406,201,48,warm,0)]
+    m+=run([(117,171),(117,149),(269,149),(269,167)])
+    m+=[c(192,124,184,"Class 5 sets the gates",17),framepair(344,201,621,49),a(448,201,466,201),oldhead(473,201),a(498,201,521,201),c(485,125,156,"Old classifier",17),probs(568,214)]
+    m+=[c(120,263,172,"Gaussian mixture",18),c(270,263,146,"Gated decoder",18),c(406,263,151,"Hidden features",18,True),c(566,263,123,"Soft target",18,True)]
+    m+=[picture(117,401,62,cool,2),a(161,401,213,401),filters(269,401),a(325,401,360,401),framepair(344,401,621,45),smallmap(406,401,48,cool,1),target(568,401,cool,"2",23),c(485,383,52,"+",27)]
+    m+=[c(117,457,142,"Input image",18),c(265,457,167,"Fixed convolution",18),c(405,457,150,"Hidden features",18,True),c(565,457,132,"Given label",18,True)]
+    return m
+
+# Shared autoencoder drawn once for each forward pass.
+def encode(x,y,col):
+    return group(x,y,poly([(0,-23),(24,-9),(24,9),(0,23)],col[1],col[4],1.4),l(7,-17,7,17,col[3],1.25),l(14,-13,14,13,col[3],1.25))
+def dec(x,y,col):
+    return group(x,y,poly([(0,-7),(23,-17),(23,17),(0,7)],col[1],col[4],1.4),l(9,-10,9,10,col[3],1.25),l(16,-13,16,13,col[3],1.25))
+def auto(x,y,col):
+    return group(x,y,encode(0,0,col),l(24,0,35,0,"black",2.2),l(35,-20,35,23,"black",2.2),e(35,0,2.6,"black"),a(35,-20,100,-20),e(35,23,4,col[4]),l(40,23,49,23,"black",2.2),dec(49,23,col),a(75,23,100,23))
+def update():
+    m=[c(826,94,277,"Train one model on both pairs",19,True),c(826,124,277,"Variational autoencoder",18)]
+    for y,col,verb in [(201,warm,"Match old scores"),(401,cool,"Predict the label")]:
+        m+=[a(627,y,691,y),auto(700,y,col),lab(807,y-32,160,verb,18,True),lab(807,y+12,160,"Reconstruct features",17)]
+    m+=[a(826,246,826,263),a(826,356,826,339),b(697,266,258,70,mist,edge,1.1),c(826,273,245,"Loss weights at task t",19,True),c(777,303,156,"Replay  (t − 1) / t",17),c(903,303,95,"New  1 / t",17),l(861,302,861,325,hair,1.15)]
+    m+=[c(826,453,277,"Both paths regularise the latent code",16)]
+    return m
+
+# Conventional generator and classifier use independent parameters.
+def ordinary(x,y):
+    return group(x,y,poly([(0,-15),(19,-7),(19,7),(0,15)],ash[1],ash[4],1.3),l(7,-11,7,11,ash[3],1.15),l(13,-9,13,9,ash[3],1.15))
+def standalone(x,y,isgen):
+    m=[ordinary(0,0),l(19,0,37,0,"black",1.8)]
+    if isgen:
+        m+=[e(28,0,3.4,ink),poly([(37,-7),(56,-15),(56,15),(37,7)],ash[1],ash[4],1.35),l(44,-9,44,9,ash[3],1.15),l(50,-11,50,11,ash[3],1.15)]
+    else:
+        m+=[l(37,-11,37,11,ash[5],1.3)]
+        for i,w in enumerate([9,18,6]):
+            m+=[sq(37,-10+i*8,w,4.5,ash[4])]
+    return g(x,y,m)
+
+# Aligned baseline. The short reference leader carries no transfer arrow.
+def sgr(y):
+    m=[b(11,0,978,242),lab(26,14,300,"Standard generative replay",22,True),lab(26,44,281,"The old classifier picks one label",18)]
+    m+=[b(318,11,655,69,"none",hair,1.1),["image","DIGITS",330,21,152,49],lab(503,19,451,"Pixel samples for reference",18,True),lab(503,46,458,"Task-incremental learning, 1,000 units per VAE hidden layer",17),l(406,80,406,108,edge,1.3)]
+    m+=[normal(117,170),a(136,138,218,138),decode(269,150,False,.94),a(325,150,360,150),framepair(344,150,621,42),picture(406,150,62,ash,5)]
+    m+=[a(448,150,466,150),oldhead(473,150),a(500,150,521,150),probs(568,166,True)]
+    m+=[c(117,207,169,"Normal prior",18),c(266,207,174,"Separate generator",18),c(407,207,139,"Pixels",18,True),c(568,207,134,"Hard target",18,True)]
+    m+=[b(679,94,294,135),c(826,104,279,"Two separate models",19,True)]
+    # Only the classifier receives the complete supervised pair.
+    m+=[a(628,150,728,150),standalone(736,150,False),a(803,150,829,150),lab(839,128,124,"Classifier",18,True),lab(839,150,124,"Pixels + label",16)]
+    # The standard generator reconstructs the pixel sample without label supervision.
+    m+=run([(406,184),(406,199),(728,199)])
+    m+=[standalone(736,199,True),a(803,199,829,199),lab(839,178,124,"Generator",18,True),lab(839,200,124,"Pixels only",16)]
+    return g(0,y,m)
+scene=["board",775,learnpair()+update()+[sgr(521)]]
+choice="""How can the learner practise earlier classes while training on newly labelled images? Read the three aligned pairs. Only the upper two train the same model. The lower compartment is a separate baseline. The frozen copy draws a feature for an old class and scores that feature. Its soft scores supervise the current classifier. The class selected for generation is not the training target. Current images pass through fixed convolutional filters. In both paths a shared model learns to classify and reconstruct the internal features. A snapshot is made after completing a task, not after each batch.
+This diagram selects a class-incremental branch with training, positive convolutional depth, the beforeZ classifier, class gates, no reinitialisation and soft replay. No task count, learned parameter values, class order or empirical outcomes are assumed. The depicted activation planes are schematic rather than reconstructed from a run. The supplied excerpts contain no execution record. See [K1.py:L139-L179] [K3.py:L4-L10] [K4.py:L55-L70] [K4.py:L82-L98] [K6.py:L61-L65] [K6.py:L106-L134] [K6.py:L153-L156] [K6.py:L207-L210].
+Each old class has learned Gaussian parameters. The three humps depict one component per example class, projected into one dimension. The selected component supplies both latent z and class information to the decoder. A slashed unit stands for a closed gate. The number of units and the pattern are schematic. Decoding ends at the convolutional feature level. The classifier in the same snapshot reads those features. This is feedback replay through the decoder of the model trained on the previous task. See [K5.py:L60-L83] [K5.py:L121-L156] [K5.py:L184-L235].
+Read each bracket as one training pair. The new image and label arrive together. The plus sign means paired with. The two inputs take separate forward passes through one model. Targets are used in the losses and where appropriate in decoder gates, not encoded as extra image channels. The soft target bars illustrate relative probabilities from old logits. On replay, temperature-scaled scores can also condition the current decoder and mixture prior. Both losses include reconstruction and variational terms. Classification uses distillation for old classes and the given label for the current examples. Their weighted loss produces one optimizer step per training batch. The two loss weights use the task index t starting at 1, under the default call in [K4.py:L122-L125] [K6.py:L153-L156]. See [K5.py:L294-L325] [K5.py:L382-L405] [K5.py:L421-L435] [K5.py:L458-L479].
+The bottom frame traces the effective replay inputs to two independently trained models. A previous classifier gives a hard target by taking the highest score. The trainable classifier receives the pixel sample paired with its hard target. The lower arrow starts at the pixel tile because the separate generator uses only replayed pixels for its replay loss. Current examples also contribute to both models. See [K1.py:L207-L216] [K4.py:L82-L98] [K6.py:L128-L156] [K6.py:L189-L196].
+Both batch calls pass the label argument. The standard generator has no classification head, no decoder gates and a standard normal prior. Its class prediction loss is zero, and neither reconstruction nor the variational term uses the class label. The arrows describe loss dependencies. See [K3.py:L7-L9] [K5.py:L158-L172] [K5.py:L284-L325] [K5.py:L458-L464] [K6.py:L189-L190].
+The digits are schematic class symbols, not integer array positions. The vector digits, activation grids, Gaussian components and targets are illustrative. Both target diagrams have the same total bar height. A hard target puts all mass on the top class. The only raster artwork is an unmodified pixel reference from B.png panel c, right group, row 3 columns 2–4, bounds [557,563,678,602). The source connects this group to the task-incremental VAE width of 1,000. Its run, variant, inputs and labels are unknown. It is not model input or output in this example. [K4.py:L116-L117] [K4.py:L241-L243]. No performance comparison is inferred."""

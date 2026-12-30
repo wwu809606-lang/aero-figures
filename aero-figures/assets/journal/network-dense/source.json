@@ -1,0 +1,44 @@
+{
+  "title": "Peering inside the black box by learning the relevance of many-body functions in neural network potentials",
+  "doi": "10.1038/s41467-025-65863-0",
+  "journal": "Nature Communications",
+  "year": 2025,
+  "page": 3,
+  "fig": "1(a)，model output 中的 MLP",
+  "version": "期刊版（PMC 开放获取库）",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12603069.1/PMC12603069.1.pdf",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12603069.1/PMC12603069.1.pdf#page=3",
+  "publication": "https://doi.org/10.1038/s41467-025-65863-0",
+  "rect": [
+    320.97,
+    73.1,
+    351.5,
+    122.8
+  ],
+  "subject": "五输入、四隐节点、单输出的全连接感知机",
+  "feature": "十个纯黑实心节点，5→4→1 的 24 条连接全部可见，白底矢量图保留从多维特征向标量汇聚的结构。",
+  "limit": "图形偏窄，左侧连线密集。原图用于逐粒子能量读出，所示节点数为示意。",
+  "license": "CC BY 4.0",
+  "asset": "network-dense",
+  "library_id": "N-dense-chem",
+  "category": "schematic",
+  "tone": "dark",
+  "authors": "Klara Bonneau, Jonas Lederer, Clark Templeton, David Rosenberger, Lorenzo Giambagli, Klaus-Robert Müller, Cecilia Clementi",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12603069.1/PMC12603069.1.pdf#page=14"
+  ],
+  "credit": "Figure excerpt, Fig. 1(a), model output MLP, Klara Bonneau, Jonas Lederer, Clark Templeton, David Rosenberger, Lorenzo Giambagli, Klaus-Robert Müller, Cecilia Clementi. Peering inside the black box by learning the relevance of many-body functions in neural network potentials. Nature Communications (2025). https://doi.org/10.1038/s41467-025-65863-0. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "changes": "Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "source_sha256": "f37a5df5ba52f31d4f86c55d73e36b06a163686e343935d3677f363b64509683",
+  "rect_units": "PDF points from upper left, page counted from 1",
+  "source_pt": [
+    30.53,
+    49.7
+  ],
+  "sha256": "8a154b35c58dedc2070d0020b82532292c3f95a55cc2df38822f7dc6a42aa249",
+  "pdf_sha256": "a006daf31626a9a6cf9e866f0e3ab3e0b8048a02cb95e1675e78521b093b7375",
+  "pdf": "network-dense.pdf",
+  "png": "network-dense.png",
+  "use_limit": "Illustrative 5 to 4 to 1 scalar readout with 24 dense connections and solid nodes. Confirm topology, style and direction. No claim about actual model width."
+}

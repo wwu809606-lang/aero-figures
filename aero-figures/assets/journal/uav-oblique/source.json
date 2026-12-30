@@ -1,0 +1,44 @@
+{
+  "title": "An unmanned aerial vehicle sampling platform for atmospheric water vapor isotopes in polar environments",
+  "doi": "10.5194/amt-14-7045-2021",
+  "journal": "Atmospheric Measurement Techniques",
+  "year": 2021,
+  "page": 5,
+  "fig": "2（左下斜视图）",
+  "version": "期刊版（Copernicus）",
+  "url": "https://amt.copernicus.org/articles/14/7045/2021/amt-14-7045-2021.pdf",
+  "source": "https://amt.copernicus.org/articles/14/7045/2021/amt-14-7045-2021.pdf#page=5",
+  "publication": "https://doi.org/10.5194/amt-14-7045-2021",
+  "rect": [
+    122,
+    148,
+    234,
+    219
+  ],
+  "subject": "Black Swift S2 固定翼无人机斜视",
+  "feature": "黑线勾出机头舱、翼面分段、细尾梁和 V 形尾翼，机头朝向清晰。",
+  "limit": "原图是约 380 像素宽的位图，适合小幅说明。特定无人机构型，不宜代表常规平尾飞机。",
+  "license": "CC BY 4.0",
+  "asset": "uav-oblique",
+  "library_id": "J-03B",
+  "category": "schematic",
+  "tone": "dark",
+  "authors": "Kevin S. Rozmiarek, Bruce H. Vaughn, Tyler R. Jones, Valerie Morris, William B. Skorski, Abigail G. Hughes, Jack Elston, Sonja Wahl, Anne-Katrine Faber, Hans Christian Steen-Larsen",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "https://amt.copernicus.org/articles/14/7045/2021/amt-14-7045-2021.pdf#page=1"
+  ],
+  "credit": "Figure excerpt, Fig. 2, lower left aircraft, Kevin S. Rozmiarek, Bruce H. Vaughn, Tyler R. Jones, Valerie Morris, William B. Skorski, Abigail G. Hughes, Jack Elston, Sonja Wahl, Anne-Katrine Faber, Hans Christian Steen-Larsen. An unmanned aerial vehicle sampling platform for atmospheric water vapor isotopes in polar environments. Atmospheric Measurement Techniques (2021). https://doi.org/10.5194/amt-14-7045-2021. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "changes": "Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "source_sha256": "7ffe499bb0fd6833a5dd7d5ac5c1f310c4e310dd7498c9c566eb50955082257c",
+  "rect_units": "PDF points from upper left, page counted from 1",
+  "source_pt": [
+    112.0,
+    71.0
+  ],
+  "sha256": "15dc1af64fafb0f1b2f89372ecce3a21498d601d14546f188ebb9f33de937f6c",
+  "pdf_sha256": "bce4de12b371fde3edb190ae3e0d4dc003332449fe218adeed8aa05222395404",
+  "pdf": "uav-oblique.pdf",
+  "png": "uav-oblique.png",
+  "use_limit": "Oblique Black Swift S2 with a V-tail and slender boom. The original is about 380 pixels wide. Keep it small and never substitute a conventional tail."
+}

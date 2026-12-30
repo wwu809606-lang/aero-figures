@@ -1,0 +1,577 @@
+[
+  {
+    "index": 27,
+    "id": "network.mlp",
+    "terms": [
+      "MLP",
+      "multilayer perceptron",
+      "multi-layer perceptron",
+      "fully connected",
+      "dense network",
+      "dense layers",
+      "feedforward network",
+      "horizontal MLP",
+      "unlabelled network",
+      "black neural network",
+      "多层感知机",
+      "全连接",
+      "前馈神经网络",
+      "横向神经网络",
+      "紧凑网络图元",
+      "无字神经网络",
+      "纯黑神经网络",
+      "神经网络图标",
+      "神经网络示意图"
+    ],
+    "mode": "component",
+    "keep": [
+      "For horizontal flow use the text-free black discs in three centred columns, with straight edges and a single rightmost readout.",
+      "The vertical option has three rows of open circles below a centred output. Its reading direction is bottom to top."
+    ],
+    "replace": [
+      "Match the real input features, intervening layers and predicted quantity before choosing an orientation.",
+      "Use a compatible schematic or the actual graph. The horizontal example is 5–4–1 and the vertical one is 4–4–4–1."
+    ],
+    "avoid": [
+      "Rotating one drawing to imply the other topology or using the bottom-up option in a top-down inset.",
+      "Inferring hidden widths from a generic glyph or treating crossings as extra neurons."
+    ],
+    "check": "At print size, trace one outer input to every node in the next layer. For the horizontal original, verify 20 input links and four output links.",
+    "family": "06",
+    "group": "06a",
+    "role": "紧凑全连接图元",
+    "primary": [
+      "R-D2"
+    ],
+    "alternates": [
+      "N-dense-chem"
+    ],
+    "status": "selected",
+    "specialist": "N-dense-chem",
+    "by_original": {
+      "R-D2": {
+        "keep": [
+          "Stack three rows of four open circles under one centred output. Use thin black links without arrows."
+        ],
+        "replace": [
+          "Match the bottom inputs, two hidden layers and top readout to the project or identify the topology as schematic."
+        ],
+        "avoid": [
+          "Inverting the bottom-up flow or inserting this 4–4–4–1 graph for different stated dimensions."
+        ],
+        "check": "At print size, follow four links from one bottom node to the next row and four links into the top circle."
+      },
+      "N-dense-chem": {
+        "keep": [
+          "Preserve left-to-right flow, solid black discs, straight links and a centred scalar output without lettering."
+        ],
+        "replace": [
+          "Confirm that a 5–4–1 schematic represents the intended feature-to-scalar mapping before insertion."
+        ],
+        "avoid": [
+          "Treating the example widths as measured model dimensions or adding nodes at crossings."
+        ],
+        "check": "At print size, distinguish all five inputs, four hidden units and one output, with 20 links followed by four."
+      }
+    }
+  },
+  {
+    "index": 28,
+    "id": "network.directed",
+    "terms": [
+      "directed MLP",
+      "directed feedforward",
+      "directed dense network",
+      "directed fully connected",
+      "fully connected with arrows",
+      "MLP with arrows",
+      "arrowheads on edges",
+      "有向全连接",
+      "带方向的全连接",
+      "带箭头的全连接",
+      "全连接带箭头",
+      "带箭头的神经网络",
+      "神经元连线箭头",
+      "逐边箭头",
+      "有向前馈网络"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Stagger input and output columns symmetrically around the taller hidden column.",
+      "Use white circular nodes with black rims. Land each straight black arrow at a separate point on its receiving rim."
+    ],
+    "replace": [
+      "Take layer widths, edge directions and output meanings from the project graph.",
+      "Reserve enough space for incoming arrowheads before fixing column spacing."
+    ],
+    "avoid": [
+      "Reusing the illustrative 2–3–2 widths as measured architecture.",
+      "Letting arrowheads enter the circles, merge at a rim or appear at line crossings."
+    ],
+    "check": "At print size, count the incoming tips at each destination and compare with its graph indegree. The example has six tips per transition.",
+    "family": "06",
+    "group": "06a",
+    "role": "带方向的全连接",
+    "primary": [
+      "N-dense-fault"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 29,
+    "id": "network.deep",
+    "terms": [
+      "deep MLP",
+      "deep fully connected",
+      "deep dense network",
+      "deep feedforward",
+      "deep neural network",
+      "multiple hidden layers",
+      "hidden layer ellipsis",
+      "DNN",
+      "深层全连接",
+      "深度全连接",
+      "多隐藏层",
+      "多个隐藏层",
+      "多隐层",
+      "深层前馈",
+      "深层神经网络",
+      "深度神经网络",
+      "隐藏层省略"
+    ],
+    "mode": "component",
+    "keep": [
+      "Set filled input nodes against hollow hidden and output nodes. Keep columns on the same row grid.",
+      "For repeated layers preserve a clean central gap with a single ellipsis and aligned entry and exit edges."
+    ],
+    "replace": [
+      "Verify the input and output counts and which blocks genuinely repeat. The example uses two inputs, five units per hidden layer and one output.",
+      "Use a project graph when the embedded input and output labels conflict with the intended lettering."
+    ],
+    "avoid": [
+      "Hiding a width change, skip connection or bottleneck behind the ellipsis.",
+      "Shrinking dense arrowheads together or adding duplicate labels beside fixed text."
+    ],
+    "check": "At print size, identify both boundaries of the omitted block and count the distinct links entering the readout against the last visible layer.",
+    "family": "06",
+    "group": "06a",
+    "role": "深层全连接",
+    "primary": [
+      "R-D1"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 30,
+    "id": "network.local",
+    "terms": [
+      "locally connected",
+      "local connectivity",
+      "sparse connectivity",
+      "sparse network",
+      "sparse MLP",
+      "nearest-neighbour connections",
+      "local versus dense",
+      "局部连接",
+      "局部全连接",
+      "稀疏连接",
+      "稀疏神经网络",
+      "邻近连接",
+      "相邻神经元",
+      "局部与全连接对比"
+    ],
+    "mode": "component",
+    "keep": [
+      "Align open circles on a regular grid. Separate the end fans from the repeated short vertical and diagonal links.",
+      "In a comparison hold positions and line weights fixed so missing long diagonals carry the distinction."
+    ],
+    "replace": [
+      "Use the actual connectivity mask, including boundary nodes, input distribution and readout.",
+      "The original has three rows of four hidden units with only same-column and immediate-neighbour links between rows."
+    ],
+    "avoid": [
+      "Substituting a local stencil for arbitrary sparsity or dense layers.",
+      "Inferring convolutional weight sharing from equal spacing."
+    ],
+    "check": "At print size, compare a boundary unit and an interior unit against the mask. The source has two versus three forward neighbours between hidden rows.",
+    "family": "06",
+    "group": "06a",
+    "role": "稀疏或局部连接对照",
+    "primary": [
+      "J-06I"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 31,
+    "id": "network.cnn",
+    "terms": [
+      "CNN",
+      "convolutional neural network",
+      "convolutional encoder",
+      "convolutional decoder",
+      "convolutional autoencoder",
+      "U-Net",
+      "UNet",
+      "feature map stack",
+      "skip connection",
+      "lift decoder",
+      "卷积神经网络",
+      "卷积网络",
+      "卷积编码",
+      "卷积解码",
+      "卷积自编码器",
+      "特征图堆叠",
+      "跳跃连接",
+      "跳连",
+      "升力解码",
+      "U形网络"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Use offset, black-edged feature planes on either side of a narrow code. Align the input and output views when they share coordinates.",
+      "Anchor a receptive-field window to its next map and attach any auxiliary head at its true source."
+    ],
+    "replace": [
+      "Map actual convolution stages, reshapes, resolution changes and channels. For a U-Net connect the documented skip pairs.",
+      "Use project fields on matched scales in results. Use named empty input and output supports in a roadmap."
+    ],
+    "avoid": [
+      "Calling the reference a U-Net on symmetry alone. Its central dense code and auxiliary lift path are method-specific.",
+      "Copying the source vorticity fields or inventing a reconstructed sample."
+    ],
+    "check": "At print size, trace the main path through both resolution changes and match each extra branch to its exact source and destination in the model.",
+    "family": "06",
+    "group": "06b",
+    "role": "卷积或 U-Net",
+    "primary": [
+      "J-06C"
+    ],
+    "alternates": [
+      "J-06H",
+      "K-1185"
+    ],
+    "status": "selected",
+    "by_original": {
+      "J-06C": {
+        "keep": [
+          "Pair shrinking and expanding feature planes around a dense bottleneck. Connect each sampling window to the next map."
+        ],
+        "replace": [
+          "Use actual reshapes, feature sizes and auxiliary outputs. Reserve field images for results backed by project data."
+        ],
+        "avoid": [
+          "Inferring U-Net skips from symmetry or adding the paper's lift branch without a corresponding head."
+        ],
+        "check": "At print size, trace a feature map through both reshapes and locate the source of any auxiliary readout."
+      },
+      "J-06H": {
+        "keep": [
+          "Run the encoder along the upper row and the decoder back along the lower row. Align paired scales vertically."
+        ],
+        "replace": [
+          "Use the actual denoising steps, residual blocks, bottleneck operations and skip merges. Key block types with dark outlines."
+        ],
+        "avoid": [
+          "Copying turbulence volumes or reading the source's concatenation symbols as residual sums."
+        ],
+        "check": "At print size, trace a vertical skip to its decoder merge and follow the return row to the next denoising state."
+      },
+      "K-1185": {
+        "keep": [
+          "Step down to a central bottleneck and back up. Span matching resolutions with horizontal skips."
+        ],
+        "replace": [
+          "Map real input channels, field targets and training loss. Keep any reference targets separate from predictions."
+        ],
+        "avoid": [
+          "Feeding targets into inference, importing the source flow fields or showing predicted results on a roadmap."
+        ],
+        "check": "At print size, trace each skip between matching resolutions and identify the output channels independently of any targets."
+      }
+    }
+  },
+  {
+    "index": 32,
+    "id": "network.attention",
+    "terms": [
+      "Transformer",
+      "self-attention",
+      "self attention",
+      "cross-attention",
+      "multihead attention",
+      "multi-head attention",
+      "attention mechanism",
+      "attention block",
+      "QKV",
+      "Q K V",
+      "query key value",
+      "自注意力",
+      "交叉注意力",
+      "多头注意力",
+      "注意力机制",
+      "注意力模块",
+      "注意力投影",
+      "注意力网络",
+      "查询键值"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Align three short projections vertically. Route the value stream around the score calculation and join it only at the weighting operation.",
+      "Use a fine outline around the score and normalization steps. Place short upright black labels beside the respective paths."
+    ],
+    "replace": [
+      "Bind query, key and value to their actual inputs. Use a shared source only for a shared input.",
+      "Show the implemented score, normalization and value combination at the required detail. Identify any omitted head structure in the caption."
+    ],
+    "avoid": [
+      "Reading the compact Softmax label as the entire score calculation.",
+      "Routing values through the score block or presenting one attention module as the complete Transformer."
+    ],
+    "check": "At print size, follow the value path to its first join with the weights and verify that only the query and key projections feed the score calculation.",
+    "family": "06",
+    "group": "06b",
+    "role": "Transformer 或注意力",
+    "primary": [
+      "N-deep-para"
+    ],
+    "alternates": [
+      "N-deep-edge",
+      "J-06G"
+    ],
+    "status": "selected",
+    "by_original": {
+      "N-deep-para": {
+        "keep": [
+          "Fan one input into three projections. Carry values above the score block to the final weighting junction."
+        ],
+        "replace": [
+          "Use the implemented query, key and value projections and name the combined score and normalization step accurately."
+        ],
+        "avoid": [
+          "Interpreting Softmax alone as the score calculation or sharing inputs in a cross-attention diagram."
+        ],
+        "check": "At print size, trace the value path to the weighting junction without entering the query–key calculation."
+      },
+      "N-deep-edge": {
+        "keep": [
+          "Branch the same graph into edge features and an aligned edge mask. Route the mask beneath the scores to the addition node."
+        ],
+        "replace": [
+          "Use the real graph, edge order, permitted interactions and masking convention."
+        ],
+        "avoid": [
+          "Masking after normalization or transplanting the example's seven-edge connectivity."
+        ],
+        "check": "At print size, trace the mask and scores to one addition before softmax and follow the weights to the values."
+      },
+      "J-06G": {
+        "keep": [
+          "Separate the two pooling paths inside the embedding from the two local residual paths inside the encoder."
+        ],
+        "replace": [
+          "Use the actual pooling, attention, normalization order, repetition count and output projections. Keep labels upright."
+        ],
+        "avoid": [
+          "Drawing a residual across the embedding boundary or copying tensor sizes from the example."
+        ],
+        "check": "At print size, locate each residual endpoint and distinguish both from the earlier pooling merge."
+      }
+    }
+  },
+  {
+    "index": 33,
+    "id": "network.autoencoder",
+    "terms": [
+      "autoencoder",
+      "auto-encoder",
+      "latent bottleneck",
+      "latent code",
+      "encoder decoder",
+      "encoder-decoder",
+      "latent space",
+      "dimensionality reduction network",
+      "自编码器",
+      "自编码网络",
+      "编码器解码器",
+      "编码器与解码器",
+      "编码和解码",
+      "编码解码",
+      "潜变量",
+      "潜在空间",
+      "瓶颈层",
+      "降维重构"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Frame the encoder and decoder separately with a clear narrow column of latent units between them.",
+      "Align corresponding input and reconstruction channels. Mark the code by spacing or a dark rim and give each half one short title."
+    ],
+    "replace": [
+      "Use the actual layer shapes, latent representation and reconstruction target.",
+      "Match any repeated-layer gaps to the implemented blocks and preserve genuine asymmetry or bypasses."
+    ],
+    "avoid": [
+      "Taking the two illustrated latent dots as a project dimension or a decoder as an exact mathematical inverse.",
+      "Using coloured backgrounds or adding mirrored layers to enforce symmetry."
+    ],
+    "check": "At print size, locate the latent representation without reading the caption and verify every route into the decoder against the model, including any bypass.",
+    "family": "06",
+    "group": "06b",
+    "role": "自编码器",
+    "primary": [
+      "J-06B"
+    ],
+    "alternates": [
+      "J-06C"
+    ],
+    "status": "selected",
+    "by_original": {
+      "J-06B": {
+        "keep": [
+          "Frame encoder and decoder separately around a narrow exposed column of latent units. Align paired input and reconstruction channels."
+        ],
+        "replace": [
+          "Use the project's layer widths, latent dimension and reconstructed quantity. Mark only true repeated layers with ellipses."
+        ],
+        "avoid": [
+          "Assuming a two-dimensional code or an exact inverse from the source labels."
+        ],
+        "check": "At print size, identify the code between the two frames and trace a reconstructed channel back to the decoder."
+      },
+      "J-06C": {
+        "keep": [
+          "Centre the latent code between the two dense tapers. Give the reconstruction and optional lower readout distinct paths."
+        ],
+        "replace": [
+          "Map the actual latent variables, reconstructed field and any scalar constraint to their correct ports."
+        ],
+        "avoid": [
+          "Adding lift to a reconstruction-only model or displaying the source vorticity images as project evidence."
+        ],
+        "check": "At print size, trace the code into the field decoder and verify that any lower head branches from the documented representation."
+      }
+    }
+  },
+  {
+    "index": 34,
+    "id": "network.recurrent",
+    "terms": [
+      "RNN",
+      "LSTM",
+      "GRU",
+      "recurrent neural network",
+      "recurrent network",
+      "recurrent cell",
+      "hidden state feedback",
+      "recurrent connections",
+      "循环神经网络",
+      "循环网络",
+      "递归状态",
+      "隐藏状态回传",
+      "隐状态反馈",
+      "循环单元",
+      "长短期记忆",
+      "门控循环单元"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Keep inputs and readout outside one outlined recurrent core. Use short directed links inside the core to reveal a return path.",
+      "Differentiate unit roles with distinct dark marks and key only types actually in view."
+    ],
+    "replace": [
+      "Use the documented state transition, time delay, gates and readout. Orient the two external ports in the local reading order.",
+      "Label a time step or expand successive states if a compact loop would hide the delay."
+    ],
+    "avoid": [
+      "Borrowing the source filter's activation types or unused entries from its shared key.",
+      "Equating an external solver loop with recurrence inside the model."
+    ],
+    "check": "At print size, trace a hidden-state return to the next update without crossing an input, readout or environment port.",
+    "family": "06",
+    "group": "06b",
+    "role": "循环网络",
+    "primary": [
+      "J-06E"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 35,
+    "id": "network.operator",
+    "terms": [
+      "neural operator",
+      "DeepONet",
+      "DIMON",
+      "branch network",
+      "trunk network",
+      "operator learning",
+      "geometry branch",
+      "branch and trunk",
+      "Fourier neural operator",
+      "FNO",
+      "神经算子",
+      "深度算子网络",
+      "算子学习",
+      "分支网络",
+      "主干网络",
+      "几何分支",
+      "函数分支",
+      "傅里叶神经算子"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Stack aligned rows of narrow outlined blocks, one row per distinct input route. End the rows at a common junction when the model fuses them once.",
+      "Place the query coordinates beside their input and the evaluated output beside the junction."
+    ],
+    "replace": [
+      "Bind function samples, evaluation points and any geometry parameters to their real encoders.",
+      "Match the fusion operation and output quantity to the implementation. For a spectral operator use its actual transform path and a compatible reference."
+    ],
+    "avoid": [
+      "Adding the source's separate geometry branch to a two-stream model.",
+      "Applying the branch and trunk diagram to a Fourier operator by changing labels."
+    ],
+    "check": "At print size, trace the input function and evaluation location to the output and verify that each visible merger appears at the same point in the implementation.",
+    "family": "06",
+    "group": "06b",
+    "role": "神经算子",
+    "primary": [
+      "J-06D"
+    ],
+    "alternates": [
+      "N-deep-sfo"
+    ],
+    "status": "selected",
+    "by_original": {
+      "J-06D": {
+        "keep": [
+          "Align the geometry, function and coordinate streams in parallel rows of outlined blocks with a single right-hand join."
+        ],
+        "replace": [
+          "Map each input to its real branch, the evaluation location to the trunk and the merge to the implemented operator."
+        ],
+        "avoid": [
+          "Adding DIMON's geometry branch to a two-stream model or using this diagram for a Fourier layer."
+        ],
+        "check": "At print size, identify the coordinate input and trace each separate branch to the common evaluation point."
+      },
+      "N-deep-sfo": {
+        "keep": [
+          "Split a shared input into an upper Fourier path and lower spatial convolution. Rejoin them after the inverse transform."
+        ],
+        "replace": [
+          "Use the actual spectral multipliers, spatial operation and merge rule. Show real fields only with supporting data."
+        ],
+        "avoid": [
+          "Assuming every Fourier operator has both multipliers or uses the source's concatenation rule."
+        ],
+        "check": "At print size, trace the inverse transform to the merge and identify the separate spatial path and its merge operation."
+      }
+    }
+  }
+]

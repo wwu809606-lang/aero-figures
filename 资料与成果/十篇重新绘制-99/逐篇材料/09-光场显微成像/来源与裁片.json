@@ -1,0 +1,272 @@
+{
+ "revision": "e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e",
+ "sources": {
+  "K1.py": {
+   "path": "Models/vsnet.py",
+   "sha256": "ca800d478bb80bd9f8770a8d8bc1a8f175da43fc3ae2e93eeb2bdd7490618018",
+   "clean": "9275ef001e33ee5727cff96de14e5945930afb682d232b9e65c16436aacbc609",
+   "lines": 180,
+   "url": "https://github.com/THU-IBCS/VsLFM-master/blob/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e/Models/vsnet.py"
+  },
+  "K2.py": {
+   "path": "hylfm-a-net-demo.py",
+   "sha256": "654d88810308b8ab77313ae8768fb3d98e8d6265cdc0f1fe85d0ecd632538f75",
+   "clean": "9af4e031bb4b1d7800779c12a5363a044d7f0d5f086eeb203dc30231f13d6346",
+   "lines": 77,
+   "url": "https://github.com/THU-IBCS/VsLFM-master/blob/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e/hylfm-a-net-demo.py"
+  },
+  "K3.py": {
+   "path": "hylfmanet/datasets/datasets.py",
+   "sha256": "0d0570d34d02d989213118bf4ea485b5cb439439336f05cc967b8124a5ecd2e3",
+   "clean": "74972e77d43368620a372b9a2682686030478b1d7899adb532e149789dafd8ce",
+   "lines": 18,
+   "url": "https://github.com/THU-IBCS/VsLFM-master/blob/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e/hylfmanet/datasets/datasets.py"
+  },
+  "K4.py": {
+   "path": "hylfmanet/datasets/image_folder.py",
+   "sha256": "f0aa7af4cf84ba952114ad2dfa6ee8df8f67cd8a8158d387929b055e97def23b",
+   "clean": "e83693a1acb33e42d8db95182f3dc05514bf225a9c33b9d2fdc54bdf17586836",
+   "lines": 74,
+   "url": "https://github.com/THU-IBCS/VsLFM-master/blob/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e/hylfmanet/datasets/image_folder.py"
+  },
+  "K5.py": {
+   "path": "hylfmanet/datasets/wrappers.py",
+   "sha256": "4102f31a8540545110b64dfa1c54a097127dc8a89e3580d100a4ba18debc6dad",
+   "clean": "aacdc315e60fa125e0ba6fc68355c1cb0d3a9c846c4acd389965bcbfadfa0187",
+   "lines": 46,
+   "url": "https://github.com/THU-IBCS/VsLFM-master/blob/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e/hylfmanet/datasets/wrappers.py"
+  },
+  "K6.py": {
+   "path": "hylfmanet/models/models.py",
+   "sha256": "e089d16f4bb091dbaf174676eb8adbc615d23183c7f9b4fd4f687222889716d5",
+   "clean": "a5168ef42da2d3b06a2011b96ff79564a534e20cebbf92d8b6fd3f7b1f4f6a01",
+   "lines": 20,
+   "url": "https://github.com/THU-IBCS/VsLFM-master/blob/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e/hylfmanet/models/models.py"
+  },
+  "K7.py": {
+   "path": "hylfmanet/models/rlfm.py",
+   "sha256": "d29eb5d6854b1a12e26a73466df7f7cf532e678f16f59e3906d1f506bfdb2f32",
+   "clean": "191e0a3579c7434200dac9a50d0e3c1a305ed1dfedfd1fc0c3c2978655618774",
+   "lines": 38,
+   "url": "https://github.com/THU-IBCS/VsLFM-master/blob/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e/hylfmanet/models/rlfm.py"
+  },
+  "K8.py": {
+   "path": "hylfmanet/models/vsreconnet.py",
+   "sha256": "ec46ce10e0b41f91354516af086f6ff9a73f9680a56d73861429ff7232ad3a07",
+   "clean": "00468b67f3db91f5046c4b4e9417e8d6e10b6f8083509527085a35cbdb15970c",
+   "lines": 44,
+   "url": "https://github.com/THU-IBCS/VsLFM-master/blob/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e/hylfmanet/models/vsreconnet.py"
+  },
+  "K9.py": {
+   "path": "hylfmanet/rlfmdemo.py",
+   "sha256": "b4e94ccf6b5dade00924b09dc03b8aa8e0a3c095c99f3508090a0b134ecb6179",
+   "clean": "86de95ee5dab5928b6b1e0dd1e48164b431bf9dc4697fabdd33733d2ec9c3e91",
+   "lines": 76,
+   "url": "https://github.com/THU-IBCS/VsLFM-master/blob/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e/hylfmanet/rlfmdemo.py"
+  },
+  "K10.py": {
+   "path": "hylfmanet/test.py",
+   "sha256": "d4a84b084def93db1cf70a9a729702b0551ee30ef9180e4e602bc743e119c777",
+   "clean": "1eaf15850d112d08eb6f0c05be8a97213c6dc578a36ca4261091d09f87d52a2c",
+   "lines": 59,
+   "url": "https://github.com/THU-IBCS/VsLFM-master/blob/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e/hylfmanet/test.py"
+  },
+  "K11.py": {
+   "path": "hylfmanet/train_rlfm.py",
+   "sha256": "dad4f50b0fdc0856a41be757ae010d7bf20ea4ccdcda03052aef3dadc7d82960",
+   "clean": "7f024034cdfc7b85aaf3a1743fe7a750170b6e7ef04cafd9a32190142a1304a9",
+   "lines": 137,
+   "url": "https://github.com/THU-IBCS/VsLFM-master/blob/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e/hylfmanet/train_rlfm.py"
+  },
+  "K12.py": {
+   "path": "hylfmanet/utils.py",
+   "sha256": "7d7efbbb1204a3ab1a888a397cb56dfb00ca38597a7ddc784aa52ee5b20ae4bd",
+   "clean": "2615c4208e02a0486b380cc5264ec96b943475874e6a65fb2199759180e04d10",
+   "lines": 166,
+   "url": "https://github.com/THU-IBCS/VsLFM-master/blob/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e/hylfmanet/utils.py"
+  },
+  "K13.py": {
+   "path": "test.py",
+   "sha256": "c558c9aed7257d9488d1770d9ba0cd79c05a034bada76fa3f9ae3fad0d43c282",
+   "clean": "33d4d79309b75606da42889bd6b4b1c168c1c1c9a54116762d8f108e6c3c3d9e",
+   "lines": 85,
+   "url": "https://github.com/THU-IBCS/VsLFM-master/blob/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e/test.py"
+  },
+  "K14.py": {
+   "path": "train.py",
+   "sha256": "0c0435ff21b98df9f69479e6bb485de547fbdfd97555a2126ad1f020c1507183",
+   "clean": "16a0561b8ea155a9de88dd45b89b9d27e65c0e9b572d864d03b36daf66bb0dcc",
+   "lines": 102,
+   "url": "https://github.com/THU-IBCS/VsLFM-master/blob/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e/train.py"
+  },
+  "K15.py": {
+   "path": "utils/utils.py",
+   "sha256": "e110f6e5f9f0c98123465ebfbe4789021194d5054efdc0e89e9a86e42ea89f08",
+   "clean": "42b82da4f8239bf6f0cbb6f3166fd3a074b7509df31cd7d428e3e6d3327ce3b0",
+   "lines": 44,
+   "url": "https://github.com/THU-IBCS/VsLFM-master/blob/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e/utils/utils.py"
+  }
+ },
+ "pictures": {
+  "A": {
+   "n": 5,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10172145.1/41592_2023_1839_Fig5_HTML.jpg",
+   "source_sha256": "fae0e26d24d0f918bcdd6282388ddcce06da0e4cf543ef7b6328a17bc342f0f9",
+   "png_sha256": "cb9e5c5161404c1fa0eeef2556917e0aa1f985d5594a2b030dcbd06523246a72",
+   "size": [
+    722,
+    780
+   ]
+  },
+  "B": {
+   "n": 2,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10172145.1/41592_2023_1839_Fig2_HTML.jpg",
+   "source_sha256": "7b7f4db4e3f2793a31ff33445d8e553ff3b5b84f359af98b281db345f62bd667",
+   "png_sha256": "3b11685452de116c92a450eda954c4ac5ad34f82f10606b8dfeb2f1b085eb42f",
+   "size": [
+    721,
+    809
+   ]
+  },
+  "C": {
+   "n": 3,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10172145.1/41592_2023_1839_Fig3_HTML.jpg",
+   "source_sha256": "5810b82836965aecf32c100ad20d3e393beaed65509ea3e709188f68cdded5fd",
+   "png_sha256": "3efba48f094637b1cec40d157a8e79ace7dbadb145698cb33da8de3b492840fb",
+   "size": [
+    719,
+    545
+   ]
+  },
+  "D": {
+   "n": 4,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10172145.1/41592_2023_1839_Fig4_HTML.jpg",
+   "source_sha256": "960628b788f70f60baac9dbde55879db9ec4b83d11c57d62519c19965322bfc9",
+   "png_sha256": "ca7f2afb41981fe1c4ee0f7ccd56802cf438881e1955426d774b8556bb871005",
+   "size": [
+    721,
+    870
+   ]
+  }
+ },
+ "locked_records": {
+  "LC": {
+   "sha256": "775ca86254f442cf139eeb626d0e281252e6d077c8cf3ffde5ffd40a01d2b734",
+   "region": {
+    "file": "inputs/LC.png",
+    "source": "inputs/source-B.png",
+    "xyxy": [
+     355,
+     280,
+     439,
+     364
+    ],
+    "locator": "B",
+    "context": "B, panel c. LFM view (0, 0). Full displayed xy cell in the three view columns. Comparison only. Same display footprint as the paired method. No independent physical calibration in this cell.",
+    "source_sha256": "3b11685452de116c92a450eda954c4ac5ad34f82f10606b8dfeb2f1b085eb42f",
+    "file_sha256": "775ca86254f442cf139eeb626d0e281252e6d077c8cf3ffde5ffd40a01d2b734"
+   }
+  },
+  "LM": {
+   "sha256": "d4d22dc4ce8fa4a9f74502e23563f338c2545745dcdd6621afea8965c87f080e",
+   "region": {
+    "file": "inputs/LM.png",
+    "source": "inputs/source-B.png",
+    "xyxy": [
+     269,
+     280,
+     353,
+     364
+    ],
+    "locator": "B",
+    "context": "B, panel c. LFM view (-2, 0). Full displayed xy cell in the three view columns. Comparison only. Same display footprint as the paired method. Original white bar of unspecified physical length retained.",
+    "source_sha256": "3b11685452de116c92a450eda954c4ac5ad34f82f10606b8dfeb2f1b085eb42f",
+    "file_sha256": "d4d22dc4ce8fa4a9f74502e23563f338c2545745dcdd6621afea8965c87f080e"
+   }
+  },
+  "LP": {
+   "sha256": "85afcd356affc4b8a30be88773a234ac4bfff9a1d5e0df8d70b55c51b8c68689",
+   "region": {
+    "file": "inputs/LP.png",
+    "source": "inputs/source-B.png",
+    "xyxy": [
+     442,
+     280,
+     526,
+     364
+    ],
+    "locator": "B",
+    "context": "B, panel c. LFM view (3, 0). Full displayed xy cell in the three view columns. Comparison only. Same display footprint as the paired method. No independent physical calibration in this cell.",
+    "source_sha256": "3b11685452de116c92a450eda954c4ac5ad34f82f10606b8dfeb2f1b085eb42f",
+    "file_sha256": "85afcd356affc4b8a30be88773a234ac4bfff9a1d5e0df8d70b55c51b8c68689"
+   }
+  },
+  "VC": {
+   "sha256": "8274490e649263214c0d115bfcc7de374c755bcddd5759ac0d4bb7d794345ce8",
+   "region": {
+    "file": "inputs/VC.png",
+    "source": "inputs/source-B.png",
+    "xyxy": [
+     355,
+     371,
+     439,
+     455
+    ],
+    "locator": "B",
+    "context": "B, panel c. VsLFM view (0, 0). Full displayed xy cell in the three view columns. Comparison only. Same display footprint as the paired method. No independent physical calibration in this cell.",
+    "source_sha256": "3b11685452de116c92a450eda954c4ac5ad34f82f10606b8dfeb2f1b085eb42f",
+    "file_sha256": "8274490e649263214c0d115bfcc7de374c755bcddd5759ac0d4bb7d794345ce8"
+   }
+  },
+  "VM": {
+   "sha256": "86dd65be907d27f2b4e87ca11701ca51db4b0e0226fb0303f1fca4512bb8d94c",
+   "region": {
+    "file": "inputs/VM.png",
+    "source": "inputs/source-B.png",
+    "xyxy": [
+     269,
+     371,
+     353,
+     455
+    ],
+    "locator": "B",
+    "context": "B, panel c. VsLFM view (-2, 0). Full displayed xy cell in the three view columns. Comparison only. Same display footprint as the paired method. No independent physical calibration in this cell.",
+    "source_sha256": "3b11685452de116c92a450eda954c4ac5ad34f82f10606b8dfeb2f1b085eb42f",
+    "file_sha256": "86dd65be907d27f2b4e87ca11701ca51db4b0e0226fb0303f1fca4512bb8d94c"
+   }
+  },
+  "VP": {
+   "sha256": "712171e4aa7e2b4bcf8c50916e3e20c43bf2db9dfb881ac542699ec94ddf0bac",
+   "region": {
+    "file": "inputs/VP.png",
+    "source": "inputs/source-B.png",
+    "xyxy": [
+     442,
+     371,
+     526,
+     455
+    ],
+    "locator": "B",
+    "context": "B, panel c. VsLFM view (3, 0). Full displayed xy cell in the three view columns. Comparison only. Same display footprint as the paired method. No independent physical calibration in this cell.",
+    "source_sha256": "3b11685452de116c92a450eda954c4ac5ad34f82f10606b8dfeb2f1b085eb42f",
+    "file_sha256": "712171e4aa7e2b4bcf8c50916e3e20c43bf2db9dfb881ac542699ec94ddf0bac"
+   }
+  }
+ },
+ "article": {
+  "pmcid": "PMC10172145",
+  "title": "Virtual-scanning light-field microscopy for robust snapshot high-resolution volumetric imaging.",
+  "doi": "10.1038/s41592-023-01839-6",
+  "journalTitle": "Nat Methods",
+  "pubYear": "2023",
+  "isOpenAccess": "Y"
+ },
+ "repo": "https://github.com/THU-IBCS/VsLFM-master/tree/e5f7be9abbc2a48b286ab45afeb8495a2bc2e94e",
+ "originals": [
+  {
+   "label": "Fig. 1",
+   "url": "https://www.nature.com/articles/s41592-023-01839-6/figures/1",
+   "sha256": "3ca95fbe0e59751122e233a37e8161276a7fb87f28e97567cca34c3565b8132c"
+  }
+ ]
+}

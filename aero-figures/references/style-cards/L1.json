@@ -1,0 +1,193 @@
+[
+  {
+    "index": 71,
+    "id": "layout.research_route",
+    "terms": [
+      "research roadmap",
+      "technical roadmap",
+      "study workflow",
+      "research workflow",
+      "stage boundaries",
+      "validation stage",
+      "技术路线",
+      "技术路线图",
+      "研究路线",
+      "研究路线图",
+      "研究流程图",
+      "研究技术路线",
+      "步骤边界与主线",
+      "分阶段验证"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Read across three thin upper frames, then across a full-width lower frame. Give the first object about two fifths of the upper row.",
+      "Pair a compact operation with a larger scientific view in each upper frame. Put the test setup below left and align the planned alternatives below right.",
+      "Use short upright black titles and carry one physical landmark or input identity across the row break."
+    ],
+    "replace": [
+      "Map the actual stage products to the next inputs. Adjust panel count and width to fit the study.",
+      "Replace all result plots and snapshots with project geometry, operators, matched test inputs and the unscored criterion."
+    ],
+    "avoid": [
+      "Do not import the source's numbered headings, coloured title strips, response curves or control outcomes.",
+      "Do not imply that adjacent independent tests feed each other."
+    ],
+    "check": "At print width, trace one upper-stage product to its use in the bottom test and identify both test conditions without reading any measured outcome.",
+    "family": "L1",
+    "group": "L1",
+    "role": "步骤边界与主线",
+    "primary": [
+      "K-358"
+    ],
+    "alternates": [
+      "K-428"
+    ],
+    "status": "selected",
+    "by_original": {
+      "K-358": {
+        "keep": [
+          "Read three fine upper frames from left to right, with the largest object at left. Span the lower row with the joint test.",
+          "Pair the test setup at lower left with aligned case views at lower right. Keep titles short, black and upright."
+        ],
+        "replace": [
+          "For a roadmap, use project geometry and operators above, matched test setups and an unscored criterion below.",
+          "For mixed results only, use verified project responses and align actual snapshots by case and time."
+        ],
+        "avoid": [
+          "Omit numbered heading strips. Never put response curves, reconstructed states or flow snapshots in the roadmap."
+        ],
+        "check": "At print width, trace one upper-stage product into the lower test and distinguish the compared cases by their setup or case key."
+      },
+      "K-428": {
+        "keep": [
+          "Step framed stages down the page with short black connectors. Repeat the same physical view at entry and exit.",
+          "Put the state representation and controller update in the middle. Keep the feedback loop inside its stage."
+        ],
+        "replace": [
+          "On a roadmap, use the common geometry, measurement sites, state mapping and control setup. Reserve paired flow fields and convergence traces for verified mixed results."
+        ],
+        "avoid": [
+          "Do not reproduce the feature cloud, learned clusters, optimisation history or flow outcomes in a roadmap. Omit the long equation column."
+        ],
+        "check": "At print width, locate the same landmark at both ends and distinguish the internal control return from the next study step."
+      }
+    }
+  },
+  {
+    "index": 72,
+    "id": "layout.method",
+    "terms": [
+      "method workflow",
+      "method flowchart",
+      "design workflow",
+      "multi-fidelity design",
+      "multifidelity workflow",
+      "low-fidelity screening",
+      "high-fidelity verification",
+      "result-free roadmap",
+      "无结果的研究路线",
+      "不展示结果",
+      "不含结果",
+      "方法流程图",
+      "设计流程图",
+      "多保真设计",
+      "低保真筛选",
+      "高保真核验"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Set two vertical stage groups side by side. Use closed black outlines with different line styles for groups, operations and saved designs.",
+      "Bridge the groups with the filtered design and model preparation. Place side constraints level with their receiving operations.",
+      "Branch stored data off the producing step and place planned analyses below the selected design."
+    ],
+    "replace": [
+      "Show the study's screening object, selection rule, transferred geometry or input, verification method and planned checks.",
+      "Use short upright black labels beside the actual design and operation views."
+    ],
+    "avoid": [
+      "Avoid a long return-shaped route through preparation if it would suggest iteration.",
+      "Omit unsupported fidelity levels, storage paths, performance maps and final numerical values."
+    ],
+    "check": "At print width, follow the selected input into verification without mistaking a side constraint or a database for the design passed forward.",
+    "family": "L1",
+    "group": "L1",
+    "role": "无结果的研究路线",
+    "primary": [
+      "K-89"
+    ],
+    "alternates": [
+      "K-358"
+    ],
+    "status": "selected",
+    "by_original": {
+      "K-89": {
+        "keep": [
+          "Flank the selected design and model preparation with two vertical screening and verification groups.",
+          "Use thin black outlines. Align side constraints with their recipients and branch stored data off the producing step."
+        ],
+        "replace": [
+          "Substitute the actual screening rule, transferred input, verification setup and planned checks."
+        ],
+        "avoid": [
+          "Do not infer multiple fidelities, databases or a feedback loop from a generic results-free brief. Show no winners or performance values."
+        ],
+        "check": "At print width, trace a screened input into verification without mistaking a side constraint or stored record for the handoff."
+      },
+      "K-358": {
+        "keep": [
+          "Keep the wide first panel and two narrower neighbours above a full-width test. Align the lower comparison views beside their setup."
+        ],
+        "replace": [
+          "Use the project input, model operation and decision rule above. Show matched test geometry and sampling design below."
+        ],
+        "avoid": [
+          "Borrow only the arrangement. Exclude the original trajectories, response curves, outcome fields, stage numbers and tinted headings."
+        ],
+        "check": "At print width, identify the upper operation being tested and the aligned lower test conditions without any plotted outcome."
+      }
+    }
+  },
+  {
+    "index": 73,
+    "id": "layout.physical_route",
+    "terms": [
+      "object-centred roadmap",
+      "object-centered workflow",
+      "physical object across stages",
+      "geometry and operating conditions",
+      "experimental design workflow",
+      "dataset generation workflow",
+      "物理对象贯穿多个步骤",
+      "物理对象贯穿",
+      "同一对象贯穿",
+      "几何与工况",
+      "几何和工况",
+      "实验设计流程",
+      "数据集构建流程",
+      "数据采集路线"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Stack three framed rows with short left-aligned titles. Place the geometry definition and operating inputs on opposite sides of an overview.",
+      "Develop the geometry into an assembly or setup at left and the operating choices into a sampling plan at right.",
+      "Bring both paths into one measurement view below. Repeat the same physical feature at each change of scale."
+    ],
+    "replace": [
+      "Use the project's dimensions, interfaces, admissible conditions, sampling sites and intended measured quantities.",
+      "Use the bottom-right space for the observation design or comparison rule when explaining a study."
+    ],
+    "avoid": [
+      "Do not carry over the micrographs, scatter, regime examples, sample counts or tinted vertical tabs.",
+      "Avoid identical copies of the overview that reveal no new physical relation."
+    ],
+    "check": "At print width, point to the same physical feature in the overview and measurement detail and trace both geometry and condition inputs to that detail.",
+    "family": "L1",
+    "group": "L1",
+    "role": "物理对象贯穿多个步骤",
+    "primary": [
+      "N-route-droplet"
+    ],
+    "alternates": [],
+    "status": "selected"
+  }
+]

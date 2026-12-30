@@ -1,0 +1,53 @@
+{
+  "FILLED": {
+    "sha256": "f754908aab97872cac2a98669c06ad9974649f9a22e8a8226b74f90509c83a2f",
+    "region": {
+      "file": "inputs/FILLED.png",
+      "source": "inputs/source-F.png",
+      "xyxy": [
+        20,
+        120,
+        101,
+        172
+      ],
+      "locator": "F",
+      "context": "F(a), frame t0, Recovered 1, first column. Full matched domain. Supplied task view, not the return value of a single reverse step.",
+      "source_sha256": "727853497cf6f4de11fbcae0a7e65fee506cbf93fa5f095c9e2ffbbf4bd8f0a0",
+      "file_sha256": "f754908aab97872cac2a98669c06ad9974649f9a22e8a8226b74f90509c83a2f"
+    }
+  },
+  "HOLE": {
+    "sha256": "1914b8efbb2f455ee55814bc05c754fc0060822f4050d0c1c0b078dc2e1d703a",
+    "region": {
+      "file": "inputs/HOLE.png",
+      "source": "inputs/source-F.png",
+      "xyxy": [
+        20,
+        64,
+        101,
+        116
+      ],
+      "locator": "F",
+      "context": "F(a), frame t0, Damaged Data, first column. Full available boundaries and central gap. Task view, no model-run attribution.",
+      "source_sha256": "727853497cf6f4de11fbcae0a7e65fee506cbf93fa5f095c9e2ffbbf4bd8f0a0",
+      "file_sha256": "1914b8efbb2f455ee55814bc05c754fc0060822f4050d0c1c0b078dc2e1d703a"
+    }
+  },
+  "KEY": {
+    "sha256": "06ed7578964b55ae68483363758ae217d337c6e93ce9569a46c3ddcf2d6a492b",
+    "region": {
+      "file": "inputs/KEY.png",
+      "source": "inputs/source-F.png",
+      "xyxy": [
+        43,
+        229,
+        332,
+        237
+      ],
+      "locator": "F",
+      "context": "F(a), shared color strip for the paired views, native values 0, 0.3, 0.6, 0.95 reset as editable type. Physical units and channel unspecified.",
+      "source_sha256": "727853497cf6f4de11fbcae0a7e65fee506cbf93fa5f095c9e2ffbbf4bd8f0a0",
+      "file_sha256": "06ed7578964b55ae68483363758ae217d337c6e93ce9569a46c3ddcf2d6a492b"
+    }
+  }
+}

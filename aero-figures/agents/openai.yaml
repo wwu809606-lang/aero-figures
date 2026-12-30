@@ -1,0 +1,7 @@
+interface:
+  display_name: "Aero Figures"
+  short_description: "Draw from code and evidence, edit and review scientific figures"
+  default_prompt: "Use $aero-figures with the latest flagship at the highest supported effort to understand the project from available evidence, draw a scientific figure and independently check the result. A manuscript is optional."
+
+policy:
+  allow_implicit_invocation: true

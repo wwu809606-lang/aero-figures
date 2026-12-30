@@ -1,0 +1,18 @@
+Question
+How can neighboring pixels and other views help estimate a finer grid in each image without introducing new viewing angles?
+
+Read in one sentence
+Each of 13 × 13 light-field views gets three times as many samples along each spatial axis by adding a correction learned across views to that view's own bicubic enlargement.
+
+If this operation were removed, you would see the same output grid but no dependence on the other views in its bicubic values. A sharper result is not a logical consequence of more pixels.
+
+Evidence decision before composing
+Use B.png panel c, the three View columns only. Preserve the angular labels in order, the full cells, the source axes and the small uncalibrated bar. LFM and VsLFM are comparison labels, not names for files passed through the depicted call. Index order (−2, 0), (0, 0), (3, 0). Exact half-open x spans [269,353), [355,439), [442,526). LFM y [280,364), VsLFM y [371,455). The coarsely sampled spot is left of center, near center, then right of center in both rows. The correspondence can be checked in either direction at the original display size. Neither the width nor brightness is a performance measurement here. The projection columns belong to a different quantity.
+Strong alternative: A.c first and second center views at t = 1.167 s. The yellow spot in the vessel is compelling and makes a biological object recognizable, but the motion overlay and the single angle hide the key dependency. D.e is an even less direct comparison. Prefer B.c because all three indexed views remain traceable in both conditions. Retain no comparison scores, simulated output or unrelated micrograph.
+
+Two independent compositions
+First choice: flank the actual computation with two narrow, matched vertical sets of B.c views, LFM on the coarse side and VsLFM on the fine side. Give each side a comparison label and use no transfer arrow from a source crop. Between them place registered schematic patches at the same physical footprint. Outline one coarse cell and its nine fine sites. Route the independent resize directly to addition. Let the same coarse stack feed a wider lower construction that shows three linked feature geometries and returns a learned correction to that very sum. Emphasize the center interleaved array. Its 13 × 13 subtiles carry samples at one spatial site. A neighborhood of nine like positions spans nine tiles. Use matching native shapes for the two selections at their operative branches. Show their two-way exchanges and collection. No direct mixing edge between the outer streams.
+Second choice: organize by correspondence down the page. Place the two original, horizontal B.c triptychs in register above and below a coarse-to-fine patch on the left. At the right, open one exchange into a fan of two samplings on a common packed grid. Repack a group of nine channels into a square of subpositions and return to the sum beside the fine patch. Preserve the method identity and use the same evidence. Test whether this helps the reader follow one site more easily than tracing three horizontal feature routes.
+
+Selection criteria
+Look at both whole plates and their wordless proofs. Choose by whether a newcomer can trace one changed pixel, understand which neighborhoods participate, recover every view and distinguish comparison imagery from the actual tensor path. Prefer stronger geometry to extra text. Redraw as necessary. A spatial factor is not an optical resolution claim. The view stack is the output of the specific call. Optional downstream depth reconstruction has no identified run and stays in notes.

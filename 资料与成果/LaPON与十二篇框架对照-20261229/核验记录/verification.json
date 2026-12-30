@@ -1,0 +1,224 @@
+{
+  "原作与盲绘并排": {
+    "previous_12_equal_native_inventory": true,
+    "previous_12_equal_render_108dpi": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "new_page": {
+      "trial": "LaPON",
+      "finalized": true,
+      "verified_pixels": true,
+      "verified_notes": true,
+      "live_labels": 116,
+      "native_geometry": 166,
+      "separate_images": 4,
+      "black_arrows": 29,
+      "min_live_pt": 7.743,
+      "font": [
+        "TimesNewRomanPS-BoldMT",
+        "TimesNewRomanPSMT"
+      ],
+      "worst_aspect_error": 0.0009226759410752017,
+      "width_mm": 356.0,
+      "height_mm": 239.06,
+      "publication_checks": true
+    },
+    "previous_12_pdf_pages_equal_108dpi": true,
+    "original_pdf": "8709130881805619fc45fe2e8aca998f3449e88ffde1c350257da783de024a9b"
+  },
+  "盲绘可编辑单图": {
+    "previous_12_equal_native_inventory": true,
+    "previous_12_equal_render_108dpi": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "new_page": {
+      "trial": "LaPON",
+      "finalized": true,
+      "verified_pixels": true,
+      "verified_notes": true,
+      "live_labels": 116,
+      "native_geometry": 166,
+      "separate_images": 3,
+      "black_arrows": 29,
+      "min_live_pt": 7.743,
+      "font": [
+        "TimesNewRomanPS-BoldMT",
+        "TimesNewRomanPSMT"
+      ],
+      "worst_aspect_error": 0.0009227041288077942,
+      "width_mm": 178.0,
+      "height_mm": 239.06,
+      "publication_checks": true
+    },
+    "previous_12_pdf_pages_equal_108dpi": true,
+    "original_pdf": "bdcc76f15ab50889dd146e47acf01ec42c44e04e577ee8e2b17534dfd3f90a5b"
+  },
+  "source": {
+    "document": "/Users/wwj/Desktop/main.pdf",
+    "sha256": "9845bbc5225bc4c2e1cf54300d836abedb3894f32de00131faf17d401406610e",
+    "source": "Zhang et al., A PDE-embedded constrained neural network architecture for under-resolved flow prediction. Fig. 1, p. 3. Fig. 2, p. 8. Equations 6 to 13. Algorithms 1 and 2.",
+    "dpi": 576,
+    "page": 8,
+    "regions": {
+      "START": [
+        "P",
+        [
+          128,
+          287,
+          674,
+          833
+        ],
+        "Double shear layer, t=0, reference vorticity on prediction grid, nondimensional time. Fig. 2, column 2. Limits ±6.5."
+      ],
+      "BENT": [
+        "P",
+        [
+          128,
+          929,
+          674,
+          1475
+        ],
+        "Double shear layer, t=4, reference vorticity on prediction grid, nondimensional time. Fig. 2, column 2. Limits ±6.5."
+      ],
+      "LATE": [
+        "P",
+        [
+          128,
+          1572,
+          674,
+          2118
+        ],
+        "Double shear layer, t=8, reference vorticity on prediction grid, nondimensional time. Fig. 2, column 2. Limits ±6.5."
+      ],
+      "KEY": [
+        "P",
+        [
+          177,
+          2160,
+          624,
+          2200
+        ],
+        "Common diverging vorticity key including extensions. Shear layer endpoints -6.5 to 6.5."
+      ],
+      "PAIR": [
+        "P",
+        [
+          718,
+          287,
+          1264,
+          833
+        ],
+        "Vortex merger, t=0, reference vorticity on prediction grid, nondimensional time. Fig. 2, column 3. Limits ±1."
+      ],
+      "TOUCH": [
+        "P",
+        [
+          718,
+          929,
+          1264,
+          1475
+        ],
+        "Vortex merger, t=15, reference vorticity on prediction grid, nondimensional time. Fig. 2, column 3. Limits ±1."
+      ],
+      "ONE": [
+        "P",
+        [
+          718,
+          1572,
+          1264,
+          2118
+        ],
+        "Vortex merger, t=30, reference vorticity on prediction grid, nondimensional time. Fig. 2, column 3. Limits ±1."
+      ]
+    },
+    "origin": [
+      800,
+      648
+    ],
+    "original_rect": [
+      60,
+      96,
+      535,
+      659
+    ]
+  },
+  "calibration": {
+    "BENT": {
+      "sha256": "5eb6e9af98d3ca54d8f9d4ac01780e88dd8d62b65279523ebf3534e74928ef4b",
+      "region": {
+        "file": "inputs/BENT.png",
+        "source": "inputs/source-P.png",
+        "xyxy": [
+          128,
+          929,
+          674,
+          1475
+        ],
+        "locator": "P",
+        "context": "Double shear layer, t=4, reference vorticity on prediction grid, nondimensional time. Fig. 2, column 2. Limits ±6.5.",
+        "source_sha256": "959782f7647f6f0f72df260734f4939257d4dcd534151765f2482168e9877695",
+        "file_sha256": "5eb6e9af98d3ca54d8f9d4ac01780e88dd8d62b65279523ebf3534e74928ef4b"
+      }
+    },
+    "KEY": {
+      "sha256": "0a5648f59aff7f24771e6469c38ac469f12fd08e288a625dbb6f9d2e216c35c2",
+      "region": {
+        "file": "inputs/KEY.png",
+        "source": "inputs/source-P.png",
+        "xyxy": [
+          177,
+          2160,
+          624,
+          2200
+        ],
+        "locator": "P",
+        "context": "Common diverging vorticity key including extensions. Shear layer endpoints -6.5 to 6.5.",
+        "source_sha256": "959782f7647f6f0f72df260734f4939257d4dcd534151765f2482168e9877695",
+        "file_sha256": "0a5648f59aff7f24771e6469c38ac469f12fd08e288a625dbb6f9d2e216c35c2"
+      }
+    },
+    "START": {
+      "sha256": "5725728212b261b0cccf20e51ae675b8e51d3d7435afd3420b402e97e927a950",
+      "region": {
+        "file": "inputs/START.png",
+        "source": "inputs/source-P.png",
+        "xyxy": [
+          128,
+          287,
+          674,
+          833
+        ],
+        "locator": "P",
+        "context": "Double shear layer, t=0, reference vorticity on prediction grid, nondimensional time. Fig. 2, column 2. Limits ±6.5.",
+        "source_sha256": "959782f7647f6f0f72df260734f4939257d4dcd534151765f2482168e9877695",
+        "file_sha256": "5725728212b261b0cccf20e51ae675b8e51d3d7435afd3420b402e97e927a950"
+      }
+    }
+  },
+  "skill_sha256": "b877dff9c7dccfb36d6d9cddcd38f7adde9b9378e4646a3984de8902aa526a1f",
+  "reviewed_pdf": "d12eb51cdd5af850a5ceaf7e241f2259432c4a16565117aef0aa326e0cd1df5a",
+  "layers": "All right-hand markup and label objects are native. Field rasters and colourbar are standalone photographs of source regions.",
+  "source_notes": "Two complete square vorticity fields with a single original colourbar, no recolouring. The draft is non-blind. Architecture and rotation examples are native mathematics."
+}

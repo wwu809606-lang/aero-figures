@@ -1,0 +1,70 @@
+{
+  "EARLY": {
+    "sha256": "7d0a89b960c2864f8c41ce1c6720c393f9a3c90a5189d18ad70e1f14426148e0",
+    "region": {
+      "file": "inputs/EARLY.png",
+      "source": "inputs/source-C.png",
+      "xyxy": [
+        55,
+        49,
+        160,
+        208
+      ],
+      "locator": "C",
+      "context": "C(a) ground truth column 1, 21.75 s. Complete wavefield. Shared X down and Y across in km.",
+      "source_sha256": "e74f1cfa917ac11b19ffca6a95e2a9443f7588e3d20dcda65f29ecff6eaa2a26",
+      "file_sha256": "7d0a89b960c2864f8c41ce1c6720c393f9a3c90a5189d18ad70e1f14426148e0"
+    }
+  },
+  "KEY": {
+    "sha256": "ca0d944418b5188e467cb2bc18fa1021f3c1d5851c3a116223441093c3d6ac79",
+    "region": {
+      "file": "inputs/KEY.png",
+      "source": "inputs/source-C.png",
+      "xyxy": [
+        52,
+        382,
+        266,
+        395
+      ],
+      "locator": "C",
+      "context": "C(a) shared diverging key for the snapshots. Signed velocity in m/s, ticks at minus 0.28, zero and plus 0.28.",
+      "source_sha256": "e74f1cfa917ac11b19ffca6a95e2a9443f7588e3d20dcda65f29ecff6eaa2a26",
+      "file_sha256": "ca0d944418b5188e467cb2bc18fa1021f3c1d5851c3a116223441093c3d6ac79"
+    }
+  },
+  "LATE": {
+    "sha256": "e329c81d23ff067c7109f13395022787166c028bedef08ffa181c4f2b2ed8fe8",
+    "region": {
+      "file": "inputs/LATE.png",
+      "source": "inputs/source-C.png",
+      "xyxy": [
+        161,
+        49,
+        266,
+        208
+      ],
+      "locator": "C",
+      "context": "C(a) ground truth column 2, 30.45 s. Same axes and signed velocity key.",
+      "source_sha256": "e74f1cfa917ac11b19ffca6a95e2a9443f7588e3d20dcda65f29ecff6eaa2a26",
+      "file_sha256": "e329c81d23ff067c7109f13395022787166c028bedef08ffa181c4f2b2ed8fe8"
+    }
+  },
+  "PRED": {
+    "sha256": "232eb7fc40035e2f59580ec10b5f2c777bc6891433e12587998dedb6d2b3a93b",
+    "region": {
+      "file": "inputs/PRED.png",
+      "source": "inputs/source-C.png",
+      "xyxy": [
+        161,
+        211,
+        266,
+        370
+      ],
+      "locator": "C",
+      "context": "C(a) prediction column 2, 30.45 s. Same axes, signed velocity key and time as LATE. Architecture unknown.",
+      "source_sha256": "e74f1cfa917ac11b19ffca6a95e2a9443f7588e3d20dcda65f29ecff6eaa2a26",
+      "file_sha256": "232eb7fc40035e2f59580ec10b5f2c777bc6891433e12587998dedb6d2b3a93b"
+    }
+  }
+}

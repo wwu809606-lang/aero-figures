@@ -1,0 +1,335 @@
+[
+  {
+    "index": 18,
+    "id": "mesh.domain",
+    "terms": [
+      "computational domain",
+      "CFD domain",
+      "far-field boundary",
+      "farfield extent",
+      "domain boundaries",
+      "domain schematic",
+      "inlet and outlet",
+      "计算域",
+      "计算区域",
+      "流体域",
+      "远场边界",
+      "边界条件示意",
+      "进出口边界"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Give the side view of the entire domain about half the width when a second projection is needed. Use equal physical scales, a thin outer contour, coordinate ticks and a black inflow arrow.",
+      "Lead from the small body at its true station to an enlarged section. Add a narrow plan view only to resolve a spanwise feature."
+    ],
+    "replace": [
+      "Use project patch extents, boundary types, origin, reference length, body incidence and actual section or symmetry plane.",
+      "Dimension from the stated datum and label each view's units or normalization. Identify a schematic if only dimensions are known."
+    ],
+    "avoid": [
+      "Do not inherit the rounded upstream boundary, jets or prescribed profiles.",
+      "Keep the enlarged body clear of boundary segments so it cannot read as a second obstacle."
+    ],
+    "check": "At print size recover the downstream clearance from the stated body datum and outlet tick and compare it with the project coordinates.",
+    "family": "04",
+    "group": "04",
+    "role": "计算域",
+    "primary": [
+      "K-1213"
+    ],
+    "alternates": [
+      "R-F1"
+    ],
+    "status": "selected",
+    "template": {
+      "module": "field_views",
+      "function": "domain_view",
+      "guide": "references/field-templates.md"
+    },
+    "by_original": {
+      "K-1213": {
+        "keep": [
+          "Give the equal-aspect domain about half the width. Use a thin outer contour, ticks and a black inflow arrow.",
+          "Link the true body station to an enlarged section. Add a narrow plan view for spanwise placement."
+        ],
+        "replace": [
+          "Use actual patch extents, incidence, coordinate origin, normalization and supported local features."
+        ],
+        "avoid": [
+          "Do not import jets or control profiles. Keep the enlargement clear of the outlet boundary."
+        ],
+        "check": "At print size recover the clearance from the body datum to the outlet using the global ticks and verify it against the project coordinates."
+      },
+      "R-F1": {
+        "keep": [
+          "Show the full C-grid at equal aspect, including the upstream arc, downstream branches and outlet.",
+          "Retain fine black grid lines on white so the transition from curved to straight cells is visible."
+        ],
+        "replace": [
+          "Use actual structured grid lines and patch limits. Give the coordinate scale and any display stride in each direction."
+        ],
+        "avoid": [
+          "Do not create a C-grid from a boundary outline or treat merged ink near the body as resolution evidence."
+        ],
+        "check": "At print size trace one visible grid line around the upstream turn to the outlet and match its endpoints to the exported grid."
+      }
+    }
+  },
+  {
+    "index": 19,
+    "id": "mesh.wall",
+    "terms": [
+      "near-wall mesh",
+      "near wall grid",
+      "near-wall grid",
+      "wall-normal spacing",
+      "first cell height",
+      "first layer thickness",
+      "boundary layer mesh",
+      "leading-edge grid",
+      "prism layers",
+      "近壁网格",
+      "近壁面网格",
+      "壁面网格",
+      "边界层网格",
+      "前缘网格",
+      "第一层网格",
+      "首层高度",
+      "棱柱层"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Crop tightly around the wall turn. At a nose place the leading edge near mid-height and retain both flanks and the upstream cells.",
+      "Use the white solid as negative space. Start near 0.22 pt for black interior edges and 0.45 pt for the wall, then enlarge the physical detail until the relevant layers separate."
+    ],
+    "replace": [
+      "Extract actual cell faces in a named section with a scale and local wall normal. Preserve cut cells where present.",
+      "Identify first face-to-face thickness, wall-to-centre distance or successive growth ratios according to what was measured."
+    ],
+    "avoid": [
+      "Never mimic density with a thick black halo or synthetic parallel offsets.",
+      "Do not infer wall units from spacing alone or equate cell height with centre distance."
+    ],
+    "check": "At print size count the first two wall-normal intervals at the stated station and verify their thickness ratio against the face coordinates.",
+    "family": "04",
+    "group": "04",
+    "role": "近壁网格",
+    "primary": [
+      "R-F3"
+    ],
+    "alternates": [
+      "R-F4"
+    ],
+    "status": "selected",
+    "template": {
+      "module": "field_views",
+      "function": "mesh_view",
+      "guide": "references/field-templates.md"
+    },
+    "by_original": {
+      "R-F3": {
+        "keep": [
+          "Centre the nose vertically. Keep both flanks, the white body and the upstream cells in view.",
+          "Use finer black strokes for cell edges than for the wall. Enlarge the crop until the first layers separate."
+        ],
+        "replace": [
+          "Use real face coordinates, a physical scale and the local normal at the selected leading-edge station."
+        ],
+        "avoid": [
+          "Do not imply layers with a thick halo or confuse wall-to-centre distance with first-cell thickness."
+        ],
+        "check": "At print size resolve the first two normal intervals near the nose and check their thickness ratio against the face coordinates."
+      },
+      "R-F4": {
+        "keep": [
+          "Centre the trailing edge in a wide crop. Show both converging wall grids and the first downstream cells in fine black strokes."
+        ],
+        "replace": [
+          "Use the actual trailing-edge thickness, section, face connectivity and wake-interface geometry at equal aspect."
+        ],
+        "avoid": [
+          "Do not close a finite trailing-edge gap or bridge the two wall grids with an invented wake seam."
+        ],
+        "check": "At print size locate the last upper-wall face and check its position relative to the first wake cells against the exported section."
+      }
+    }
+  },
+  {
+    "index": 20,
+    "id": "mesh.wake",
+    "terms": [
+      "wake mesh",
+      "wake grid",
+      "wake refinement",
+      "wake block",
+      "wake resolution",
+      "trailing-edge mesh",
+      "downstream refinement",
+      "尾迹加密",
+      "尾流加密",
+      "尾迹网格",
+      "尾流网格",
+      "尾缘网格",
+      "尾缘加密",
+      "下游网格加密"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Start with a wide crop near 2.8 to 1. For rightward flow keep the whole section toward the left and most of the width downstream.",
+      "Show the trailing-edge junction, the refined corridor and coarser cells on both sides at equal physical aspect."
+    ],
+    "replace": [
+      "Use the real grid connectivity, wake alignment, downstream extent and grading. Report any structured display stride by direction.",
+      "Mark a transverse cut in physical or chord units and enlarge its crossing if cell spacing matters."
+    ],
+    "avoid": [
+      "Never draw a solid stripe to imply a refined block or a wake deficit.",
+      "Do not infer a flow trajectory or convergence from the mesh."
+    ],
+    "check": "At print size trace the corridor from the trailing edge to the selected cut and compare one inner and one outer cell spacing with the export.",
+    "family": "04",
+    "group": "04",
+    "role": "尾迹加密",
+    "primary": [
+      "R-F7"
+    ],
+    "alternates": [],
+    "status": "selected",
+    "template": {
+      "module": "field_views",
+      "function": "mesh_view",
+      "guide": "references/field-templates.md"
+    }
+  },
+  {
+    "index": 21,
+    "id": "mesh.surface",
+    "terms": [
+      "surface mesh",
+      "surface grid",
+      "wing mesh",
+      "wingtip mesh",
+      "3D mesh",
+      "three-dimensional mesh",
+      "surface triangulation",
+      "unstructured surface grid",
+      "volume mesh cut",
+      "三维表面网格",
+      "表面网格",
+      "翼面网格",
+      "翼尖网格",
+      "机翼网格",
+      "三维网格",
+      "网格剖切面",
+      "非结构表面网格"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Use a single oblique camera that exposes the near tip, surface curvature and a broad face of the wing. Put a small matching axis triad in a free corner.",
+      "Use fine surface edges and distinct black cut perimeters on white. If volumetric cells exist, choose intersecting cuts that expose grading without hiding the tip."
+    ],
+    "replace": [
+      "Project the project's native face loops and real cut intersections with visibility determined by depth.",
+      "Identify the span represented, cut positions and whether the view shows element edges or internal solution points."
+    ],
+    "avoid": [
+      "Do not introduce rendering diagonals, substitute a new triangulation or extend surface edges into an unknown volume.",
+      "Do not read cell sizes from a foreshortened view."
+    ],
+    "check": "At print size identify a tip face clear of the cuts and verify its edge count and neighbours against the mesh connectivity.",
+    "family": "04",
+    "group": "04",
+    "role": "三维表面网格",
+    "primary": [
+      "J-04B"
+    ],
+    "alternates": [
+      "J-04H"
+    ],
+    "status": "selected",
+    "template": {
+      "module": "field_views",
+      "function": "surface_mesh",
+      "guide": "references/field-templates.md"
+    },
+    "by_original": {
+      "J-04B": {
+        "keep": [
+          "Use one oblique camera with the rounded tip exposed, a broad wing face, intersecting grid cuts and a matching axis triad.",
+          "Distinguish surface edges and cut perimeters by black line weight on white."
+        ],
+        "replace": [
+          "Use native surface faces and true cut intersections. Identify cut stations, span and which element edges are displayed."
+        ],
+        "avoid": [
+          "Do not add triangulation diagonals or treat coarse element corners as internal quadrature points."
+        ],
+        "check": "At print size identify a visible tip face clear of the cuts and verify its edges and neighbours against the mesh."
+      },
+      "J-04H": {
+        "keep": [
+          "Look obliquely along the wake. Stagger transverse grid slices in depth so their finer regions remain visible.",
+          "Use black mesh edges and a separate calibrated dark key for any scalar on a resolved vortex surface."
+        ],
+        "replace": [
+          "Use real element cuts at recorded stations. A vortex overlay requires a registered volume, extraction level, instant and surface samples."
+        ],
+        "avoid": [
+          "Do not infer a vortex from grid clustering or transfer the reference wake. Omit the flow result from setup-only views."
+        ],
+        "check": "At print size locate a refinement transition on one downstream slice and verify its station and cell spacing against the mesh export."
+      }
+    }
+  },
+  {
+    "index": 22,
+    "id": "mesh.domain_detail",
+    "terms": [
+      "mesh overview and detail",
+      "mesh overview and zoom",
+      "mesh enlargement",
+      "mesh zoom",
+      "mesh inset",
+      "grid inset",
+      "grid close-up",
+      "global and local mesh",
+      "domain and mesh detail",
+      "网格全局与局部",
+      "全域与局部网格",
+      "全局网格与局部",
+      "网格局部放大",
+      "局部网格放大",
+      "网格放大框",
+      "网格放大图",
+      "计算域与局部网格",
+      "全局与放大关系"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Pair one complete domain with a wide body-scale enlargement. Use matching thin rectangles and two short noncrossing dashed black leaders from corresponding corners.",
+      "Keep the enlargement above the source or beside the domain where it leaves the boundaries readable. Preserve orientation and equal aspect in each view."
+    ],
+    "replace": [
+      "Derive the parent rectangle and detail limits from the same physical coordinates, grid revision, section and instant.",
+      "Use local scales and disclose any change of structured line stride. Calculate magnification from final printed lengths per physical unit."
+    ],
+    "avoid": [
+      "Keep callout lines distinct from physical grid interfaces and extensions of the trailing edge.",
+      "Never substitute another resolution level or a visually similar mesh for the enlarged cells."
+    ],
+    "check": "At print size map the inset limits back to the parent axes and verify that all four bounds coincide with the marked source rectangle.",
+    "family": "04",
+    "group": "04",
+    "role": "全局与放大关系",
+    "primary": [
+      "R-F8"
+    ],
+    "alternates": [],
+    "status": "selected",
+    "template": {
+      "module": "field_views",
+      "function": "mesh_detail",
+      "guide": "references/field-templates.md"
+    }
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "title": "Digital mapping of surface turbulence status and aerodynamic stall on wings of a flying aircraft",
+  "doi": "10.1038/s41467-023-38486-6",
+  "journal": "Nature Communications",
+  "year": 2023,
+  "page": 5,
+  "fig": "3(g)",
+  "version": "期刊版（PMC 开放存档）",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10188437.1/PMC10188437.1.pdf",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10188437.1/PMC10188437.1.pdf#page=5",
+  "publication": "https://doi.org/10.1038/s41467-023-38486-6",
+  "rect": [
+    54,
+    332.2,
+    298,
+    515
+  ],
+  "subject": "Prandtl-500 回流风洞的双视图",
+  "feature": "深绿线稿显示收缩段、回路和转角导流片，上下视图用同一试验段位置对齐，尺寸统一放在外圈。",
+  "limit": "尺寸单位为米，表示原文的特定风洞，借用时须注明设备与图源，保留原分图标记。",
+  "license": "CC BY 4.0",
+  "asset": "tunnel-prandtl",
+  "library_id": "J-11F",
+  "category": "schematic",
+  "tone": "dark",
+  "authors": "Zijie Xu, Leo N. Y. Cao, Chengyu Li, Yingjin Luo, Erming Su, Weizhe Wang, Wei Tang, Zhaohui Yao, Zhong Lin Wang",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10188437.1/PMC10188437.1.pdf#page=11"
+  ],
+  "credit": "Figure excerpt, Fig. 3(g), Zijie Xu, Leo N. Y. Cao, Chengyu Li, Yingjin Luo, Erming Su, Weizhe Wang, Wei Tang, Zhaohui Yao, Zhong Lin Wang. Digital mapping of surface turbulence status and aerodynamic stall on wings of a flying aircraft. Nature Communications (2023). https://doi.org/10.1038/s41467-023-38486-6. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "changes": "Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "source_sha256": "1b777de1cc66235bba5cdf60aa6411917890827552ab305e28dbe423238870f6",
+  "rect_units": "PDF points from upper left, page counted from 1",
+  "source_pt": [
+    244.0,
+    182.8
+  ],
+  "sha256": "46bb0cb5548182043f33dd1319c225a31fa0474c945e78259540b8f913ec82ba",
+  "pdf_sha256": "42bbac53fb0cf31c7a865ac175a173ba1e7f7641b2e8cf61518c74f447d821ba",
+  "pdf": "tunnel-prandtl.pdf",
+  "png": "tunnel-prandtl.png",
+  "use_limit": "The cited Prandtl-500 tunnel only. Preserve the paired views, dimensions in metres and original panel letter. Do not label it as another apparatus."
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Airfoil synchronous surging and pitching",
+  "authors": [
+    "C. Strangfeld",
+    "H. F. Müller-Vahl",
+    "C. N. Nayeri",
+    "C. O. Paschereit",
+    "D. Greenblatt"
+  ],
+  "doi": "10.1017/jfm.2025.220",
+  "url": "https://arxiv.org/pdf/2408.10675v1",
+  "journal": "Journal of Fluid Mechanics 1009, A41 (2025)",
+  "published_url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/airfoil-synchronous-surging-and-pitching/E7685333F34EA99AC8740307458B8F78",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "https://arxiv.org/abs/2408.10675v1",
+    "https://doi.org/10.1017/jfm.2025.220"
+  ],
+  "page": 4,
+  "fig": "1",
+  "rect": [
+    203.15,
+    88.5,
+    264.8,
+    101.6
+  ],
+  "units": "PDF pt, origin at top left of author manuscript page",
+  "fig_rect_pt": [
+    60.0,
+    55.0,
+    445.0,
+    116.0
+  ],
+  "credit": "Airfoil outline isolated from Fig. 1 of C. Strangfeld et al., Airfoil synchronous surging and pitching, J. Fluid Mech. 1009, A41 (2025), https://doi.org/10.1017/jfm.2025.220. Author manuscript arXiv:2408.10675v1. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Other elements omitted.",
+  "note": "作者稿第 4 页，图 1。仅保留原图中央黑色翼型矢量轮廓，其他相位、弦线、箭头和涡列未取用。原始 PDF Form XObject 224 内原始操作符逐字节提取，路径、原色、线宽、线帽、线连接参数经比对全部一致。期刊版 §2.1 提到研究采用 NACA 0018，图为概念示意，不能充当精确翼型几何或标作 NACA 0012。作者稿及出版页均标 CC BY 4.0，图注未见第三方权利声明。",
+  "source_file": "paper.pdf",
+  "pdf": "airfoil.pdf",
+  "png": "airfoil.png",
+  "xref": 224,
+  "stream_segment": [
+    76553,
+    76738
+  ],
+  "previous_record_sha256": "37adf36a3c04f197b734b16b4d5dd63d5ad5c6de1c3f09d0015efee2195b3810",
+  "sha256": "b591743af1e6dbd6856698fca26c281d98b8d48d794295a1e31c52bccf12886f",
+  "asset": "airfoil",
+  "category": "schematic",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "dark"
+}

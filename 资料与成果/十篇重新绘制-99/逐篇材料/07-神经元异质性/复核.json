@@ -1,0 +1,76 @@
+{
+ "id": "Q39",
+ "originals": {
+  "T07-science": {
+   "verdict": "PASS",
+   "story": "在所示固定权重算例中，仅延长神经元 2 的膜时间常数就使其从放电四次变为仅在脉冲串后放电一次，B 类读出峰值由 0.58 降至 0.26，低于 A 类的 0.40，预测随之从 B 变为 A。",
+   "issues": "无实质问题",
+   "repair": ""
+  },
+  "T07-read": {
+   "verdict": "PASS",
+   "story": "在输入和权重不变时，延长神经元 2 的时间常数使它从发放四次脉冲变为仅在成串输入后发放一次，导致 B 的峰值低于 A，分类结果由 B 转为 A。",
+   "issues": "无实质问题，两组膜电位、放电时刻与分类峰值可对照，右上群体图也已标明是独立参考。",
+   "repair": ""
+  },
+  "T07-second-science": {
+   "verdict": "PASS",
+   "story": "固定权重时，将神经元 2 的膜电位保留比例从 40% 提至 80%，使其在这组输入下只在第 22 步放电，B 类读出峰值从 0.58 降到 0.26，预测由 B 转为 A。",
+   "issues": "无实质问题",
+   "repair": ""
+  },
+  "T07-second-read": {
+   "verdict": "PASS",
+   "story": "在相同输入和固定权重下，神经元 2 对前一时刻膜电位的保留比例从 40% 增至 80% 后，放电由四次减至一次，B 的峰值从 0.58 降至 0.26，低于 A 的 0.40，分类随之从 B 转为 A。",
+   "issues": "无实质问题，膜电位越过阈值的时刻与放电标记对齐，箭头指向对应的分类曲线，右上群体放电图已注明是单独的参考。",
+   "repair": ""
+  }
+ },
+ "final": {
+  "read": {
+   "verdict": "PASS",
+   "story": "在相同输入和固定权重下，神经元 2 对前一时刻膜电位的保留比例从 40% 增至 80% 后，放电由四次减至一次，B 的峰值从 0.58 降至 0.26，低于 A 的 0.40，分类随之从 B 转为 A。",
+   "issues": "无实质问题，膜电位越过阈值的时刻与放电标记对齐，箭头指向对应的分类曲线，右上群体放电图已注明是单独的参考。",
+   "repair": ""
+  },
+  "science": {
+   "verdict": "PASS",
+   "story": "固定权重时，将神经元 2 的膜电位保留比例从 40% 提至 80%，使其在这组输入下只在第 22 步放电，B 类读出峰值从 0.58 降到 0.26，预测由 B 转为 A。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "checks": {
+  "time": 1798559247.1832268,
+  "k": "Q39",
+  "n": "9",
+  "id": "01a2c27b-89a6-7f60-9ba0-55e382985c27",
+  "actual": {
+   "record": "rollout-2026-12-29T23-46-45-01a2c27b-89a6-7f60-9ba0-55e382985c27.jsonl",
+   "model": "gpt-6.3-astra",
+   "turns": 2,
+   "efforts": [
+    "persistent"
+   ]
+  },
+  "final_seen": true,
+  "author_audit": "42f29357346dc82235b8b457d8d4a2cf6c16f442e0876ae99fe932d067c0bb51",
+  "labels": 84,
+  "native": 137,
+  "images": 2,
+  "matched": [
+   "GAM",
+   "HOM"
+  ],
+  "dimensions_mm": [
+   178.0,
+   145.25
+  ],
+  "no_title": true,
+  "shape_texts": 84,
+  "inspect": [],
+  "pdf": "e207eef17c2ec1115e3dec2e3537a0eb5d4aa8e6b9eeac7ab8729126450503a3",
+  "pptx": "acaae9d7135d342f2432994db3bc38cbe8cc7a77c17b15f4122e752e5138c71e"
+ },
+ "verified_previews": true
+}

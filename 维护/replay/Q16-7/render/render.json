@@ -1,0 +1,17 @@
+{
+  "mode": "figure",
+  "spec_sha256": "070439897bcf018ba029fde91e3c5fecc20153cfdc31f3453bc4d269e16cad8b",
+  "assets": {
+    "A": "e2b104de4e209b492d164c7212d6730a60e6abf09844c9288b541c88309cde45"
+  },
+  "files": {
+    "editability.json": "ad103f457bf3c6c48c23a1fa5bfff2a855d9631ded1195d6183f0ce009f5e8b2",
+    "editable.pptx": "4cb14d633dd9ba296a25b081294df75129007e864e1df6fa4cde2481f33a30ea",
+    "page.png": "4608105fd6a82d3539ca3b5038660e7373d12abcea2a64f868ed099ee3d60f13",
+    "placement.json": "6752fd08824c86bc61be9f7e63e6951b3c0c9d20b46fadaf67a5404648846f2b",
+    "publication.pdf": "62e2f8b20b72d887d42fcb2f6c78a466356ebfec43c858899f5cac36dbf40286",
+    "receipt.json": "64aee5f6d78b92d81996b7843bfec287d3995bf73e7394cf901b2ddc0fc2979d",
+    "source-records.json": "bc69f8bfc808aab5abaaad93241c37a94d697be9243b562b26303fb1bb8d2107",
+    "structure.png": "1aa8e11dd251aec70daf450b39073c5c727c4d89376d16efdc207c6b3db6eb94"
+  }
+}

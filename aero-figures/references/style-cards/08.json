@@ -1,0 +1,275 @@
+[
+  {
+    "index": 51,
+    "id": "optimization.pso",
+    "terms": [
+      "particle swarm",
+      "PSO",
+      "particle velocity update",
+      "swarm velocity update",
+      "cognitive and social terms",
+      "personal best",
+      "pbest",
+      "gbest",
+      "粒子群",
+      "粒子速度更新",
+      "个体最优",
+      "群体最优",
+      "惯性项",
+      "认知项和社会项"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Focus on one open particle mark. In standard PSO start three dashed black contribution arrows there and distinguish the resultant velocity with one solid arrow.",
+      "Mark personal and neighbourhood bests separately from vector tips. Keep short upright labels off the shafts and include any state key locally."
+    ],
+    "replace": [
+      "Use the implemented update terms, best-selection rule, variable bounds and projection. For a measured step use its actual coefficients, random factors and limiting rule.",
+      "In a roadmap show only the update mechanism and admissible variables. Reserve sampled positions and objective contours for sourced results."
+    ],
+    "avoid": [
+      "Do not copy the adjusted particle positions or decorative contour landscape.",
+      "Do not make every particle converge on one target or confuse an unweighted best displacement with a weighted contribution."
+    ],
+    "check": "At print size trace the solid arrow from the same particle as the dashed terms and verify that it represents their combined update at the stated stage of velocity limiting.",
+    "family": "08",
+    "group": "08",
+    "role": "粒子群",
+    "primary": [
+      "M-A2"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 52,
+    "id": "optimization.genetic",
+    "terms": [
+      "genetic algorithm",
+      "genetic operator",
+      "genetic crossover",
+      "chromosome crossover",
+      "crossover and mutation",
+      "mutation operator",
+      "invalid mutation",
+      "infeasible offspring",
+      "遗传算法",
+      "遗传操作",
+      "遗传算子",
+      "交叉变异",
+      "交叉与变异",
+      "染色体交叉",
+      "变异算子",
+      "无效变异",
+      "不可行后代"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "Counterexample guidance only. For a forbidden edit, align before and proposed states at identical scale and point a short leader at the changed element.",
+      "Use a distinct rejection mark on the transition and a short constraint name for each independent failure mode."
+    ],
+    "replace": [
+      "Use the project's chromosome, genotype-to-geometry mapping and actual symmetry, connectivity or feasibility rule.",
+      "Seek a separate matching example for selection, crossover, repair or a complete genetic algorithm. This role has no selected primary."
+    ],
+    "avoid": [
+      "Never promote the two forbidden truss mutations to a valid operator sequence or an accepted child.",
+      "Do not import truss grouping colours or assume an unverified constraint."
+    ],
+    "check": "At print size identify the edited locus and reproduce the depicted violation from the project's constraint rule without using the rejection mark as evidence.",
+    "family": "08",
+    "group": "08",
+    "role": "遗传操作",
+    "primary": [],
+    "alternates": [
+      "J-08B"
+    ],
+    "status": "gap"
+  },
+  {
+    "index": 53,
+    "id": "optimization.bayesian",
+    "terms": [
+      "Bayesian optimization",
+      "Bayesian optimisation",
+      "Bayesian sampling",
+      "acquisition function",
+      "expected improvement",
+      "sequential infill",
+      "Gaussian process acquisition",
+      "next sampling point",
+      "贝叶斯优化",
+      "贝叶斯加点",
+      "贝叶斯选点",
+      "高斯过程加点",
+      "采集函数",
+      "采办函数",
+      "期望改进",
+      "序贯加点",
+      "下一采样点"
+    ],
+    "mode": "data",
+    "keep": [
+      "Register successive model states on one design-variable span. Use a two-by-two arrangement for four snapshots with sample counts in the same corner.",
+      "Separate observations, measurement bars and a solid posterior mean with dark interval boundaries. Place the acquisition trace in a lower strip with its own scale and a vertical guide to the proposal."
+    ],
+    "replace": [
+      "Use the actual training prefix, fixed coordinates of any section, model uncertainty definition, admissible set and acquisition policy at each step.",
+      "Use a truth curve only for independently known values. In a roadmap keep only the sampling rule and design bounds."
+    ],
+    "avoid": [
+      "Do not import the simulated target, sample counts or unscaled curves.",
+      "Do not equate a posterior peak with the next sample, or plot a pending proposal as an observation."
+    ],
+    "check": "At print size read the proposed coordinate from the acquisition strip and verify it against the decision log before that observation entered the fit.",
+    "family": "08",
+    "group": "08",
+    "role": "贝叶斯加点",
+    "primary": [
+      "N-stat-bo"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 54,
+    "id": "optimization.pareto",
+    "terms": [
+      "Pareto front",
+      "Pareto frontier",
+      "Pareto set",
+      "Pareto optimal",
+      "nondominated solutions",
+      "non-dominated front",
+      "non-dominated solutions",
+      "dominance boundary",
+      "attainment boundary",
+      "帕累托前沿",
+      "帕累托前缘",
+      "帕累托最优",
+      "帕累托解集",
+      "非支配解",
+      "非支配前沿",
+      "非劣解集",
+      "多目标权衡"
+    ],
+    "mode": "data",
+    "keep": [
+      "Use a two-objective plane with both preferred directions clear. Mark observed nondominated designs at distinct corners of a thin staircase when showing the attained region.",
+      "Keep other evaluations visible with different symbols. Use a separate stroke for an independently established bound and leave the intervening area white."
+    ],
+    "replace": [
+      "Recompute dominance on feasible project evaluations using actual min or max senses, units and tie rules. Identify predictions and verified evaluations separately.",
+      "For a projection of more than two objectives state which space defined dominance. A roadmap may show only the objectives and selection criterion."
+    ],
+    "avoid": [
+      "Do not turn the conceptual outer arc into a measured optimum or assume both objectives increase.",
+      "Do not imply the staircase edges are evaluated designs or fit a smooth attainable frontier through sparse points."
+    ],
+    "check": "At print size read one marked corner and verify that no eligible source design matches or improves all its objectives while strictly improving at least one.",
+    "family": "08",
+    "group": "08",
+    "role": "帕累托前沿",
+    "primary": [
+      "J-08H"
+    ],
+    "alternates": [],
+    "status": "selected",
+    "template": {
+      "module": "plot_styles",
+      "function": "pareto",
+      "guide": "references/plot-templates.md"
+    }
+  },
+  {
+    "index": 55,
+    "id": "optimization.evolution",
+    "terms": [
+      "shape evolution",
+      "topology evolution",
+      "geometry evolution",
+      "evolution of the design",
+      "topology optimization",
+      "topology optimisation",
+      "intermediate designs",
+      "design snapshots",
+      "shape optimization history",
+      "几何演进",
+      "几何演化",
+      "形状演化",
+      "形状演进",
+      "拓扑演进",
+      "拓扑演化",
+      "拓扑优化",
+      "构型演化",
+      "设计迭代快照",
+      "初始与优化几何"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Align a horizontal sequence of equal-size views from one run with a single black direction arrow above. Keep the same camera, physical extent and fixed landmarks.",
+      "Use black outlines for shapes or one calibrated dark density scale with explicit levels for material distributions. Mark the actual iteration at each selected view."
+    ],
+    "replace": [
+      "Use saved project geometry or native density fields, design domain, supports and documented filtering or projection.",
+      "Choose real states bracketing a change. Reserve achieved designs for results and use only input geometry and degrees of freedom in a roadmap."
+    ],
+    "avoid": [
+      "Do not morph between endpoints, impose five stages or mix population members into a fictitious history.",
+      "Do not threshold intermediate densities into solid topology without disclosing the rule."
+    ],
+    "check": "At print size follow a changing boundary relative to one fixed landmark and verify its position in two successive displayed source states.",
+    "family": "08",
+    "group": "08",
+    "role": "几何或拓扑演进",
+    "primary": [
+      "N-stat-evol"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 56,
+    "id": "optimization.simplex",
+    "terms": [
+      "Nelder-Mead",
+      "Nelder–Mead",
+      "Nelder Mead",
+      "downhill simplex",
+      "simplex search",
+      "simplex reflection",
+      "simplex expansion",
+      "simplex contraction",
+      "simplex shrink",
+      "单纯形法",
+      "单纯形搜索",
+      "单纯形优化",
+      "单纯形变换",
+      "单纯形反射",
+      "单纯形收缩",
+      "下山单纯形"
+    ],
+    "mode": "transfer",
+    "keep": [
+      "For a two-variable search use a two-by-two comparison of alternative operations from the same triangle. Keep its position and scale fixed across the four cells.",
+      "Use solid black original edges, dash-dot changed edges, visible vertices and thin arrows to the proposed positions. Give each operation one upright label."
+    ],
+    "replace": [
+      "Apply the implemented ranking and coefficients for reflection, expansion, contraction or shrink. Use the centroid of the retained vertices for single-vertex moves.",
+      "Name the contraction branch shown. State the projection for higher-dimensional simplexes and distinguish proposed from accepted updates."
+    ],
+    "avoid": [
+      "Do not depict four conditional operations as four successive iterations.",
+      "Do not confuse a shrink towards the best vertex with contraction of the worst vertex or with linear-programming simplex pivots."
+    ],
+    "check": "At print size compare reflection and expansion from the same retained edge and verify the ratio of centroid-to-trial distances against the expansion coefficient.",
+    "family": "08",
+    "group": "08",
+    "role": "单纯形",
+    "primary": [
+      "M-A1"
+    ],
+    "alternates": [],
+    "status": "selected"
+  }
+]

@@ -1,0 +1,119 @@
+{
+ "revision": "1a030f75666c656416e1ca02466758ca32cf2fe4",
+ "sources": {
+  "K1.py": {
+   "path": "compare_CIFAR100_bir.py",
+   "sha256": "37df758b19b3ec9a98e51c303b988be7b0daeefa8f125eec740c7bfd2b8148db",
+   "clean": "540541439dd0bda78a12021b0bd3aa119f0039ee82c02968cc97cd05efbdc6fa",
+   "lines": 299,
+   "url": "https://github.com/GMvandeVen/brain-inspired-replay/blob/1a030f75666c656416e1ca02466758ca32cf2fe4/compare_CIFAR100_bir.py"
+  },
+  "K2.py": {
+   "path": "data/manipulate.py",
+   "sha256": "17d9bee33313089cda3317f1b6ad27a100227c2e63c65285782d3e4ea06448c4",
+   "clean": "539155f4fc8b05cbc72810082ec7704d10ffd043cd32362e8194374a9e9bbc89",
+   "lines": 88,
+   "url": "https://github.com/GMvandeVen/brain-inspired-replay/blob/1a030f75666c656416e1ca02466758ca32cf2fe4/data/manipulate.py"
+  },
+  "K3.py": {
+   "path": "define_models.py",
+   "sha256": "721aa87895ec2a6a935a9c5473f90c5fa53f8bf3cd5b7a4ac8dceb224c30d843",
+   "clean": "5913279f39e4212a9bd19572b6199a92d3dc2f6744021be0229ea96079fdf0dd",
+   "lines": 31,
+   "url": "https://github.com/GMvandeVen/brain-inspired-replay/blob/1a030f75666c656416e1ca02466758ca32cf2fe4/define_models.py"
+  },
+  "K4.py": {
+   "path": "main_cl.py",
+   "sha256": "79471049cc37888e93f75e3a02e9d63d5c5219828f3da6995fd53a98d61753c0",
+   "clean": "b2a7b897eb5660d16adf1313ed3b4e4803bc164942629a68427f4241c0f77fa2",
+   "lines": 252,
+   "url": "https://github.com/GMvandeVen/brain-inspired-replay/blob/1a030f75666c656416e1ca02466758ca32cf2fe4/main_cl.py"
+  },
+  "K5.py": {
+   "path": "models/vae.py",
+   "sha256": "a83a5f6e694648fbce15184b6a1f139bb1ba7db59ac75e160e08e05d466242a3",
+   "clean": "9a5845d20f2414b0b4787eb17edb8feeee0b919b253de6c0d909512ef7946387",
+   "lines": 479,
+   "url": "https://github.com/GMvandeVen/brain-inspired-replay/blob/1a030f75666c656416e1ca02466758ca32cf2fe4/models/vae.py"
+  },
+  "K6.py": {
+   "path": "train.py",
+   "sha256": "06190f24eca5ef649e85e681f6b2ea02dd12f622280dfe12b63d370fb56a8730",
+   "clean": "b0cc3a260496326c233e0f697769290f277671fe21295ac0d52808e8dd2b3b6a",
+   "lines": 212,
+   "url": "https://github.com/GMvandeVen/brain-inspired-replay/blob/1a030f75666c656416e1ca02466758ca32cf2fe4/train.py"
+  }
+ },
+ "pictures": {
+  "A": {
+   "n": 8,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7426273.1/41467_2020_17866_Fig8_HTML.jpg",
+   "source_sha256": "5450a661cb709a718313c96c35346e8bd8f7bb5d6df1a5656dac26d42e1f1045",
+   "png_sha256": "899f53d34e090cecb67d07ff7f6634b9189b33fedc30f9dd71dac9d00d834cbf",
+   "size": [
+    671,
+    141
+   ]
+  },
+  "B": {
+   "n": 4,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7426273.1/41467_2020_17866_Fig4_HTML.jpg",
+   "source_sha256": "b8b0a825c90712805f20394cfbddf8b3950e3850ae06f5d9baa13c6cf1417d65",
+   "png_sha256": "03b2a6e6d7fc595a3140ec84646c556aabf732098d9e16898332552d546b0fe0",
+   "size": [
+    735,
+    643
+   ]
+  },
+  "C": {
+   "n": 9,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7426273.1/41467_2020_17866_Fig9_HTML.jpg",
+   "source_sha256": "825882fc565807b42733cc7e158de7cf7686b2fd870e2abdea528e556202d1d9",
+   "png_sha256": "57cff388c79bc0f7c37308e670a829e4bf6c38f8908716341faa53adef191eeb",
+   "size": [
+    752,
+    515
+   ]
+  }
+ },
+ "locked_records": {
+  "DIGITS": {
+   "sha256": "fd607847bab1394c261b2ebcfcb430e51252384df7b51102f0a0b2270a758212",
+   "region": {
+    "file": "inputs/DIGITS.png",
+    "source": "inputs/source-B.png",
+    "xyxy": [
+     557,
+     563,
+     678,
+     602
+    ],
+    "locator": "B",
+    "context": "B panel c, right grid, row 3 columns 2 to 4. Task-IL reference linked to the 1,000-unit VAE setting by the arrow from B-b left. Pixel appearance only. No assigned class labels, lineage to a run, image-to-feature correspondence or BI-R output is implied.",
+    "source_sha256": "03b2a6e6d7fc595a3140ec84646c556aabf732098d9e16898332552d546b0fe0",
+    "file_sha256": "fd607847bab1394c261b2ebcfcb430e51252384df7b51102f0a0b2270a758212"
+   }
+  }
+ },
+ "article": {
+  "pmcid": "PMC7426273",
+  "title": "Brain-inspired replay for continual learning with artificial neural networks.",
+  "doi": "10.1038/s41467-020-17866-2",
+  "journalTitle": "Nat Commun",
+  "pubYear": "2020",
+  "isOpenAccess": "Y"
+ },
+ "repo": "https://github.com/GMvandeVen/brain-inspired-replay/tree/1a030f75666c656416e1ca02466758ca32cf2fe4",
+ "originals": [
+  {
+   "label": "Fig. 1",
+   "url": "https://www.nature.com/articles/s41467-020-17866-2/figures/1",
+   "sha256": "2685967c27a0f41dc26bc0175e7ebb88f3edc2f13ca43e506377006a80aea147"
+  },
+  {
+   "label": "Fig. 7",
+   "url": "https://www.nature.com/articles/s41467-020-17866-2/figures/7",
+   "sha256": "30ba4ed677a29ec2d7cb72a90385d98ded9301c0edcb79fcd1f86e96020b6cd2"
+  }
+ ]
+}

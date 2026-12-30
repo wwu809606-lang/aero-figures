@@ -1,0 +1,53 @@
+[
+  {
+    "no_title": true,
+    "images": [
+      "56d2305e6df30e17a54a936b45d31fc46c7f21164db91d2b21282eaf42d64cb8",
+      "9d5226ffd9d4770041c63cb27e8563b971b785c44ced3f33946c89d0a56f3aba",
+      "ba087f7a2f24afdbd65c4de07c79bf9381fa5b2799653eb1c353363ec119e520"
+    ],
+    "labels": [
+      "Waveguide model",
+      "Fixed optics",
+      "Learned",
+      "Internal reflections",
+      "In-coupler",
+      "Mask + U-Net",
+      "Out-coupler",
+      "Complex gain",
+      "Converging",
+      "illumination",
+      "Undo lens",
+      "phase",
+      "One phase map",
+      "Random start",
+      "Propagate to four planes",
+      "Shared U-Net",
+      "Adjust amplitude",
+      "Preserve phase",
+      "Input",
+      "Output",
+      "Target amplitudes T",
+      "Schematic",
+      "Focus",
+      "Reported views",
+      "Learned physical",
+      "waveguide model",
+      "∞",
+      "3.0 m",
+      "1.5 m",
+      "1.0 m",
+      "After fitting",
+      "8-bit SLM map",
+      "Update phase only",
+      "Adam step",
+      "Gradient",
+      "Predicted amplitudes R",
+      "Fit all four focal planes",
+      "Minimize mean[(sR − T)²]",
+      "One scale s for all planes"
+    ],
+    "native": 524,
+    "charts": 0
+  }
+]

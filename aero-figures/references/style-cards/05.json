@@ -1,0 +1,261 @@
+[
+  {
+    "index": 23,
+    "id": "field.pressure",
+    "terms": [
+      "pressure field",
+      "pressure contours",
+      "pressure map",
+      "static pressure distribution",
+      "pressure coefficient field",
+      "Cp contours",
+      "surface pressure map",
+      "压力场",
+      "压强场",
+      "压力云图",
+      "压强云图",
+      "静压云图",
+      "压力等值线",
+      "压力系数云图",
+      "表面压力分布图"
+    ],
+    "mode": "data",
+    "keep": [
+      "For a sectional map use a wide equal-aspect view with the white solid spanning roughly three fifths of the width. Retain the upstream neighbourhood and both faces.",
+      "Centre a horizontal calibrated dark key above the map with about five major labels. Use common levels and labelled isolines for decisive pressure regions."
+    ],
+    "replace": [
+      "Use the real pressure array, section or surface, solid and missing-data masks, instant or average, coordinates and units.",
+      "Distinguish absolute, gauge and nondimensional pressure. For Cp state both reference pressure and dynamic pressure. Centre a signed scale only on a justified reference."
+    ],
+    "avoid": [
+      "Do not copy the rainbow scale, unitless limits, assumed symmetry or stagnation pattern.",
+      "Do not substitute a planar slice for wall pressure or infer velocity direction from pressure."
+    ],
+    "check": "At print size locate one fluid sample beside the leading edge, read its pressure interval from the key and verify that the source value falls inside it.",
+    "family": "05",
+    "group": "05",
+    "role": "压力场",
+    "primary": [
+      "J-05G"
+    ],
+    "alternates": [
+      "J-05A"
+    ],
+    "status": "selected",
+    "template": {
+      "module": "field_views",
+      "function": "field_view",
+      "guide": "references/field-templates.md"
+    },
+    "by_original": {
+      "J-05G": {
+        "keep": [
+          "Frame the white section across roughly three fifths of the fluid map at equal aspect, retaining both faces and the nose region.",
+          "Centre a calibrated horizontal dark key above the plane with about five major labels and label decisive isolines."
+        ],
+        "replace": [
+          "Use actual planar pressure samples, wall and validity masks, station, time, units and any pressure reference."
+        ],
+        "avoid": [
+          "Do not assume symmetry or convert the original's unqualified scale to pascals or Cp."
+        ],
+        "check": "At print size read the pressure interval of a valid fluid sample just upstream of the nose and compare it with the source plane."
+      },
+      "J-05A": {
+        "keep": [
+          "Use a wide oblique view of the rounded tip with Cp mapped on the visible wing skin. Place a horizontal dark Cp key beside the wing.",
+          "Keep downstream streamlines only with registered velocity data and documented seeds."
+        ],
+        "replace": [
+          "Require a verified solver surface export with depth-resolved visibility, native wall faces, face or nodal values, reference pressure and dynamic pressure."
+        ],
+        "avoid": [
+          "Never substitute a planar field or a projected fluid slice for surface Cp. Streamlines do not delimit a vortex core."
+        ],
+        "check": "At print size identify a visible tip face and verify its Cp interval against the solver surface value or documented nodal interpolation on that face."
+      }
+    }
+  },
+  {
+    "index": 24,
+    "id": "field.velocity",
+    "terms": [
+      "velocity field",
+      "velocity magnitude",
+      "speed contours",
+      "speed field",
+      "velocity contours",
+      "streamwise velocity map",
+      "wake deficit map",
+      "velocity deficit contours",
+      "速度场",
+      "流速场",
+      "速度云图",
+      "流速云图",
+      "速度大小",
+      "速度模值",
+      "速度等值线",
+      "流向速度分布",
+      "速度亏损云图"
+    ],
+    "mode": "data",
+    "keep": [
+      "Frame the complete section and enough downstream support to follow the near-wall region past the trailing edge. Keep the body white and the spatial aspect equal.",
+      "Use a compact horizontal dark scale above the field, ordered for speed and centred on zero for signed reversal. Retain labelled contours where thin layers merge in grey."
+    ],
+    "replace": [
+      "Supply the recorded components or magnitude, reference frame, units or divisor, plane, time, grid coordinates and validity mask.",
+      "Share calibrated levels across matched cases. Enlarge a registered crop if the near-wall structure is below print resolution."
+    ],
+    "avoid": [
+      "Never infer vectors, recirculation or streamline direction from speed alone.",
+      "Do not fill missing vectors with zero, smooth across the solid or reuse the paper's velocity range."
+    ],
+    "check": "At print size read the level at a named downstream sample and check it against the selected component or the magnitude recomputed from the recorded components.",
+    "family": "05",
+    "group": "05",
+    "role": "速度场",
+    "primary": [
+      "J-05E"
+    ],
+    "alternates": [],
+    "status": "selected",
+    "template": {
+      "module": "field_views",
+      "function": "field_view",
+      "guide": "references/field-templates.md"
+    }
+  },
+  {
+    "index": 25,
+    "id": "field.vorticity",
+    "terms": [
+      "planar vorticity",
+      "2D vorticity",
+      "spanwise vorticity",
+      "signed vorticity",
+      "vorticity contours",
+      "vorticity field",
+      "vorticity map",
+      "vorticity slice",
+      "二维涡量",
+      "展向涡量",
+      "涡量场",
+      "涡量云图",
+      "涡量等值线",
+      "涡量切片",
+      "涡量分布",
+      "涡度场"
+    ],
+    "mode": "data",
+    "keep": [
+      "For paired cases register the same plane and body at equal scale side by side. Use one compact diverging dark key with signed endpoints and explicit zero.",
+      "Differentiate signs with solid and dashed labelled contours. Place short black feature labels beside the relevant lobes."
+    ],
+    "replace": [
+      "Specify the oriented normal, curl component, coordinates, time, units or nondimensionalization and shared limits from the project.",
+      "Default to the measured or computed plane alone. A second 3D criterion needs independent volume evidence, threshold and identification."
+    ],
+    "avoid": [
+      "The original combines a coloured root plane with a separate Q surface. Do not read the surface as planar vorticity.",
+      "Do not attribute differences to rotation alone if encounter height or other conditions also change."
+    ],
+    "check": "At print size identify the sign of a selected lobe in greyscale and verify it against the source curl component in the stated frame.",
+    "family": "05",
+    "group": "05",
+    "role": "二维涡量",
+    "primary": [
+      "J-05B"
+    ],
+    "alternates": [
+      "J-05D"
+    ],
+    "status": "selected",
+    "template": {
+      "module": "field_views",
+      "function": "field_view",
+      "guide": "references/field-templates.md"
+    },
+    "by_original": {
+      "J-05B": {
+        "keep": [
+          "Register the two root-plane views at the same scale and orientation. Share one signed dark key with explicit zero.",
+          "Use labelled positive and negative contours. Keep any independently extracted Q surface visually distinct from the plane."
+        ],
+        "replace": [
+          "Use the actual spanwise curl, root station, normalization, event times and encounter parameters. State the threshold for any volume overlay."
+        ],
+        "avoid": [
+          "Do not infer a Q surface from a slice or isolate the effect of rotation if encounter height also changes."
+        ],
+        "check": "At print size in greyscale identify the sign of a root-plane lobe in each case and check both signs against the oriented curl samples."
+      },
+      "J-05D": {
+        "keep": [
+          "Place the outlined white section toward the upstream end of a wide equal-aspect plane, leaving most of the width for the wake.",
+          "Keep a vertical dark key clear of the wake. Label zero and separate positive and negative contours by stroke."
+        ],
+        "replace": [
+          "Use the actual instantaneous spanwise vorticity, station, time, solid mask and stated length and velocity scales."
+        ],
+        "avoid": [
+          "Do not assume normalization by sound speed or use white for both the solid and negative vorticity."
+        ],
+        "check": "At print size read the sign on each side of a downstream zero crossing and verify the bracketing samples on the same transverse cut."
+      }
+    }
+  },
+  {
+    "index": 26,
+    "id": "field.vortices",
+    "terms": [
+      "3D vortices",
+      "3D vortex structures",
+      "three-dimensional vortices",
+      "vortex isosurface",
+      "vortex iso-surface",
+      "Q criterion",
+      "Q-criterion",
+      "lambda2 isosurface",
+      "λ2 isosurface",
+      "wingtip vortex visualization",
+      "三维涡结构",
+      "三维涡系",
+      "涡结构等值面",
+      "涡管结构",
+      "翼尖涡可视化",
+      "Q准则",
+      "Q判据",
+      "Q等值面",
+      "涡识别准则"
+    ],
+    "mode": "data",
+    "keep": [
+      "Use a wide oblique view with the wing near one end and the resolved wake running diagonally through most of the frame. Expose the near tip and trailing edge.",
+      "Separate the outlined solid from the extracted surface with a single dark ink for shape. Keep the same camera and threshold across comparable cases."
+    ],
+    "replace": [
+      "Extract from the project volume with a named criterion, sign convention, gradient method, threshold, units or scaling, instant and domain limits.",
+      "If colour represents another quantity, add its own calibrated key and keep the extraction level distinct."
+    ],
+    "avoid": [
+      "Do not reuse the paper's threshold, model a tube by hand or infer a 3D vortex from planar vorticity.",
+      "Uniform ink carries no strength information. A projection overlap alone cannot establish connectivity."
+    ],
+    "check": "At print size trace a chosen apparent connection downstream and check in a registered volume section whether the thresholded structures actually meet.",
+    "family": "05",
+    "group": "05",
+    "role": "三维涡结构",
+    "primary": [
+      "J-05H"
+    ],
+    "alternates": [],
+    "status": "selected",
+    "template": {
+      "module": "field_views",
+      "function": "iso_view",
+      "guide": "references/field-templates.md"
+    }
+  }
+]

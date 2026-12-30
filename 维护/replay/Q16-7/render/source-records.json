@@ -1,0 +1,19 @@
+{
+  "TIP": {
+    "sha256": "6a16b2b0c43b457159d074756ef47a3491b90cc49c1c57ce630d878683a342aa",
+    "region": {
+      "file": "inputs/TIP.png",
+      "source": "inputs/source-A.png",
+      "xyxy": [
+        385,
+        15,
+        545,
+        75
+      ],
+      "locator": "A",
+      "context": "Upper tongue of A(b), including the entry, bend and separation of predicted and reference margins. The common five-item legend is transcribed. The red band belongs to that comparison only.",
+      "source_sha256": "e2b104de4e209b492d164c7212d6730a60e6abf09844c9288b541c88309cde45",
+      "file_sha256": "6a16b2b0c43b457159d074756ef47a3491b90cc49c1c57ce630d878683a342aa"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+mechanism = "For each of 13 × 13 views, add a learned spatial correction to a threefold bicubic enlargement. The interleaved features exchange information with within-view neighborhoods and all angles at one site. [K1.py:L15-L33] [K1.py:L52-L68] [K13.py:L25-L33]"
+regions = {}
+for row,y,method in [('L',280,'LFM'),('V',371,'VsLFM')]:
+    for name,x,ang in zip('MCP',[269,355,442],['(-2, 0)','(0, 0)','(3, 0)']):
+        regions[row+name]=['B',[x,y,x+84,y+84],'B, panel c. '+method+' view '+ang+'. Full displayed xy cell in the three view columns. Comparison only. Same display footprint as the paired method. '+('Original white bar of unspecified physical length retained.' if row+name=='LM' else 'No independent physical calibration in this cell.')]
+angles=['(−2, 0)','(0, 0)','(3, 0)']
+black='#000000'
+dark='#143D56'
+linec='#70818C'
+fine='#A1B1B7'
+pale='#EAF2F4'
+tint='#FAFCFC'
+teal='#007C82'
+orange='#9D5518'
+glow='#FCE3AD'
+palegold='#FFF3DA'
+def rect(x,y,w,h,fill='none',c=linec,t=1.2):
+    return ['box',x,y,w,h,fill,c,t]
+def txt(x,y,w,s,f=18,b=False,a='center'):
+    return ['label',x,y,w,s,f,a,b]
+def pic(k,x,y,w):
+    return ['image',k,x,y,w,w]
+def dot(x,y,r,f=teal,c='none',t=0):
+    return ['oval',x,y,r,r,f,c,t]
+def ln(x,y,a,b,c=black,t=2.1):
+    return ['line',x,y,a,b,c,t]
+def ar(x,y,a,b):
+    return ['arrow',x,y,a,b]
+def field(x,y,n,s,c,t):
+    d=[]
+    for k in range(1,n):
+        u=round(k*s/n,4)
+        d.extend(['M 0 '+str(u)+' L '+str(s)+' '+str(u),'M '+str(u)+' 0 L '+str(u)+' '+str(s)])
+    return ['group',x,y,[['path','none',c,t,' '.join(d)]]]
+def plus(x,y,r=14):
+    return [dot(x,y,r,'white',black,2),ln(x-r*.57,y,x+r*.57,y),ln(x,y-r*.57,x,y+r*.57)]
+def angular(cx,cy,s):
+    x=cx-s/2
+    y=cy-s/2
+    return [rect(x,y,s,s,glow,orange,1.8),field(x,y,13,s,'#C18A40',.9),dot(cx,cy,s/22,teal,'white',1.15)]
+def spatial(cx,cy,s):
+    x=cx-s/2
+    y=cy-s/2
+    out=[rect(x,y,s,s,pale,dark,1.55),rect(x+s/3,y+s/3,s/3,s/3,glow,'none',0),field(x,y,3,s,fine,1.2)]
+    for a in [-1,0,1]:
+        for b in [-1,0,1]:
+            out+=[dot(cx+a*s/3,cy+b*s/3,s/14,teal,'white',1.3)]
+    return out
+def packed(cx,cy,s):
+    x=cx-s/2
+    y=cy-s/2
+    out=[rect(x,y,s,s,'#F3F8FA',dark,1.6),rect(x+s/3,y+s/3,s/3,s/3,glow,'none',0),field(x,y,39,s,'#B1C3CA',.57),field(x,y,3,s,dark,1.45),rect(x+s/3,y+s/3,s/3,s/3,'none',orange,2.4)]
+    for a in [-1,0,1]:
+        for b in [-1,0,1]:
+            out+=[dot(cx+a*s/3,cy+b*s/3,s*.029,teal,'white',1.2)]
+    return out
+choice='Compare the spot at the three labeled angles. Its position varies with the view. A resize of one view alone has no access to the other two. The learned branch can use the entire set while retaining a separate image for each angle.\n\nThe central drawing follows one call to VsNet in [K13.py:L17-L35] and [K13.py:L44-L58]. Dimensions are for one spatial patch per view. The sloping planes show a small area of representative views, with equal spatial footprints before and after enlargement. The gold outline selects one coarse pixel and its nine finer positions. Dots mark sample centers. Planes represent views, not depth slices.\n\n[K1.py:L15-L33] [K1.py:L147-L163] A pixel (y,x) in view (u,v) occupies (13y+u,13x+v) in the interleaved grid. One gold tile holds all viewing angles at one spatial index. Teal centers across nine tiles select a single view on a 3 × 3 neighborhood. Each dilation step spans 13 interleaved positions. Neither equal pixel indices nor the drawing imply alignment of a physical point.\n\n[K1.py:L42-L68] All three residual updates use the previous states. Reordering links individual views to the interleaved grid. Projection with angular shuffle and strided convolution link the angular and interleaved streams. [K1.py:L70-L128] Each group passes its states to the next. Output features from every group enter fusion.\n\n[K1.py:L130-L145] [K1.py:L165-L175] Projection and retiling prepare 64 sets of nine channels per coarse position per view. Numbers 1–9 index one set in row-major order. Pixel shuffle places them on a 3 × 3 grid. The row colors identify these positions. A 1 × 1 convolution mixes 64 channels at each fine position to produce the correction. The caller clips and blends overlapping predicted patches [K13.py:L50-L82]. Paired training is separate [K14.py:L62-L70] [K15.py:L21-L28].\n\nBoth side columns are comparisons from B.png, panel c. Read the LFM and VsLFM rows in the order (−2, 0), (0, 0), (3, 0). No arrows consume or generate these crops. Their checkpoint and acquisition are unknown. The supplied bar has no stated physical length and intensities are uncalibrated. The spatial multiplier specifies sample counts only. Optional file-based volume reconstruction [K9.py:L22-L45] [K9.py:L62-L76] lies beyond this call.'
+def poly(pts,c='none',t=0,fill='none',z=True):
+    raw=' '.join([('M ' if i==0 else 'L ')+str(round(a,3))+' '+str(round(b,3)) for i,(a,b) in enumerate(pts)])
+    return ['path',fill,c,t,raw+(' Z' if z else '')]
+rowColor=[palegold,glow,'#F2BF67']
+def plane3(cx,cy,w,n,offset):
+    # An oblique view of the same spatial footprint for both sample counts.
+    first=w*.67
+    second=w*.33
+    h1=w*.135
+    h2=w*.36
+    def point(u,v,d=0):
+        return (cx-(first-second)/2+first*u-second*v,cy-(h1+h2)/2+h1*u+h2*v+d*offset)
+    def area(x,y,l,k):
+        return [point(x,y,k),point(x+l,y,k),point(x+l,y+l,k),point(x,y+l,k)]
+    q=[]
+    for k in [2,1,0]:
+        q.append(poly(area(0,0,1,k),dark if k==0 else linec,1.55 if k==0 else 1.1,['#E8F4F4','#DFECF1','#CCDDE5'][k]))
+        if k==0:
+            if n==3:
+                q.append(poly(area(1/3,1/3,1/3,k),'none',0,glow))
+            else:
+                for j in range(3):
+                    top=(3+j)/9
+                    bottom=top+1/9
+                    q.append(poly([point(1/3,top),point(2/3,top),point(2/3,bottom),point(1/3,bottom)],'none',0,rowColor[j]))
+        for i in range(1,n):
+            s=i/n
+            major=i%(n//3)==0
+            c=(linec if major else '#A1B7C3') if k==0 else '#97AEB9'
+            for a,b in [(point(s,0,k),point(s,1,k)),(point(0,s,k),point(1,s,k))]:
+                q.append(poly([a,b],c,1.1 if major else .8,'none',False))
+        if k==0:
+            q.append(poly(area(1/3,1/3,1/3,k),orange,2))
+            for j in range(n):
+                for i in range(n):
+                    hi=i>=n//3 and i<2*n//3 and j>=n//3 and j<2*n//3
+                    a,b=point((i+.5)/n,(j+.5)/n)
+                    rx=(.15 if n==9 else .098)*w/n
+                    q.append(['oval',a,b,rx,rx*.63,orange if hi else teal,'none',0])
+    return q
+def flank(x,kind,head):
+    o=[rect(x,10,140,645,tint),txt(x+1,20,138,head,22,True),txt(x+1,49,138,'Comparison views',16)]
+    for k,an in enumerate(angles):
+        y=91+k*188
+        o+=[pic(kind+'MCP'[k],x+7,y,126),txt(x+1,y+133,138,an,19)]
+    return o
+def mosaic(x,y,w,block=False):
+    l=3 if block else 9
+    h=w/l
+    o=[]
+    for i in range(9):
+        a=x+(i%l)*h+(0 if block else 4*(i//3))
+        b=y+(i//l)*h
+        o+=[rect(a,b,h,h,rowColor[i//3],orange,1.05),txt(a,b+h/2-10,h,str(i+1),16)]
+    return o
+def cluster(x,y,s):
+    o=[]
+    for k in [2,1]:
+        o+=[rect(x+5*k,y-5*k,s,s,palegold,'#B99464',1),field(x+5*k,y-5*k,3,s,'#C6A16B',1)]
+    return o+mosaic(x,y,s,True)
+def highlight(cx,y,n):
+    a=19
+    w=116 if n==1 else 136
+    x=cx-(w+24)/2
+    p=[rect(x,y,a,a,glow,orange,1.2)]
+    if n==3:
+        p+=[rect(x+.7,y+.7,a-1.4,a/3-.7,rowColor[0],'none',0),rect(x+.7,y+2*a/3,a-1.4,a/3-.7,rowColor[2],'none',0),field(x,y,3,a,'#CE9542',.8)]
+    for i in range(n):
+        for j in range(n):
+            p+=[dot(x+a*(i+.5)/n,y+a*(j+.5)/n,3.65 if n==1 else 1.55,orange)]
+    return p+[txt(x+26,y-2,w,'1 coarse pixel' if n==1 else '3 × 3 fine pixels',18,True,'left')]
+# The comparison fields remain separate from the computational path.
+# Numbers on the lower right are positions in one PixelShuffle group.
+def publication():
+    o=flank(10,'L','LFM')+flank(850,'V','VsLFM')+[rect(162,10,676,645)]
+    o+=[txt(166,19,216,'13 × 13 light-field views',20,True),txt(616,19,222,'Same 13 × 13 views',20,True)]
+    o+=[txt(168,45,214,'69 × 69 pixels per view',18),txt(617,45,221,'207 × 207 pixels per view',18)]
+    o+=[["group",0,0,plane3(273,122,176,3,25)],["group",0,0,plane3(728,122,176,9,25)]]
+    o+=highlight(276,229,1)+highlight(730,229,3)
+    o+=[ar(354,141,577,141),txt(383,80,204,'Enlarge each view',21,True),txt(383,106,204,'Bicubic interpolation ×3',17),ar(612,141,635,141)]
+    o+=plus(594,141)
+    o+=[dot(388,141,3.8,black),ln(388,141,388,298),txt(393,161,194,'Learned correction',20,True),txt(393,187,194,'from all 169 views',18),ar(594,260,594,159)]
+    o += [rect(175,275,435,366),ln(233,298,545,298),dot(388,298,3.2,black)]
+    for a,b in [(233,357),(388,324),(545,357)]:
+        o+=[ar(a,298,a,b)]
+    o+=spatial(233,405,84)+packed(388,405,151)+angular(545,405,84)
+    for a,b in [(280,307),(469,498)]:
+        o+=[ar(a,395,b,395),ar(b,415,a,415)]
+    o+=[txt(177,461,113,'One view',19,True),txt(178,485,111,'3 × 3 pixels',17),txt(299,488,178,'Interleaved grid',19,True),txt(295,512,186,'One tile per pixel',17),txt(483,461,125,'One location',19,True),txt(482,485,126,'13 × 13 views',17)]
+    o+=[ln(233,516,233,555),ln(388,540,388,555),ln(545,516,545,555),dot(388,555,3,black),dot(545,555,3,black),ar(233,555,624,555)]
+    o+=[txt(180,570,426,'4 groups of 4 exchange blocks',20,True),txt(180,597,426,'Fuse features from all groups',18)]
+    o+=[ln(594,260,728,260),ln(728,260,728,338),txt(615,280,109,'Mix channels\nat each pixel',17)]
+    o+=cluster(670,354,105)+mosaic(630,545,180)
+    o+=[ar(723,539,723,466),txt(617,477,103,'Pixel\nshuffle',18),txt(616,570,215,'9 feature channels',19,True),txt(616,597,215,'One of 64 sets per site',18)]
+    return ['board',665,o]
+
+scene=publication()

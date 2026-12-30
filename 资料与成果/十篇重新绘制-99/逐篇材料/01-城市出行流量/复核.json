@@ -1,0 +1,64 @@
+{
+ "id": "Q01",
+ "originals": {
+  "T01-science": {
+   "verdict": "PASS",
+   "story": "共享网络根据居住区与工作区特征及质心距离逐对打分，按候选工作区做 Softmax 归一化，再将居住区的观测通勤总量按份额分配到各工作区，包括本区。",
+   "issues": "无实质问题",
+   "repair": ""
+  },
+  "T01-read": {
+   "verdict": "PASS",
+   "story": "共享神经网络根据居住地与工作地的特征和距离给各去向打分，再按归一化后的比例把 H 区的 80 名通勤者分为去 A 区的 40 人、去 B 区的 24 人和留在本区的 16 人，并在多个居住区对照估算与观测流量。",
+   "issues": "无实质问题，地图、分配比例和人数可按颜色逐项核对。",
+   "repair": ""
+  }
+ },
+ "final": {
+  "read": {
+   "verdict": "PASS",
+   "story": "共享神经网络根据居住地与工作地的特征和距离给各去向打分，再按归一化后的比例把 H 区的 80 名通勤者分为去 A 区的 40 人、去 B 区的 24 人和留在本区的 16 人，并在多个居住区对照估算与观测流量。",
+   "issues": "无实质问题，地图、分配比例和人数可按颜色逐项核对。",
+   "repair": ""
+  },
+  "science": {
+   "verdict": "PASS",
+   "story": "共享网络根据居住区与工作区特征及质心距离逐对打分，按候选工作区做 Softmax 归一化，再将居住区的观测通勤总量按份额分配到各工作区，包括本区。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "checks": {
+  "time": 1798558989.605396,
+  "k": "Q01",
+  "n": "8",
+  "id": "01a2c268-f541-7f93-887f-b60b8dc9c0d7",
+  "actual": {
+   "record": "rollout-2026-12-29T23-26-28-01a2c268-f541-7f93-887f-b60b8dc9c0d7.jsonl",
+   "model": "gpt-6.3-astra",
+   "turns": 2,
+   "efforts": [
+    "persistent"
+   ]
+  },
+  "final_seen": true,
+  "author_audit": "d18a6f8205955d1832f79efe39695ae11ad1c40143e4aaaae1d36a46c80318c1",
+  "labels": 50,
+  "native": 365,
+  "images": 2,
+  "matched": [
+   "DG",
+   "OBS"
+  ],
+  "dimensions_mm": [
+   178.0,
+   116.42
+  ],
+  "no_title": true,
+  "shape_texts": 50,
+  "inspect": [],
+  "pdf": "48b4b34291ff922b355d191674105db975da2d250b77f6469f6888651b12f411",
+  "pptx": "70b776bfe0acd3e60b36cbf54d7af4c368cd6915601808c78b41c0e0e6e627cb"
+ },
+ "verified_previews": true
+}

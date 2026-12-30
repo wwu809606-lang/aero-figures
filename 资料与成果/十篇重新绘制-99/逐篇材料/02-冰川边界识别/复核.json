@@ -1,0 +1,63 @@
+{
+ "id": "Q16",
+ "originals": {
+  "T02-read": {
+   "verdict": "PASS",
+   "story": "模型融合光学影像和地形信息，结合空间关联与多尺度细节估算逐像素的类别概率，再对重叠窗口加权拼接，分别标出目标范围和分类置信度。",
+   "issues": "无实质问题，三角和圆点可跨图追踪，直观展示了同属一类的两个位置为何置信度不同，另一场景的轮廓对比也已单独标明。",
+   "repair": ""
+  },
+  "T02-science": {
+   "verdict": "PASS",
+   "story": "光学与地形特征经通道门控融合、空间注意力和多尺度处理后生成逐像素概率，重叠窗口按高斯权重合并概率，再分别得出类别和基于二元熵的置信度，因此同一类别可有不同置信度。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "final": {
+  "read": {
+   "verdict": "PASS",
+   "story": "模型融合光学影像和地形信息，结合空间关联与多尺度细节估算逐像素的类别概率，再对重叠窗口加权拼接，分别标出目标范围和分类置信度。",
+   "issues": "无实质问题，三角和圆点可跨图追踪，直观展示了同属一类的两个位置为何置信度不同，另一场景的轮廓对比也已单独标明。",
+   "repair": ""
+  },
+  "science": {
+   "verdict": "PASS",
+   "story": "光学与地形特征经通道门控融合、空间注意力和多尺度处理后生成逐像素概率，重叠窗口按高斯权重合并概率，再分别得出类别和基于二元熵的置信度，因此同一类别可有不同置信度。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "checks": {
+  "time": 1798559026.727777,
+  "k": "Q16",
+  "n": "7",
+  "id": "01a2c269-1698-7460-b660-0631d9371b07",
+  "actual": {
+   "record": "rollout-2026-12-29T23-26-36-01a2c269-1698-7460-b660-0631d9371b07.jsonl",
+   "model": "gpt-6.3-astra",
+   "turns": 2,
+   "efforts": [
+    "persistent"
+   ]
+  },
+  "final_seen": true,
+  "author_audit": "593af0fa49bc0730d08194aa9629cba8ad518e70cdfc9056c2ecb69744ec38e2",
+  "labels": 44,
+  "native": 323,
+  "images": 1,
+  "matched": [
+   "TIP"
+  ],
+  "dimensions_mm": [
+   178.0,
+   128.69
+  ],
+  "no_title": true,
+  "shape_texts": 44,
+  "inspect": [],
+  "pdf": "62e2f8b20b72d887d42fcb2f6c78a466356ebfec43c858899f5cac36dbf40286",
+  "pptx": "82e58c0814eeb900d174e36b75bfb3f89d1a0a69a09db49503f92ba736018b13"
+ },
+ "verified_previews": true
+}

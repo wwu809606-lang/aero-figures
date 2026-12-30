@@ -1,0 +1,64 @@
+{
+ "id": "Q32",
+ "originals": {
+  "T05-read": {
+   "verdict": "PASS",
+   "story": "模型结合热带气旋过去八个时刻的观测和天气图，为每个样本按权重选出一个解码器，逐步预测并反馈经纬度、气压和风速的变化，生成多种未来四步的预报。",
+   "issues": "无实质问题，橙色样本把路径、气压和风速对应起来，放大引线和反馈箭头能说明单步预报如何连续推进。",
+   "repair": ""
+  },
+  "T05-science": {
+   "verdict": "PASS",
+   "story": "依据八个观测时刻的气旋变化、气象场和环境信息，每条样本路径按权重选定一个解码器，结合带噪初始状态和逐步输入的气象场，递推预测未来四步的经纬度、气压和风速增量。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "final": {
+  "read": {
+   "verdict": "PASS",
+   "story": "模型结合热带气旋过去八个时刻的观测和天气图，为每个样本按权重选出一个解码器，逐步预测并反馈经纬度、气压和风速的变化，生成多种未来四步的预报。",
+   "issues": "无实质问题，橙色样本把路径、气压和风速对应起来，放大引线和反馈箭头能说明单步预报如何连续推进。",
+   "repair": ""
+  },
+  "science": {
+   "verdict": "PASS",
+   "story": "依据八个观测时刻的气旋变化、气象场和环境信息，每条样本路径按权重选定一个解码器，结合带噪初始状态和逐步输入的气象场，递推预测未来四步的经纬度、气压和风速增量。",
+   "issues": "无实质问题",
+   "repair": ""
+  }
+ },
+ "checks": {
+  "time": 1798559130.038805,
+  "k": "Q32",
+  "n": "12",
+  "id": "01a2c269-2534-74c1-9ad4-d95f8647d08b",
+  "actual": {
+   "record": "rollout-2026-12-29T23-26-40-01a2c269-2534-74c1-9ad4-d95f8647d08b.jsonl",
+   "model": "gpt-6.3-astra",
+   "turns": 2,
+   "efforts": [
+    "persistent"
+   ]
+  },
+  "final_seen": true,
+  "author_audit": "16393b419381282bb07716d844cf3802ff050080b8e16c71a5fd17eeb5c89b8e",
+  "labels": 49,
+  "native": 197,
+  "images": 2,
+  "matched": [
+   "TRACK",
+   "WIND"
+  ],
+  "dimensions_mm": [
+   178.0,
+   121.04
+  ],
+  "no_title": true,
+  "shape_texts": 49,
+  "inspect": [],
+  "pdf": "8f898ebd6e2d56e15de81f3415251e6b7e25a80ade5c2823c0a6afb71c5620ec",
+  "pptx": "134c6c492e5ef4363005ebbfd0803beefd37c1b4f46dae0d93c32fb102423177"
+ },
+ "verified_previews": true
+}

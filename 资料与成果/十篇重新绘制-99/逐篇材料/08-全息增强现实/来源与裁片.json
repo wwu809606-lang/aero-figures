@@ -1,0 +1,161 @@
+{
+ "revision": "4cb6c676e4cb1cba58fdf193d0050d500e15724a",
+ "sources": {
+  "K1.py": {
+   "path": "CGH.py",
+   "sha256": "8a34b3607758a5d75be9d6f41a766a6f665deb508da067fd9ab06f264b5fe721",
+   "clean": "ffd8053833eeb3ee2494af58ef55a2facd236a2a0b6f56603e9ea62be7b98412",
+   "lines": 35,
+   "url": "https://github.com/computational-imaging/holographic-AR-glasses/blob/4cb6c676e4cb1cba58fdf193d0050d500e15724a/CGH.py"
+  },
+  "K2.py": {
+   "path": "data_loader.py",
+   "sha256": "c70b8f08bdb20ac97e27ae121f0680733b8f86943d2f45945b3187b513a66326",
+   "clean": "875f3797048c3b502c6934e2f820d94d7cef5f6cf834a74d40060f7c02485c13",
+   "lines": 120,
+   "url": "https://github.com/computational-imaging/holographic-AR-glasses/blob/4cb6c676e4cb1cba58fdf193d0050d500e15724a/data_loader.py"
+  },
+  "K3.py": {
+   "path": "freespace.py",
+   "sha256": "1d09b3aa638ea69718b7a1e779312d594346ae0cc4c5490388b5cb06fa2432da",
+   "clean": "a9928c2090c92ff7a9846435af5fa100360a3a997f6ed097954dba2b90968adf",
+   "lines": 92,
+   "url": "https://github.com/computational-imaging/holographic-AR-glasses/blob/4cb6c676e4cb1cba58fdf193d0050d500e15724a/freespace.py"
+  },
+  "K4.py": {
+   "path": "main.py",
+   "sha256": "c83a95cb4a2bca00c31bf2eeb22ddd2ec6e64155a782fbe6b7ec3d4ca02e4298",
+   "clean": "ae950e06c6d337fdda7ae0174c69a7849418e9e9a73b27a21b096488d5ef35d0",
+   "lines": 41,
+   "url": "https://github.com/computational-imaging/holographic-AR-glasses/blob/4cb6c676e4cb1cba58fdf193d0050d500e15724a/main.py"
+  },
+  "K5.py": {
+   "path": "network_modules.py",
+   "sha256": "30b136af81f14868e357c0415246d4c13f842081785f02e1bec9a1d6ec55185e",
+   "clean": "06c294783d13758431e253eeb2a153694ad415eb0c97bbfd84f8520ac7d92c11",
+   "lines": 181,
+   "url": "https://github.com/computational-imaging/holographic-AR-glasses/blob/4cb6c676e4cb1cba58fdf193d0050d500e15724a/network_modules.py"
+  },
+  "K6.py": {
+   "path": "params.py",
+   "sha256": "746b4ea15f0db7dbf01309367856744d93404bbbc8fb45d8cd05453ced4da4c4",
+   "clean": "cda0ca17ab8ce66cd285a38fa28689ff33c8e1f3a439c8b2544a8e4024327d63",
+   "lines": 95,
+   "url": "https://github.com/computational-imaging/holographic-AR-glasses/blob/4cb6c676e4cb1cba58fdf193d0050d500e15724a/params.py"
+  },
+  "K7.py": {
+   "path": "physical_waveguide.py",
+   "sha256": "f9c3dffa0ab13a18204f137ab5a489f90566eef62fd060a67214282adaffc159",
+   "clean": "f1fccd5393787501a632cc1a4141f590c848a4a77311ce3a010476561afc8179",
+   "lines": 129,
+   "url": "https://github.com/computational-imaging/holographic-AR-glasses/blob/4cb6c676e4cb1cba58fdf193d0050d500e15724a/physical_waveguide.py"
+  },
+  "K8.py": {
+   "path": "prop_model.py",
+   "sha256": "c9f6a175492790e01e7d11d261304cf3e06225c9526f3d8f204a4e4eddb68232",
+   "clean": "b847c5eff6d171138a9c6bb66dff35173364cae8577a7df244f4205ad752c6df",
+   "lines": 127,
+   "url": "https://github.com/computational-imaging/holographic-AR-glasses/blob/4cb6c676e4cb1cba58fdf193d0050d500e15724a/prop_model.py"
+  },
+  "K9.py": {
+   "path": "simulate_setup.py",
+   "sha256": "53096a72ebb2ae105291e23c2348c8b7c11a424b7cbf4f43660ee2f5e965b003",
+   "clean": "47f77ee68dd4f46a9a3eb06cdc992cf17f68683ea21a982757cf24f18c7d0382",
+   "lines": 40,
+   "url": "https://github.com/computational-imaging/holographic-AR-glasses/blob/4cb6c676e4cb1cba58fdf193d0050d500e15724a/simulate_setup.py"
+  },
+  "K10.py": {
+   "path": "utils.py",
+   "sha256": "674bf784b36735c3fd250e3172d69237be9fa4b693b770ef6116e6807e506bf3",
+   "clean": "2be94a192eae9f8e61e871b16eba74f4d07eafaa943f0af2342f5c89416843cc",
+   "lines": 97,
+   "url": "https://github.com/computational-imaging/holographic-AR-glasses/blob/4cb6c676e4cb1cba58fdf193d0050d500e15724a/utils.py"
+  }
+ },
+ "pictures": {
+  "A": {
+   "n": 4,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11111399.1/41586_2024_7386_Fig4_HTML.jpg",
+   "source_sha256": "4178a3ff13f5f2b3a67c45d3a301ff91349802619d1941b0e88a21592007927f",
+   "png_sha256": "7c0cf1f4d727fa91f0d3fb228768e811d49bbd8c9c6f3623c2c6c49ed718fb4e",
+   "size": [
+    709,
+    586
+   ]
+  }
+ },
+ "locked_records": {
+  "FAR": {
+   "sha256": "56d2305e6df30e17a54a936b45d31fc46c7f21164db91d2b21282eaf42d64cb8",
+   "region": {
+    "file": "inputs/FAR.png",
+    "source": "inputs/source-A.png",
+    "xyxy": [
+     618,
+     495,
+     709,
+     586
+    ],
+    "locator": "A",
+    "context": "A(c) learned physical waveguide model, row 3 column 3, Focus 3.0 m. Full 91 by 91 scene, excluding inter-cell white gutters. Distance registration only.",
+    "source_sha256": "7c0cf1f4d727fa91f0d3fb228768e811d49bbd8c9c6f3623c2c6c49ed718fb4e",
+    "file_sha256": "56d2305e6df30e17a54a936b45d31fc46c7f21164db91d2b21282eaf42d64cb8"
+   }
+  },
+  "MID": {
+   "sha256": "9d5226ffd9d4770041c63cb27e8563b971b785c44ced3f33946c89d0a56f3aba",
+   "region": {
+    "file": "inputs/MID.png",
+    "source": "inputs/source-A.png",
+    "xyxy": [
+     524,
+     495,
+     615,
+     586
+    ],
+    "locator": "A",
+    "context": "A(c) learned physical waveguide model, row 3 column 2, Focus 1.5 m. Full 91 by 91 scene, excluding inter-cell white gutters. Distance registration only.",
+    "source_sha256": "7c0cf1f4d727fa91f0d3fb228768e811d49bbd8c9c6f3623c2c6c49ed718fb4e",
+    "file_sha256": "9d5226ffd9d4770041c63cb27e8563b971b785c44ced3f33946c89d0a56f3aba"
+   }
+  },
+  "NEAR": {
+   "sha256": "ba087f7a2f24afdbd65c4de07c79bf9381fa5b2799653eb1c353363ec119e520",
+   "region": {
+    "file": "inputs/NEAR.png",
+    "source": "inputs/source-A.png",
+    "xyxy": [
+     430,
+     495,
+     521,
+     586
+    ],
+    "locator": "A",
+    "context": "A(c) learned physical waveguide model, row 3 column 1, Focus 1.0 m. Full 91 by 91 scene, excluding inter-cell white gutters. Distance registration only.",
+    "source_sha256": "7c0cf1f4d727fa91f0d3fb228768e811d49bbd8c9c6f3623c2c6c49ed718fb4e",
+    "file_sha256": "ba087f7a2f24afdbd65c4de07c79bf9381fa5b2799653eb1c353363ec119e520"
+   }
+  }
+ },
+ "article": {
+  "pmcid": "PMC11111399",
+  "title": "Full-colour 3D holographic augmented-reality displays with metasurface waveguides.",
+  "doi": "10.1038/s41586-024-07386-0",
+  "journalTitle": "Nature",
+  "pubYear": "2024",
+  "isOpenAccess": "Y"
+ },
+ "repo": "https://github.com/computational-imaging/holographic-AR-glasses/tree/4cb6c676e4cb1cba58fdf193d0050d500e15724a",
+ "originals": [
+  {
+   "label": "Fig. 1",
+   "url": "https://www.nature.com/articles/s41586-024-07386-0/figures/1",
+   "sha256": "44b1cd2e07b14d2c8ac167fc8b84b07c4da2410d724aed1a445f967130b37acc"
+  },
+  {
+   "label": "Fig. 3",
+   "url": "https://www.nature.com/articles/s41586-024-07386-0/figures/3",
+   "sha256": "42de6c701af37d57b3bcd6d98f9600063c511bf93088a80c83e58071140b2ef2"
+  }
+ ]
+}

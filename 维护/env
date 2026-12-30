@@ -1,0 +1,8 @@
+export R=$HOME/.codex/plugins/cache/openai-primary-runtime
+export SKILL_DIR=$(echo $R/presentations/*/skills/presentations)
+export DEPS=$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies
+export NODE=$DEPS/node/bin/node PY=$DEPS/python/bin/python3
+export RUNTIME_NODE_MODULES=$DEPS/node/node_modules
+export FONTCONFIG_FILE=$PWD/build/fonts/fonts.conf FONTCONFIG_PATH=$PWD/build/fonts
+export PYTHONPATH="$PWD/../.deps:$HOME/.codex/skills/aero-figures/scripts"
+export PYTHONDONTWRITEBYTECODE=1 REGDIR="$HOME/.codex/skills/aero-figures"

@@ -1,0 +1,124 @@
+{
+ "revision": "8693536dac5046f7c484711b3665d73610d83e4b",
+ "sources": {
+  "K1.py": {
+   "path": "deepgravity/data_loader.py",
+   "sha256": "5a259ac861d7c48eefe3386abb7f54c99f5ed22cc996c26cb4c58e228b217be3",
+   "clean": "b94976bcebf84267bafd293e74130404bae833511414b5eda66d7538b7beac50",
+   "lines": 97,
+   "url": "https://github.com/scikit-mobility/DeepGravity/blob/8693536dac5046f7c484711b3665d73610d83e4b/deepgravity/data_loader.py"
+  },
+  "K2.py": {
+   "path": "deepgravity/main.py",
+   "sha256": "9c50ca9d44b0f25bd7c228caa735ed0269cad8c51e2fecabb389ecad471fe577",
+   "clean": "24ea0d1003eb03038d9e12ac4fb16ab94a61719a0c661203aa1245144d8b5de1",
+   "lines": 170,
+   "url": "https://github.com/scikit-mobility/DeepGravity/blob/8693536dac5046f7c484711b3665d73610d83e4b/deepgravity/main.py"
+  },
+  "K3.py": {
+   "path": "deepgravity/models/deepgravity.py",
+   "sha256": "9fac6676f29df490187a9af8f5c403437cdea779388a4f181cd8305f33d8b17b",
+   "clean": "c973a303bfa56d0ad1552b01a076fbd0e48e2cabeb1258ab0222002cc1462aca",
+   "lines": 163,
+   "url": "https://github.com/scikit-mobility/DeepGravity/blob/8693536dac5046f7c484711b3665d73610d83e4b/deepgravity/models/deepgravity.py"
+  },
+  "K4.py": {
+   "path": "deepgravity/models/od_models.py",
+   "sha256": "d602523506d56261cd9a55e46fb744e87feb0770cc43d24db0530b7c6b3d7246",
+   "clean": "61c0e479303a3c4fbf7b43307a1010eefb7290db006e99f12724dad288405fec",
+   "lines": 148,
+   "url": "https://github.com/scikit-mobility/DeepGravity/blob/8693536dac5046f7c484711b3665d73610d83e4b/deepgravity/models/od_models.py"
+  },
+  "K5.py": {
+   "path": "deepgravity/utils.py",
+   "sha256": "435d31b9d739be70d2bd758dbf4b80b46cce09ab696b583952811ab448b0220e",
+   "clean": "7ff32eccc1c5fa2d57dba5208b675474ad01d5280f5bbf4efc90df6024be2ecc",
+   "lines": 145,
+   "url": "https://github.com/scikit-mobility/DeepGravity/blob/8693536dac5046f7c484711b3665d73610d83e4b/deepgravity/utils.py"
+  }
+ },
+ "pictures": {
+  "B": {
+   "n": 4,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8589995.1/41467_2021_26752_Fig4_HTML.jpg",
+   "source_sha256": "93caca47d854a0d363a33c9e36d6ce72a450b8e6a1a93a9216dff75edd8c4797",
+   "png_sha256": "4a93b1b66f1747ca11f03d74fe05324df0d4ac0f15f748d3c666783a7994e1e3",
+   "size": [
+    750,
+    881
+   ]
+  },
+  "C": {
+   "n": 2,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8589995.1/41467_2021_26752_Fig2_HTML.jpg",
+   "source_sha256": "0a08867d28bb028eb5ce12371697605b9d2feb1d3e129309781ecefac7115dbf",
+   "png_sha256": "10818c388d97098ef63d69fd1a24322b1fd220510761e0f8687baad91584bce8",
+   "size": [
+    674,
+    242
+   ]
+  },
+  "D": {
+   "n": 3,
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8589995.1/41467_2021_26752_Fig3_HTML.jpg",
+   "source_sha256": "6a41070032af4079f2a8578144beeb7622830ee48643e778c1370d2f35f97999",
+   "png_sha256": "a9a4d59f2294d824759ad451fefa5fa8785a4c4cb0ffe38bf0cbdda0d0917d0b",
+   "size": [
+    675,
+    769
+   ]
+  }
+ },
+ "locked_records": {
+  "DG": {
+   "sha256": "4f24dcf63d8fd5ad038653b488b467492df08f480fa99b67d18de7bd86db50f0",
+   "region": {
+    "file": "inputs/DG.png",
+    "source": "inputs/source-C.png",
+    "xyxy": [
+     226,
+     28,
+     449,
+     242
+    ],
+    "locator": "C",
+    "context": "C(b), DG estimate. Full geographic field at the same scale as C(a). Supplied comparison, not the illustrated calculation.",
+    "source_sha256": "10818c388d97098ef63d69fd1a24322b1fd220510761e0f8687baad91584bce8",
+    "file_sha256": "4f24dcf63d8fd5ad038653b488b467492df08f480fa99b67d18de7bd86db50f0"
+   }
+  },
+  "OBS": {
+   "sha256": "10cc86c2b16b13bfda7b8d354f50a576227ca42906e6be6de294684dd32038d2",
+   "region": {
+    "file": "inputs/OBS.png",
+    "source": "inputs/source-C.png",
+    "xyxy": [
+     0,
+     28,
+     223,
+     242
+    ],
+    "locator": "C",
+    "context": "C(a), Observed Flows. Full geographic field, original orientation, no quantitative link scale supplied.",
+    "source_sha256": "10818c388d97098ef63d69fd1a24322b1fd220510761e0f8687baad91584bce8",
+    "file_sha256": "10cc86c2b16b13bfda7b8d354f50a576227ca42906e6be6de294684dd32038d2"
+   }
+  }
+ },
+ "article": {
+  "pmcid": "PMC8589995",
+  "title": "A Deep Gravity model for mobility flows generation.",
+  "doi": "10.1038/s41467-021-26752-4",
+  "journalTitle": "Nat Commun",
+  "pubYear": "2021",
+  "isOpenAccess": "Y"
+ },
+ "repo": "https://github.com/scikit-mobility/DeepGravity/tree/8693536dac5046f7c484711b3665d73610d83e4b",
+ "originals": [
+  {
+   "label": "Fig. 1",
+   "url": "https://www.nature.com/articles/s41467-021-26752-4/figures/1",
+   "sha256": "93fecf2849ce6ac553cfc0e280c78709e8020c0ecad6fd277699d26da6bbdc58"
+  }
+ ]
+}

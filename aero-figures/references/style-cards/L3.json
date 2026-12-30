@@ -1,0 +1,254 @@
+[
+  {
+    "index": 78,
+    "id": "layout.experiment_loop",
+    "terms": [
+      "hypothesis testing loop",
+      "hypothesis generation",
+      "experimental feedback",
+      "experiment feedback loop",
+      "closed-loop discovery",
+      "autonomous experimentation",
+      "scientific discovery loop",
+      "科研假设与实验回传",
+      "假设生成",
+      "实验回传",
+      "实验反馈",
+      "实验闭环",
+      "科研闭环",
+      "自主实验",
+      "科学发现闭环"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Flank a compact overview of the loop with the research input and its intended product.",
+      "Below, place proposal and interpretation in two vertical groups around a narrow experiment frame. Cross it forward in solid black and return below in dashes to the proposal update.",
+      "Align participating roles underneath, repeating dark shape keys from the two groups."
+    ],
+    "replace": [
+      "Name the proposed test, actual execution mode, acquired record, interpretation and decision that changes the next proposal.",
+      "Show only documented contributors and distinguish physical tests from computation."
+    ],
+    "avoid": [
+      "Do not close a one-pass protocol or draw experimental feedback from an unexecuted proposal.",
+      "Omit speculative hits, performance rankings, prose-filled capsules and tinted role panels."
+    ],
+    "check": "At print width, trace the outgoing test request through execution and locate where its interpreted evidence first affects the next hypothesis.",
+    "family": "L3",
+    "group": "L3",
+    "role": "科研假设与实验回传",
+    "primary": [
+      "N-team-robin"
+    ],
+    "alternates": [
+      "N-stat-robot"
+    ],
+    "status": "selected",
+    "specialist": "N-stat-robot",
+    "by_original": {
+      "N-team-robin": {
+        "keep": [
+          "Place the input and intended product beside the loop overview. Below, separate proposal and interpretation with a narrow experiment frame.",
+          "Show test submission in solid black and the return to proposal revision in dashes. Key the participating roles beneath their groups."
+        ],
+        "replace": [
+          "Use the actual hypothesis, test request, experiment, interpreted record and decision that revises the hypothesis."
+        ],
+        "avoid": [
+          "Omit prose-filled panels, candidate rankings and unsupported investigator roles. Never show a proposed test as completed."
+        ],
+        "check": "At print width, follow a proposal through the central experiment and point to the operation that the interpreted record changes."
+      },
+      "N-stat-robot": {
+        "keep": [
+          "Arrange four framed operations clockwise. Place preparation and measurement across the top, model fitting below right and acquisition below left.",
+          "Use black arrows down the right for measurement records and up the left for the next proposed input."
+        ],
+        "replace": [
+          "For a roadmap, show the real apparatus or simulator, observation type, model update and unscored selection rule. Use project traces and scores only in verified mixed results."
+        ],
+        "avoid": [
+          "Do not inherit the robot, assay, prediction curve or ranking dots. Distinguish measured inputs from model predictions."
+        ],
+        "check": "At print width, trace the observation from measurement to fitting and the next selected input from acquisition back to preparation."
+      }
+    }
+  },
+  {
+    "index": 79,
+    "id": "layout.control",
+    "terms": [
+      "closed-loop control",
+      "policy and environment",
+      "agent-environment loop",
+      "reinforcement learning control",
+      "flow control loop",
+      "sensor actuator loop",
+      "observation action reward",
+      "策略与物理环境",
+      "闭环控制",
+      "控制闭环",
+      "智能体与环境",
+      "策略与环境",
+      "强化学习控制",
+      "流动控制闭环",
+      "观测动作奖励",
+      "传感与执行"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Centre the policy above a wide physical system. Show the sensing region at lower left and a larger actuator detail at lower right.",
+      "Lead observation and any reward separately up the left side. Drop the action branches from the right port onto their actual sites.",
+      "Use black arrows with distinct dark markers for observations, objective sources and actuators. Register both views to one physical orientation."
+    ],
+    "replace": [
+      "Use the actual body, sensor coordinates, control channels, reward source and policy inputs.",
+      "Separate training-only feedback from signals available in operation."
+    ],
+    "avoid": [
+      "Do not convert off-body probes to surface taps or assume the paper's jet count, force objective or controller topology.",
+      "Avoid logos, pale probe regions and redundant policy equations."
+    ],
+    "check": "At print width, map each visible action channel to its physical endpoint and verify the observation marks lie on the correct side of the body boundary.",
+    "family": "L3",
+    "group": "L3",
+    "role": "策略与物理环境",
+    "primary": [
+      "M-F2"
+    ],
+    "alternates": [
+      "M-F1",
+      "N-route-drag"
+    ],
+    "status": "selected",
+    "by_original": {
+      "M-F2": {
+        "keep": [
+          "Centre the policy above a two-dimensional sensing region at left and an enlarged actuator view at right.",
+          "Route observations and aerodynamic reward separately up the left. Drop black action arrows onto individual actuator sites."
+        ],
+        "replace": [
+          "Use the actual body, probe support, control channels and source of training reward."
+        ],
+        "avoid": [
+          "Never turn off-body probes into surface taps or copy the three jets, policy topology or software logos by default."
+        ],
+        "check": "At print width, match each action to its site and distinguish off-body observation marks from the source of reward."
+      },
+      "M-F1": {
+        "keep": [
+          "Place the policy above a three-dimensional domain and its enlarged local segment. Repeat adjacent sampling planes in the domain.",
+          "Use distinct dark markers for station-specific observation, reward and action ports. Connect the enlarged segment to its parent station."
+        ],
+        "replace": [
+          "Use the actual spanwise partition, boundary conditions, probe planes, local actuation and reward sharing."
+        ],
+        "avoid": [
+          "Do not treat periodic boundaries as physical tips, local probe planes as skin taps or neighbouring agents as time steps."
+        ],
+        "check": "At print width, match one enlarged segment to its spanwise station and follow its observation and action without switching to a neighbour."
+      },
+      "N-route-drag": {
+        "keep": [
+          "Set the actor and critic at left and the body with rear-face sensing at right. Keep the free stream and actuation sites visible.",
+          "Route action across the top, observation back below and reward through the short central gap using black arrows."
+        ],
+        "replace": [
+          "Use the implemented policy, body, sensing surface, observation assembly, actuator ports and reward."
+        ],
+        "avoid": [
+          "Never infer the sensor count from the schematic dots or add an action input to the observation without evidence."
+        ],
+        "check": "At print width, follow the rear-face measurement into the observation and distinguish the upper actuation path from the central reward return."
+      }
+    }
+  },
+  {
+    "index": 80,
+    "id": "layout.iteration",
+    "terms": [
+      "candidate evaluation",
+      "candidate update",
+      "generate and evaluate",
+      "generate evaluate select",
+      "iterative search loop",
+      "selection and reuse",
+      "evaluation feedback loop",
+      "评价及候选更新",
+      "候选评价",
+      "候选评估",
+      "候选更新",
+      "生成与筛选",
+      "生成评估迭代",
+      "迭代优化流程",
+      "评价反馈",
+      "候选库"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Place the specification at far left and the released object at far right. Fan generation into vertically aligned candidate and evaluator pairs.",
+      "Bring selection down along the outer edge to a horizontal archive. Return retrieved items with dashed black arrows to the next input.",
+      "Keep the archive update, reuse and final exit visually separate."
+    ],
+    "replace": [
+      "Use the project's candidate representation, actual evaluator, selection rule, retained state and next-input construction.",
+      "Show an unscored selection operation in a study design."
+    ],
+    "avoid": [
+      "Do not copy the accepted branch, pass and fail badges, toy scores or number of candidates.",
+      "Do not imply the generator evaluates itself or assume storage when the update is direct."
+    ],
+    "check": "At print width, follow selection to the next generation input without crossing the release arrow or reading a selected winner.",
+    "family": "L3",
+    "group": "L3",
+    "role": "评价及候选更新",
+    "primary": [
+      "M-S1"
+    ],
+    "alternates": [],
+    "status": "selected"
+  },
+  {
+    "index": 81,
+    "id": "layout.inverse_design",
+    "terms": [
+      "inverse design",
+      "generative design",
+      "generative modelling and inverse design",
+      "latent optimization",
+      "latent optimisation",
+      "latent space search",
+      "target property design",
+      "生成和逆向设计",
+      "生成式设计",
+      "逆向设计",
+      "反向设计",
+      "潜空间优化",
+      "隐空间优化",
+      "目标性能反设计"
+    ],
+    "mode": "layout",
+    "keep": [
+      "Stack two wide frames. Above, flank a central latent state with encoder and decoder, matched object views at the ends and a property branch above.",
+      "Below, read the candidate path left to right. Keep the reused operators' shapes and dark outline keys even if their order changes.",
+      "Bring target and predicted property ports together above the lower path and return the update to the actual design variable."
+    ],
+    "replace": [
+      "Use the real design representation, reused model branches, target property, estimator and optimization variable.",
+      "For a method view, show a property port and update rule in place of response surfaces and a solved path."
+    ],
+    "avoid": [
+      "Do not infer an encoder after decoding or shared weights unless the implementation confirms them.",
+      "Never borrow the paper's lattice, stiffness surfaces, search trajectory or optimum."
+    ],
+    "check": "At print width, follow the target and prediction into the same comparison and confirm the return arrow lands on the variable that the optimizer changes.",
+    "family": "L3",
+    "group": "L3",
+    "role": "生成和逆向设计",
+    "primary": [
+      "N-route-truss"
+    ],
+    "alternates": [],
+    "status": "selected"
+  }
+]

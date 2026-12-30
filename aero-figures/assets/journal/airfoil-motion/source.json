@@ -1,0 +1,44 @@
+{
+  "title": "Unsteady lifting-line theory and the influence of wake vorticity on aerodynamic loads",
+  "doi": "10.1007/s00162-021-00578-8",
+  "journal": "Theoretical and Computational Fluid Dynamics",
+  "year": 2021,
+  "page": 6,
+  "fig": "2",
+  "version": "期刊版，格拉斯哥大学馆藏，刊页 614，全矢量",
+  "url": "https://eprints.gla.ac.uk/247248/1/247248.pdf",
+  "source": "https://eprints.gla.ac.uk/247248/1/247248.pdf#page=6",
+  "publication": "https://doi.org/10.1007/s00162-021-00578-8",
+  "rect": [
+    196,
+    86,
+    406,
+    143
+  ],
+  "subject": "对称翼型的俯仰、升沉和尾缘脱落涡",
+  "feature": "实心圆标出俯仰轴，弧形和竖直箭头分别表示两种运动，五个小涡沿弦线向右排列，缩小后仍能辨认。",
+  "limit": "原文为小幅俯仰和升沉的局部截面，带点的 α 和 h 表示速率，尾涡是理论示意。",
+  "license": "CC BY 4.0",
+  "asset": "airfoil-motion",
+  "library_id": "J-01J",
+  "category": "schematic",
+  "tone": "dark",
+  "authors": "Hugh J. A. Bird, Kiran Ramesh",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "https://eprints.gla.ac.uk/247248/1/247248.pdf#page=21"
+  ],
+  "credit": "Figure excerpt, Fig. 2, Hugh J. A. Bird, Kiran Ramesh. Unsteady lifting-line theory and the influence of wake vorticity on aerodynamic loads. Theoretical and Computational Fluid Dynamics (2021). https://doi.org/10.1007/s00162-021-00578-8. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "changes": "Cropped from the cited figure, original colour, orientation and proportions retained.",
+  "source_sha256": "969a30e445e41c058865e3a82d7753fcc9157f6786cb0648df1fdb92f73698b6",
+  "rect_units": "PDF points from upper left, page counted from 1",
+  "source_pt": [
+    210.0,
+    57.0
+  ],
+  "sha256": "90c81281764be59b78666e3e8692c57a8352a99e3ebb9b23792a52ee4a0e5001",
+  "pdf_sha256": "06b04b6187408e29cb9262a311ddc1556edd8bf419f56b59083990f5ad83d369",
+  "pdf": "airfoil-motion.pdf",
+  "png": "airfoil-motion.png",
+  "use_limit": "Small-amplitude section pitching and heaving with a schematic wake. The dotted quantities denote rates. Keep the pivot and both motions. Never use as measured vortices."
+}

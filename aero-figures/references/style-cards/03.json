@@ -1,0 +1,307 @@
+[
+  {
+    "index": 14,
+    "id": "aircraft.planform",
+    "terms": [
+      "aircraft planform",
+      "aircraft plan view",
+      "aircraft top view",
+      "top view of the aircraft",
+      "top view of an aircraft",
+      "airplane top view",
+      "UAV plan view",
+      "UAV top view",
+      "aircraft from above",
+      "整机俯视",
+      "飞机俯视",
+      "无人机俯视",
+      "飞行器俯视",
+      "固定翼俯视",
+      "整机顶视",
+      "飞机顶视",
+      "飞机平面图",
+      "整机平面图",
+      "固定翼无人机俯视"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Centre the nose-up fuselage between two complete wings in orthographic plan. Keep the fine black perimeter continuous and reserve internal lines for identifiable parts.",
+      "Separate fore and aft surfaces from the main wing. Place any installation labels outside the footprint."
+    ],
+    "replace": [
+      "Project the actual aircraft outline, wing roots, propulsion, tail or foreplane, control breaks and asymmetric fittings at one scale."
+    ],
+    "avoid": [
+      "Borrowing the canard, pusher propeller, probe or sampling circuit for a different aircraft.",
+      "Mirroring a one-sided installation or substituting a bare half-wing for the airframe."
+    ],
+    "check": "At print size orient the aircraft by its nose and verify the left and right tips and fore-to-aft order of the lifting surfaces against the plan view.",
+    "family": "03",
+    "group": "03",
+    "role": "俯视",
+    "primary": [
+      "J-03A"
+    ],
+    "alternates": [
+      "J-03D"
+    ],
+    "status": "selected",
+    "by_original": {
+      "J-03A": {
+        "keep": [
+          "Centre a nose-up aircraft between two complete wings. Keep the foreplane, main wing and aft propeller clear of external leaders."
+        ],
+        "replace": [
+          "Use the actual airframe plan, lifting-surface order, propulsion and asymmetric installations."
+        ],
+        "avoid": [
+          "Adding a canard or pusher to another configuration or mirroring the one-sided probe."
+        ],
+        "check": "At print size identify the nose and compare the fore-to-aft order of lifting surfaces and propulsion with the project plan."
+      },
+      "J-03D": {
+        "keep": [
+          "Use the compact, bold black overhead jet symbol with a pointed nose, open cockpit shape and swept wings."
+        ],
+        "replace": [
+          "Set orientation from the intended heading. Use a project plan for any dimensional or installation claim."
+        ],
+        "avoid": [
+          "Interpreting the heavy tail strokes as resolved geometry or as sensor locations."
+        ],
+        "check": "At print size distinguish the pointed nose from the crowded tail and verify the heading without a direction label."
+      }
+    }
+  },
+  {
+    "index": 15,
+    "id": "aircraft.side",
+    "terms": [
+      "aircraft side view",
+      "aircraft side elevation",
+      "aircraft profile",
+      "airplane side view",
+      "UAV side view",
+      "fuselage side view",
+      "dorsal installation",
+      "ventral installation",
+      "整机侧视",
+      "飞机侧视",
+      "无人机侧视",
+      "飞行器侧视",
+      "固定翼侧视",
+      "机身侧视",
+      "飞机侧面图",
+      "机背与机腹",
+      "机腹安装",
+      "机背安装"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Use a wide orthographic view with the fuselage horizontal, tail and nose clear, and upper and lower contours unobstructed.",
+      "Direct short black leaders inward from above and below to the installation stations. Stack alternative labels at a shared location."
+    ],
+    "replace": [
+      "Use the actual side, fuselage profile, wing and tail landmarks, longitudinal stations and configuration membership."
+    ],
+    "avoid": [
+      "Depicting alternatives as simultaneous devices or inferring port and starboard separation from elevation.",
+      "Copying livery, logos or a third party's airframe drawing."
+    ],
+    "check": "At print size match each leader to the specified upper or lower skin station and determine from the key which installations can coexist.",
+    "family": "03",
+    "group": "03",
+    "role": "侧视",
+    "primary": [
+      "J-03C"
+    ],
+    "alternates": [
+      "J-03F"
+    ],
+    "status": "selected",
+    "by_original": {
+      "J-03C": {
+        "keep": [
+          "Give the fuselage a wide horizontal side view. Place short black leaders above and below the skin, grouping alternatives at shared stations."
+        ],
+        "replace": [
+          "Use the actual upper and lower installation positions and configuration key."
+        ],
+        "avoid": [
+          "Treating alternative receiver arrangements as a simultaneous fit or copying the aircraft livery."
+        ],
+        "check": "At print size match one configuration to its own upper and lower stations without borrowing a station from another configuration."
+      },
+      "J-03F": {
+        "keep": [
+          "Keep the compact dark side contour, cockpit, window rhythm and raised fin legible at icon size."
+        ],
+        "replace": [
+          "Use a compatible transport symbol for a flight step and choose its orientation from the intended operation."
+        ],
+        "avoid": [
+          "Inferring cabin capacity, installation stations or wing dimensions from the stylized outline."
+        ],
+        "check": "At print size identify the cockpit end and raised tail at a glance with the external label covered."
+      }
+    }
+  },
+  {
+    "index": 16,
+    "id": "aircraft.oblique",
+    "terms": [
+      "oblique aircraft",
+      "aircraft oblique view",
+      "oblique view of an aircraft",
+      "oblique view of the aircraft",
+      "aircraft perspective",
+      "aircraft isometric view",
+      "fixed-wing UAV sketch",
+      "UAV oblique view",
+      "V-tail UAV",
+      "Black Swift S2",
+      "整机斜视",
+      "飞机斜视",
+      "无人机斜视",
+      "固定翼斜视",
+      "斜视飞机",
+      "斜视无人机",
+      "飞机轴测图",
+      "固定翼无人机线稿",
+      "V尾无人机",
+      "V 形尾翼无人机"
+    ],
+    "mode": "component",
+    "keep": [
+      "Use a high three-quarter view with wings crossing the page diagonally and a clear nose-to-tail axis. Separate the near nose pod, wing junction, slim boom and tail in black outline.",
+      "Keep white interiors and only the segment lines needed to recognize the configuration."
+    ],
+    "replace": [
+      "Use the intact small illustration only for a matching airframe. For another platform project its actual wing, propulsion, fuselage and empennage in a comparable view."
+    ],
+    "avoid": [
+      "Letting a V-tail stand for a conventional horizontal tail or interpreting apparent spans as dimensions.",
+      "Enlarging the low-resolution bitmap until thin boom and tail edges merge."
+    ],
+    "check": "At print size follow the nose through the wing junction to the tail and count the distinct tail surfaces visible in the source view.",
+    "family": "03",
+    "group": "03",
+    "role": "斜视",
+    "primary": [
+      "J-03B"
+    ],
+    "alternates": [
+      "N-curator-uplane"
+    ],
+    "status": "selected",
+    "by_original": {
+      "J-03B": {
+        "keep": [
+          "Keep the black three-quarter line drawing open between the nose pod, diagonal wing, narrow boom and V-tail."
+        ],
+        "replace": [
+          "Use the intact small illustration only for a matching configuration. For another aircraft project its own wing and tail assembly."
+        ],
+        "avoid": [
+          "Enlarging the small bitmap or substituting this V-tail for a conventional empennage."
+        ],
+        "check": "At print size follow the boom from the wing junction to the tail and distinguish the two tail surfaces."
+      },
+      "N-curator-uplane": {
+        "keep": [
+          "Place the fuselage on a lower-left to upper-right diagonal. Keep both swept wings, their root transitions and a separate orientation triad visible."
+        ],
+        "replace": [
+          "Project the actual transport configuration, including installed nacelles and tail surfaces where applicable."
+        ],
+        "avoid": [
+          "Inferring a complete powered aircraft from an engine-free benchmark or passing its shaded surface off as project geometry."
+        ],
+        "check": "At print size trace the near wing from the fuselage junction to its tip and verify its side against the orientation triad."
+      }
+    }
+  },
+  {
+    "index": 17,
+    "id": "sensor.surface",
+    "terms": [
+      "onboard sensor locations",
+      "on-board sensors",
+      "aircraft sensor placement",
+      "sensor layout on the wing",
+      "wing sensor locations",
+      "surface sensors",
+      "pressure tap locations",
+      "pressure taps",
+      "wing-mounted probe",
+      "wingtip antenna",
+      "aircraft instrumentation layout",
+      "机载测点",
+      "机载传感器",
+      "机载探头",
+      "翼面测点",
+      "机翼测点",
+      "翼面传感器",
+      "机翼传感器",
+      "机身测点",
+      "表面测点",
+      "测压孔",
+      "翼尖天线",
+      "机载采样气路"
+    ],
+    "mode": "geometry",
+    "keep": [
+      "Locate each device on the airframe with a distinct small mark and a short black leader. Use the full plan view to resolve side, span station and paired versus single installations.",
+      "Bracket the relevant onboard assembly and expand its actual connections beside the aircraft only when the routing is part of the question."
+    ],
+    "replace": [
+      "Locate the true sites, surface side and device classes. Link the selected inlet or port to its real channel and separate physical from virtual sites."
+    ],
+    "avoid": [
+      "Calling two wingtip antennas a wind-sensor array or treating sampling tubing as a network of pressure taps.",
+      "Guessing upper versus lower surface from a plan projection or duplicating an off-centre probe."
+    ],
+    "check": "At print size trace one named measurement from its leader tip on the correct aircraft side to the documented site and channel without crossing into another device class.",
+    "family": "03",
+    "group": "03",
+    "role": "机载测点",
+    "primary": [
+      "J-03A"
+    ],
+    "alternates": [
+      "J-03G"
+    ],
+    "status": "selected",
+    "template": {
+      "module": "geometry_views",
+      "function": "surface_sensors",
+      "guide": "references/geometry-templates.md"
+    },
+    "by_original": {
+      "J-03A": {
+        "keep": [
+          "Give distinct external leaders to the offset probe, tip antennas and inlet. Link the onboard sampler to its separate circuit with a bracket."
+        ],
+        "replace": [
+          "Place actual devices on their documented sides and trace any sampling line through its own components."
+        ],
+        "avoid": [
+          "Calling the two antennas a wind array or routing the wing probe into the fuselage sampling circuit by proximity."
+        ],
+        "check": "At print size trace the selected inlet to its circuit and distinguish it from the wing-mounted probe."
+      },
+      "J-03G": {
+        "keep": [
+          "Locate the sensing strip on the overhead airframe and link that site to paired top and bottom details, then to the channel order."
+        ],
+        "replace": [
+          "Use verified project imagery or geometry, scale, surface registration, channel mapping and any documented processing stages."
+        ],
+        "avoid": [
+          "Copying the scale bar, channel count or attitude classes or treating opposite faces as separate installations."
+        ],
+        "check": "At print size follow one mapped channel from the wing patch through the correct face detail to its documented channel position."
+      }
+    }
+  }
+]

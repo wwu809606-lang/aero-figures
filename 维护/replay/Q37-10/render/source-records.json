@@ -1,0 +1,36 @@
+{
+  "KEY": {
+    "sha256": "c83e5ca50840bb3e2d6b2940a3853dc69d8bdb216e0ac82f97d13b21e351fe5c",
+    "region": {
+      "file": "inputs/KEY.png",
+      "source": "inputs/source-B.png",
+      "xyxy": [
+        754,
+        68,
+        766,
+        261
+      ],
+      "locator": "B",
+      "context": "Panel c and its neighbours share this ln FAS bar. Tick positions at parent rows 101, 164.5 and 227.5 carry -8, -10 and -12. See B.png for printed key.",
+      "source_sha256": "21edf2599ab4b5486be01b763de2d23995d868248a31cca3fe9e1d2dda68a15a",
+      "file_sha256": "c83e5ca50840bb3e2d6b2940a3853dc69d8bdb216e0ac82f97d13b21e351fe5c"
+    }
+  },
+  "MAP": {
+    "sha256": "59b1655bef887d574e3fd9a5b056bb9a6690aac55942fc0deb7b292043423180",
+    "region": {
+      "file": "inputs/MAP.png",
+      "source": "inputs/source-B.png",
+      "xyxy": [
+        544,
+        30,
+        730,
+        296
+      ],
+      "locator": "B",
+      "context": "Panel c. CGM-GM spatial reference, full field with original border, stars, triangles and contours. The shared scale is KEY. Longitude anchors and heading are reset in type. No frequency or run is inferred.",
+      "source_sha256": "21edf2599ab4b5486be01b763de2d23995d868248a31cca3fe9e1d2dda68a15a",
+      "file_sha256": "59b1655bef887d574e3fd9a5b056bb9a6690aac55942fc0deb7b292043423180"
+    }
+  }
+}

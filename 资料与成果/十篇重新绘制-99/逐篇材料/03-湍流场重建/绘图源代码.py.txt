@@ -1,0 +1,130 @@
+mechanism="A possible masked posterior sampling step. Decode the clean latent estimate conditioned on spatial coordinates, compare the prediction with data on their shared support and differentiate the norm of that discrepancy with respect to the incoming latent. Shift the proposal by the negative scaled gradient, then use the shifted state again. F(a) is a same-frame illustration of the recovery task. The two fields have no identified run-level link to this step."
+regions={
+"HOLE":["F",[20,64,101,116],"F(a), frame t0, Damaged Data, first column. Full available boundaries and central gap. Task view, no model-run attribution."],
+"FILLED":["F",[20,120,101,172],"F(a), frame t0, Recovered 1, first column. Full matched domain. Supplied task view, not the return value of a single reverse step."],
+"KEY":["F",[43,229,332,237],"F(a), shared color strip for the paired views, native values 0, 0.3, 0.6, 0.95 reset as editable type. Physical units and channel unspecified."]}
+edge="#78858D"
+teal="#006761"
+red="#B83C21"
+sl="#405265"
+def rect(x,y,w,h,fill="none",stroke=edge,s=1.15):
+ return ["box",x,y,w,h,fill,stroke,s]
+def ellipse(x,y,r,fill,stroke="none",s=0):
+ return ["oval",x,y,r,r,fill,stroke,s]
+def line(x,y,u,v,c="black",s=2.2):
+ return ["line",x,y,u,v,c,s]
+def arrow(x,y,u,v):
+ return ["arrow",x,y,u,v]
+def label(x,y,w,t,size=18,b=False,align="center"):
+ return ["label",x,y,w,t,size,align,b]
+def real(n,x,y,w):
+ return ["image",n,x,y,w,w*52/81]
+def key(x,y,w):
+ return [ ["image","KEY",x,y,w,w*8/289] ] + [item for val in [0,0.3,0.6,0.95] for a in [x+w*val/.95] for item in [line(a,y+w*8/289,a,y+w*8/289+4,sl,1.15),label(a-16,y+w*8/289+6,32,str(val),15.5)]]
+def geom(x,y,w,mode,u,v):
+ if mode==0:
+  return (x+w*u/81,y+w*v/81)
+ return (x+w*(0.19+0.81*u/81-0.19*v/52),y+w*(0.085*(1-u/81)+.325*v/52))
+def form(x,y,w,mode,fill,stroke,s,d):
+ out=[]
+ for seg in d:
+  out.append(seg[0])
+  for q in range(1,len(seg),2):
+   u,v=geom(x,y,w,mode,seg[q],seg[q+1])
+   out.extend([str(round(u,3)),str(round(v,3))])
+ return ["path",fill,stroke,s," ".join(out)]
+def field(x,y,w,known=False,hole=False,mode=0,focus=True):
+ def paint(c,d,st="none",s=0):
+  return form(x,y,w,mode,c,st,s,d)
+ def sheet(x0,y0,x1,y1):
+  return [["M",x0,y0],["L",x1,y0],["L",x1,y1],["L",x0,y1],["Z"]]
+ a=[paint("#184564",sheet(0,0,81,52))]
+ a+=[paint("#277F91",[["M",0,1.2],["C",8,3,11,1,13,2.7],["C",15,4,17,1.3,23,1.4],["C",38,2,36,4.2,43,2.5],["C",47,1.3,51,3.4,57,2],["C",65,.5,68,4.6,74,1.9],["Q",78,1,81,2],["L",81,50.6],["C",69,51,73,49.4,68,49],["C",62,49,59,51,50,50.2],["C",41,49.5,41,52,32,49.5],["C",26,48,23,52,18,50],["Q",11,48,0,50.4],["Z"]])]
+ a+=[paint("#64B9B6",[["M",0,3.5],["C",5,4,6,8,10,5],["C",19,0,16,8,26,5],["C",39,2,36,8,44,6],["C",50,4,48,2,59,5],["C",67,8,70,3,77,4],["Q",79,4,81,5],["L",81,47],["C",73,47,70,43,64,47],["C",51,51,50,44,44,46],["C",40,48,35,49,30,47],["C",25,45,20,50,18,47],["C",13,40,9,45,6,46],["Q",3,48,0,48],["Z"]])]
+ a+=[paint("#A8DAD0",[["M",0,6],["C",8,18,15,-1,21,7],["C",26,14,34,4,39,9],["C",47,17,50,2,61,9],["C",70,14,71,4,81,8],["L",81,45],["C",72,46,74,36,62,43],["C",53,49,52,40,45,41],["C",35,43,31,49,26,42],["C",19,33,11,39,8,41],["Q",3,45,0,44],["Z"]])]
+ a+=[paint("#E0EEE0",[["M",0,21],["C",10,22,12,7,23,14],["C",31,19,39,10,44,17],["C",49,24,59,10,68,15],["C",75,18,76,12,81,12],["L",81,37],["C",74,33,75,30,66,34],["C",57,39,50,31,42,34],["C",32,39,28,35,24,32],["C",19,27,9,27,0,37],["Z"]])]
+ a+=[paint("#64B9B6",[["M",0,27],["C",6,31,12,22,14,30],["C",16,35,7,37,8,32],["C",11,34,12,32,10,31],["C",7,30,5,36,0,33],["Z"]])]
+ a+=[paint("#277F91",[["M",3,47],["C",8,46,10,42,14,43],["C",19,44,17,46,21,47],["C",15,47,14,43.5,9,46],["Q",6,48,3,47],["Z"]])]
+ a+=[paint("#64B9B6",[["M",28,45],["C",24,42,30,37,34,38.5],["C",29,39,30,42,32,42],["C",40,43,43,32,50,35],["C",41,36,35,51,28,45],["Z"]])]
+ a+=[paint("#64B9B6",[["M",69,36],["C",73,31,81,36,81,30],["L",81,41],["C",75,45,68,40,71,37],["C",73,35,75,36,77,36],["C",73,34,71,36,69,36],["Z"]])]
+ # A hand-drawn eddy spans the boundary of the unsupported area.
+ a+=[paint("#A8DAD0",[["M",13,16],["C",26,24,30,9,43,13],["C",55,17,51,26,59,26],["C",63,26,63,21,65,21],["C",65,33,51,29,50,25],["C",47,19,39,22,42,25],["C",44,26,45,25,46,24],["C",46,32,32,30,35,22],["C",37,16,42,17,44,18],["C",38,12,30,23,18,20],["Q",13,19,13,16],["Z"]])]
+ a+=[paint("#64B9B6",[["M",27,17],["C",33,16,38,10,45,15],["C",50,19,49,24,58,27],["C",48,28,50,19,41,19],["C",36,19,36,27,42,27],["C",35,30,32,20,40,18],["C",43,17,46,19,47,20],["C",43,12,35,18,27,17],["Z"]])]
+ a+=[paint("#F9F2CE",[["M",0,23],["C",12,19,18,17,24,25],["C",29,30,43,33,48,29],["C",47,35,31,36,24,29],["C",18,23,11,25,0,24],["Z"]])]
+ a+=[paint("#F9F2CE",[["M",53,31],["C",61,33,68,17,78,18],["C",74,19,72,26,81,24],["L",81,27],["C",71,26,63,34,53,31],["Z"]])]
+ if known:
+  a+=[paint("#277F91",[["M",47,4.9],["C",57,2.2,62,5,66,12],["C",68,15,77,14,74,21],["C",71,28,62,21,65,17],["C",66,16,69,15,70,18],["C",68,17,67,20,69,20],["C",74,21,70,16,66,16],["C",60,15,61,7,47,4.9],["Z"]])]
+ else:
+  a+=[paint("#277F91",[["M",47,4.9],["C",58,2,57,6,62,7],["C",66,8,71,7,72,11],["C",74,17,65,17,65,13],["C",67,15,70,13,69,12],["C",67,10,61,13,58,9],["Q",54,5,47,4.9],["Z"]])]
+ a+=[paint("none",sheet(0,0,81,52),sl,1.2)]
+ if hole:
+  a+=[paint("white",sheet(16,8,57,44),sl,1)]
+ if focus:
+  u,v=geom(x,y,w,mode,69,19)
+  a+=[ellipse(u,v,11.6,"none","white",4.2),ellipse(u,v,11.6,"none",red,2.2)]
+ return a
+def code(x,y,w,h,stage):
+ # Small legal arrays for illustration, never model outputs.
+ # Consecutive colors represent consecutive levels. In the native grid
+ # subtract the toy correction g from p using the same ordering throughout.
+ v1=[[2,5,1,2,1,3,4],[1,4,3,1,5,5,4],[0,2,4,3,4,2,3],[3,1,4,0,2,4,1]]
+ clean=[[1,3,4,2,2,2,3],[1,4,4,1,4,3,4],[0,2,5,2,2,1,3],[3,3,4,2,1,2,3]]
+ p=[[2,5,2,1,1,2,3],[1,4,4,1,4,3,4],[0,2,5,3,3,1,3],[3,2,4,0,2,4,2]]
+ g=[[0,2,0,0,-1,-1,0],[0,0,2,0,-1,0,1],[-1,0,0,1,1,0,0],[1,0,2,-1,-1,1,0]]
+ pal=["#F2F5F5","#D7E4EA","#A8C3D4","#749DB6","#477493","#214964"]
+ a=[]
+ for j in range(4):
+  for i in range(7):
+   t=[v1[j][i],clean[j][i],p[j][i],p[j][i]-g[j][i]][stage]
+   c=pal[t]
+   a+=[rect(x+i*w/7,y+j*h/4,w/7-.7,h/4-.7,c,"none",0)]
+ a+=[rect(x,y,w,h,"none",sl,1.05)]
+ return a
+def sine(x,y,w):
+ d=["M",str(x),str(y)]
+ for i in range(1,41):
+  d+=["L",str(round(x+w*i/40,3)),str(round(y-w*.26*math.sin(2*math.pi*i/40),3))]
+ return ["path","none",teal,2.7," ".join(d)]
+def grid(x,y,d):
+ a=[]
+ for j in range(4):
+  for i in range(5):
+   sample=(i==4 and j==1)
+   a+=[ellipse(x+i*d,y+j*d,3.45 if sample else 2.1,red if sample else sl)]
+ return a
+def subtract(x,y):
+ return [ellipse(x,y,15,"white",red,2.2),line(x-8,y,x+8,y,red,3.2)]
+def mask(x,y,w):
+ return [rect(x,y,w,w*52/81,sl,sl,1.1),rect(x+w*16/81,y+w*8/81,w*41/81,w*36/81,"white","none",0)]
+
+choice="""The field is incomplete in the centre. The inference question is how the surrounding measurements can influence an entire latent sequence. The left-hand pair is F(a), column 1 at t0. Top is Damaged Data [20,64,101,116). Bottom is Recovered 1 [20,120,101,172). The original shared strip [43,229,332,237) is reset with editable labels at 0, 0.3, 0.6 and 0.95. No channel name or physical units are given for this strip. The grey locators indicate corresponding task roles, without implying an actual run, a direct computational link or an interval of diffusion time.
+The rest is an original schematic. The red point on the coordinate lattice and the rings indicate one site that can be tested. The mask excludes the central swirl in the prediction. The comparison uses all available positions. Curves, the coordinate lattice, array sizes and cell shades illustrate the construction and do not encode measured values.
+A possible inference path combines the case2 operator with the Gaussian branch of ps and a supplied mask. Its selection is not recorded. The example assumes a binary mask and measurements zeroed on the missing support [K3.py:L56-L81] [K1.py:L28-L41] [K1.py:L73-L83]. The four-component output is represented by one generic plane. The field network adds a projection of the denormalized latent for each frame to transformed coordinate features before sine activation [K5.py:L10-L29] [K6.py:L276-L311] [K4.py:L17-L24]. Coordinates and field values use their configured scaling [K7.py:L101-L117].
+At a reverse step z is the input img, p is sample and the clean estimate is pred_xstart [K2.py:L84-L102] [K2.py:L107-L116] [K2.py:L209-L234]. The scalar E is the unsquared norm of the supplied measurement minus the masked decoded estimate. The update is p minus scale times the gradient of E with respect to z. It is detached before reuse. The additional perturbed measurement computed by the loop is unused in this branch. The vanilla control returns p unchanged [K1.py:L47-L51]. The final return is a latent array. Its initial value is supplied externally and its distribution is unspecified. A separate decoder is available [K5.py:L31-L51], but no supplied caller connects this latent to F. The unconditional training entry [K8.py:L32-L52] does not establish that connection. No performance or convergence claim is intended."""
+def framework():
+ a=[rect(11,11,222,522,"#F8F8F6","none",0),rect(11,11,978,522),line(233,11,233,533,edge,1.25),line(233,312,989,312,edge,1.2)]
+ # Matched physical views, no data transfer from either crop.
+ a+=[label(13,18,218,"Flow at frame 0",21,True),label(19,52,206,"Damaged field",19),real("HOLE",29,84,186)]
+ a+=[label(15,254,214,"Shared field scale",17)]+key(34,281,176)
+ a+=[label(16,362,212,"Recovered field",19),real("FILLED",29,394,186)]
+ a+=[line(215,144,252,144,edge,1.15),line(215,493,264,493,edge,1.15)]
+ # The original vector contours use the same local window throughout.
+ a+=[label(248,18,563,"Compare only where the flow is known",22,True,"left"),label(815,21,154,"Schematic",17,False,"right")]
+ for x,txt,obs,hole in [(253,"Observed values",True,True),(473,"Masked prediction",False,True),(786,"Decoded field",False,False)]:
+  a+=field(x,84,186,obs,hole,0,True)+[label(x-4,52,194,txt,19)]
+ a+=[line(446,144,466,144,sl,3),arrow(778,144,753,144),arrow(691,144,667,144),label(665,94,115,"Apply mask",17)]+mask(694,126,56)
+ a+=[line(253,214,253,222,sl,1.45),line(253,222,659,222,sl,1.45),line(659,214,659,222,sl,1.45),line(456,222,456,231,sl,1.45)]
+ a+=[label(285,233,342,"Mismatch norm E",20,True),arrow(456,266,456,385),label(469,271,204,"Scaled gradient of E at z",17.5,False,"left")]
+ # Code and position are both needed to evaluate the field.
+ a+=[label(650,215,148,"Clean estimate",17),label(784,281,130,"Neural field",17),label(889,215,94,"Positions",17)]
+ a+=code(690,246,68,39,1)+[arrow(766,265,813,265),sine(824,265,50),arrow(907,265,885,265),arrow(849,243,849,211)]+grid(916,250,10)
+ # Row labels stay above the arrays to leave the return lane unobstructed.
+ a+=[label(248,320,200,"Latent diffusion",21,True,"left"),label(784,322,187,"One row per frame",17,False,"right")]
+ a+=[rect(675,369,98,72,"none",sl,1.25),label(675,382,98,"Reverse\nstep",18.5,True),arrow(724,365,724,294)]
+ a+=code(276.5,377,95,56,3)+code(527.5,377,95,56,2)+code(806,377,95,56,0)
+ a+=[label(250,349,148,"Updated state",18),label(508,349,134,"Proposal",18),label(786.5,349,134,"Current state z",18)]
+ a+=[label(931,382,47,"Initial\ncode",17),arrow(928,405,907,405)]
+ a+=subtract(456,405)+[arrow(518,405,475,405),arrow(437,405,382,405),arrow(800,405,780,405),arrow(668,405,630,405)]
+ a+=[line(324,434,324,461),ellipse(324,461,3.3,"black"),line(324,461,853.5,461),arrow(853.5,461,853.5,438),label(446,480,285,"Repeat until the last step",18),arrow(324,461,324,480),label(260,481,128,"Final code",18.5,True)]
+ return ["board",544,a]
+scene=framework()

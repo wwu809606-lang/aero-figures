@@ -1,0 +1,34 @@
+test_alias_in_private_context (test_release.Holdout.test_alias_in_private_context) ... ok
+test_compacted (test_release.Holdout.test_compacted) ... ok
+test_declared_brief_leaks (test_release.Holdout.test_declared_brief_leaks) ... ok
+test_inherited_create_thread (test_release.Holdout.test_inherited_create_thread) ... ok
+test_missing (test_release.Holdout.test_missing) ... ok
+test_no_release_after_unknown_return (test_release.Holdout.test_no_release_after_unknown_return) ... ok
+test_normal_engineering (test_release.Holdout.test_normal_engineering) ... ok
+test_pictures (test_release.Holdout.test_pictures) ... ok
+test_unexpected_followup (test_release.Holdout.test_unexpected_followup) ... ok
+test_wait (test_release.Holdout.test_wait) ... ok
+test_bad_crop (test_release.Proof.test_bad_crop) ... ok
+test_change_image (test_release.Proof.test_change_image) ... ok
+test_change_ppt (test_release.Proof.test_change_ppt) ... ok
+test_change_spec (test_release.Proof.test_change_spec) ... ok
+test_no_overwrite (test_release.Proof.test_no_overwrite) ... ok
+test_omission (test_release.Proof.test_omission) ... ok
+test_verified (test_release.Proof.test_verified) ... ok
+test_actual (test_models.Verify.test_actual) ... ok
+test_empty (test_models.Verify.test_empty) ... ok
+test_legacy (test_models.Verify.test_legacy) ... ok
+test_low (test_models.Verify.test_low) ... ok
+test_missing (test_models.Verify.test_missing) ... ok
+test_switch (test_models.Verify.test_switch) ... ok
+test_link_only (test_one.Places.test_link_only) ... ok
+test_reference_only (test_one.Places.test_reference_only) ... ok
+test_server (test_one.Places.test_server) ... ok
+test_unmanaged (test_one.Places.test_unmanaged) ... ok
+test_assets (test_one.Test.test_assets) ... ok
+test_versions (test_one.Test.test_versions) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.074s
+
+OK

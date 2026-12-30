@@ -1,0 +1,398 @@
+{
+  "roadmap": {
+    "decision": "Choose by what the study manipulates. Trace one specimen across stages, align parallel protocols when only one interface changes, or pair a task with its decision procedure. For an audit show the actual defect and what is held equal. Omit realized outcomes.",
+    "examples": [
+      {
+        "terms": "仿真 转实飞 sim flight transfer controller",
+        "journal": "Science Robotics",
+        "year": "2024",
+        "figure": "Fig. 3",
+        "doi": "10.1126/scirobotics.adi0591",
+        "title": "Fully neuromorphic vision and control for autonomous drone flight",
+        "version": "原图库 PDF 裁图 · arXiv",
+        "source": "https://arxiv.org/pdf/2303.08778#page=5",
+        "local": "原图/roadmap/333.pdf",
+        "observed": "Simulation derives visual observables from ground truth. Flight uses vision. The controller and aircraft occupy corresponding positions.",
+        "choose": "For transfer, align the common interface and expose the replaced input. Require both paths. Drop outcome traces in a roadmap."
+      },
+      {
+        "terms": "制备 测量 样本 preparation specimens apparatus",
+        "journal": "Nature Water",
+        "year": "2024",
+        "figure": "Fig. 1",
+        "doi": "10.1038/s44221-024-00248-z",
+        "title": "Impact of heteroaggregation between microplastics and algae on particle vertical transport",
+        "version": "PMC 图件",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11192633/#Fig1",
+        "local": "原图/roadmap/003.jpg",
+        "observed": "Preparation rows distinguish particles, flocs and aggregates. Microscopy precedes a shared settling setup.",
+        "choose": "Trace specimen identity into the instrument. Show distinct preparation only where the protocol changes. Draw shared apparatus once."
+      },
+      {
+        "terms": "试验 规则 决策 protocol decision task",
+        "journal": "PNAS",
+        "year": "2020",
+        "figure": "Fig. 1",
+        "doi": "10.1073/pnas.1918143117",
+        "title": "Humans incorporate trial-to-trial working memory uncertainty into rewarded decisions",
+        "version": "PMC 图件",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7165478/#fig01",
+        "local": "原图/roadmap/002.jpg",
+        "observed": "A follows the stimulus, delay, report, uncertainty arc and feedback. B shows the decision model.",
+        "choose": "Pair the protocol with its documented mechanism via the reported quantity. For an opaque model show only known interfaces."
+      }
+    ]
+  },
+  "architecture": {
+    "decision": "Choose by ownership. Locate a signal in hardware and at its port, contrast changed boundaries at fixed endpoints, or separate local state from exchanged messages. Skip hardware without a relevant physical constraint.",
+    "examples": [
+      {
+        "terms": "传感器 硬件 控制 sensor hardware control signal",
+        "journal": "Nature Communications",
+        "year": "2024",
+        "figure": "Fig. 3",
+        "doi": "10.1038/s41467-024-46967-5",
+        "title": "Synergistic morphology and feedback control for traversal of unknown compliant obstacles with aerial robots.",
+        "version": "PMC 图件",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10965961/#Fig3",
+        "local": "原图/architecture/438.jpg",
+        "observed": "A locates the force/torque sensor and camera. B follows their signals through the control framework.",
+        "choose": "Pair mounting geometry with the receiving port. Preserve sensor names and distinguish force transmission from information transfer."
+      },
+      {
+        "terms": "架构对比 边界 integration sensing interface comparison",
+        "journal": "Nature Communications",
+        "year": "2025",
+        "figure": "Fig. 1",
+        "doi": "10.1038/s41467-024-55412-6",
+        "title": "Interface-engineered non-volatile visible-blind photodetector for in-sensor computing.",
+        "version": "PMC 图件",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11695636/#Fig1",
+        "local": "原图/architecture/422.jpg",
+        "observed": "A UAV sensing task precedes separate and integrated processing architectures.",
+        "choose": "Hold task and endpoints constant. Draw the boundary that changes. Module count alone cannot establish speed."
+      },
+      {
+        "terms": "编队 通信 所有权 distributed swarm network ownership",
+        "journal": "IEEE Transactions on Robotics",
+        "year": "2023",
+        "figure": "Fig. 2",
+        "doi": "10.1109/tro.2023.3301295",
+        "title": "Robust and Efficient Trajectory Planning for Formation Flight in Dense Environments",
+        "version": "原图库 PDF 裁图 · arXiv",
+        "source": "https://arxiv.org/pdf/2210.04048#page=4",
+        "local": "原图/architecture/012.pdf",
+        "observed": "Functional regions relate formation requirements to onboard modules and the network carrying trajectories and tasks.",
+        "choose": "Group by state owner. Name transmitted quantities at the boundary. Avoid an invented chronological order among concurrent functions."
+      }
+    ]
+  },
+  "mechanism": {
+    "decision": "Choose by the disputed physical link. Pair fixed and perturbed states, align desired and applied forcing, or map a measured location to a model variable. A single annotated configuration suffices if no relation changes.",
+    "examples": [
+      {
+        "terms": "翼型 稳态 非定常 俯仰 steady pitching wake",
+        "journal": "Journal of Fluid Mechanics",
+        "year": "2021",
+        "figure": "Fig. 1",
+        "doi": "10.1017/jfm.2020.1031",
+        "title": "Unsteady aerodynamics of porous aerofoils",
+        "version": "公开论文裁图 · public manuscript",
+        "source": "https://arxiv.org/pdf/1911.07382#page=5",
+        "local": "原图/mechanism/014.jpg",
+        "observed": "Steady porous aerofoil and camber line in a, pitching motion and unsteady wake in b.",
+        "choose": "Keep a common frame and reveal the new degree of freedom. Motion alone cannot support a force estimate."
+      },
+      {
+        "terms": "激励 离散 波长 forcing discretization wavelength",
+        "journal": "Physical Review Fluids",
+        "year": "2025",
+        "figure": "Fig. 2",
+        "doi": "10.1103/physrevfluids.10.064607",
+        "title": "Response of a turbulent boundary layer to steady, square-wave-type transverse wall-forcing",
+        "version": "原图库 PDF 裁图 · publisher",
+        "source": "https://link.aps.org/pdf/10.1103/PhysRevFluids.10.064607#page=4",
+        "local": "原图/mechanism/309.pdf",
+        "observed": "Two wavelengths each align a sinusoid, a square forcing and signed wall elements.",
+        "choose": "Compare intended versus realizable forcing at matching locations and phases. Use the documented actuation law."
+      },
+      {
+        "terms": "装置 坐标 测点 cable measurement coordinates",
+        "journal": "IEEE Transactions on Robotics",
+        "year": "2025",
+        "figure": "Fig. 1",
+        "doi": "10.1109/tro.2025.3562459",
+        "title": "Aerial Robots Carrying Flexible Cables: Dynamic Shape Optimal Control via Spectral Method Model",
+        "version": "原图库 PDF 裁图 · arXiv",
+        "source": "https://arxiv.org/pdf/2403.17565#page=2",
+        "local": "原图/mechanism/187.pdf",
+        "observed": "The marked quadrotor and cable in a become a configuration with reference axes in b.",
+        "choose": "Map measured endpoints to model coordinates. A verified geometry sketch can replace a photo. Retain actual measurement locations."
+      }
+    ]
+  },
+  "method": {
+    "decision": "Choose the smallest executable example. A violated invariant calls for a counterexample and repair, a policy for one update with feedback, a learned representation for a write/read pair. Skip generic pipeline boxes that cannot distinguish methods.",
+    "examples": [
+      {
+        "terms": "优化 闭环 反馈 search feedback control optimization",
+        "journal": "Journal of Fluid Mechanics",
+        "year": "2019",
+        "figure": "Fig. 5",
+        "doi": "10.1017/jfm.2019.469",
+        "title": "Cluster-based feedback control of turbulent post-stall separated flows",
+        "version": "原图库 PDF 裁图 · arXiv",
+        "source": "https://arxiv.org/pdf/1809.07220#page=9",
+        "local": "原图/method/241.pdf",
+        "observed": "Cluster assignments, feedback loop, simplex search and a proximity map of evaluated cases serve four distinct tasks.",
+        "choose": "Show what changes at one update and what feeds back. Keep the projection only for a case-similarity question in results."
+      },
+      {
+        "terms": "失效 修复 约束 defect failure repair obstacle constraint",
+        "journal": "IEEE Transactions on Robotics",
+        "year": "2019",
+        "figure": "Fig. 9",
+        "doi": "10.1109/tro.2019.2926390",
+        "title": "An Efficient B-Spline-Based Kinodynamic Replanning Framework for Quadrotors",
+        "version": "公开论文裁图 · arXiv author manuscript",
+        "source": "https://arxiv.org/pdf/1906.09785#page=11",
+        "local": "原图/method/457.jpg",
+        "observed": "A collision between free balls motivates two-level inflation and iterative hull shrinking.",
+        "choose": "Retain the relevant obstacle and show the violating segment, repair operator and invariant. Distinguish a construction from observed convergence."
+      },
+      {
+        "terms": "学习 复用 记忆 learning memory encoding reuse",
+        "journal": "Nature Communications",
+        "year": "2025",
+        "figure": "Fig. 2",
+        "doi": "10.1038/s41467-025-62327-3",
+        "title": "Route-centric ant-inspired memories enable panoramic route-following in a car-like robot.",
+        "version": "PMC 图件",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12460611/#Fig2",
+        "local": "原图/method/313.jpg",
+        "observed": "Platform and panorama encoding lead to learning and exploitation paths.",
+        "choose": "Track the stored representation from write to read. Omit hardware if it adds no constraint. Show online updates only if implemented."
+      }
+    ]
+  },
+  "plot": {
+    "decision": "Choose the varying dimension. Reparameterize one cycle to separate timing from hysteresis, facet by specimen for coverage, or align a driver strip to the response. For a single contrast prefer one legible overlay. Add a residual only if matched uncertainty or tolerance makes it informative.",
+    "examples": [
+      {
+        "terms": "升力 滞回 相位 迎角 lift hysteresis phase angle cycle",
+        "journal": "AIAA Journal",
+        "year": "2024",
+        "figure": "Fig. 8",
+        "doi": "10.2514/1.j063884",
+        "title": "Validated Dynamic Stall Simulation of Pitching Low Reynolds Number Airfoils",
+        "version": "原图库 PDF 裁图 · repository",
+        "source": "https://uwspace.uwaterloo.ca/bitstreams/adf7cd7f-ffda-4b0c-bad8-1ae3c58ab299/download#page=17",
+        "local": "原图/plot/010.pdf",
+        "observed": "The same lift cycle is compared against angle in a and normalized time in b with experiment and URANS.",
+        "choose": "Use two axes for hysteresis and timing only when a synchronized angle history exists. Keep acquisition order. A static polar cannot recover phase."
+      },
+      {
+        "terms": "翼型 外形 对比 极曲线 airfoil geometry polar comparison",
+        "journal": "Journal of Fluid Mechanics",
+        "year": "2017",
+        "figure": "Fig. 9",
+        "doi": "10.1017/jfm.2017.513",
+        "title": "Unsteady aerodynamics and vortex-sheet formation of a two-dimensional airfoil",
+        "version": "公开论文裁图 · public manuscript",
+        "source": "https://arxiv.org/pdf/1611.05729#page=22",
+        "local": "原图/plot/036.jpg",
+        "observed": "Two airfoils use the same lift-versus-incidence view but different experimental references.",
+        "choose": "Facet by geometry for model coverage. Identify the source per facet and verify comparable conditions before attributing changes to shape."
+      },
+      {
+        "terms": "运动 输入 响应 相位 kinematics forcing response timing",
+        "journal": "Journal of Fluid Mechanics",
+        "year": "2015",
+        "figure": "Fig. 26",
+        "doi": "10.1017/jfm.2015.57",
+        "title": "Lift and thrust generation by a butterfly-like flapping wing–body model: immersed boundary–lattice Boltzmann simulations",
+        "version": "公开论文裁图 · open copy",
+        "source": "https://soar-ir.repo.nii.ac.jp/record/18172/files/Lift_thrust_generation_butterfly-like_flapping_wing-body.pdf#page=32",
+        "local": "原图/plot/038.jpg",
+        "observed": "Three pitch timings pair lift comparisons above with translation and rotation histories below.",
+        "choose": "Align the response to the driving history by stroke phase. Share identical forcing strips and verify synchronization."
+      }
+    ]
+  },
+  "field": {
+    "decision": "Choose what stays registered. Compare sources on one plane, relate variables in one frame with their own units, or index selected snapshots by parameters. A single calibrated field needs no filler companion.",
+    "examples": [
+      {
+        "terms": "验证 截面 涡核 validation slice experiment LES",
+        "journal": "AIAA Journal",
+        "year": "2015",
+        "figure": "Fig. 10",
+        "doi": "10.2514/1.j054181",
+        "title": "Implicit Large-Eddy Simulation of a Wingtip Vortex",
+        "version": "公开论文裁图 · public manuscript",
+        "source": "https://arxiv.org/pdf/1507.06012#page=17",
+        "local": "原图/field/339.jpg",
+        "observed": "Experiment, present calculation and prior LES show axial velocity and streamlines on the same downstream plane.",
+        "choose": "Register section, orientation, mask, normalization and colour limits before judging core shifts. Avoid pixel differences on unregistered fields."
+      },
+      {
+        "terms": "梯度 导数 剖面 物理量 gradient derivative profile",
+        "journal": "Physical Review Fluids",
+        "year": "2025",
+        "figure": "Fig. 3",
+        "doi": "10.1103/physrevfluids.10.064607",
+        "title": "Response of a turbulent boundary layer to steady, square-wave-type transverse wall-forcing",
+        "version": "原图库 PDF 裁图 · publisher",
+        "source": "https://link.aps.org/pdf/10.1103/PhysRevFluids.10.064607#page=5",
+        "local": "原图/field/338.pdf",
+        "observed": "Shared velocity profiles accompany wall Stokes strain and its streamwise derivative.",
+        "choose": "Use the same phase and physical coordinates to relate derived quantities. Verify derivatives and label scales separately for different units."
+      },
+      {
+        "terms": "参数 空间 选点 涡量 parameter map sample vorticity",
+        "journal": "Journal of Computational Physics",
+        "year": "2021",
+        "figure": "Fig. 1",
+        "doi": "10.1016/j.jcp.2021.110515",
+        "title": "Quantitative analysis of the kinematics and induced aerodynamic loading of individual vortices in vortex-dominated flows: A computation and data-driven approach",
+        "version": "原图库 PDF 裁图 · arXiv",
+        "source": "https://arxiv.org/pdf/2011.04632#page=2",
+        "local": "原图/field/403.pdf",
+        "observed": "A frequency-amplitude map locates samples and the zero-energy contour. Selected cases have vorticity snapshots.",
+        "choose": "Tie snapshots to actual parameter pairs. State the selection rule and phase before inferring regime differences."
+      }
+    ]
+  },
+  "mesh": {
+    "decision": "Choose what must be reproducible. Combine domain and cut for resolution, domain and dimensioned feature for geometry, or input generation and boundary application for inflow. Show a local view only when it resolves something lost at full extent.",
+    "examples": [
+      {
+        "terms": "截面 网格 加密 放大 grid mesh section zoom",
+        "journal": "Journal of Fluid Mechanics",
+        "year": "2025",
+        "figure": "Fig. 2",
+        "doi": "10.1017/jfm.2025.205",
+        "title": "Wake transition and aerodynamics of a dragonfly-inspired airfoil",
+        "version": "原图库 PDF 裁图 · arXiv",
+        "source": "https://arxiv.org/pdf/2502.11309#page=5",
+        "local": "原图/mesh/016.pdf",
+        "observed": "An extruded foil and domain locate the section whose grid is enlarged in b.",
+        "choose": "Use the actual cut and cell edges for resolution. A surface outline cannot justify a mesh claim."
+      },
+      {
+        "terms": "几何 尺寸 凹坑 geometry dimension dimple detail",
+        "journal": "Physics of Fluids",
+        "year": "2025",
+        "figure": "Fig. 1",
+        "doi": "10.1063/5.0283404",
+        "title": "Wake stabilization and force modulation via surface dimples on an airfoil at low Reynolds numbers",
+        "version": "公开论文裁图 · public manuscript",
+        "source": "https://arxiv.org/pdf/2507.23564#page=7",
+        "local": "原图/mesh/009.jpg",
+        "observed": "A dimpled foil in its domain links to a dimensioned array detail with position, depth, diameter and spacing.",
+        "choose": "Use a geometric detail for reproducibility. Distinguish feature dimensions from grid resolution."
+      },
+      {
+        "terms": "入口 湍流 边界 风洞 inflow boundary turbulence",
+        "journal": "Physical Review Fluids",
+        "year": "2019",
+        "figure": "Fig. 1",
+        "doi": "10.1103/physrevfluids.4.013103",
+        "title": "Impact of turbulence on flying insects in tethered and free flight: High-resolution numerical experiments",
+        "version": "原图库 PDF 裁图 · arXiv",
+        "source": "https://arxiv.org/pdf/1901.10350#page=4",
+        "local": "原图/mesh/454.pdf",
+        "observed": "The wind tunnel and sponge connect to a precomputed turbulence field and a slice of its upsampled version.",
+        "choose": "Map source field through resampling to the inlet plane. Distinguish prescribed inflow from the downstream solution."
+      }
+    ]
+  },
+  "statistics": {
+    "decision": "Choose the sampling unit first. Split components for anisotropy, joint and marginal views for dependence, or strata for conditional calibration. For paired interventions preserve IDs and show within-pair differences instead of inferring them from unpaired summaries.",
+    "examples": [
+      {
+        "terms": "分量 箱线 离散 角速度 component distribution boxplot",
+        "journal": "Physical Review Fluids",
+        "year": "2019",
+        "figure": "Fig. 12",
+        "doi": "10.1103/physrevfluids.4.013103",
+        "title": "Impact of turbulence on flying insects in tethered and free flight: High-resolution numerical experiments",
+        "version": "公开论文裁图 · public manuscript",
+        "source": "https://arxiv.org/pdf/1901.10350#page=15",
+        "local": "原图/statistics/035.jpg",
+        "observed": "Yaw, pitch and roll use separate box plots of last-cycle averages grouped by turbulence scale.",
+        "choose": "Compare components with matched averaging and groups. Specify the replicate and whisker rule. Time steps are not independent replicates."
+      },
+      {
+        "terms": "联合 边缘 频数 阈值 joint marginal detection histogram",
+        "journal": "Geoscientific Model Development",
+        "year": "2024",
+        "figure": "Fig. 5",
+        "doi": "10.5194/gmd-17-8069-2024",
+        "title": "The impact of cloud microphysics and ice nucleation on Southern Ocean clouds assessed with single-column modeling and instrument simulators",
+        "version": "Copernicus 图件",
+        "source": "https://gmd.copernicus.org/articles/17/8069/2024/#Ch1.F5",
+        "local": "原图/statistics/075.png",
+        "observed": "Three height-reflectivity histograms are paired with occurrence and high/low altitude summaries.",
+        "choose": "Separate prevalence from distribution shape. Match detection masks, bin widths and denominators before comparing marginals."
+      },
+      {
+        "terms": "分层 校准 概率 条件 calibration stratification rank forecast",
+        "journal": "Geoscientific Model Development",
+        "year": "2024",
+        "figure": "Fig. 8",
+        "doi": "10.5194/gmd-17-4561-2024",
+        "title": "EvalHyd v0.1.2: a polyglot tool for the evaluation of deterministic and probabilistic streamflow predictions",
+        "version": "Copernicus 图件",
+        "source": "https://gmd.copernicus.org/articles/17/4561/2024/#Ch1.F8",
+        "local": "原图/statistics/085.png",
+        "observed": "One site and lead time are stratified by predicted median flow for three rank histograms.",
+        "choose": "Use conditional diagnostics to test hidden subgroup behaviour. Fix the stratifier, thresholds and bins. State each sample size and conditioning source."
+      }
+    ]
+  },
+  "mixed": {
+    "decision": "Choose a join key before mixing objects. Link path to time and distribution, terms to phase and local sources, or an error curve to selected reference and reconstruction pairs. Without correspondence split the claims or show a single supported view.",
+    "examples": [
+      {
+        "terms": "飞行 轨迹 跟踪 误差 flight trajectory error distribution",
+        "journal": "Science Robotics",
+        "year": "2022",
+        "figure": "Fig. 3",
+        "doi": "10.1126/scirobotics.abl6259",
+        "title": "Agilicious: Open-source and open-hardware agile quadrotor for vision-based flight",
+        "version": "原图库 PDF 裁图 · arXiv",
+        "source": "https://arxiv.org/pdf/2307.06100#page=5",
+        "local": "原图/mixed/095.pdf",
+        "observed": "Flight path and gates accompany a one-lap error series and configuration box plots.",
+        "choose": "Link configuration and lap before locating deviations. Identify the population of the boxes. Do not infer independent flights from samples in a lap."
+      },
+      {
+        "terms": "分解 归因 力矩 相位 force moment attribution partition phase",
+        "journal": "Journal of Computational Physics",
+        "year": "2021",
+        "figure": "Fig. 3",
+        "doi": "10.1016/j.jcp.2021.110515",
+        "title": "Quantitative analysis of the kinematics and induced aerodynamic loading of individual vortices in vortex-dominated flows: A computation and data-driven approach",
+        "version": "公开论文裁图 · public manuscript",
+        "source": "https://arxiv.org/pdf/2011.04632#page=6",
+        "local": "原图/mixed/018.jpg",
+        "observed": "Totals and partition sums precede separate contributions and three phase-resolved force and moment distributions.",
+        "choose": "Check closure before attribution. Link selected phases to actual spatial terms. Stop at components if local fields are missing."
+      },
+      {
+        "terms": "重构 误差 局部 降维 reconstruction field error dimension",
+        "journal": "Journal of Fluid Mechanics",
+        "year": "2025",
+        "figure": "Fig. 4",
+        "doi": "10.1017/jfm.2025.10741",
+        "title": "Compact representation of transonic airfoil buffet flows with observable-augmented machine learning",
+        "version": "原图库 PDF 裁图 · arXiv",
+        "source": "https://arxiv.org/pdf/2509.17306#page=7",
+        "local": "原图/mixed/094.pdf",
+        "observed": "An error curve indexes pressure reconstructions at selected dimensions, the reference snapshot and absolute-error maps.",
+        "choose": "Hold the frame fixed and share the physical scale. Give error its own key. Verify error from aligned arrays before locating distortion."
+      }
+    ]
+  }
+}
