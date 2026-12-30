@@ -1,0 +1,20 @@
+{
+  "n_figures": 967,
+  "n_papers": 257,
+  "index_sha256": "19656c0769d2b50c1c20e15a69dff037ea41ef98cdddd7a99aa66d12ec4b4db4",
+  "measurements_sha256": "8053271b6bf288b3909a6dd2acfac2242d992e69b8f0ffcab73e4d5fe4032d1c",
+  "summary_sha256": "c19687bf63da587a9ab3cd563fa86b5f5d19471fed08e9f80bcef54f86cb159b",
+  "versions": {
+    "pymupdf": "1.27.2.2",
+    "numpy": "2.3.5"
+  },
+  "channels": {
+    "arXiv 公开稿": 710,
+    "机构库文件": 230,
+    "Research Square 公开稿": 5,
+    "出版方文件": 12,
+    "PMC 开放档案": 4,
+    "bioRxiv 公开稿": 6
+  },
+  "max_delta_pp": 0.0
+}

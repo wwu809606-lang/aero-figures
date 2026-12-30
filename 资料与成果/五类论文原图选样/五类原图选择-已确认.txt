@@ -1,0 +1,13 @@
+E02　一个周期里的实测与理论　配色、构图、细节　　https://doi.org/10.1017/jfm.2025.220　Fig. 4　arXiv 公开稿
+E03　阵风穿越时的闭环响应　构图、配色、细节　　https://doi.org/10.1103/physrevfluids.8.064701　Fig. 11　arXiv 公开稿
+E04　ONERA M6 的六个展向截面　细节、配色、构图　　https://doi.org/10.2514/1.j062664　Fig. 15　arXiv 公开稿
+E05　压力重构误差出现在哪里　构图、配色、细节　　https://doi.org/10.1103/physrevfluids.9.014602　Fig. 5　APS 期刊版
+V01　翼面压力与流线　构图、配色、细节　　https://doi.org/10.2514/1.j062664　Fig. 11　arXiv 公开稿
+V02　同一相位的 CFD 与 PIV　构图　　https://doi.org/10.1038/nature21727　Fig. 2　White Rose 机构库作者稿
+V03　压力底图叠加涡量等值线　构图　　https://doi.org/10.1017/jfm.2026.11364　Fig. 4　arXiv 公开稿
+V05　平均速度与主导涡量模态　构图　　https://doi.org/10.1103/physrevfluids.6.l102701　Fig. 1　巴斯大学机构库作者稿
+G04　激波附近的网格分辨率　构图、配色、细节　　https://doi.org/10.1017/jfm.2025.10741　Fig. 1　arXiv 公开稿
+G05　C 形网格和尾迹测点　构图、细节　　https://doi.org/10.1017/jfm.2025.10423　Fig. 2　arXiv 公开稿
+S03　按工况分层的误差累积分布　构图、配色、细节　　https://doi.org/10.2514/1.j063440　Fig. 10　arXiv 公开稿
+C01　升力历程与涡量快照　构图、配色、细节　　https://doi.org/10.1017/jfm.2024.592　Fig. 4　arXiv 公开稿
+C03　扑翼机器人的实物、时序与姿态　构图、配色、细节　　https://doi.org/10.1038/s41586-024-07755-9　Fig. 4　arXiv 公开稿

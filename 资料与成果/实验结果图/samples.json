@@ -1,0 +1,228 @@
+{
+  "21": {
+    "编号": "21",
+    "期刊": "AIAA Journal",
+    "年份": "2024",
+    "论文": "Validated Dynamic Stall Simulation of Pitching Low Reynolds Number Airfoils",
+    "DOI": "https://doi.org/10.2514/1.j063884",
+    "图号": "5",
+    "原文位置": "https://uwspace.uwaterloo.ca/bitstreams/adf7cd7f-ffda-4b0c-bad8-1ae3c58ab299/download#page=12",
+    "文件": "01 曲线与多工况对比/021_AIAA_2024_Fig05.pdf",
+    "文件SHA256": "ed7615a9520bf0ea9f33df54ed1fc9f7f53086f0eef6d97aa3fdf54cc2dd643e",
+    "samples": [
+      "#D94D00",
+      "#7F328B",
+      "#00BE00",
+      "#003FBE",
+      "#E58854",
+      "#F2C3AA"
+    ]
+  },
+  "259": {
+    "编号": "259",
+    "期刊": "Journal of Fluid Mechanics",
+    "年份": "2023",
+    "论文": "Flow-induced oscillations of pitching swept wings: stability boundary, vortex dynamics and force partitioning",
+    "DOI": "https://doi.org/10.1017/jfm.2023.925",
+    "图号": "5",
+    "原文位置": "https://arxiv.org/pdf/2304.12544#page=12",
+    "文件": "01 曲线与多工况对比/259_JFM_2023_Fig05.pdf",
+    "文件SHA256": "a61b75f6a32c46e62b17bcc59e6e8c258f06a3365b63b3e1c7c92604a84c4c89",
+    "samples": [
+      "#ED1E24",
+      "#B9529E",
+      "#0B7F3F",
+      "#45978C",
+      "#F89E53",
+      "#9DCCB2"
+    ]
+  },
+  "336": {
+    "编号": "336",
+    "期刊": "Journal of Fluid Mechanics",
+    "年份": "2025",
+    "论文": "Airfoil synchronous surging and pitching",
+    "DOI": "https://doi.org/10.1017/jfm.2025.220",
+    "图号": "3",
+    "原文位置": "https://arxiv.org/pdf/2408.10675#page=11",
+    "文件": "01 曲线与多工况对比/336_JFM_2025_Fig03.pdf",
+    "文件SHA256": "a3fb105c6621531c5b82fb4513389451a25c8115b34c17a432c1207f92593404",
+    "samples": [
+      "#00FF00",
+      "#00CCFF",
+      "#0000FF",
+      "#006500",
+      "#549854",
+      "#8EE8FF"
+    ]
+  },
+  "354": {
+    "编号": "354",
+    "期刊": "Journal of Fluid Mechanics",
+    "年份": "2019",
+    "论文": "Insights into the periodic gust response of airfoils",
+    "DOI": "https://doi.org/10.1017/jfm.2019.537",
+    "图号": "9",
+    "原文位置": "https://arxiv.org/pdf/1811.10485#page=15",
+    "文件": "01 曲线与多工况对比/354_JFM_2019_Fig09.pdf",
+    "文件SHA256": "1a86b03905ddb86a2c5cc00ed2d24ef090b12b4a70132d3f714a3f181e32b28c",
+    "samples": [
+      "#FF0000",
+      "#FF8888",
+      "#880000",
+      "#9C4747"
+    ]
+  },
+  "505": {
+    "编号": "505",
+    "期刊": "Physical Review Fluids",
+    "年份": "2026",
+    "论文": "Effect of free-stream turbulence on a moderate adverse pressure gradient turbulent boundary layer developing over an airfoil",
+    "DOI": "https://doi.org/10.1103/mphk-zsgr",
+    "图号": "4",
+    "原文位置": "https://arxiv.org/pdf/2607.21047#page=11",
+    "文件": "01 曲线与多工况对比/505_PRF_2026_Fig04.pdf",
+    "文件SHA256": "203d43f6cd3a8f256a3a2a700314bf4cc689c9ed0d82f7dc049923176485fbb3",
+    "samples": [
+      "#FF0000",
+      "#0000FF",
+      "#808000",
+      "#FF6969",
+      "#BCBCFF",
+      "#6D6DFF"
+    ]
+  },
+  "577": {
+    "编号": "577",
+    "期刊": "Physics of Fluids",
+    "年份": "2025",
+    "论文": "Periodic gust alleviation of a high-aspect-ratio flexible wing by passive shape morphing via a multistable shell",
+    "DOI": "https://doi.org/10.1063/5.0299020",
+    "图号": "11",
+    "原文位置": "https://scholars.cityu.edu.hk/ws/files/395123306/350641002.pdf#page=17",
+    "文件": "02 流场与涡结构/577_PoF_2025_Fig11.pdf",
+    "文件SHA256": "4e7253d3d776d6b203fcabd28ac67f41e2feb29f4c78501f2c9bf398d51e2e5d",
+    "samples": [
+      "#B1B0FE",
+      "#FFB1B1",
+      "#3A3AFE",
+      "#012B96",
+      "#FE0000",
+      "#FE6768"
+    ]
+  },
+  "583": {
+    "编号": "583",
+    "期刊": "Physics of Fluids",
+    "年份": "2026",
+    "论文": "An experimental study of discrete gust interaction with a propeller in axial flight: Asymmetric loading and gust breakdown mechanisms",
+    "DOI": "https://doi.org/10.1063/5.0351333",
+    "图号": "14",
+    "原文位置": "https://eprints.gla.ac.uk/397726/1/397726.pdf#page=14",
+    "文件": "02 流场与涡结构/583_PoF_2026_Fig14.pdf",
+    "文件SHA256": "d6c1d839579c5b25e19bb36e8ff11500cba335024423802bf64dc0fa1ff2afc6",
+    "samples": [
+      "#C72703",
+      "#FAB937",
+      "#42924D",
+      "#5C430D",
+      "#3D9BFF",
+      "#A0FB3A"
+    ]
+  },
+  "1225": {
+    "编号": "1225",
+    "期刊": "Journal of Fluid Mechanics",
+    "年份": "2021",
+    "论文": "Nonlinear fluid damping of elastically mounted pitching wings in quiescent water",
+    "DOI": "https://doi.org/10.1017/jfm.2021.578",
+    "图号": "2",
+    "原文位置": "https://arxiv.org/pdf/2108.02090#page=4",
+    "文件": "01 曲线与多工况对比/1225_JFM_2021_Fig02.pdf",
+    "文件SHA256": "39010357013fc445f82bdc8155a4b43c27c908ef63945485aa98300cd37286b9",
+    "samples": [
+      "#DE7C00",
+      "#007F00",
+      "#FF0000",
+      "#0071BC",
+      "#68ABD7",
+      "#BE00BE"
+    ]
+  },
+  "1258": {
+    "编号": "1258",
+    "期刊": "Nature",
+    "年份": "2024",
+    "论文": "Passive wing deployment and retraction in beetles and flapping microrobots",
+    "DOI": "https://doi.org/10.1038/s41586-024-07755-9",
+    "图号": "2",
+    "原文位置": "https://arxiv.org/pdf/2407.18180#page=5",
+    "文件": "01 曲线与多工况对比/1258_Nature_2024_Fig02.pdf",
+    "文件SHA256": "2f4b1c482be615c1816ed80f32212b692e9e115e105070d1c53c4dd0be21a56f",
+    "samples": [
+      "#F89555",
+      "#552E10",
+      "#2A6299",
+      "#81BBDD",
+      "#FCD4BC",
+      "#947865"
+    ]
+  },
+  "1279": {
+    "编号": "1279",
+    "期刊": "Science",
+    "年份": "2018",
+    "论文": "A tailless aerial robotic flapper reveals that flies use torque coupling in rapid banked turns",
+    "DOI": "https://doi.org/10.1126/science.aat0350",
+    "图号": "3",
+    "原文位置": "https://repository.tudelft.nl/file/File_770aa563-0c80-4628-a309-e61e0e767ae8#page=7",
+    "文件": "01 曲线与多工况对比/1279_Science_2018_Fig03.pdf",
+    "文件SHA256": "c88845c320058ae7c2cfe0774cfd5f2e6baac8747c6d0b8168c1f387ba3dc3a3",
+    "samples": [
+      "#FFE222",
+      "#470056",
+      "#3A538C",
+      "#F6F0B3",
+      "#5BC961",
+      "#86BFBC"
+    ]
+  },
+  "1289": {
+    "编号": "1289",
+    "期刊": "Science",
+    "年份": "2020",
+    "论文": "Aerodynamic imaging by mosquitoes inspires a surface detector for autonomous flying vehicles",
+    "DOI": "https://doi.org/10.1126/science.aaz9634",
+    "图号": "3",
+    "原文位置": "https://cris.brighton.ac.uk/ws/files/13706172/Nakata_Combined.pdf#page=20",
+    "文件": "07 实验装置与测量/1289_Science_2020_Fig03.pdf",
+    "文件SHA256": "9443d969d721d6a225f68c672700eea55fe1d929ca1a857d6d441531abe458bd",
+    "samples": [
+      "#663524",
+      "#BCBBFF",
+      "#190FB5",
+      "#29AB2E",
+      "#CE6A4C",
+      "#ECDD4F"
+    ]
+  },
+  "1254": {
+    "编号": "1254",
+    "期刊": "Nature",
+    "年份": "2018",
+    "论文": "Glider soaring via reinforcement learning in the field",
+    "DOI": "https://doi.org/10.1038/s41586-018-0533-0",
+    "图号": "1",
+    "原文位置": "https://hal.science/hal-02914599v1/file/Reddy2018_AcceptedVersion.pdf#page=25",
+    "文件": "07 实验装置与测量/1254_Nature_2018_Fig01.pdf",
+    "文件SHA256": "ff068b1bee14c1f4f45dc4b40f686e3b1394538402392d8b357a1583cb60fa0c",
+    "samples": [
+      "#1B77B4",
+      "#2AA048",
+      "#D62728",
+      "#F58248",
+      "#957A60",
+      "#A1C7E0"
+    ]
+  }
+}

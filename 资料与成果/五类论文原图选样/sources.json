@@ -1,0 +1,502 @@
+[
+  {
+    "title": "Implicit Large-Eddy Simulation of a Wingtip Vortex",
+    "journal": "AIAA Journal",
+    "doi": "https://doi.org/10.2514/1.j054181",
+    "year": 2016,
+    "id": "E01",
+    "fig": 6,
+    "page": 14,
+    "src": "https://arxiv.org/pdf/1507.06012#page=14",
+    "source": "arXiv 公开稿",
+    "catalog": 6,
+    "rect": [
+      90.57142857142858,
+      66.28571428571429,
+      501.8571428571429,
+      241.14285714285717
+    ],
+    "hash": "3b1b493f5d61f6a46cfd9257a17b5544229d1949e00c8171d2de9c9f669d29df",
+    "sourcehash": "edb61842a79cd6142bd7fa3182b5b4b60233ff452efa6660aea14b2dcbd66368"
+  },
+  {
+    "title": "Airfoil synchronous surging and pitching",
+    "journal": "Journal of Fluid Mechanics",
+    "doi": "https://doi.org/10.1017/jfm.2025.220",
+    "year": 2025,
+    "id": "E02",
+    "fig": 4,
+    "page": 12,
+    "src": "https://arxiv.org/pdf/2408.10675#page=12",
+    "source": "arXiv 公开稿",
+    "catalog": 337,
+    "rect": [
+      48.42857142857143,
+      55.0,
+      454.00000000000006,
+      376.8571428571429
+    ],
+    "hash": "2e995d999668998e01394eaaa35d16e8c843d7fd46731aa886ed494385f322f6",
+    "sourcehash": "37adf36a3c04f197b734b16b4d5dd63d5ad5c6de1c3f09d0015efee2195b3810"
+  },
+  {
+    "title": "Experimental mitigation of large-amplitude transverse gusts via closed-loop pitch control",
+    "journal": "Physical Review Fluids",
+    "doi": "https://doi.org/10.1103/physrevfluids.8.064701",
+    "year": 2023,
+    "id": "E03",
+    "fig": 11,
+    "page": 14,
+    "src": "https://arxiv.org/pdf/2302.02902#page=14",
+    "source": "arXiv 公开稿",
+    "catalog": 521,
+    "rect": [
+      186.2857142857143,
+      59.85714285714286,
+      415.42857142857144,
+      244.00000000000003
+    ],
+    "hash": "975dc5df0e53fd7f3202ebabe2af4f6e8b91648dcd9a0e868ffa8e66426cc88f",
+    "sourcehash": "c7e15b2ecf0b1a234e0ea9af6bee6985d516bb8940f788332109b0f293f5607c"
+  },
+  {
+    "title": "Learning Neural-Network-Based Turbulence Models for External Transonic Flows Using Ensemble Kalman Method",
+    "journal": "AIAA Journal",
+    "doi": "https://doi.org/10.2514/1.j062664",
+    "year": 2023,
+    "id": "E04",
+    "fig": 15,
+    "page": 23,
+    "src": "https://arxiv.org/pdf/2305.06560#page=23",
+    "source": "arXiv 公开稿",
+    "catalog": null,
+    "rect": [
+      65,
+      169,
+      547,
+      494
+    ],
+    "hash": "f7ad5924891db350c13b8d8939132c05dde061ec0e7e7e6e72eef6d7ab68fac1",
+    "sourcehash": "162f394cfffeaddc9e92c23e10dad984c8213a594f4e629bb51201f80ed461af"
+  },
+  {
+    "title": "Low-order planar pressure reconstruction of stalled airfoils using particle image velocimetry data",
+    "journal": "Physical Review Fluids",
+    "doi": "https://doi.org/10.1103/physrevfluids.9.014602",
+    "year": 2024,
+    "id": "E05",
+    "fig": 5,
+    "page": 7,
+    "src": "https://link.aps.org/pdf/10.1103/PhysRevFluids.9.014602#page=7",
+    "source": "APS 期刊版",
+    "catalog": 499,
+    "rect": [
+      80.57142857142858,
+      71.28571428571429,
+      424.0,
+      379.7142857142857
+    ],
+    "hash": "b228715a300e2d0dafd02ffa9e323f9568b178b3f1b87b031fdd431a8f3fc68b",
+    "sourcehash": "f24f36efbfbdc26f01ac2f9996047f116f7d08063b116665699d1b992cf3a8d7"
+  },
+  {
+    "title": "Learning Neural-Network-Based Turbulence Models for External Transonic Flows Using Ensemble Kalman Method",
+    "journal": "AIAA Journal",
+    "doi": "https://doi.org/10.2514/1.j062664",
+    "year": 2023,
+    "id": "V01",
+    "fig": 11,
+    "page": 20,
+    "src": "https://arxiv.org/pdf/2305.06560#page=20",
+    "source": "arXiv 公开稿",
+    "catalog": null,
+    "rect": [
+      65,
+      190,
+      547,
+      385
+    ],
+    "hash": "be67118760f2ae2b18b9486c72fbb91cd2c0f5865a7ffb0f9fbab52c1e1f1a11",
+    "sourcehash": "162f394cfffeaddc9e92c23e10dad984c8213a594f4e629bb51201f80ed461af"
+  },
+  {
+    "title": "Smart wing rotation and trailing-edge vortices enable high frequency mosquito flight",
+    "journal": "Nature",
+    "doi": "https://doi.org/10.1038/nature21727",
+    "year": 2017,
+    "id": "V02",
+    "fig": 2,
+    "page": 23,
+    "src": "https://eprints.whiterose.ac.uk/139716/1/Smart%20wing%20rotation%20and%20trailing-edge%20vortices%20enable%20high%20frequency%20mosquito%20flight.pdf#page=23",
+    "source": "White Rose 机构库作者稿",
+    "catalog": 1251,
+    "rect": [
+      86.0,
+      63.85714340209961,
+      585.7142944335938,
+      303.5714416503906
+    ],
+    "hash": "93aa1211aebceebee458e204c99b916b9da7de2c7cdd936f6d3f9dbcd5e0761f",
+    "sourcehash": "8ad43ac387d7983eaf364a0d4439dd37e9bfc4f52de79f1ad5c437c4c5081f88"
+  },
+  {
+    "title": "Vortical similarities across laminar and turbulent extreme gust encounters",
+    "journal": "Journal of Fluid Mechanics",
+    "doi": "https://doi.org/10.1017/jfm.2026.11364",
+    "year": 2026,
+    "id": "V03",
+    "fig": 4,
+    "page": 5,
+    "src": "https://arxiv.org/pdf/2603.02472#page=5",
+    "source": "arXiv 公开稿",
+    "catalog": 408,
+    "rect": [
+      69.14285714285715,
+      69.85714285714286,
+      543.2857142857143,
+      379.7142857142857
+    ],
+    "hash": "031f6400c169a0a4c05ee1ac0c153ac274f9d39dc6fba5b1f39bc10c17f72139",
+    "sourcehash": "56a28a81e26b78db6a2eea2903d836f65384df9ebfde72f7899e60df30d7ab49"
+  },
+  {
+    "title": "Low-order planar pressure reconstruction of stalled airfoils using particle image velocimetry data",
+    "journal": "Physical Review Fluids",
+    "doi": "https://doi.org/10.1103/physrevfluids.9.014602",
+    "year": 2024,
+    "id": "V04",
+    "fig": 1,
+    "page": 3,
+    "src": "https://link.aps.org/pdf/10.1103/PhysRevFluids.9.014602#page=3",
+    "source": "APS 期刊版",
+    "catalog": 495,
+    "rect": [
+      77.0,
+      70.57142857142857,
+      426.8571428571429,
+      202.57142857142858
+    ],
+    "hash": "d27faa68a797241e7ea71380f10bdfc8191f3a49e7303fb9e416ac423f2447b8",
+    "sourcehash": "f24f36efbfbdc26f01ac2f9996047f116f7d08063b116665699d1b992cf3a8d7"
+  },
+  {
+    "title": "Self-excited flag vibrations produce post-stall flow control",
+    "journal": "Physical Review Fluids",
+    "doi": "https://doi.org/10.1103/physrevfluids.6.l102701",
+    "year": 2021,
+    "id": "V05",
+    "fig": 1,
+    "page": 5,
+    "src": "https://purehost.bath.ac.uk/ws/files/226494838/PRFluids_Airfoil_With_Vibrating_Flag_Revised.pdf#page=5",
+    "source": "巴斯大学机构库作者稿",
+    "catalog": 729,
+    "rect": [
+      72.71428571428572,
+      71.28571428571429,
+      568.5306069946289,
+      311.8571428571429
+    ],
+    "hash": "e245afb9fba89933c898a29200157f9a37ea5e13562c44235d9b4c2fb02761f6",
+    "sourcehash": "37fc7d91e41717c98c4382e062d0f49dcf5a4b0f58be89392eea89706ceaa29e"
+  },
+  {
+    "title": "Learning Neural-Network-Based Turbulence Models for External Transonic Flows Using Ensemble Kalman Method",
+    "journal": "AIAA Journal",
+    "doi": "https://doi.org/10.2514/1.j062664",
+    "year": 2023,
+    "id": "G01",
+    "fig": 4,
+    "page": 13,
+    "src": "https://arxiv.org/pdf/2305.06560#page=13",
+    "source": "arXiv 公开稿",
+    "catalog": 783,
+    "rect": [
+      120.57142857142858,
+      274.14285714285717,
+      496.8571428571429,
+      475.42857142857144
+    ],
+    "hash": "f3363217736f4a99f3613e6a47033a7aea3fa7e8befc2302672cc290f25ddab0",
+    "sourcehash": "162f394cfffeaddc9e92c23e10dad984c8213a594f4e629bb51201f80ed461af"
+  },
+  {
+    "title": "Numerical investigation of the effect of airfoil thickness on onset of dynamic stall",
+    "journal": "Journal of Fluid Mechanics",
+    "doi": "https://doi.org/10.1017/jfm.2019.235",
+    "year": 2019,
+    "id": "G02",
+    "fig": 1,
+    "page": 6,
+    "src": "https://arxiv.org/pdf/1705.00230#page=6",
+    "source": "arXiv 公开稿",
+    "catalog": 206,
+    "rect": [
+      69.85714285714286,
+      484.8571428571429,
+      541.1428571428572,
+      636.1428571428572
+    ],
+    "hash": "79121c7355e91ffdb9af9400a9382da14efabbeacf94c757a79f6acc1092db0f",
+    "sourcehash": "cd6447e574c1b792c019fcbaccb9c3e4a72b0729b1dc69f1598c9df75e72018e"
+  },
+  {
+    "title": "Structure of vorticity and turbulence fields in a separated flow around a finite wing: Analysis using direct numerical simulation",
+    "journal": "Physical Review Fluids",
+    "doi": "https://doi.org/10.1103/physrevfluids.8.014704",
+    "year": 2023,
+    "id": "G03",
+    "fig": 2,
+    "page": 4,
+    "src": "https://arxiv.org/pdf/2205.08432#page=4",
+    "source": "arXiv 公开稿",
+    "catalog": 475,
+    "rect": [
+      105.57142857142858,
+      69.85714285714286,
+      504.7142857142857,
+      314.0
+    ],
+    "hash": "e849fc3261bbc43a9dc46373071f6bf4522d0cc0c3ab347507691cc36e0c0726",
+    "sourcehash": "3058d8c17971b7658ab58eac1f54b68ba194f565238c1318e97a069d73b081e8"
+  },
+  {
+    "title": "Compact representation of transonic airfoil buffet flows with observable-augmented machine learning",
+    "journal": "Journal of Fluid Mechanics",
+    "doi": "https://doi.org/10.1017/jfm.2025.10741",
+    "year": 2025,
+    "id": "G04",
+    "fig": 1,
+    "page": 3,
+    "src": "https://arxiv.org/pdf/2509.17306#page=3",
+    "source": "arXiv 公开稿",
+    "catalog": 278,
+    "rect": [
+      74.14285714285715,
+      68.42857142857143,
+      541.1428571428572,
+      324.7142857142857
+    ],
+    "hash": "bff18f146471c4a2bcd109375f534a61c49c7b15d03f551c62aecbbd809f1782",
+    "sourcehash": "602a53955fa4cbd075bdaa0cd6db4888fa4145ff723c270a3be8a7d99dbeee1d"
+  },
+  {
+    "title": "Resolvent-based estimation and control of a laminar airfoil wake",
+    "journal": "Journal of Fluid Mechanics",
+    "doi": "https://doi.org/10.1017/jfm.2025.10423",
+    "year": 2025,
+    "id": "G05",
+    "fig": 2,
+    "page": 5,
+    "src": "https://arxiv.org/pdf/2412.19386#page=5",
+    "source": "arXiv 公开稿",
+    "catalog": 311,
+    "rect": [
+      74.85714285714286,
+      73.42857142857143,
+      540.4285714285714,
+      279.0
+    ],
+    "hash": "325ca3878e1d27b923012aacd166f63a40e04fa402b82c267702e469f52d6ab3",
+    "sourcehash": "3ea88efb5d36a5d9c32154d4ef789bdeff0451925df40b713c0658ef865348bc"
+  },
+  {
+    "title": "Champion-level drone racing using deep reinforcement learning",
+    "journal": "Nature",
+    "doi": "https://doi.org/10.1038/s41586-023-06419-4",
+    "year": 2023,
+    "id": "S01",
+    "fig": 3,
+    "page": 4,
+    "src": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10468397.1/PMC10468397.1.pdf#page=4",
+    "source": "PMC 存档期刊版",
+    "catalog": 1241,
+    "rect": [
+      35.0,
+      44.0,
+      296.0,
+      467.1428527832031
+    ],
+    "hash": "9fde02e5b85843b289611e7a9c674cab17580d7acb37a942cfcd35f8cc8e32d6",
+    "sourcehash": "c9bcbd98ddbf2b0a18b4cbdbc4e62e429c6a659e1b1054b5d1c2e0219b8da40f"
+  },
+  {
+    "title": "Turbulence-driven instabilities limit insect flight performance",
+    "journal": "PNAS",
+    "doi": "https://doi.org/10.1073/pnas.0902186106",
+    "year": 2009,
+    "id": "S02",
+    "fig": 2,
+    "page": 2,
+    "src": "https://combeslab.faculty.ucdavis.edu/wp-content/uploads/sites/594/2020/01/2009-CombesDudley_Turblence-driven-instabilities-limit-insect-flight-performance.pdf#page=2",
+    "source": "作者实验室公开的期刊版",
+    "catalog": null,
+    "rect": [
+      302,
+      42,
+      560,
+      215
+    ],
+    "hash": "9d3e914e30809795ad7e515a143ecb5aace9839beeeea08222b136245cbbb8b4",
+    "sourcehash": "e0a39799dc3bbdd8d226dc3fda1315016b9049287f4d281020cd2964b240f1d1"
+  },
+  {
+    "title": "Uncertainty-Aware Surrogate Models for Airfoil Flow Simulations with Denoising Diffusion Probabilistic Models",
+    "journal": "AIAA Journal",
+    "doi": "https://doi.org/10.2514/1.j063440",
+    "year": 2024,
+    "id": "S03",
+    "fig": 10,
+    "page": 20,
+    "src": "https://arxiv.org/pdf/2312.05320#page=20",
+    "source": "arXiv 公开稿",
+    "catalog": null,
+    "rect": [
+      65,
+      189,
+      550,
+      529
+    ],
+    "hash": "fc40c2785a5fe26035b28b2e98f1d58a02a61821d6ac5e99b35b1ad33acdb8c8",
+    "sourcehash": "290c22802b4ec28bfd6fcf2cd03944a450c93baa37dd94cbcb7699875d745da6"
+  },
+  {
+    "title": "Neural Moving Horizon Estimation for Robust Flight Control",
+    "journal": "IEEE Transactions on Robotics",
+    "doi": "https://doi.org/10.1109/tro.2023.3331064",
+    "year": 2024,
+    "id": "S04",
+    "fig": 12,
+    "page": 13,
+    "src": "https://arxiv.org/pdf/2206.10397#page=13",
+    "source": "arXiv 录用稿",
+    "catalog": null,
+    "rect": [
+      44,
+      44,
+      306,
+      329
+    ],
+    "hash": "43c5cc3f25d89a84554a2ff6c0c1ca92b515b79b1d125731b868eb7d50ea18c3",
+    "sourcehash": "2d12b18164698f5a2f98cb142de2a13236d55d14fe1ad08ba20f941cb0560c5f"
+  },
+  {
+    "title": "Uncertainty-Aware Surrogate Models for Airfoil Flow Simulations with Denoising Diffusion Probabilistic Models",
+    "journal": "AIAA Journal",
+    "doi": "https://doi.org/10.2514/1.j063440",
+    "year": 2024,
+    "id": "S05",
+    "fig": 18,
+    "page": 25,
+    "src": "https://arxiv.org/pdf/2312.05320#page=25",
+    "source": "arXiv 公开稿",
+    "catalog": null,
+    "rect": [
+      100,
+      418,
+      512,
+      581
+    ],
+    "hash": "06e41481ff6f2ae6a699df397c89eb41a78c05da2f48f270f752922c241ba1d2",
+    "sourcehash": "290c22802b4ec28bfd6fcf2cd03944a450c93baa37dd94cbcb7699875d745da6"
+  },
+  {
+    "title": "Data-driven transient lift attenuation for extreme vortex gust–airfoil interactions",
+    "journal": "Journal of Fluid Mechanics",
+    "doi": "https://doi.org/10.1017/jfm.2024.592",
+    "year": 2024,
+    "id": "C01",
+    "fig": 4,
+    "page": 5,
+    "src": "https://arxiv.org/pdf/2403.00263#page=5",
+    "source": "arXiv 公开稿",
+    "catalog": 361,
+    "rect": [
+      74.85714285714286,
+      294.8571428571429,
+      529.7142857142858,
+      651.1428571428572
+    ],
+    "hash": "4ca65272112bec72e6cec4dc571cf64348b06b50bee917334b7b0d476b521674",
+    "sourcehash": "26d20c413f1f3eff89b2009a3f5f88b205258160912488bdcca34b13042b0b90"
+  },
+  {
+    "title": "Champion-level drone racing using deep reinforcement learning",
+    "journal": "Nature",
+    "doi": "https://doi.org/10.1038/s41586-023-06419-4",
+    "year": 2023,
+    "id": "C02",
+    "fig": 4,
+    "page": 5,
+    "src": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10468397.1/PMC10468397.1.pdf#page=5",
+    "source": "PMC 存档期刊版",
+    "catalog": 1242,
+    "rect": [
+      36.0,
+      44.0,
+      560.0,
+      395.71429443359375
+    ],
+    "hash": "b8c24c2591e6f92cbfa768be4880dbb97e17012ff5032fb6925344dc82b867c5",
+    "sourcehash": "c9bcbd98ddbf2b0a18b4cbdbc4e62e429c6a659e1b1054b5d1c2e0219b8da40f"
+  },
+  {
+    "title": "Passive wing deployment and retraction in beetles and flapping microrobots",
+    "journal": "Nature",
+    "doi": "https://doi.org/10.1038/s41586-024-07755-9",
+    "year": 2024,
+    "id": "C03",
+    "fig": 4,
+    "page": 8,
+    "src": "https://arxiv.org/pdf/2407.18180#page=8",
+    "source": "arXiv 公开稿",
+    "catalog": 1260,
+    "rect": [
+      58.14285659790039,
+      177.42857360839844,
+      537.8571166992188,
+      443.5714416503906
+    ],
+    "hash": "62421bda31e3fa9dd9e5ead54c3eb021705c99dd2a91eacc61ced00bff742a38",
+    "sourcehash": "5075e7a2163608072914fb5f98079ce9ad6e11bd50cf35fa0d17f661c67cbaae"
+  },
+  {
+    "title": "Glider soaring via reinforcement learning in the field",
+    "journal": "Nature",
+    "doi": "https://doi.org/10.1038/s41586-018-0533-0",
+    "year": 2018,
+    "id": "C04",
+    "fig": 3,
+    "page": 27,
+    "src": "https://hal.science/hal-02914599v1/file/Reddy2018_AcceptedVersion.pdf#page=27",
+    "source": "HAL 录用稿",
+    "catalog": 1256,
+    "rect": [
+      70.28571319580078,
+      277.4285583496094,
+      549.2857055664062,
+      515.0
+    ],
+    "hash": "9d9827b3df19c5894c9ce52ffd95c7697abe0c771550b6b87602d4ea67b76734",
+    "sourcehash": "684a7191bf7e6ed9b933d3325bdec50551c697996eec897f5150fa6192963322"
+  },
+  {
+    "title": "Vortical similarities across laminar and turbulent extreme gust encounters",
+    "journal": "Journal of Fluid Mechanics",
+    "doi": "https://doi.org/10.1017/jfm.2026.11364",
+    "year": 2026,
+    "id": "C05",
+    "fig": 2,
+    "page": 3,
+    "src": "https://arxiv.org/pdf/2603.02472#page=3",
+    "source": "arXiv 公开稿",
+    "catalog": 406,
+    "rect": [
+      69.14285714285715,
+      69.85714285714286,
+      543.2857142857143,
+      266.14285714285717
+    ],
+    "hash": "59b1542c51de10ad86b910adaf9b34b215ad35fa787e51af1f4eb3f0188ede37",
+    "sourcehash": "56a28a81e26b78db6a2eea2903d836f65384df9ebfde72f7899e60df30d7ab49"
+  }
+]
