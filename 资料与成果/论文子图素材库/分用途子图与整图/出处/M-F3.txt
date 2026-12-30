@@ -1,0 +1,18 @@
+M-F3  ·  同一篇 JFM 论文中的压力探针与流场
+仅参考 · 整图
+Journal of Fluid Mechanics  ·  2026  ·  Fig. 3  ·  PDF 第 10 页
+期刊版，代尔夫特理工大学馆藏含封面  ·  上轮补选原始裁页
+https://repository.tudelft.nl/file/File_355918d3-ce0c-4beb-9499-2d8f6c639d4b
+
+由三维翼段的截面指向左侧速度场，白色点列与三维位置可以互相对应。
+本图用于查对 F1 的观测位置。圆点为压力探针，颜色表示速度大小。右侧为按速度大小着色的 Q 等值面。图中数据属于原文。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 3, Ricard Montalà, Bernat Font, Pol Suárez, Jean Rabault, Oriol Lehmkuhl, Ricardo Vinuesa, Ivette Rodriguez. Flow separation control of an infinite wing section via multi-agent reinforcement learning. Journal of Fluid Mechanics (2026). https://doi.org/10.1017/jfm.2026.11837.
+CC BY-SA 4.0
+https://repository.tudelft.nl/file/File_355918d3-ce0c-4beb-9499-2d8f6c639d4b#page=2
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  8241d76f9fe6baa05a3463774ebd8f22f7f8a931f0a17690c68e4a75b4f38292

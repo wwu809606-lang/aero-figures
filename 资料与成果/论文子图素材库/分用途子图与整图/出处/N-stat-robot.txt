@@ -1,0 +1,18 @@
+N-stat-robot  ·  自动制样、测量和贝叶斯优化的反馈闭环
+仅参考 · 整图
+Nature Communications  ·  2024  ·  Fig. 1  ·  PDF 第 2 页
+期刊版（2024 年更正，PMC 开放全文）  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10980761.1/PMC10980761.1.pdf#page=2
+
+上排制样与表征，下排模型训练与采集函数评分。右侧箭头交付实测溶解度，左侧箭头把推荐配方送回制样端。
+左下的彩色评分点和底部预测曲线是流程示意，缩小时细节较弱。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Juran Noh, Hieu A. Doan, Heather Job, Lily A. Robertson, Lu Zhang, Rajeev S. Assary, Karl Mueller, Vijayakumar Murugesan, Yangang Liang. An integrated high-throughput robotic platform and active learning approach for accelerated discovery of optimal electrolyte formulations. Nature Communications (2024). https://doi.org/10.1038/s41467-024-47070-5.
+CC BY 4.0
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10980761/#copyright
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  d5b66d4e4dd31b50bb53c7c66504fbd7231ee3c7fa2da8c2bf6109a1034379a0

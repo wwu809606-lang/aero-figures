@@ -1,0 +1,4 @@
+Chengwei Xia et al., Active flow control for bluff body drag reduction using reinforcement learning with partial measurements. https://doi.org/10.1017/jfm.2024.69. Excerpt from author manuscript (https://arxiv.org/pdf/2307.12650#page=13), Fig. 2, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.
+
+沿用同一物体位置和方法，分别指出全部、局部、带历史的可用观测。
+

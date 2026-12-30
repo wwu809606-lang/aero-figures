@@ -1,0 +1,18 @@
+N-craft-ask-turn  ·  ASK-16 复核五孔探针标定的方形航线
+仅参考
+Atmospheric Measurement Techniques  ·  2025  ·  Fig. 3(e)  ·  PDF 第 8 页
+期刊版  ·  本轮检索原图
+https://amt.copernicus.org/articles/18/749/2025/amt-18-749-2025.pdf#page=8
+
+四个黑色滑翔机俯视轮廓分别落在四条直航段上，两支箭头标出绕飞方向。
+轨迹、箭头与原位英文标题用浅灰色，缩到小尺寸时主要看机头指向。原文用此机动复核标定质量，图中没有实测轨迹。
+
+
+论文与图源
+Figure excerpt, Fig. 3(e), Inge Wiekenkamp, Anna Katharina Lehmann, Alexander Bütow, Jörg Hartmann, Stefan Metzger, Thomas Ruhtz, Christian Wille, Mathias Zöllner, Torsten Sachs. The ASK-16 motorized glider: an airborne eddy covariance platform to measure turbulence, energy, and matter fluxes. Atmospheric Measurement Techniques (2025). https://doi.org/10.5194/amt-18-749-2025.
+CC BY 4.0
+https://doi.org/10.5194/amt-18-749-2025
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  61b3d73ba2522166453395f350ce4cffb1ed109f48a2ba675da3abe1b77dca69

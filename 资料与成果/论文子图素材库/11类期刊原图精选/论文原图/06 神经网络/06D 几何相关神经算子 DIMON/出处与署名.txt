@@ -1,0 +1,17 @@
+06D　几何相关神经算子 DIMON
+论文原例　·　选区未检出位图
+几何、函数和坐标从三条平行支路进入，色块和图例逐一对应，三路汇合只有一处。
+图示对应 DIMON 特有的几何分支，原文许可含 NC 与 ND，仅作构图参照。
+
+Minglang Yin, Nicolas Charon, Ryan Brody, Lu Lu, Natalia Trayanova, Mauro Maggioni
+A scalable framework for learning the geometry-dependent solution operators of partial differential equations
+Nature Computational Science (2024)
+https://doi.org/10.1038/s43588-024-00732-2
+来源版本　期刊出版版（PMC 收录）
+版本位置　PDF 第 3 页，图 1(b)
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11659174.1/PMC11659174.1.pdf#page=3
+许可记录　CC BY-NC-ND 4.0
+http://creativecommons.org/licenses/by-nc-nd/4.0/
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

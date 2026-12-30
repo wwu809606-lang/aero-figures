@@ -1,0 +1,17 @@
+01F　NACA 0012 带 Gurney 襟翼的攻角与投影高度
+论文原例　·　选区未检出位图
+黑色矢量细线保留了翼型曲率，来流、弦向尺寸和垂向投影分列三个方向。
+作者稿示例为攻角 9°、襟翼相对高度 0.1，尾缘短线是实际襟翼。
+
+Muralikrishnan Gopalakrishnan Meena, Kunihiko Taira, Keisuke Asai
+Airfoil-Wake Modification with Gurney Flap at Low Reynolds Number
+AIAA Journal (2018)
+https://doi.org/10.2514/1.j056260
+来源版本　作者稿 arXiv 1708.08500v2
+版本位置　PDF 第 3 页，图 1(a)
+https://arxiv.org/pdf/1708.08500#page=3
+许可记录　作者稿插图再利用许可未核实
+
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

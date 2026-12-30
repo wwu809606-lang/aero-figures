@@ -1,0 +1,18 @@
+06G　流场降阶预测的 Transformer
+论文原例　·　选区未检出位图
+两条池化路径与两条残差连接分别在所属模块内闭合，跨模块只有一条主线。
+内部文字竖排且标有指定张量尺寸，适合较宽的网络细节图。
+
+Alberto Solera-Rico, Carlos Sanmiguel Vila, Miguel Gómez-López, Yuning Wang, Abdulrahman Almashjary, Scott T. M. Dawson, Ricardo Vinuesa
+β-Variational autoencoders and transformers for reduced-order modelling of fluid flows
+Nature Communications (2024)
+https://doi.org/10.1038/s41467-024-45578-4
+来源版本　期刊出版版（PMC 收录）
+版本位置　PDF 第 11 页，图 9(b)
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10866995.1/PMC10866995.1.pdf#page=11
+许可记录　CC BY 4.0
+http://creativecommons.org/licenses/by/4.0/
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Alberto Solera-Rico, Carlos Sanmiguel Vila, Miguel Gómez-López, Yuning Wang, Abdulrahman Almashjary, Scott T. M. Dawson, Ricardo Vinuesa. “β-Variational autoencoders and transformers for reduced-order modelling of fluid flows.” Nature Communications (2024). https://doi.org/10.1038/s41467-024-45578-4. Figure 9(b), p. 11 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://pmc-oa-opendata.s3.amazonaws.com/PMC10866995.1/PMC10866995.1.pdf#page=11

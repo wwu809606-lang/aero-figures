@@ -1,0 +1,4 @@
+Kai Fukami et al., Compact representation of transonic airfoil buffet flows with observable-augmented machine learning. https://doi.org/10.1017/jfm.2025.10741. Excerpt from author manuscript (https://arxiv.org/pdf/2509.17306#page=3), Fig. 1, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.
+
+全翼截面上的局部窗口。网格与数值场叠加。不能引作本项目的激波。
+

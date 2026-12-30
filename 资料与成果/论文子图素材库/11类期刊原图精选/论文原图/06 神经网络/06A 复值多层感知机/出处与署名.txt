@@ -1,0 +1,18 @@
+06A　复值多层感知机
+场景组件　·　选区未检出位图
+实心圆与对应权重连线同色，红、蓝、灰三段映射在小幅下仍易区分。
+原图为 784 维手写数字输入、10 类输出，省略号有明确含义，窄幅时先核对两端数字。
+
+H. Zhang, M. Gu, X. D. Jiang, J. Thompson, H. Cai, S. Paesani, R. Santagati, A. Laing, Y. Zhang, M. H. Yung, Y. Z. Shi, F. K. Muhammad, G. Q. Lo, X. S. Luo, B. Dong, D. L. Kwong, L. C. Kwek, A. Q. Liu
+An optical neural chip for implementing complex-valued neural network
+Nature Communications (2021)
+https://doi.org/10.1038/s41467-020-20719-7
+来源版本　期刊出版版（PMC 收录）
+版本位置　PDF 第 8 页，图 6(a) 右侧网络
+https://pmc-oa-opendata.s3.amazonaws.com/PMC7815828.1/PMC7815828.1.pdf#page=8
+许可记录　CC BY 4.0
+http://creativecommons.org/licenses/by/4.0/
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to H. Zhang, M. Gu, X. D. Jiang, J. Thompson, H. Cai, S. Paesani, R. Santagati, A. Laing, Y. Zhang, M. H. Yung, Y. Z. Shi, F. K. Muhammad, G. Q. Lo, X. S. Luo, B. Dong, D. L. Kwong, L. C. Kwek, A. Q. Liu. “An optical neural chip for implementing complex-valued neural network.” Nature Communications (2021). https://doi.org/10.1038/s41467-020-20719-7. Figure 6(a), p. 8 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://pmc-oa-opendata.s3.amazonaws.com/PMC7815828.1/PMC7815828.1.pdf#page=8

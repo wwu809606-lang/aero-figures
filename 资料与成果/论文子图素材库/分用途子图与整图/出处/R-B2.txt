@@ -1,0 +1,18 @@
+R-B2  ·  后掠半翼俯视
+仅参考 · 深色未获全票
+Journal of Fluid Mechanics  ·  2022  ·  Fig. 1 (lower right)  ·  PDF 第 8 页
+期刊版，旧藏  ·  旧藏原图图元提取
+https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/linear-modal-instabilities-around-poststall-swept-finite-wings-at-low-reynolds-numbers/6E35A1AAD41AE70210E64222DF011502
+
+仅为后掠半翼俯视小图。图外标明流向或对称面，原图只有 146 × 97 像素。
+保留原文定义，仅在语义吻合时署名使用。
+Dark-grey swept half-wing, plan view only, not to scale. The authors use a NACA 0015 section. Original raster image stream preserved in the publisher PDF orientation. The nonrectangular crop excludes overlaid text, dimension arrows and axes. No redrawing or recolouring. Native image resolution is modest. The 720 dpi PNG is a rendering for small inserts. No third-party rights or attribution notice in Fig. 1. The article carries CC BY 4.0 on its first page. The arXiv preprint has a different licence and was not used for this crop.
+
+论文与图源
+Adapted from A. Burtsev, W. He, K. Zhang, V. Theofilis, K. Taira & M. Amitay, J. Fluid Mech. 944, A6 (2022), Fig. 1, https://doi.org/10.1017/jfm.2022.420. © The Authors 2022, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped to the half-wing planform, annotations omitted.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  ba55aeab885a6cc835264a07768aea8485053c49a21c7f9b4a3a3e256980d4f4

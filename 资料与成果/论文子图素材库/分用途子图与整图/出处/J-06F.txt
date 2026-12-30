@@ -1,0 +1,18 @@
+J-06F  ·  带随机门控的三层连接
+仅参考 · 深色未获全票
+Nature Communications  ·  2022  ·  Fig. 1(b) 左侧网络  ·  PDF 第 2 页
+期刊出版版（PMC 收录）  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9095718.1/PMC9095718.1.pdf#page=2
+
+青色实心节点带黑轮廓，单根黑箭头将乘性噪声公式指向红色突触。
+原式表示随机屏蔽权重，普通确定性全连接网络不适用。
+
+
+论文与图源
+Figure excerpt, Fig. 1(b) 左侧网络, Sourav Dutta, Georgios Detorakis, Abhishek Khanna, Benjamin Grisafe, Emre Neftci, Suman Datta. Neural sampling machine with stochastic synapse allows brain-like learning and inference. Nature Communications (2022). https://doi.org/10.1038/s41467-022-30305-8.
+CC BY 4.0
+http://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  44ebc52510a3f294b3408487286bf11c301d402d700e440dfac656f2568f60d1

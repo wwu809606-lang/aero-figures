@@ -1,0 +1,39 @@
+{
+  "title": "Solving physics-based initial value problems with unsupervised machine learning",
+  "authors": [
+    "Jack Griffiths",
+    "Steven A. Wrathmall",
+    "Simon A. Gardiner"
+  ],
+  "journal": "Physical Review E",
+  "volume": "111",
+  "article": "055302",
+  "year": 2025,
+  "doi": "10.1103/PhysRevE.111.055302",
+  "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.111.055302",
+  "pdf_url": "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevE.111.055302/fulltext",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": "The APS publication notice on page 1 links to CC BY 4.0. The figure caption and article contain no separate credit or exclusion for this panel.",
+  "page": 13,
+  "fig": "16(a)",
+  "rect": [
+    46,
+    70,
+    165,
+    230
+  ],
+  "rect_convention": "PDF points from top-left, x0 y0 x1 y1, one-based page",
+  "credit": "Cropped from Fig. 16(a) in Jack Griffiths, Steven A. Wrathmall and Simon A. Gardiner, “Solving physics-based initial value problems with unsupervised machine learning,” Physical Review E 111, 055302 (2025), https://doi.org/10.1103/PhysRevE.111.055302. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+  "note": "Publisher PDF, printed page 055302-13. Isolated the black-and-white fully connected feedforward network without dropout. Cropped out the panel label, panel (b) and caption. Original bottom-to-top layout and colors preserved. The schematic shows four nodes in each of the lower three layers and a single top node. No target-model dimensions should be inferred.",
+  "source_file": "source.pdf",
+  "crop_pdf": "network.pdf",
+  "crop_png": "network.png",
+  "png_dpi": 900,
+  "previous_record_sha256": "dbf5776c60f2e2ba5490726fde92e0f85271062509a6040c44298aa85226bbc1",
+  "sha256": "58af38c1a755f54c5875cb74639bb9d28a762003292487912960be62b385a0af",
+  "asset": "network",
+  "category": "schematic",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "dark"
+}

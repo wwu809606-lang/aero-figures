@@ -1,0 +1,18 @@
+J-01E  ·  NACA 剖面的弦线、弯度与扭转角
+仅参考
+AIAA Journal  ·  2020  ·  Fig. 3  ·  PDF 第 9 页
+DTU 同行评审作者稿，含馆藏封面  ·  上一轮原始裁页
+https://backend.orbit.dtu.dk/ws/files/214106627/main_.pdf#page=9
+
+黑色外轮廓、红虚线中弧线、绿色弦线形成三层，厚度与弯度的标注各有落点。
+作者将厚度沿弦线法向量取，图中 α 表示截面扭转角。
+
+
+论文与图源
+Figure excerpt, Fig. 3, Cian Conlan-Smith, Néstor Ramos-García, Ole Sigmund, Casper Schousboe Andreasen. Aerodynamic Shape Optimization of Aircraft Wings Using Panel Methods. AIAA Journal (2020). https://doi.org/10.2514/1.j058979.
+DTU 馆藏说明仅供个人学习或研究，不得再分发或用于营利或商业活动
+https://backend.orbit.dtu.dk/ws/files/214106627/main_.pdf#page=1
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  cb21c1c7c4a1dc28f560079960e4d080a4ad752650c64a96e56ac1cf940b7ed3

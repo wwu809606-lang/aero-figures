@@ -1,0 +1,17 @@
+11A　双翼水槽的涡阵风发生器与 PIV 测区
+论文原例　·　选区未检出位图
+两套滑轨与翼面靠细黑线交代空间位置，绿色片光穿过双翼，虚线框圈出相机实际视场。
+上游翼在水中运动造涡，下游翼固定测力。图中的绿色为跨中测量平面，虚线框为双相机联合视场。
+
+Bingfei Yan, Eric E. Handy-Cardenas, Kenneth S. Breuer, Jennifer A. Franck
+Generation of an isolated vortex gust through a heaving and pitching foil
+Physical Review Fluids (2026)
+https://doi.org/10.1103/mv3n-j8bd
+来源版本　作者稿 arXiv 2603.21336v1
+版本位置　PDF 第 14 页，图 4
+https://arxiv.org/pdf/2603.21336v1#page=14
+许可记录　arXiv 非独占分发许可，插图复用许可未核实
+https://arxiv.org/abs/2603.21336
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

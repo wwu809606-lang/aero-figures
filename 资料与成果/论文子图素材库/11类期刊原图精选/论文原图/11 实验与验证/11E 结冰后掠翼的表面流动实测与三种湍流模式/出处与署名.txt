@@ -1,0 +1,17 @@
+11E　结冰后掠翼的表面流动实测与三种湍流模式
+论文原例　·　选区涉及位图，放大受原像素限制
+同一视角下，实验图与三组计算都用红色虚线圈出翼尖失速区，压力色标留在对应计算图内。
+该例为八度迎角的流动形态比较，实验照片的灰度不能按计算图压力色标读取。
+
+Haoran Li, Yufei Zhang, Haixin Chen
+Numerical Simulation of Iced Wing Using Separating Shear Layer Fixed Turbulence Models
+AIAA Journal (2021)
+https://doi.org/10.2514/1.J060143
+来源版本　作者稿 arXiv 2010.02021v2
+版本位置　PDF 第 23 页，图 20(a–d)
+https://arxiv.org/pdf/2010.02021#page=23
+许可记录　arXiv 非独占分发许可，插图复用许可未核实
+https://arxiv.org/abs/2010.02021
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

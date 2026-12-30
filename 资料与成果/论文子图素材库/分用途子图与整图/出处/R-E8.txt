@@ -1,0 +1,18 @@
+R-E8  ·  实验提交与回传
+仅参考
+Nature Machine Intelligence  ·  2026  ·  Fig. 4, CASCADE–AlabOS loop  ·  PDF 第 8 页
+期刊版，旧藏  ·  早期原页裁件
+https://www.nature.com/articles/s42256-026-01350-5
+
+作业提交、合成及表征、数据分析闭环。旁侧实验室照片、聊天记录、右下实测数据均在选区外。蓝绿色箭头与原图上下文相连。
+只参考该文的工作分工。实际工具、权限和反馈关系需与自己的方法吻合。
+
+
+论文与图源
+Huang et al. Nature Machine Intelligence 8, 1912–1926 (2026), Fig. 4, CASCADE–AlabOS loop. https://doi.org/10.1038/s42256-026-01350-5. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from the published PDF, original colours and proportions retained.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  1cfd60efe83e91a015fd05db46b9db63c0249b733f1d4a7133b9c0d42660f01c

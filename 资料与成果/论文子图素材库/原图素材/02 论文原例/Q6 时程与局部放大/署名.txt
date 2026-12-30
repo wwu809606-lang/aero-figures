@@ -1,0 +1,4 @@
+Yuanhang Zhu et al., Nonlinear fluid damping of elastically mounted pitching wings in quiescent water. https://doi.org/10.1017/jfm.2021.578. Excerpt from author manuscript (https://arxiv.org/pdf/2108.02090#page=4), Fig. 2, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.
+
+单次响应、峰值和局部振动周期。截断后不可用作独立测量。
+

@@ -1,0 +1,18 @@
+J-10D  ·  固定翼飞机的滚转、俯仰与偏航
+仅参考 · 深色未获全票
+IEEE Transactions on Control Systems Technology  ·  2025  ·  Fig. 2  ·  PDF 第 2 页
+作者稿 arXiv 2403.02508v3  ·  上一轮原始裁页
+https://arxiv.org/pdf/2403.02508
+
+三幅黑线视图把姿态角和相应角速度分开画，翼尖、机头和虚线基准一眼可辨。
+原文简化运动学模型忽略攻角与侧滑角。P、Q、R 是机体系角速度分量，通常不等于欧拉角变化率。
+
+
+论文与图源
+Figure excerpt, Fig. 2, Tamas G. Molnar, Suresh K. Kannan, James Cunningham, Kyle Dunlap, Kerianne L. Hobbs, Aaron D. Ames. Collision Avoidance and Geofencing for Fixed-Wing Aircraft With Control Barrier Functions. IEEE Transactions on Control Systems Technology (2025). https://doi.org/10.1109/tcst.2025.3536215.
+CC BY 4.0（所用作者稿）
+https://arxiv.org/abs/2403.02508v3
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  38f14c4c119a3be94074e17ef6d4b930b518dba082e4acbe022bf369ec725855

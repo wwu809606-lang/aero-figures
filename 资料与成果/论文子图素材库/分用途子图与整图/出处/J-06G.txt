@@ -1,0 +1,18 @@
+J-06G  ·  流场降阶预测的 Transformer
+仅参考
+Nature Communications  ·  2024  ·  Fig. 9(b)  ·  PDF 第 11 页
+期刊出版版（PMC 收录）  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10866995.1/PMC10866995.1.pdf#page=11
+
+两条池化路径与两条残差连接分别在所属模块内闭合，跨模块只有一条主线。
+内部文字竖排且标有指定张量尺寸，适合较宽的网络细节图。
+
+
+论文与图源
+Figure excerpt, Fig. 9(b), Alberto Solera-Rico, Carlos Sanmiguel Vila, Miguel Gómez-López, Yuning Wang, Abdulrahman Almashjary, Scott T. M. Dawson, Ricardo Vinuesa. β-Variational autoencoders and transformers for reduced-order modelling of fluid flows. Nature Communications (2024). https://doi.org/10.1038/s41467-024-45578-4.
+CC BY 4.0
+http://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  576232ddb210801fdba30ef42dd0cdd3fe6658ac8278cd758d75ac6c57a93f68

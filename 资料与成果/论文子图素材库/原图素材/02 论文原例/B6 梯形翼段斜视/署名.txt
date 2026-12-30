@@ -1,0 +1,4 @@
+Adapted from J. H. M. Ribeiro et al., Laminar post-stall wakes of tapered swept wings, Fig. 1(a), arXiv:2304.07587v2, https://doi.org/10.1017/jfm.2023.890. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Selected original outline pixels, omitted labels and fills.
+
+由作者稿位图提取原始轮廓像素，翼根处的交叠未消除。只用于小图构图对照。
+

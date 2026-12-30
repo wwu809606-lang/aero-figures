@@ -1,0 +1,18 @@
+J-08F  ·  扰动采样与代理模型更新
+仅参考
+Nature Communications  ·  2022  ·  Fig. 1(a)  ·  PDF 第 3 页
+期刊版（PMC 开放全文）  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8770634.1/PMC8770634.1.pdf#page=3
+
+虚实线区分代理和目标函数，星形定位极小值，橙色箭头把新采样点连回首次估计。
+原文用一维示意解释局部加点，图中的轨迹和误差没有定量含义。
+
+
+论文与图源
+Figure excerpt, Fig. 1(a), Changyu Deng, Yizhou Wang, Can Qin, Yun Fu, Wei Lu. Self-directed online machine learning for topology optimization. Nature Communications (2022). https://doi.org/10.1038/s41467-021-27713-7.
+CC BY 4.0
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8770634/#copyright
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  0c9420f586639f5e98bb472cbaff4c86d281c18f4c1a8049d4c7586924e302f5

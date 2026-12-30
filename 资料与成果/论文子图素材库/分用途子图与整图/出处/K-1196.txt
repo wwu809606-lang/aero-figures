@@ -1,0 +1,18 @@
+K-1196  ·  两种超临界翼型在学习过程中的变形
+仅参考
+AIAA Journal  ·  2021  ·  Fig. 22  ·  PDF 第 27 页
+arXiv 公开稿  ·  原有期刊图库整图
+https://arxiv.org/pdf/2010.03651
+
+同一坐标系比较每个算例的前后几何。坐标比例有放大，不能代替实形。
+依照图注理解，作者的几何、模型和结果仅供原文对照。
+
+
+论文与图源
+Figure excerpt, Fig. 22, Runze Li, Yufei Zhang, Haixin Chen. Learning the Aerodynamic Design of Supercritical Airfoils Through Deep Reinforcement Learning. AIAA Journal (2021). https://doi.org/10.2514/1.j060189.
+本次未核实该版本的单图复用许可
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  3f5759831260ee459f1d2d2efb81ef80b016fcbe2ac38416840793fcd4182300

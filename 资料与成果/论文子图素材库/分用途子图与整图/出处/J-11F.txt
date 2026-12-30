@@ -1,0 +1,18 @@
+J-11F  ·  Prandtl-500 回流风洞的双视图
+深色 · 署名可用
+Nature Communications  ·  2023  ·  Fig. 3(g)  ·  PDF 第 5 页
+期刊版（PMC 开放存档）  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10188437.1/PMC10188437.1.pdf#page=5
+
+深绿线稿显示收缩段、回路和转角导流片，上下视图用同一试验段位置对齐，尺寸统一放在外圈。
+尺寸单位为米，表示原文的特定风洞，借用时须注明设备与图源，保留原分图标记。
+
+
+论文与图源
+Figure excerpt, Fig. 3(g), Zijie Xu, Leo N. Y. Cao, Chengyu Li, Yingjin Luo, Erming Su, Weizhe Wang, Wei Tang, Zhaohui Yao, Zhong Lin Wang. Digital mapping of surface turbulence status and aerodynamic stall on wings of a flying aircraft. Nature Communications (2023). https://doi.org/10.1038/s41467-023-38486-6. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10188437.1/PMC10188437.1.pdf#page=11
+
+原文署名与许可链接需保留，注明取自原图的哪部分及有无改动。只在对象和含义匹配时使用。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  42bbac53fb0cf31c7a865ac175a173ba1e7f7641b2e8cf61518c74f447d821ba

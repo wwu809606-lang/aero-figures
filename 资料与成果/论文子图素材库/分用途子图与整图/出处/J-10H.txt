@@ -1,0 +1,18 @@
+J-10H  ·  风切变中动态翱翔的升力分解
+仅参考
+Journal of Aircraft  ·  2013  ·  Fig. 1  ·  PDF 第 2 页
+期刊版，作者所在院系网站公开副本  ·  上一轮原始裁页
+https://m-selig.ae.illinois.edu/pubs/SukumarSelig-2013-JofAC-DS-OpenFields.pdf#page=2
+
+侧视机身沿斜向展开，粗细不同的黑色矢量把风速剖面、相对风和升力分量连在一起。
+图中的推力来自升力沿地面航迹方向的分量，不能解释为发动机推力。
+
+
+论文与图源
+Figure excerpt, Fig. 1, Pritam P. Sukumar, Michael S. Selig. Dynamic Soaring of Sailplanes over Open Fields. Journal of Aircraft (2013). https://doi.org/10.2514/1.c031940.
+© 2013 Michael S. Selig，未核实图件开放许可
+https://m-selig.ae.illinois.edu/pubs/SukumarSelig-2013-JofAC-DS-OpenFields.pdf#page=1
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  c9bc24d172d643608f3f584f84a1b0a6df2bb1c79e6d2f0c34eacd4fb0d4a06c

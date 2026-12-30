@@ -1,0 +1,18 @@
+R-E6  ·  记忆与求解
+仅参考
+Nature Machine Intelligence  ·  2026  ·  Fig. 1b  ·  PDF 第 2 页
+期刊版，旧藏  ·  早期原页裁件
+https://www.nature.com/articles/s42256-026-01350-5
+
+调度器分别与会话记忆、累积记忆及任务执行模块相连。图内区分简单求解、失败后转交复杂求解和工具调用。
+只参考该文的工作分工。实际工具、权限和反馈关系需与自己的方法吻合。
+
+
+论文与图源
+Huang et al. Nature Machine Intelligence 8, 1912–1926 (2026), Fig. 1b. https://doi.org/10.1038/s42256-026-01350-5. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from the published PDF, original colours and proportions retained.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  f56076279d9032aeb2276ad845fea270566fcb1216b84321ef97ae282d074afc

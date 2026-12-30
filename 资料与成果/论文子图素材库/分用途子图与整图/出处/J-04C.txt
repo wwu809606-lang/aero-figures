@@ -1,0 +1,18 @@
+J-04C  ·  重叠子域与内部边界
+仅参考
+Journal of Computational Physics  ·  2021  ·  Fig. 2  ·  PDF 第 9 页
+作者稿 arXiv 2003.00347v2  ·  上一轮原始裁页
+https://arxiv.org/pdf/2003.00347
+
+左右轮廓保持一致，红线给出外边界，黑线只标另一子域内部的两段接口。
+图中表示子域划分关系，没有展示实际网格间距或插值节点。
+
+
+论文与图源
+Figure excerpt, Fig. 2, Ketan Mittal, Som Dutta, Paul Fischer. Multirate timestepping for the incompressible Navier-Stokes equations in overlapping grids. Journal of Computational Physics (2021). https://doi.org/10.1016/j.jcp.2021.110335.
+arXiv 非独占分发许可，图件另行复用权未核实
+https://arxiv.org/abs/2003.00347
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  9d3d614c409431af3b5d75d1d0e20d45824584faa93fa14cd356dd476bdb017f

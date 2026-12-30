@@ -1,0 +1,18 @@
+N-agents-memory  ·  外部记忆的检索与写入
+仅参考
+Nature Communications  ·  2019  ·  Fig. 1(c)  ·  PDF 第 3 页
+期刊版 PMC6864102  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC6864102.1/PMC6864102.1.pdf#page=3
+
+上方从控制器发出检索键，再从外部记忆返回读出值。左上角图例区分信号、采样、跨步传递和梯度截断。
+原图含浅紫、灰色和粉色填充。数学下标在小图中较细，需结合原文理解。
+
+
+论文与图源
+Figure excerpt, Fig. 1(c), Chia-Chun Hung, Timothy Lillicrap, Josh Abramson, Yan Wu, Mehdi Mirza, Federico Carnevale, Arun Ahuja, Greg Wayne. Optimizing agent behavior over long time scales by transporting value. Nature Communications (2019). https://doi.org/10.1038/s41467-019-13073-w.
+CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC6864102.1/PMC6864102.1.pdf#page=12
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  34a2765e7aff3066e644c8979cb4ecfb9ea2eb6a6e76b9d12e3bcd5db19f71f3

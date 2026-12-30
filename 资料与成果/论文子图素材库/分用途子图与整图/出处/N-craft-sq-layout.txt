@@ -1,0 +1,18 @@
+N-craft-sq-layout  ·  SquirrelDrone 膜翼构造、传动与转角定义
+仅参考 · 整图
+Nature Communications  ·  2026  ·  Fig. 2  ·  PDF 第 3 页
+期刊版，PMC13377130  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13377130.1/PMC13377130.1.pdf#page=3
+
+俯视图用实线和虚线框分开前后两组传动，绿色切线引到左下翼剖面，底部三个侧视图定义正转方向。
+粉色膜面及浅灰肢段对比较低，表格为原文样机参数，宜看整图的局部定位方法。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 2, Liming Zheng, Alexander van Zuijlen, Salua Hamaza. A squirrel-inspired drone with enhanced stability, agility and maneuverability via whole-body morphing. Nature Communications (2026). https://doi.org/10.1038/s41467-026-72822-w.
+CC BY-NC-ND 4.0
+https://pmc.ncbi.nlm.nih.gov/articles/PMC13377130/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  ea147cb47b2becf78d277c3f9977415e2ec1398d71e8f26106b4670a510d412f

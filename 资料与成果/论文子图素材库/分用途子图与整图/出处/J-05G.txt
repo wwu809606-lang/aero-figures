@@ -1,0 +1,18 @@
+J-05G  ·  NACA 0012 的瞬时压力场
+仅参考 · 原文数据
+Computers &amp; Fluids  ·  2018  ·  Fig. 15  ·  PDF 第 13 页
+作者稿 arXiv 2006.10487v1  ·  上一轮原始裁页
+https://arxiv.org/pdf/2006.10487v1
+
+白色翼型切开深蓝低压区，前缘驻点的暖色小斑与周围的压力梯度在缩小时仍可辨认。
+零攻角，Re = 10⁴。原图标的是压力，未标物理单位，不能直接按 Pa 或压力系数引用。
+
+
+论文与图源
+Figure excerpt, Fig. 15, G. Di Ilio, D. Chiappini, S. Ubertini, G. Bella, S. Succi. Fluid flow around NACA 0012 airfoil at low-Reynolds numbers with hybrid lattice Boltzmann method. Computers &amp; Fluids (2018). https://doi.org/10.1016/j.compfluid.2018.02.014.
+未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  ee04c1fc5eb3b655051a59b88d96cf164e700d7f8d1a3470905cd2f8c27fe4da

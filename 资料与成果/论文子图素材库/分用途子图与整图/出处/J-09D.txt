@@ -1,0 +1,18 @@
+J-09D  ·  再附着阈值与散点拟合
+仅参考 · 原文数据
+Journal of Fluid Mechanics  ·  2026  ·  Fig. 11  ·  PDF 第 22 页
+作者稿 arXiv 2505.12798  ·  上一轮原始裁页
+https://arxiv.org/pdf/2505.12798#page=22
+
+两组散点沿同一水平基准排列，左边用括号指明阈值区间，右边用连续色标区分俯仰速率。
+拟合曲线有其试验前提，散点的原始色阶含浅色。
+
+
+论文与图源
+Figure excerpt, Fig. 11, Sahar Rezapour, Karen Mulleners. Dynamic stall reattachment revisited. Journal of Fluid Mechanics (2026). https://doi.org/10.1017/jfm.2026.11228.
+该版本复用许可未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  764899dfa2eda4ed5a4cfe0dd4e66b3cbf32a4a0663273f4ded441d0ef01db04

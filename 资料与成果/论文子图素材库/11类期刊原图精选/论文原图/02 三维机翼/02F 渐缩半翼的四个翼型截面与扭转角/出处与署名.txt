@@ -1,0 +1,18 @@
+02F　渐缩半翼的四个翼型截面与扭转角
+场景组件　·　选区未检出位图
+黑色前后缘把四个翼型截面连成完整半翼，近端弦长和角标最突出，灰色虚线贯穿各截面。
+近端弦线是扭转角参照。远端引线为浅灰，保留论文原色。透视图不适合量取扭转量。
+
+Lukas C. Høghøj, Cian Conlan-Smith, Ole Sigmund, Casper Schousboe Andreasen
+Simultaneous shape and topology optimization of wings
+Structural and Multidisciplinary Optimization (2023)
+https://doi.org/10.1007/s00158-023-03569-x
+来源版本　期刊版，DTU 馆藏含封面，文内第 3 页
+版本位置　PDF 第 4 页，图 2
+https://backend.orbit.dtu.dk/ws/portalfiles/portal/319647407/hoghoj2023.pdf#page=4
+许可记录　CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Lukas C. Høghøj, Cian Conlan-Smith, Ole Sigmund, Casper Schousboe Andreasen. “Simultaneous shape and topology optimization of wings.” Structural and Multidisciplinary Optimization (2023). https://doi.org/10.1007/s00158-023-03569-x. Figure 2, p. 4 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://backend.orbit.dtu.dk/ws/portalfiles/portal/319647407/hoghoj2023.pdf#page=4

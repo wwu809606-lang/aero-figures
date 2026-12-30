@@ -1,0 +1,18 @@
+J-04E  ·  三段翼声学计算域与二次单元
+仅参考
+Journal of Computational Physics  ·  2016  ·  Fig. 17  ·  PDF 第 27 页
+作者稿 arXiv 1507.04052v1  ·  上一轮原始裁页
+https://arxiv.org/pdf/1507.04052
+
+蓝色描出外圆和三段翼，黑色三角网线从外圈向缝翼、襟翼收密，放大仍保留矢量边界。
+该圆域用于 RA16SC1 三段翼声学算例，缩得过小会看不清两道缝。
+
+
+论文与图源
+Figure excerpt, Fig. 17, Thomas Toulorge, Jonathan Lambrechts, Jean-François Remacle. Optimizing the geometrical accuracy of curvilinear meshes. Journal of Computational Physics (2016). https://doi.org/10.1016/j.jcp.2016.01.023.
+arXiv 非独占分发许可，图件另行复用权未核实
+https://arxiv.org/abs/1507.04052
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  096baf05d421c8bea1471d9beb85fba5bba512171e2f6e3bbdf65b5ed1b15c6c

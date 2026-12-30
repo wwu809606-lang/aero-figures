@@ -1,0 +1,18 @@
+01D　对称翼型的前缘半径、厚度与弦长
+场景组件　·　选区涉及位图，放大受原像素限制
+黑色剖面内只放前缘虚线圆和厚度尺寸，文字沿上下缘排开，能追到每一处量取位置。
+图中定义的是改型 NACA 四位数对称翼型的几何参数，不能据图反推坐标。
+
+Mohammad Rasoul Tirandaz, Abdolrahim Rezaeiha, Daniel Micallef
+Towards smart blades for vertical axis wind turbines:  different airfoil shapes and tip speed ratios
+Wind Energy Science (2023)
+https://doi.org/10.5194/wes-8-1403-2023
+来源版本　期刊版
+版本位置　PDF 第 5 页，图 3
+https://wes.copernicus.org/articles/8/1403/2023/wes-8-1403-2023.pdf#page=5
+许可记录　CC BY 4.0
+https://wes.copernicus.org/articles/8/1403/2023/wes-8-1403-2023.pdf#page=1
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Mohammad Rasoul Tirandaz, Abdolrahim Rezaeiha, Daniel Micallef. “Towards smart blades for vertical axis wind turbines:  different airfoil shapes and tip speed ratios.” Wind Energy Science (2023). https://doi.org/10.5194/wes-8-1403-2023. Figure 3, p. 5 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://wes.copernicus.org/articles/8/1403/2023/wes-8-1403-2023.pdf#page=5

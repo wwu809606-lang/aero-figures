@@ -1,0 +1,155 @@
+{
+  "10": {
+    "seen": [
+      "HZCPT",
+      "TCBND",
+      "V3M89",
+      "2VMUV",
+      "GTDNU",
+      "N5QP4",
+      "R5QFH",
+      "BHHD7"
+    ],
+    "main": "BHHD7",
+    "second": "GTDNU",
+    "small": "TCBND",
+    "ink": [
+      "HZCPT",
+      "BHHD7"
+    ],
+    "roles": [
+      "N5QP4",
+      "BHHD7",
+      "GTDNU",
+      "TCBND"
+    ],
+    "why": "BHHD7 把三种视角错开排布，虚线定基准，紫色角弧与蓝色转向箭头各司其职。GTDNU 的力箭头和投影关系更清楚，横排缩小后文字难读，TCBND 仅凭四个机头朝向就能说明航迹走向。",
+    "caution": "TCBND 的航迹线很浅，BHHD7 的角弧缩小易与机头重叠。"
+  },
+  "01": {
+    "seen": [
+      "H3F6P",
+      "3C8DS",
+      "W9EJ9",
+      "MNF7C",
+      "HV5NP",
+      "5QD7U",
+      "CKQ3R",
+      "MXFX2",
+      "HQD93",
+      "97FZZ",
+      "FFBVH",
+      "TVE4B",
+      "7J62G",
+      "WKE57"
+    ],
+    "main": "CKQ3R",
+    "second": "3C8DS",
+    "small": "TVE4B",
+    "ink": [
+      "MNF7C",
+      "CKQ3R",
+      "MXFX2",
+      "FFBVH",
+      "TVE4B",
+      "WKE57"
+    ],
+    "roles": [
+      "TVE4B",
+      "3C8DS",
+      "FFBVH",
+      "HQD93",
+      "CKQ3R"
+    ],
+    "why": "CKQ3R 用圆点定位转轴，弧箭头与直箭头分别交代俯仰和升沉，紧接后缘的一列旋向符号还能带出尾迹。3C8DS 的中弧线和弦线既分色又分线型，TVE4B 则在窄幅仍保有清楚的前缘和弯度。",
+    "caution": "CKQ3R 最靠近后缘的旋向符号与横轴相交，缩小时易看成刻度。"
+  },
+  "02a": {
+    "seen": [
+      "26SW3",
+      "B5WW5",
+      "KF7Z7",
+      "D428T",
+      "FMEZX",
+      "9X7NF",
+      "8WU59",
+      "94A6H",
+      "GHV2Q"
+    ],
+    "main": "KF7Z7",
+    "second": "GHV2Q",
+    "small": "KF7Z7",
+    "ink": [
+      "KF7Z7",
+      "D428T"
+    ],
+    "roles": [
+      "KF7Z7",
+      null,
+      "GHV2Q",
+      "9X7NF"
+    ],
+    "why": "KF7Z7 用近端闭合翼型、中部弧线和远端虚线交代翼面纵深，缩小后仍能读出前后缘。GHV2Q 把来流箭头放在翼外空白处，实虚两组轴线共用原点，后掠角的参照清楚。",
+    "caution": "FMEZX 只有斜四边形，无机身方向或投影基准，无法确认是否为后掠俯视。"
+  },
+  "02b": {
+    "seen": [
+      "NAB2N",
+      "32J2C",
+      "ETX94",
+      "GWBKZ",
+      "ZSCCZ",
+      "BBV8P",
+      "NJBSK",
+      "CCUJ5",
+      "FF6Q5",
+      "JCHHX",
+      "6Q8G3"
+    ],
+    "main": "NJBSK",
+    "second": "FF6Q5",
+    "small": "NJBSK",
+    "ink": [
+      "NJBSK"
+    ],
+    "roles": [
+      "FF6Q5",
+      "32J2C",
+      "ETX94",
+      "ZSCCZ",
+      "NJBSK"
+    ],
+    "why": "NJBSK 的翼型轮廓与面元网格粗细有别，红色细网只点出一个面元，蓝色尾迹接在后缘，缩小后仍分得清三区。FF6Q5 让各截面的弦线和角度重复出现，仅近端标符号，能直接对照沿展向的变化。",
+    "caution": "FF6Q5 的远端角标较浅，ZSCCZ 的多组箭头在翼面上交叠，不宜整张缩作小图。"
+  },
+  "03": {
+    "seen": [
+      "J43CB",
+      "RSNUH",
+      "MZ3XU",
+      "9NFUC",
+      "FHWC7",
+      "HR4RE",
+      "T83RA",
+      "TQZBN",
+      "4VC8H"
+    ],
+    "main": "MZ3XU",
+    "second": "FHWC7",
+    "small": "FHWC7",
+    "ink": [
+      "RSNUH",
+      "FHWC7",
+      "HR4RE",
+      "T83RA"
+    ],
+    "roles": [
+      "MZ3XU",
+      "J43CB",
+      "FHWC7",
+      "MZ3XU"
+    ],
+    "why": "MZ3XU 将探针、进气口和翼尖天线定位在俯视轮廓上，再用右侧管路说明舱内部件如何连接。FHWC7 的机头、翼面分段和 V 尾相互错开，缩小后仍可辨认构型。",
+    "caution": "MZ3XU 的阀门代号缩小后难读，FHWC7 的斜线在大图上可见锯齿。"
+  }
+}

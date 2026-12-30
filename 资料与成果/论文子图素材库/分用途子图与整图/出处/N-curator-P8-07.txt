@@ -1,0 +1,18 @@
+N-curator-P8-07  ·  AI Scientist 从构思到撰稿
+仅参考
+Nature  ·  2026  ·  Fig. 1(a)  ·  PDF 第 2 页
+期刊版，已存原论文重新取图  ·  本轮新截原图
+https://www.nature.com/articles/s41586-026-10265-5.pdf#page=2
+
+三列分别留出代码、实验日志和文稿的流向，回看记录与修改文稿可分辨。
+含浅色。它表达科研自动化步骤，不能由此断定有独立评审。
+
+
+论文与图源
+Figure excerpt, Fig. 1(a), Chris Lu, Cong Lu, Robert Tjarko Lange, Yutaro Yamada, Shengran Hu, Jakob Foerster, David Ha, Jeff Clune. Towards end-to-end automation of AI research. Nature (2026). https://doi.org/10.1038/s41586-026-10265-5.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  b610e89333433feaf1634002ab91b79b7937bf96e203784605a6c3f0d45ffa9c

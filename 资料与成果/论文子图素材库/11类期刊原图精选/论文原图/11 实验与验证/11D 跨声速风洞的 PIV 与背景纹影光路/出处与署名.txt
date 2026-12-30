@@ -1,0 +1,18 @@
+11D　跨声速风洞的 PIV 与背景纹影光路
+场景组件　·　选区涉及位图，放大受原像素限制
+深色翼模与风洞侧壁构成基准，绿色片光与测速相机、蓝色纹影相机与光源在两侧成组出现。
+图中标明来流马赫数 0.76，属于该装置特定工况，黑块表示该视角下的翼模投影。
+
+Esther Lagemann, Steven L. Brunton, Wolfgang Schröder, Christian Lagemann
+Towards extending the aircraft flight envelope by mitigating transonic airfoil buffet
+Nature Communications (2024)
+https://doi.org/10.1038/s41467-024-49361-3
+来源版本　期刊版（PMC 开放存档）
+版本位置　PDF 第 4 页，图 2(a)
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11169508.1/PMC11169508.1.pdf#page=4
+许可记录　CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11169508.1/PMC11169508.1.pdf#page=15
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Esther Lagemann, Steven L. Brunton, Wolfgang Schröder, Christian Lagemann. “Towards extending the aircraft flight envelope by mitigating transonic airfoil buffet.” Nature Communications (2024). https://doi.org/10.1038/s41467-024-49361-3. Figure 2(a), p. 4 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://pmc-oa-opendata.s3.amazonaws.com/PMC11169508.1/PMC11169508.1.pdf#page=4

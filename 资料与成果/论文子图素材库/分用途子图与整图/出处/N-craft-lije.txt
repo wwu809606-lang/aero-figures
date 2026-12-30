@@ -1,0 +1,18 @@
+N-craft-lije  ·  LisEagle 整机、翼腕与翼根机构
+仅参考 · 整图
+Communications Engineering  ·  2022  ·  Fig. 5  ·  PDF 第 7 页
+期刊版，PMC10956009  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10956009.1/PMC10956009.1.pdf#page=7
+
+蓝色羽片与炭黑翼面构成整机斜视轮廓。橙、黄两框把翼腕折叠和翼根俯仰分别引向对应放大图，剖面再说明转轴支承。
+右下环图为原文样机质量分配，采用另一套色标。整图适合宽栏，缩小后细字难辨。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 5, Enrico Ajanic, Mir Feroskhan, Valentin Wüest, Dario Floreano. Sharp turning maneuvers with avian-inspired wing and tail morphing. Communications Engineering (2022). https://doi.org/10.1038/s44172-022-00035-2.
+CC BY 4.0
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10956009/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  160f2709c037267a553acf79a7c3b0798fc4bcafc9f51f739665129168c03f28

@@ -1,0 +1,18 @@
+N-curator-E4-L2  ·  Co-Scientist 的科学假设协作与评估
+仅参考 · 整图
+Nature  ·  2026  ·  Fig. 1  ·  PDF 第 2 页
+期刊版，已存原论文重新取图  ·  本轮新截原图
+https://www.nature.com/articles/s41586-026-10644-y.pdf#page=2
+
+上下区区分人机对话、监督与专长角色、迭代和评估。
+含浅色和原论文的评估结果。多角色互评不能单独证明独立审查。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Juraj Gottweis, Wei-Hung Weng, Alexander Daryin, Tao Tu, Petar Sirkovic, Artiom Myaskovsky, Grzegorz Glowaty, Felix Weissenberger, Alessio Orlandi, Dan Popovici, Anil Palepu, Keran Rong, Ryutaro Tanno, Khaled Saab, Fan Zhang, Jacob Blum, Andrew Carroll, Kavita Kulkarni, Nenad Tomašev, Dina Zverinski, Ivor Rendulic, Elahe Vedadi, Florian Hasler, Luka Rimanic, Marina Boia, Ivan Budiselic, Ben Feinstein, Mathias Bellaiche, Tom Sheffer, Jan Freyberg, Jeremy Ratcliff, Ottavia Bertolli, Katherine Chou, Avinatan Hassidim, Burak Gokturk, Amin Vahdat, Yuan Guan, Vikram Dhillon, Eeshit Dhaval Vaishnav, Byron Lee, Tiago R. D. Costa, José R. Penadés, Gary Peltz, Yossi Matias, James Manyika, Demis Hassabis, Yunhan Xu, Pushmeet Kohli, Annalisa Pawlosky, Alan Karthikesalingam, Vivek Natarajan. Accelerating scientific discovery with Co-Scientist. Nature (2026). https://doi.org/10.1038/s41586-026-10644-y.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  877371c7c2143f2684b4edfb985a4f748eeff17c9440460af99946ccea356309

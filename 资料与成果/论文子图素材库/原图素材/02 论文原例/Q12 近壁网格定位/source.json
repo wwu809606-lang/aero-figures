@@ -1,0 +1,44 @@
+{
+  "title": "Compact representation of transonic airfoil buffet flows with observable-augmented machine learning",
+  "authors": [
+    "Kai Fukami",
+    "Yuta Iwatani",
+    "Soju Maejima",
+    "Hiroyuki Asada",
+    "Soshi Kawai"
+  ],
+  "doi": "10.1017/jfm.2025.10741",
+  "url": "https://arxiv.org/pdf/2509.17306#page=3",
+  "journal": "Journal of Fluid Mechanics",
+  "version": "arXiv author manuscript",
+  "page": 3,
+  "fig": "1",
+  "rect": [
+    0.0,
+    0.0,
+    475.0,
+    264.28570556640625
+  ],
+  "rect_units": "PDF pt, relative to the figure in local library 278",
+  "figure_page_bounds": [
+    74.14285714285715,
+    68.42857142857143,
+    541.1428571428572,
+    324.7142857142857
+  ],
+  "figure_sha256": "bff18f146471c4a2bcd109375f534a61c49c7b15d03f551c62aecbbd809f1782",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "author_license": "https://arxiv.org/abs/2509.17306",
+  "license_scope": "author manuscript, confirm separately credited content before republication",
+  "publisher_cc_by_metadata": true,
+  "credit": "Kai Fukami et al., Compact representation of transonic airfoil buffet flows with observable-augmented machine learning. https://doi.org/10.1017/jfm.2025.10741. Excerpt from author manuscript (https://arxiv.org/pdf/2509.17306#page=3), Fig. 1, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+  "note": "全翼截面上的局部窗口。网格与数值场叠加。不能引作本项目的激波。",
+  "display": "近壁网格定位",
+  "source_id": 278,
+  "sha256": "b09ff0695e957d32e794f53a4c62e3f7628a1e9b5ef1729ed12c87d7ee4d6d0e",
+  "asset": "shock",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

@@ -1,0 +1,17 @@
+04D　改型 NACA 0012 的科恩达尾缘网格
+论文原例　·　选区涉及位图，放大受原像素限制
+红色网格勾出狭缝和圆弧，蓝色网线绕过尾缘，局部加密位置清楚可辨。
+原始位图为 559 × 381 像素，适合小幅观察专用尾缘，放大时细网线会显出栅格。
+
+Yonghong Li, Ning Qin
+Airfoil gust load alleviation by circulation control
+Aerospace Science and Technology (2020)
+https://doi.org/10.1016/j.ast.2019.105622
+来源版本　White Rose Research Online 接收稿（PDF 第 27 页，正文页码 26）
+版本位置　PDF 第 27 页，图 16
+https://eprints.whiterose.ac.uk/154900/3/AESCTE_2019_174%28revised%20manuscript%29%20.pdf#page=27
+许可记录　CC BY-NC-ND 4.0
+https://eprints.whiterose.ac.uk/154900/3/AESCTE_2019_174%28revised%20manuscript%29%20.pdf#page=1
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

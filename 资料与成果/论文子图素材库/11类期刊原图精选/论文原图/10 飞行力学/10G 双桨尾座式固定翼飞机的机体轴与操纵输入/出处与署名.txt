@@ -1,0 +1,17 @@
+10G　双桨尾座式固定翼飞机的机体轴与操纵输入
+论文原例　·　选区涉及位图，放大受原像素限制
+深灰机翼上用直箭头标轴向，桨盘和舵面则各用一对弧箭头标转向，黑色标注落在留白处。
+特定双桨构型。机体与箭头为同一幅位图，放大时边缘会变软。
+
+Ezra Tal, Gilhyun Ryou, Sertac Karaman
+Aerobatic Trajectory Generation for a VTOL Fixed-Wing Aircraft Using Differential Flatness
+IEEE Transactions on Robotics (2023)
+https://doi.org/10.1109/TRO.2023.3301312
+来源版本　作者稿 arXiv 2207.03524v1
+版本位置　PDF 第 3 页，图 2
+https://arxiv.org/pdf/2207.03524v1#page=3
+许可记录　作者稿未核实开放复用许可，期刊版另列 CC BY-NC-ND 4.0
+https://arxiv.org/abs/2207.03524v1
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

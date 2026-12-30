@@ -1,0 +1,18 @@
+J-06B  ·  动力系统自编码器
+仅参考
+Nature Communications  ·  2018  ·  Fig. 1(a) 右侧自编码器  ·  PDF 第 2 页
+期刊出版版（PMC 收录）  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC6251871.1/PMC6251871.1.pdf#page=2
+
+蓝绿两侧分别包住编码和解码层，中央两个黄点直接标出低维瓶颈。
+原图含浅蓝与浅绿底。两黄点仅示意低维瓶颈。裁件缩至 40 毫米宽时，主字约 2.2 磅。
+
+
+论文与图源
+Figure excerpt, Fig. 1(a) 右侧自编码器, Bethany Lusch, J. Nathan Kutz, Steven L. Brunton. Deep learning for universal linear embeddings of nonlinear dynamics. Nature Communications (2018). https://doi.org/10.1038/s41467-018-07210-0.
+CC BY 4.0
+http://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  fc59da1081610a0cd23341fb0bdf6adb1db59dd4865426189f8c459ad459ced4

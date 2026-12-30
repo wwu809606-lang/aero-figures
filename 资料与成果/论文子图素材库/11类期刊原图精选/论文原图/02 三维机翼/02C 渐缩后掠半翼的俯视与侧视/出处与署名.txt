@@ -1,0 +1,17 @@
+02C　渐缩后掠半翼的俯视与侧视
+论文原例　·　选区涉及位图，放大受原像素限制
+同向来流把后掠角、梢根弦长和攻角两两分开，细实线和虚线区分外形与参照。
+侧视投影保留不同截面。原稿浅灰填充，作为多视角对照。
+
+Jean Hélder Marques Ribeiro, Kunihiko Taira
+Triglobal resolvent-analysis-based control of separated flows around low-aspect-ratio wings
+Journal of Fluid Mechanics (2024)
+https://doi.org/10.1017/jfm.2024.580
+来源版本　arXiv 公开稿
+版本位置　PDF 第 4 页，图 2
+https://arxiv.org/pdf/2402.12553#page=4
+许可记录　作者稿图件复用许可未核实
+
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

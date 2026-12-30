@@ -1,0 +1,18 @@
+J-04A  ·  RAE 2822 翼型附近的初始三角网格
+仅参考
+Computers &amp; Fluids  ·  2022  ·  Fig. 12（右图）  ·  PDF 第 22 页
+接收稿 arXiv 2204.11668v1  ·  上一轮原始裁页
+https://arxiv.org/pdf/2204.11668
+
+翼型留白紧贴一圈黑色密网，外圈单元逐渐放大，灰底让疏密变化更容易辨认。
+自适应前的局部网格。论文中 2713 个节点对应整域，不能从本裁件读取首层高度。
+
+
+论文与图源
+Figure excerpt, Fig. 12（右图）, Stefano Colombo, Barbara Re. An ALE residual distribution scheme for the unsteady Euler equations over triangular grids with local mesh adaptation. Computers &amp; Fluids (2022). https://doi.org/10.1016/j.compfluid.2022.105414.
+CC BY-NC-ND 4.0
+https://arxiv.org/abs/2204.11668
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  0d135df144d3beb91977d4668dfb4263fe2cd2b6690814cb650bd736abdacbb1

@@ -1,0 +1,14 @@
+F2　二维翼型的测压、射流动作与奖励
+左下给出翼型周围及尾迹中的压力探针，右下三支箭头分别指向三股射流。
+专业期刊的主题对照，网络和色块较浅，含软件标志。红点位于流场中，不代表翼面测压孔。
+
+Xavier Garcia, Arnau Miró, Pol Suárez, Francisco Alcántara-Ávila, Jean Rabault, Bernat Font, Oriol Lehmkuhl, Ricardo Vinuesa
+Deep-reinforcement-learning-based separation control in a two-dimensional airfoil
+International Journal of Heat and Fluid Flow (2025)　https://doi.org/10.1016/j.ijheatfluidflow.2025.109913
+期刊版，代尔夫特理工大学馆藏含封面　PDF 第 5 页　图 3
+https://repository.tudelft.nl/file/File_d3ed8d85-bc5f-43ac-987e-923392799fa5#page=5
+原文标记　CC BY 4.0
+https://repository.tudelft.nl/file/File_d3ed8d85-bc5f-43ac-987e-923392799fa5#page=2
+只裁取图或连续局部，保留原色、图中文字与纵横比。论文标志、第三方素材和数据均按原文语境查阅。
+
+Xavier Garcia, Arnau Miró, Pol Suárez, Francisco Alcántara-Ávila, Jean Rabault, Bernat Font, Oriol Lehmkuhl, Ricardo Vinuesa. “Deep-reinforcement-learning-based separation control in a two-dimensional airfoil.” International Journal of Heat and Fluid Flow (2025). https://doi.org/10.1016/j.ijheatfluidflow.2025.109913. Fig. 3, cropped from the source PDF. Original colours and proportions retained. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

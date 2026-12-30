@@ -1,0 +1,42 @@
+{
+  "title": "Resolvent-based estimation and control of a laminar airfoil wake",
+  "authors": [
+    "Junoh Jung",
+    "Rutvij Bhagwat",
+    "Aaron Towne"
+  ],
+  "doi": "10.1017/jfm.2025.10423",
+  "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/resolventbased-estimation-and-control-of-a-laminar-airfoil-wake/35280AB0E35213088248787DDA5D58BC",
+  "journal": "Journal of Fluid Mechanics",
+  "year": 2025,
+  "volume": "1016",
+  "article": "A41",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_pdf_url": "https://arxiv.org/pdf/2412.19386v1",
+  "source_license_page": "https://arxiv.org/abs/2412.19386v1",
+  "version": "Author manuscript, arXiv:2412.19386v1, 27 December 2024",
+  "page": 5,
+  "published_page": 5,
+  "fig": "2(a)",
+  "credit": "J. Jung, R. Bhagwat & A. Towne, J. Fluid Mech. 1016, A41 (2025), Fig. 2(a), doi:10.1017/jfm.2025.10423. Source image extracted and cropped from arXiv:2412.19386v1. © The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+  "original_sha256": "3ea88efb5d36a5d9c32154d4ef789bdeff0451925df40b713c0658ef865348bc",
+  "rect": [
+    91.5,
+    81.0,
+    285.5,
+    275.0
+  ],
+  "rect_units": "PDF points from top-left page origin.",
+  "size": [
+    1164,
+    1164
+  ],
+  "original_pdf": "../original.pdf",
+  "note": "A direct crop of Fig. 2(a) without the letter label. Red callout and connecting lines are retained from the original. PDF preserves the native embedded images and vector annotations. PNG is a 432 dpi preview.",
+  "sha256": "3c9346b292434c475ec7647be85a226688598d63a6d7326463e9b1e1fc781a8a",
+  "asset": "mesh-domain",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

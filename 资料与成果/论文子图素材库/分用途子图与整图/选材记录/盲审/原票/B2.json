@@ -1,0 +1,160 @@
+{
+  "11": {
+    "seen": [
+      "NGZDE",
+      "6VBBV",
+      "RPXGZ",
+      "VZD5S",
+      "XKV6V",
+      "M6D4S",
+      "Z5V4H",
+      "X4VG4",
+      "QU6AA",
+      "VKRGT"
+    ],
+    "main": "M6D4S",
+    "second": "6VBBV",
+    "small": "NGZDE",
+    "ink": [
+      "6VBBV"
+    ],
+    "roles": [
+      "6VBBV",
+      "NGZDE",
+      "M6D4S",
+      "X4VG4"
+    ],
+    "why": "M6D4S 把两片翼、片光面、虚线视场和下方相机放在同一透视中，能直接定位测区。6VBBV 的正投影适合交代风洞尺寸，缩小时 NGZDE 的端面孔位与同色压差配对更好认。",
+    "caution": "M6D4S 的浅绿面和细导轨缩小后都偏弱，虚线框与片光面代表不同范围。"
+  },
+  "04": {
+    "seen": [
+      "F742D",
+      "938HQ",
+      "MM8MP",
+      "6HM5R",
+      "5AJGC",
+      "9277J",
+      "FAAZJ",
+      "FE44Q",
+      "N529T",
+      "FJPGZ",
+      "HT5PV",
+      "GMQCZ",
+      "DBQ39",
+      "MHHBK"
+    ],
+    "main": "DBQ39",
+    "second": "9277J",
+    "small": "9277J",
+    "ink": [
+      "9277J"
+    ],
+    "roles": [
+      "DBQ39",
+      "FE44Q",
+      "MHHBK",
+      "6HM5R",
+      "FAAZJ"
+    ],
+    "why": "DBQ39 从带尺度的外域经翼型放大、俯视定位到喷口速度分量，红引线让多种视角相接。9277J 的深蓝边界、白色翼型和黑色三角网在小幅面仍能分开。",
+    "caution": "DBQ39 的放大翼型跨出外域边界，小图容易误读相对尺度。FE44Q 的贴壁细网已并成黑带。"
+  },
+  "05": {
+    "seen": [
+      "ZNCNV",
+      "V5KH8",
+      "MXURH",
+      "8DD6D",
+      "QGE5B",
+      "QJCKA",
+      "3DW2P",
+      "E43H7",
+      "UT42Q",
+      "WM78W"
+    ],
+    "main": "MXURH",
+    "second": "ZNCNV",
+    "small": "ZNCNV",
+    "ink": [],
+    "roles": [
+      "QGE5B",
+      "WM78W",
+      "MXURH",
+      "ZNCNV"
+    ],
+    "why": "MXURH 两幅并置，红蓝涡量与半透明等值面叠合，前缘和翼尖的标注帮助比较两种情形。ZNCNV 用深红色在白底上呈现从翼后分立结构到下游缠绕的变化，缩小后轮廓仍清楚。",
+    "caution": "MXURH 同时包含平面涡量和三维结构。ZNCNV 未见判据或阈值，不能凭红色读出强度。"
+  },
+  "08": {
+    "seen": [
+      "M3HMD",
+      "GE84D",
+      "4DVQB",
+      "W6CMH",
+      "SXKF5",
+      "TSCNZ",
+      "FJTRJ",
+      "J4VD4",
+      "3DQCT",
+      "JBBJU",
+      "H9ZDW",
+      "3H2QW",
+      "JRUQA",
+      "2B67R"
+    ],
+    "main": "M3HMD",
+    "second": "3DQCT",
+    "small": "GE84D",
+    "ink": [
+      "M3HMD",
+      "2B67R"
+    ],
+    "roles": [
+      "TSCNZ",
+      null,
+      "JRUQA",
+      "3DQCT",
+      "GE84D",
+      "M3HMD"
+    ],
+    "why": "M3HMD 保持起始三角形与视角不变，用虚实边和箭头逐项区分四种操作。3DQCT 借重复坐标比较支配关系和不确定范围，窄幅下 GE84D 的起止箭头和轮廓变化更鲜明。",
+    "caution": "W6CMH 仅见代际形态，无法确认交叉与变异。JRUQA 可见逐次采样与区间变化，蓝线具体准则未标。"
+  },
+  "09": {
+    "seen": [
+      "RM3XJ",
+      "ZREQ4",
+      "UTZMK",
+      "32WT2",
+      "HXGTF",
+      "ZJJXV",
+      "MG9B3",
+      "N6E4Q",
+      "9M56R",
+      "PK8JV",
+      "GWJAX",
+      "BXXSH",
+      "Q7Z3F",
+      "FNTZJ",
+      "VW5ST"
+    ],
+    "main": "ZJJXV",
+    "second": "BXXSH",
+    "small": "BXXSH",
+    "ink": [
+      "BXXSH",
+      "Q7Z3F"
+    ],
+    "roles": [
+      "BXXSH",
+      "UTZMK",
+      "FNTZJ",
+      "Q7Z3F",
+      "9M56R",
+      "N6E4Q"
+    ],
+    "why": "ZJJXV 将弦向压力分布和升力曲线按时间对齐，贯穿两幅的虚线能把局部变化与整体响应联系起来。BXXSH 以实心点、空心圈和十字区分曲线，缩小后仍能辨认分叉与峰值。",
+    "caution": "ZJJXV 的灰带与 9M56R 的误差棒均需图注界定统计含义。BXXSH 的绿色星号只有一个点。"
+  }
+}

@@ -1,0 +1,18 @@
+J-08B  ·  桁架网络中的无效变异
+仅参考
+Nature Communications  ·  2025  ·  Fig. 5(l–m)  ·  PDF 第 6 页
+期刊版（PMC 开放全文）  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12484673.1/PMC12484673.1.pdf#page=6
+
+两对桁架保持相同视角，方块牵线定位被改动的杆件，红叉标出两种不允许的变异。
+只取破坏对称性和连通性的两个反例，色块代表驱动网络分组。
+
+
+论文与图源
+Figure excerpt, Fig. 5(l–m), Jianzhe Gu, Ziwen Ye, Tucker Rae-Grant, Shuhong Wang, Ding Zhao, Josiah Hester, Victoria A. Webster-Wood, Lining Yao. Optimization and control of actuator networks in variable geometry truss systems using genetic algorithms. Nature Communications (2025). https://doi.org/10.1038/s41467-025-63373-7.
+CC BY 4.0
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12484673/#copyright
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  5be710d2d97ab4c6c7f46cb9756011485c140ad2f506abfa552f21567aafa126

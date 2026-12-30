@@ -1,0 +1,17 @@
+11H　SD 7037 动态失速的升力回线与相位验证
+论文原例　·　选区未检出位图
+黑色实验点与两条不同线型的计算曲线共用纵轴，左右横轴分别展示升力迟滞与失速时刻。
+两图是同一个俯仰周期的两种表达，实验和一组 URANS 均引自该文参考文献 4。
+
+Alison Zilstra, David A. Johnson
+Validated Dynamic Stall Simulation of Pitching Low Reynolds Number Airfoils
+AIAA Journal (2024)
+https://doi.org/10.2514/1.J063884
+来源版本　Waterloo 机构仓储的最终录用稿
+版本位置　PDF 第 17 页，图 8(a,b)
+https://uwspace.uwaterloo.ca/bitstreams/adf7cd7f-ffda-4b0c-bad8-1ae3c58ab299/download#page=17
+许可记录　复用许可未核实
+
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

@@ -1,0 +1,4 @@
+Yan et al. Cell Reports Medicine 7, 103171 (2026), Fig. 2B, agentic AI. https://doi.org/10.1016/j.xcrm.2026.103171. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.
+
+图内有 AI 字母且易误读为芯片。原位图宽 118 像素，作为论文原例保留。
+

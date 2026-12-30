@@ -1,0 +1,18 @@
+R-E7  ·  代码智能体的调试分支与回传
+仅参考
+Nature Machine Intelligence  ·  2026  ·  Fig. 1c, DeepSolver execution path  ·  PDF 第 2 页
+期刊版，旧藏  ·  早期原页裁件
+https://www.nature.com/articles/s42256-026-01350-5
+
+原图 1c 右侧分支。代码智能体可直接交付结果处理模块，或先交由并行调试智能体处理。适合表现条件分支，图中没有独立审核结论。
+只参考该文的工作分工。实际工具、权限和反馈关系需与自己的方法吻合。
+
+
+论文与图源
+Huang et al. Nature Machine Intelligence 8, 1912–1926 (2026), Fig. 1c, DeepSolver execution path. https://doi.org/10.1038/s42256-026-01350-5. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from the published PDF, original colours and proportions retained.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  538bf818e99f8263d2713b35ef22675ec5679e1570b4df52cbd98724a27443bc

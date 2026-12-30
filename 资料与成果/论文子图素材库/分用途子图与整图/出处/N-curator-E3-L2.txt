@@ -1,0 +1,18 @@
+N-curator-E3-L2  ·  Coscientist 的规划器、工具与设备
+仅参考 · 整图
+Nature  ·  2023  ·  Fig. 1  ·  PDF 第 2 页
+期刊版，已存原论文重新取图  ·  本轮新截原图
+https://www.nature.com/articles/s41586-023-06792-0.pdf#page=2
+
+规划器的命令路径与下方实物工作台对应，颜色用于区分模块是否包含语言模型。
+含实验装置照片，只有该文中的设备和工具能按原意解读。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Daniil A. Boiko, Robert MacKnight, Ben Kline, Gabe Gomes. Autonomous chemical research with large language models. Nature (2023). https://doi.org/10.1038/s41586-023-06792-0.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  ed458a85a2f51eed6b4908258b3753653e8265182612217d5f69fd3717ca447d

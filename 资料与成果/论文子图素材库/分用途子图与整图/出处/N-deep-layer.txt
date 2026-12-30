@@ -1,0 +1,18 @@
+N-deep-layer  ·  光学衍射网络的一层矩阵运算
+仅参考 · 深色未获全票
+Nature Communications  ·  2022  ·  Fig. 1(b)  ·  PDF 第 3 页
+期刊出版版（PMC 收录）  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8873412.1/PMC8873412.1.pdf#page=3
+
+黑色箭头逐行穿过四种操作，正变换和逆变换同为蓝色，黄色调制与绿色激活用对角线标明作用方式。
+图示为光学离散傅里叶变换、幅相调制和激活，十路输入与该光学芯片相对应。
+
+
+论文与图源
+Figure excerpt, Fig. 1(b), H. H. Zhu, J. Zou, H. Zhang, Y. Z. Shi, S. B. Luo, N. Wang, H. Cai, L. X. Wan, B. Wang, X. D. Jiang, J. Thompson, X. S. Luo, X. H. Zhou, L. M. Xiao, W. Huang, L. Patrick, M. Gu, L. C. Kwek, A. Q. Liu. Space-efficient optical computing with an integrated chip diffractive neural network. Nature Communications (2022). https://doi.org/10.1038/s41467-022-28702-0.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  b2c7204ebada7770e592feecbe10f40b7225def2566e0efc2b8472071eed04e1

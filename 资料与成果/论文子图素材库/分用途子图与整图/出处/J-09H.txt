@@ -1,0 +1,18 @@
+J-09H  ·  表面压力的曲线与测点
+仅参考 · 原文数据
+Journal of Fluid Mechanics  ·  2019  ·  Fig. 4  ·  PDF 第 7 页
+arXiv 公开稿  ·  上一轮原始裁页
+https://arxiv.org/pdf/1805.02128#page=7
+
+两种迎角并排，黑线与蓝橙空心测点逐面比较，图例放入相对空白处。
+左图方点为实验，两图均含数值结果，注意纵轴朝上为负。
+
+
+论文与图源
+Figure excerpt, Fig. 4, Chi-An Yeh, Kunihiko Taira. Resolvent-analysis-based design of airfoil separation control. Journal of Fluid Mechanics (2019). https://doi.org/10.1017/jfm.2019.163.
+该版本复用许可未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  1b5e1499fa6511d82c18c0864eb8c32a53c0fcc48cf4061f068e8c8633a5de8d

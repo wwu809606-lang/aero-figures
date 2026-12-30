@@ -1,0 +1,17 @@
+09J　束缚涡片强度与相位定位
+论文原例　·　选区未检出位图
+黑红点线在主图分开理论与测量，右上两个小图标出取样相位。
+小图需要足够宽度。色点与相位属于原实验，不可移至其他数据。
+
+C. Strangfeld, H.F. Müller-Vahl, C.N. Nayeri, C.O. Paschereit, D. Greenblatt
+Airfoil synchronous surging and pitching
+Journal of Fluid Mechanics (2025)
+https://doi.org/10.1017/jfm.2025.220
+来源版本　作者稿 arXiv 2408.10675
+版本位置　PDF 第 19 页，图 9
+https://arxiv.org/pdf/2408.10675#page=19
+许可记录　该版本复用许可未核实
+
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

@@ -1,0 +1,18 @@
+N-deep-terrain  ·  地形和粗网格风速输入到四个三维风场输出
+仅参考 · 整图
+Nature Communications  ·  2026  ·  Fig. 8  ·  PDF 第 8 页
+期刊出版版（PMC 收录）  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13103448.1/PMC13103448.1.pdf#page=8
+
+左侧并置两种分辨率的输入，中部共享编码器只画一次，右侧四支解码器分别对应 u、v、w 和湍动能 k，再连向两种训练损失。
+解码器填充较浅，三维场和网格尺寸来自该文，中央方框未展开 Transformer 内部运算。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 8, Chensen Lin, Ruian Tie, Shihong Yi, Dongqing Liu, Xiaohui Zhong, Zixin Hu, Hao Li. Reconstructing fine-scale 3D wind fields with terrain-informed machine learning. Nature Communications (2026). https://doi.org/10.1038/s41467-026-70562-5.
+CC BY-NC-ND 4.0
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  1bab146a6f4b8c7ad0eb2e264c1ed65135b0473850b1790636d3f8f6df91c45d

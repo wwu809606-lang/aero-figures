@@ -1,0 +1,18 @@
+J-04B  ·  翼尖表面网格与两道剖切面
+仅参考
+AIAA Journal  ·  2016  ·  Fig. 4  ·  PDF 第 11 页
+作者稿 arXiv 1507.06012v1（2015，题名含雷诺数，期刊卷年 2016）  ·  上一轮原始裁页
+https://arxiv.org/pdf/1507.06012
+
+两道深浅不同的剖切面交叉穿过半翼，近端圆弧与远场三角单元都能看清。
+两处切面位于翼根和约半弦处。图示只含粗网格单元边，省略了单元内部的求积点和配置点。
+
+
+论文与图源
+Figure excerpt, Fig. 4, Jean-Eloi W. Lombard, David Moxey, Spencer J. Sherwin, Julien F. A. Hoessler, Sridar Dhandapani, Mark J. Taylor. Implicit Large-Eddy Simulation of a Wingtip Vortex. AIAA Journal (2016). https://doi.org/10.2514/1.j054181.
+arXiv 非独占分发许可，图件另行复用权未核实
+https://arxiv.org/abs/1507.06012
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  a4d6705718e04520cd605f78238c76d4aac4182eda8cb963778f1c2d99b3b435

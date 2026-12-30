@@ -1,0 +1,159 @@
+{
+  "11": {
+    "seen": [
+      "Z5V4H",
+      "RPXGZ",
+      "6VBBV",
+      "X4VG4",
+      "VZD5S",
+      "QU6AA",
+      "NGZDE",
+      "XKV6V",
+      "VKRGT",
+      "M6D4S"
+    ],
+    "main": "M6D4S",
+    "second": "6VBBV",
+    "small": "NGZDE",
+    "ink": [
+      "6VBBV"
+    ],
+    "roles": [
+      "6VBBV",
+      "NGZDE",
+      "M6D4S",
+      "X4VG4"
+    ],
+    "why": "M6D4S 用一个斜视图交代双翼位置、光片、虚线测区和下方相机，空间关系比平面设备接线图清楚。6VBBV 的回路与工作段适合看装置全貌，NGZDE 的孔位与压差配色在小图中更易对读。",
+    "caution": "M6D4S 缩小后导轨细线易消失，浅绿光片也不符合深色限定。"
+  },
+  "04": {
+    "seen": [
+      "FJPGZ",
+      "9277J",
+      "N529T",
+      "FAAZJ",
+      "DBQ39",
+      "938HQ",
+      "MHHBK",
+      "HT5PV",
+      "5AJGC",
+      "GMQCZ",
+      "6HM5R",
+      "FE44Q",
+      "MM8MP",
+      "F742D"
+    ],
+    "main": "FAAZJ",
+    "second": "9277J",
+    "small": "9277J",
+    "ink": [
+      "9277J"
+    ],
+    "roles": [
+      "DBQ39",
+      "FE44Q",
+      "MHHBK",
+      "6HM5R",
+      "FAAZJ"
+    ],
+    "why": "FAAZJ 以红框和虚线把全域中几乎看不见的翼型接到放大图，前缘和尾迹有了位置依据。9277J 用深蓝轮廓从三角网中分出外边界与多段翼型，缩小后仍能认出几何。",
+    "caution": "贴壁网格并成黑带，不能凭线条浓淡读出首层厚度。"
+  },
+  "05": {
+    "seen": [
+      "8DD6D",
+      "MXURH",
+      "UT42Q",
+      "WM78W",
+      "QGE5B",
+      "QJCKA",
+      "V5KH8",
+      "ZNCNV",
+      "3DW2P",
+      "E43H7"
+    ],
+    "main": "MXURH",
+    "second": "ZNCNV",
+    "small": "QGE5B",
+    "ink": [],
+    "roles": [
+      "QGE5B",
+      "WM78W",
+      "MXURH",
+      "MXURH"
+    ],
+    "why": "MXURH 在相同视角下并排呈现正负涡，红蓝色标对应涡量，半透明等值面与短标注定位两类涡。ZNCNV 沿翼尖向下游展开，轮廓鲜明，QGE5B 的前缘压力变化在小图中最易辨认。",
+    "caution": "MXURH 叠加了涡量与三维等值面，缩小后浅灰阈值容易丢失。"
+  },
+  "08": {
+    "seen": [
+      "H9ZDW",
+      "GE84D",
+      "3DQCT",
+      "W6CMH",
+      "J4VD4",
+      "TSCNZ",
+      "JBBJU",
+      "SXKF5",
+      "JRUQA",
+      "4DVQB",
+      "M3HMD",
+      "3H2QW",
+      "2B67R",
+      "FJTRJ"
+    ],
+    "main": "M3HMD",
+    "second": "TSCNZ",
+    "small": "GE84D",
+    "ink": [
+      "M3HMD",
+      "2B67R"
+    ],
+    "roles": [
+      "TSCNZ",
+      null,
+      null,
+      "H9ZDW",
+      "GE84D",
+      "M3HMD"
+    ],
+    "why": "M3HMD 用相同起始三角形、虚实边和位移箭头区分四种操作，单词标题足够。TSCNZ 清楚标出粒子速度的三个分量，缩小后斜排文字较挤，GE84D 的拓扑演进更易读。",
+    "caution": "代际形状没有显示交叉或变异，JRUQA 也没有标明蓝线含义，无法仅凭图面确认贝叶斯准则。"
+  },
+  "09": {
+    "seen": [
+      "PK8JV",
+      "UTZMK",
+      "32WT2",
+      "N6E4Q",
+      "Q7Z3F",
+      "FNTZJ",
+      "ZJJXV",
+      "HXGTF",
+      "BXXSH",
+      "GWJAX",
+      "VW5ST",
+      "MG9B3",
+      "9M56R",
+      "RM3XJ",
+      "ZREQ4"
+    ],
+    "main": "ZJJXV",
+    "second": "HXGTF",
+    "small": "BXXSH",
+    "ink": [
+      "Q7Z3F"
+    ],
+    "roles": [
+      "BXXSH",
+      "UTZMK",
+      "FNTZJ",
+      "Q7Z3F",
+      "9M56R",
+      "32WT2"
+    ],
+    "why": "ZJJXV 上下图共用横向位置，竖虚线把压力变化与升力曲线的偏离时段联系起来。HXGTF 以粗黑实线突出主曲线，BXXSH 的实点、空圈和十字更能经得住缩小。",
+    "caution": "ZJJXV 的灰带和 9M56R 的误差棒均需配合图注确认统计含义。"
+  }
+}

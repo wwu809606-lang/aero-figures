@@ -1,0 +1,18 @@
+N-curator-E1-L3  ·  ChemCrow 的思考、调用与观察
+仅参考 · 整图
+Nature Machine Intelligence  ·  2024  ·  Fig. 1  ·  PDF 第 2 页
+期刊版，已存原论文重新取图  ·  本轮新截原图
+https://www.nature.com/articles/s42256-024-00832-8.pdf#page=2
+
+上下两个圆环把动作和具体工具相连，颜色限定在循环与分组线上。
+工具是化学任务专用，配图含图标和设备，整版只供结构参考。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Andres M. Bran, Sam Cox, Oliver Schilter, Carlo Baldassari, Andrew D. White, Philippe Schwaller. Augmenting large language models with chemistry tools. Nature Machine Intelligence (2024). https://doi.org/10.1038/s42256-024-00832-8.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  1cf05c83d9c6cd860578129f4c15089c693e6c3a1af1d1a58e4cdf4e01ff5afc

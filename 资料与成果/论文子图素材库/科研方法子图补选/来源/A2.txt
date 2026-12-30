@@ -1,0 +1,16 @@
+A2　粒子群三项速度合成（仅彩色参考）
+三支虚线箭头从同一粒子出发，分别标明惯性、个体和群体项，橙色实箭头单独表示下一步速度。
+原有浅色等高线，仅作彩色示意参考。共用图例在 B，蓝绿灰圈表示当前、下一及中间步，红点表示最后一步。示意位置经原作者调整。
+
+Juho Park, Sanmun Kim, Daniel Wontae Nam, Haejun Chung, Chan Y. Park, Min Seok Jang
+Free-form optimization of nanophotonic devices: from classical methods to deep learning
+Nanophotonics (2022)　https://doi.org/10.1515/nanoph-2021-0713
+期刊版，PMC11501783，原刊第 1816 页　PDF 第 8 页　图 4(C)
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11501783.1/PMC11501783.1.pdf#page=8
+原文标记　CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11501783.1/PMC11501783.1.pdf#page=1
+只裁取图或连续局部，保留原色、图中文字与纵横比。论文标志、第三方素材和数据均按原文语境查阅。
+
+Juho Park, Sanmun Kim, Daniel Wontae Nam, Haejun Chung, Chan Y. Park, Min Seok Jang. “Free-form optimization of nanophotonic devices: from classical methods to deep learning.” Nanophotonics (2022). https://doi.org/10.1515/nanoph-2021-0713. Fig. 4(C), cropped from the source PDF. Original colours and proportions retained. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+另附同页 Fig. 4 (A–D) 整图，方便查 B 中的共用图例。整图未单列投票。

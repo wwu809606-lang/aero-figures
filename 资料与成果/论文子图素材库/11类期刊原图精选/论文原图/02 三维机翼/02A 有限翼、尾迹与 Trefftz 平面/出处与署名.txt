@@ -1,0 +1,18 @@
+02A　有限翼、尾迹与 Trefftz 平面
+论文原例　·　选区未检出位图
+翼型截面、封闭翼面轮廓和尾缘延伸出的红线共同交代空间位置，蓝色面元标出局部坐标。
+原图右侧是远场积分平面，小字和细线需要足够栏宽，适合方法说明。
+
+Lukas C. Høghøj, Cian Conlan-Smith, Ole Sigmund, Casper Schousboe Andreasen
+Simultaneous shape and topology optimization of wings
+Structural and Multidisciplinary Optimization (2023)
+https://doi.org/10.1007/s00158-023-03569-x
+来源版本　期刊版，DTU 馆藏含封面，文内第 5 页
+版本位置　PDF 第 6 页，图 4
+https://backend.orbit.dtu.dk/ws/portalfiles/portal/319647407/hoghoj2023.pdf#page=6
+许可记录　CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Lukas C. Høghøj, Cian Conlan-Smith, Ole Sigmund, Casper Schousboe Andreasen. “Simultaneous shape and topology optimization of wings.” Structural and Multidisciplinary Optimization (2023). https://doi.org/10.1007/s00158-023-03569-x. Figure 4, p. 6 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://backend.orbit.dtu.dk/ws/portalfiles/portal/319647407/hoghoj2023.pdf#page=6

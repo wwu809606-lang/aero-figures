@@ -1,0 +1,45 @@
+{
+  "title": "The impact of finite span and wing-tip vortices on a turbulent NACA0012 wing",
+  "authors": [
+    "Siavash Toosi",
+    "Adam Peplinski",
+    "Philipp Schlatter",
+    "Ricardo Vinuesa"
+  ],
+  "journal": "Journal of Fluid Mechanics 997, A68 (2024)",
+  "doi": "10.1017/jfm.2024.667",
+  "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/impact-of-finite-span-and-wingtip-vortices-on-a-turbulent-naca0012-wing/1290CE7D1970612D688E3A4D8CEDF7CE",
+  "pdf_url": "https://arxiv.org/pdf/2310.10857v4",
+  "version": "Author manuscript, arXiv:2310.10857v4, 11 June 2024",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/impact-of-finite-span-and-wingtip-vortices-on-a-turbulent-naca0012-wing/1290CE7D1970612D688E3A4D8CEDF7CE",
+    "https://arxiv.org/abs/2310.10857v4"
+  ],
+  "page": 2,
+  "fig": "1(a)",
+  "rect": [
+    65.5,
+    70.0,
+    206.5,
+    148.5
+  ],
+  "rect_units": "pt, origin at the top left of manuscript page 2",
+  "credit": "Adapted from S. Toosi, A. Peplinski, P. Schlatter & R. Vinuesa, J. Fluid Mech. 997, A68 (2024), Fig. 1(a), https://doi.org/10.1017/jfm.2024.667. © The Authors 2024, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from arXiv:2310.10857v4, original overlays omitted.",
+  "source": "source.pdf",
+  "source_sha256": "43028a51f07343a7ed0fc2058c13f76753c6c97c9fa499d9ccb7577220dd7d61",
+  "pdf": "wing.pdf",
+  "png": "wing.png",
+  "pdf_xref": 167,
+  "source_image_pixels": [
+    560,
+    726
+  ],
+  "note": "Original grey shaded finite wing (oblique view), a schematic, not a measured or project-specific geometry. Isolated the embedded raster image in the author PDF, omitting annotation overlays. The original placement matrix, image samples and colour have been preserved. PNG is a 432 dpi rendering. No third-party ownership, reproduction or exclusion notice appears in the Fig. 1 caption. The reference to Houghton et al. (2013) accompanies the downwash calculation.",
+  "sha256": "aa3a8641df6040b959d128894221423e27b04715ecd690af84119156da07f0fd",
+  "asset": "wing-oblique",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

@@ -1,0 +1,18 @@
+J-01C  ·  翼型配准中的平移、转角与尺度
+仅参考
+Wind Energy Science  ·  2026  ·  Fig. 12  ·  PDF 第 7 页
+期刊版  ·  上一轮原始裁页
+https://wes.copernicus.org/articles/11/4059/2026/wes-11-4059-2026.pdf#page=7
+
+深蓝和橙色对应原始与变换后剖面，黑色箭头直接连接两个前缘，转角和长度都能在图上定位。
+αₓ 为截面配准转角，不能解读为气动攻角。
+
+
+论文与图源
+Figure excerpt, Fig. 12, António Galhardo, André Biscaya, João Pedro Santos, Filipe Magalhães. Predicting wind turbine aerodynamic loads using laser-scanned blade geometry with validation based on operational and structural data. Wind Energy Science (2026). https://doi.org/10.5194/wes-11-4059-2026.
+CC BY 4.0
+https://wes.copernicus.org/articles/11/4059/2026/wes-11-4059-2026.pdf#page=1
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  a90780cc974492a0232752489e51441e6776035975f36427b0cff526b888aabb

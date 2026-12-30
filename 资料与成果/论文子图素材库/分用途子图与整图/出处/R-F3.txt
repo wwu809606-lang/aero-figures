@@ -1,0 +1,18 @@
+R-F3  ·  前缘网格
+仅参考
+Journal of Fluid Mechanics  ·  2025  ·  Fig. 2(a)  ·  PDF 第 5 页
+期刊版，旧藏  ·  旧藏原图图元提取
+https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/resolventbased-estimation-and-control-of-a-laminar-airfoil-wake/35280AB0E35213088248787DDA5D58BC
+
+Jung 等的 NACA 0012 求解网格。仅供引用和排版，数值证据要用自己的网格。
+保留原文定义，仅作参考。
+Leading-edge region and near-wall grid. Original image layer directly extracted from the PDF, with no overlays, no recolouring, no interpolation and no redrawing. The source concerns DNS at 6.5° incidence, Re = 5000 and Mach = 0.3. This is a published example and does not document a new simulation.
+
+论文与图源
+J. Jung, R. Bhagwat & A. Towne, J. Fluid Mech. 1016, A41 (2025), Fig. 2(a), doi:10.1017/jfm.2025.10423. Source image extracted and cropped from arXiv:2412.19386v1. © The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  8129f6acd03069aacb3e38ad7927c35ea343140fad13e2c464d926973f91fc36

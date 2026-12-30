@@ -1,0 +1,17 @@
+08G　风轮组合的四代协同进化
+论文原例　·　选区涉及位图，放大受原像素限制
+统一俯视角和排列方向，黑色叶片轮廓使成对风轮的代际变化清晰可见。
+每行只列该代适应度最高的一对风轮，原文注明风从南侧吹来。
+
+Richard J. Preen, Larry Bull
+Toward the Coevolution of Novel Vertical-Axis Wind Turbines
+IEEE Transactions on Evolutionary Computation (2015)
+https://doi.org/10.1109/TEVC.2014.2316199
+来源版本　作者稿 arXiv 1308.3136v2
+版本位置　PDF 第 9 页，图 16(a–d)
+https://arxiv.org/pdf/1308.3136#page=9
+许可记录　未核实
+
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

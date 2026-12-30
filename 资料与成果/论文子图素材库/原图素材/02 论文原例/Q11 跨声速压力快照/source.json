@@ -1,0 +1,44 @@
+{
+  "title": "Compact representation of transonic airfoil buffet flows with observable-augmented machine learning",
+  "authors": [
+    "Kai Fukami",
+    "Yuta Iwatani",
+    "Soju Maejima",
+    "Hiroyuki Asada",
+    "Soshi Kawai"
+  ],
+  "doi": "10.1017/jfm.2025.10741",
+  "url": "https://arxiv.org/pdf/2509.17306#page=4",
+  "journal": "Journal of Fluid Mechanics",
+  "version": "arXiv author manuscript",
+  "page": 4,
+  "fig": "2",
+  "rect": [
+    0.0,
+    0.0,
+    496.4285583496094,
+    213.57142639160156
+  ],
+  "rect_units": "PDF pt, relative to the figure in local library 279",
+  "figure_page_bounds": [
+    74.14285714285715,
+    75.57142857142857,
+    562.5714285714286,
+    281.14285714285717
+  ],
+  "figure_sha256": "b2cc82239359de11eb5f2024c62a7e15bdbb19b20194fd6941da7a84e5a19174",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "author_license": "https://arxiv.org/abs/2509.17306",
+  "license_scope": "author manuscript, confirm separately credited content before republication",
+  "publisher_cc_by_metadata": true,
+  "credit": "Kai Fukami et al., Compact representation of transonic airfoil buffet flows with observable-augmented machine learning. https://doi.org/10.1017/jfm.2025.10741. Excerpt from author manuscript (https://arxiv.org/pdf/2509.17306#page=4), Fig. 2, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+  "note": "两种马赫数下的压力和升力。原图中的点与相应快照同号。",
+  "display": "跨声速压力快照",
+  "source_id": 279,
+  "sha256": "64e8f34d30faa205d22d1ff10258b5c6f130c256bb6818406a854c796e02b195",
+  "asset": "pressure",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

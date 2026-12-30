@@ -1,0 +1,18 @@
+N-route-flap  ·  扑翼运动与强化学习策略更新
+仅参考 · 整图
+Journal of Fluid Mechanics  ·  2024  ·  Fig. 1  ·  PDF 第 3 页
+作者稿（arXiv 2305.12687v2）  ·  本轮检索原图
+https://arxiv.org/pdf/2305.12687
+
+左框用翼型姿态、测点和尾迹说明可观测量，右框分开预训练与在线更新，动作和回传信号分走上下两路。
+包含原文流场，策略网络旁的彩色折线较密，窄幅时公式难读。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Z.P. Wang, R.J. Lin, Z.Y. Zhao, X. Chen, P.M. Guo, N. Yang, Z.C. Wang, D.X. Fan. Learn to flap: foil non-parametric path planning via deep reinforcement learning. Journal of Fluid Mechanics (2024). https://doi.org/10.1017/jfm.2023.1096.
+该作者稿复用许可未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  fd1758e2ad5ae5921caf907b90e5d4ba7137f46fba2f2fededf6b93e9c8280e9

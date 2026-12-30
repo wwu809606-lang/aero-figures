@@ -1,0 +1,18 @@
+M-F1  ·  NACA 0012 翼段与多智能体射流控制
+仅参考 · 整图
+Journal of Fluid Mechanics  ·  2026  ·  Fig. 1  ·  PDF 第 8 页
+期刊版，代尔夫特理工大学馆藏含封面  ·  上轮补选原始裁页
+https://repository.tudelft.nl/file/File_355918d3-ce0c-4beb-9499-2d8f6c639d4b
+
+三维计算域中的相邻切面被单独展开。红线取回流场压力，绿色箭头落到射流位置，蓝线把气动力对应的奖励传回。
+展向为周期边界。原图有浅色区域和软件标志，示意射流控制，不能当作飞行器表面压力测量。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Ricard Montalà, Bernat Font, Pol Suárez, Jean Rabault, Oriol Lehmkuhl, Ricardo Vinuesa, Ivette Rodriguez. Flow separation control of an infinite wing section via multi-agent reinforcement learning. Journal of Fluid Mechanics (2026). https://doi.org/10.1017/jfm.2026.11837.
+CC BY-SA 4.0
+https://repository.tudelft.nl/file/File_355918d3-ce0c-4beb-9499-2d8f6c639d4b#page=2
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  201caa32840388d3393dc000217344c9a04976faef185aa1104b4bcdfa565ec3

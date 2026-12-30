@@ -1,0 +1,161 @@
+{
+  "06a": {
+    "seen": [
+      "5JXSS",
+      "77U5S",
+      "2AMTP",
+      "4BG4Q",
+      "N225K",
+      "729JK",
+      "KR5ZU",
+      "WC6T7",
+      "92UUM"
+    ],
+    "main": "77U5S",
+    "second": "4BG4Q",
+    "small": "77U5S",
+    "ink": [
+      "5JXSS",
+      "2AMTP",
+      "4BG4Q",
+      "729JK"
+    ],
+    "roles": [
+      "4BG4Q",
+      "77U5S",
+      "2AMTP",
+      "729JK"
+    ],
+    "why": "77U5S 用两侧各两点、中间三点的对称排列，缩小后仍能逐条看清前向箭头。4BG4Q 的空心圆轮廓重于连线，多一层仍能分清各层，但没有方向。",
+    "caution": "77U5S 有灰填充。729JK 中间层只连近邻，不能当作全连接示意。"
+  },
+  "06b": {
+    "seen": [
+      "9RPNG",
+      "2PSF7",
+      "3FZSK",
+      "EPZBE",
+      "AJPHG",
+      "727KX",
+      "Z2B6J",
+      "MKAEF",
+      "GPUSW",
+      "U54X7"
+    ],
+    "main": "EPZBE",
+    "second": "9RPNG",
+    "small": "9RPNG",
+    "ink": [],
+    "roles": [
+      "EPZBE",
+      "9RPNG",
+      "AJPHG",
+      "MKAEF",
+      "Z2B6J"
+    ],
+    "why": "EPZBE 让两端流场、逐级收缩的特征图和中央瓶颈相互对应，从瓶颈另引一支通向升力。9RPNG 仅用三条投影支路和一个合流点，缩小后仍可追踪 V 与 Q、K 的不同路径。",
+    "caution": "EPZBE 缩小时中央连线和斜排字挤在一起。9RPNG 未展开 Q 与 K 的运算。"
+  },
+  "07a": {
+    "seen": [
+      "9QEGU",
+      "BSMH5",
+      "93P4N",
+      "C4WEJ",
+      "RQBAD",
+      "GBH6E",
+      "PSBRG",
+      "AWFQH",
+      "PRDT2",
+      "NXA2R"
+    ],
+    "main": "NXA2R",
+    "second": "PRDT2",
+    "small": "93P4N",
+    "ink": [],
+    "roles": [
+      "NXA2R",
+      "93P4N",
+      "AWFQH",
+      "PRDT2",
+      "PRDT2"
+    ],
+    "why": "NXA2R 把实验设备放在左侧，文档和代码放在右侧，居中的深色规划器通过各自指令与工具双向连接。PRDT2 用小树的彩色节点追踪逐轮入选方案，93P4N 则只保留分工和调试分支，缩小时最易循线。",
+    "caution": "NXA2R 的左右箭头短且浅。PRDT2 标出了检查和评审的环节，未画出评审如何改变实验。"
+  },
+  "07b": {
+    "seen": [
+      "92FEM",
+      "JF2JD",
+      "MZBPF",
+      "HK6J5",
+      "8WZP2",
+      "3M2WJ",
+      "JDVAC",
+      "ZWTX7"
+    ],
+    "main": "HK6J5",
+    "second": "3M2WJ",
+    "small": "3M2WJ",
+    "ink": [
+      "3M2WJ"
+    ],
+    "roles": [
+      "HK6J5",
+      "JDVAC",
+      "MZBPF",
+      "3M2WJ"
+    ],
+    "why": "HK6J5 将世界模型推演画在内部，用绕到环境的外环交代实际行动，两条路径可独立追踪。3M2WJ 只把选中的行动路径画成红箭头，缩小后仍能从起点沿黑色网络找到目标。",
+    "caution": "3M2WJ 的奖励文字靠近几个节点，归属不够精确。JDVAC 的粗箭头盖过了设备上的细节。"
+  },
+  "07c": {
+    "seen": [
+      "9H5G5",
+      "BSN6B",
+      "G4K3V",
+      "F3RK7",
+      "F4WDB",
+      "P9ZC7",
+      "CH65V",
+      "GZGJ6",
+      "SAWT9",
+      "HDGHU",
+      "KHCU5",
+      "GWB5S",
+      "9HWMB",
+      "C4MEH",
+      "EAMET",
+      "3XWSH"
+    ],
+    "main": "SAWT9",
+    "second": "9HWMB",
+    "small": "CH65V",
+    "ink": [
+      "BSN6B",
+      "G4K3V",
+      "F3RK7",
+      "F4WDB",
+      "P9ZC7",
+      "CH65V",
+      "GZGJ6",
+      "SAWT9",
+      "HDGHU",
+      "KHCU5",
+      "9HWMB",
+      "C4MEH",
+      "EAMET",
+      "3XWSH"
+    ],
+    "roles": [
+      "G4K3V",
+      "EAMET",
+      null,
+      "CH65V",
+      "SAWT9",
+      "9HWMB"
+    ],
+    "why": "SAWT9 三页错开，露出每次运行的编号，较单页横线更能说明记录的来历。9HWMB 以笔尖和递短的正文表现撰稿动作，CH65V 仅凭分层轮廓就能在窄栏里认出数据库。",
+    "caution": "握手只能概括协作，看不出消息方向。工具箱和能力列表也未显示调用动作。"
+  }
+}

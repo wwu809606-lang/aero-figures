@@ -1,0 +1,18 @@
+R-D2  ·  自下而上的 4→4→4→1 全连接网络
+深色 · 署名可用
+Physical Review E  ·  2025  ·  Fig. 16(a)  ·  PDF 第 13 页
+期刊版，旧藏  ·  早期原页裁件
+https://journals.aps.org/pre/abstract/10.1103/PhysRevE.111.055302
+
+自下而上，四层为 4、4、4、1。只代表这个拓扑或明确标注的结构示意。
+保留原文定义，仅在语义吻合时署名使用。
+Publisher PDF, printed page 055302-13. Isolated the black-and-white fully connected feedforward network without dropout. Cropped out the panel label, panel (b) and caption. Original bottom-to-top layout and colors preserved. The schematic shows four nodes in each of the lower three layers and a single top node. No target-model dimensions should be inferred.
+
+论文与图源
+Cropped from Fig. 16(a) in Jack Griffiths, Steven A. Wrathmall and Simon A. Gardiner, “Solving physics-based initial value problems with unsupervised machine learning,” Physical Review E 111, 055302 (2025), https://doi.org/10.1103/PhysRevE.111.055302. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+原文署名与许可链接需保留，注明取自原图的哪部分及有无改动。只在对象和含义匹配时使用。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  eca184cfbd9be227eb79cf265f7b78491e1caa183100d693adc12d0bdbe5661a

@@ -1,0 +1,17 @@
+03G　固定翼实机翼面传感皮肤与姿态识别
+论文原例　·　选区涉及位图，放大受原像素限制
+俯视实机保留 10 cm 标尺，用圆形局部对应传感皮肤正反面，再向右接入通道、计算与姿态。
+iFlexSense 实机与通道布局。图内保留 10 cm 标尺，许可有非商业限制。
+
+Fan Zhang, Zhangyu Xu, Chao Hou, Lang Yin, Mengfei Yin, Mingyan Lian, Wei He, Shuchuan Li, Pengyu Cheng, YongAn Huang
+Flexible, super-resolution skin with in-sensor hyperdimensional computing for real-time pressure field perception
+Science Advances (2026)
+https://doi.org/10.1126/sciadv.aee4065
+来源版本　期刊版（PubMed Central 开放存档）
+版本位置　PDF 第 10 页，图 5(A)
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13262631.1/PMC13262631.1.pdf#page=10
+许可记录　CC BY-NC 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13262631.1/PMC13262631.1.pdf#page=1
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

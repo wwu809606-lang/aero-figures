@@ -1,0 +1,18 @@
+K-892  ·  稀疏观测到高维流场的降阶重构
+仅参考 · 整图
+Journal of Fluid Mechanics  ·  2020  ·  Fig. 1  ·  PDF 第 3 页
+arXiv 公开稿  ·  原有期刊图库整图
+https://arxiv.org/pdf/1912.10553
+
+传感器输入、低维状态和输出共线，解码器宽度表示展开。
+依照图注理解，作者的几何、模型和结果仅供原文对照。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Nirmal J. Nair, Andres Goza. Leveraging reduced-order models for state estimation using deep learning. Journal of Fluid Mechanics (2020). https://doi.org/10.1017/jfm.2020.409.
+本次未核实该版本的单图复用许可
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  6dcc435c1931f3e8d8a650e63a14491904711666c0406287852d5f9d628398c8

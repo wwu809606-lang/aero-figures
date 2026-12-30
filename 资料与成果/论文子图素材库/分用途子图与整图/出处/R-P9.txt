@@ -1,0 +1,18 @@
+R-P9  ·  运行日志
+深色 · 署名可用
+Nature  ·  2026  ·  Fig. 1a, write to log  ·  PDF 第 2 页
+期刊版，旧藏  ·  旧藏原图图元提取
+https://www.nature.com/articles/s41586-026-10265-5
+
+原图是书写标志，配短标签才能读作日志。
+保留原文定义，仅在语义吻合时署名使用。
+原图中的日志记录符号，不表示独立审核。
+
+论文与图源
+Lu et al. Nature 651, 914–919 (2026), Fig. 1a, write to log. https://doi.org/10.1038/s41586-026-10265-5. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped, retaining the original colours and proportions.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+原文署名与许可链接需保留，注明取自原图的哪部分及有无改动。只在对象和含义匹配时使用。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  9af1bc2dec04366f6462ea2b408e19e5ad2f88033a0268dfa19db1c2580d056b

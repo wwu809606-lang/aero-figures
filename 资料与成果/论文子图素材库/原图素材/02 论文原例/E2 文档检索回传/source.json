@@ -1,0 +1,37 @@
+{
+  "title": "Autonomous chemical research with large language models",
+  "authors": [
+    "Daniil A. Boiko",
+    "Robert MacKnight",
+    "Ben Kline",
+    "Gabe Gomes"
+  ],
+  "doi": "10.1038/s41586-023-06792-0",
+  "url": "https://www.nature.com/articles/s41586-023-06792-0",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": 4,
+  "fig": "Fig. 3a",
+  "rect": [
+    39,
+    46.5,
+    404,
+    145.5
+  ],
+  "credit": "Boiko et al. Nature 624, 570–578 (2023), Fig. 3a. https://doi.org/10.1038/s41586-023-06792-0. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from the published PDF, original colours and proportions retained.",
+  "note": "深绿色规划器发起查阅请求，将文档检索结果回传规划器。原文为 OT-2 API 文档检索示例，不能据此指代长期记忆或独立审核。适合完整方法图参考。",
+  "journal": "Nature 624, 570–578 (2023)",
+  "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10733136.1/PMC10733136.1.pdf",
+  "source_file": "article.pdf",
+  "source_sha256": "09cfaa1ccf4c951eebc347bab909e1e495d6701be38d3808c38016dff35dbd4e",
+  "page_on_paper": "573",
+  "license_page": 9,
+  "rect_units": "PDF points, top-left origin, [left, top, right, bottom], source page 1-based.",
+  "usage": "Attribution and indication of crop required. Identifies the cited work, not our own implementation.",
+  "modification": "Rectangular extraction from publisher PDF, no relabelling, resizing or recolouring.",
+  "sha256": "0f49eae49cdda77dc3dcfb8fe2989454aa33d3089c80161c2277f46cf4e577e6",
+  "asset": "agent-coscientist",
+  "category": "reference",
+  "changes": "Rectangular extraction from publisher PDF, no relabelling, resizing or recolouring.",
+  "tone": "as-published"
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Laminar post-stall wakes of tapered swept wings",
+  "authors": [
+    "Jean Hélder Marques Ribeiro",
+    "Jacob Neal",
+    "Anton Burtsev",
+    "Michael Amitay",
+    "Vassilios Theofilis",
+    "Kunihiko Taira"
+  ],
+  "doi": "10.1017/jfm.2023.890",
+  "url": "https://arxiv.org/pdf/2304.07587#page=4",
+  "journal": "Journal of Fluid Mechanics",
+  "version": "arXiv author manuscript",
+  "page": 4,
+  "fig": "1",
+  "rect": [
+    0.0,
+    0.0,
+    388.5714416503906,
+    411.0
+  ],
+  "rect_units": "PDF pt, relative to the figure in local library 249",
+  "figure_page_bounds": [
+    62.71428571428572,
+    57.714285714285715,
+    443.28571428571433,
+    460.7142857142857
+  ],
+  "figure_sha256": "bae5e77f5b5b36843dfdca9afcba9b3ebf2bbc046ef07fbf2f5aa6f060835943",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "author_license": "https://arxiv.org/abs/2304.07587",
+  "license_scope": "author manuscript, confirm separately credited content before republication",
+  "publisher_cc_by_metadata": false,
+  "credit": "Jean Hélder Marques Ribeiro et al., Laminar post-stall wakes of tapered swept wings. https://doi.org/10.1017/jfm.2023.890. Excerpt from author manuscript (https://arxiv.org/pdf/2304.07587#page=4), Fig. 1, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+  "note": "半翼的根梢、后掠位置和弦线基准。保留原稿参数定义。",
+  "display": "三维后掠翼参数",
+  "source_id": 249,
+  "sha256": "74d2819ed17fae5426009031117c8562e9d55b0883a66ec383d27a081db9b658",
+  "asset": "taper",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

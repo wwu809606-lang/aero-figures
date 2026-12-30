@@ -1,0 +1,18 @@
+R-D1  ·  带输入输出标签的深层前馈网络
+深色 · 署名可用
+Physical Review Letters  ·  2024  ·  Fig. 1(a)  ·  PDF 第 1 页
+期刊版，旧藏  ·  早期原页裁件
+https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.132.057301
+
+保留原文 input 和 output。两个输入、每个隐藏层五节点、一个输出。缩至 40 mm 时线头拥挤。
+保留原文定义，仅在语义吻合时署名使用。
+Publisher PDF, printed page 057301-1. The crop excludes the letter label, formulas above and below the network, and adjacent panel (b). Original graphical elements, input/output labels, arrows, aspect ratio and colors preserved. This is an example with two inputs, L hidden layers of five neurons each and one output, not a specification of a target model.
+
+论文与图源
+Cropped from Fig. 1(a) in L. Storm, H. Linander, J. Bec, K. Gustavsson and B. Mehlig, “Finite-Time Lyapunov Exponents of Deep Neural Networks,” Physical Review Letters 132, 057301 (2024), https://doi.org/10.1103/PhysRevLett.132.057301. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+原文署名与许可链接需保留，注明取自原图的哪部分及有无改动。只在对象和含义匹配时使用。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  0da23534347d8406b7a96845a60d4b24ea9e01cc3821ad78ce44c5384d17f7ab

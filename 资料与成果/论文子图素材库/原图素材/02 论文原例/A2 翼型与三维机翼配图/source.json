@@ -1,0 +1,46 @@
+{
+  "title": "The impact of finite span and wing-tip vortices on a turbulent NACA0012 wing",
+  "authors": [
+    "Siavash Toosi",
+    "Adam Peplinski",
+    "Philipp Schlatter",
+    "Ricardo Vinuesa"
+  ],
+  "doi": "10.1017/jfm.2024.667",
+  "url": "https://arxiv.org/pdf/2310.10857v4",
+  "journal": "Journal of Fluid Mechanics 997, A68 (2024)",
+  "published_url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/impact-of-finite-span-and-wingtip-vortices-on-a-turbulent-naca0012-wing/1290CE7D1970612D688E3A4D8CEDF7CE",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "https://arxiv.org/abs/2310.10857v4",
+    "https://doi.org/10.1017/jfm.2024.667"
+  ],
+  "page": 2,
+  "published_page": 3,
+  "fig": "1(b)",
+  "rect": [
+    66,
+    165,
+    514,
+    240
+  ],
+  "units": "pixels, embedded PDF image XObject 188, before the page rotation/placement, top-left origin",
+  "fig_rect_pt": [
+    63.42857142857143,
+    57.00000000000001,
+    429.7142857142857,
+    154.0
+  ],
+  "credit": "Airfoil outline extracted from Fig. 1(b), S. Toosi, A. Peplinski, P. Schlatter & R. Vinuesa, J. Fluid Mech. 997, A68 (2024), https://doi.org/10.1017/jfm.2024.667, author manuscript arXiv:2310.10857v4. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Original embedded image isolated, whitespace cropped.",
+  "note": "作者稿第 2 页，期刊版 A68-3。图 1(b) 的独立灰色轮廓底图。直接提取原生 560 × 420 像素图像对象，裁白边为 448 × 75，逐像素核对一致。未沿用页面对该图层的额外旋转。未重绘、描摹或改色。论文研究 NACA0012，图 1(b) 是有效迎角与诱导阻力示意，图注未指定轮廓坐标，不作为精确几何或特定项目几何。图 1(a) 释义提到 Houghton et al. (2013)，未见图 1(b) 第三方版权标注或例外。",
+  "source_file": "286-original.pdf",
+  "pdf": "airfoil.pdf",
+  "png": "airfoil.png",
+  "previous_record_sha256": "43028a51f07343a7ed0fc2058c13f76753c6c97c9fa499d9ccb7577220dd7d61",
+  "sha256": "7a6ce0939f9452a03675a37d7e51a5abcaafc8f710a7e83f2e4d86f1f2c5cd8e",
+  "asset": "airfoil-alt",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

@@ -1,0 +1,18 @@
+J-02H  ·  机翼面元与尾迹面
+仅参考
+AIAA Journal  ·  2020  ·  Fig. 1  ·  PDF 第 6 页
+作者同行评审稿，DTU 馆藏含封面，文内第 5 页  ·  上一轮原始裁页
+https://backend.orbit.dtu.dk/ws/files/214106627/main_.pdf#page=6
+
+粗黑线围出近端翼型，灰线划分面元，红色高亮一个面元和法向，蓝线接续尾迹。
+原图远端网格开放，只用于解释面元法，不表示完整自由翼尖。
+
+
+论文与图源
+Figure excerpt, Fig. 1, Cian Conlan-Smith, Néstor Ramos-García, Ole Sigmund, Casper Schousboe Andreasen. Aerodynamic Shape Optimization of Aircraft Wings Using Panel Methods. AIAA Journal (2020). https://doi.org/10.2514/1.j058979.
+DTU 馆藏说明供个人学习或研究，未确认另行复用许可
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  5d994cd3c315c7f0dde2bd781b519cca3692b39065789c0f54d020d0ea2f1551

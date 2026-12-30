@@ -1,0 +1,37 @@
+{
+  "title": "Autonomous chemical research with large language models",
+  "authors": [
+    "Daniil A. Boiko",
+    "Robert MacKnight",
+    "Ben Kline",
+    "Gabe Gomes"
+  ],
+  "doi": "10.1038/s41586-023-06792-0",
+  "url": "https://www.nature.com/articles/s41586-023-06792-0",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": 2,
+  "fig": "Fig. 1a",
+  "rect": [
+    45,
+    46.5,
+    557,
+    184.5
+  ],
+  "credit": "Boiko et al. Nature 624, 570–578 (2023), Fig. 1a. https://doi.org/10.1038/s41586-023-06792-0. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from the published PDF, original colours and proportions retained.",
+  "note": "原始架构参考。绿色规划器、蓝色语言模型模块、白色非语言模型模块，灰底为命令。底边短虚线在原图通往 1b 的实验类型。适合整宽观察。",
+  "journal": "Nature 624, 570–578 (2023)",
+  "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10733136.1/PMC10733136.1.pdf",
+  "source_file": "article.pdf",
+  "source_sha256": "09cfaa1ccf4c951eebc347bab909e1e495d6701be38d3808c38016dff35dbd4e",
+  "page_on_paper": "571",
+  "license_page": 9,
+  "rect_units": "PDF points, top-left origin, [left, top, right, bottom], source page 1-based.",
+  "usage": "Attribution and indication of crop required. Identifies the cited work, not our own implementation.",
+  "modification": "Rectangular extraction from publisher PDF, no relabelling, resizing or recolouring.",
+  "sha256": "18ecf60497a6c2513bf491ff89b9e821871e9f9d318e5fe0369d3fcc1f9087fc",
+  "asset": "agent-coscientistarchitecture",
+  "category": "reference",
+  "changes": "Rectangular extraction from publisher PDF, no relabelling, resizing or recolouring.",
+  "tone": "as-published"
+}

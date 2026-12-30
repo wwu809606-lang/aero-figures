@@ -1,0 +1,41 @@
+{
+  "title": "Augmenting large language models with chemistry tools",
+  "authors": [
+    "Andres M. Bran",
+    "Sam Cox",
+    "Oliver Schilter",
+    "Carlo Baldassari",
+    "Andrew D. White",
+    "Philippe Schwaller"
+  ],
+  "doi": "10.1038/s42256-024-00832-8",
+  "url": "https://www.nature.com/articles/s42256-024-00832-8",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": 2,
+  "fig": "Fig. 1a, toolbox",
+  "rect": [
+    307.8,
+    127.5,
+    324,
+    142.3
+  ],
+  "credit": "M. Bran et al. Nature Machine Intelligence 6, 525–535 (2024), Fig. 1a, toolbox. https://doi.org/10.1038/s42256-024-00832-8. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from the published PDF, original colours and proportions retained.",
+  "note": "工具箱。原图位于调用工具步骤。原始黑线位图，适合约 5 mm 宽的小标记。PNG 只提高排版采样密度，不增加原始细节。图注单独署名的 IBM 照片在此选区之外。",
+  "journal": "Nature Machine Intelligence 6, 525–535 (2024)",
+  "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11116106.1/PMC11116106.1.pdf",
+  "source_file": "article.pdf",
+  "source_sha256": "3b97df0a3d4fa1c73cd7ad97b60ea129388ece2b6b505aefa30a809b67946993",
+  "page_on_paper": "526",
+  "license_page": 11,
+  "rect_units": "PDF points, top-left origin, [left, top, right, bottom], source page 1-based.",
+  "usage": "Attribution and indication of crop required. Identifies the cited work, not our own implementation.",
+  "modification": "Rectangular extraction from publisher PDF, no relabelling, resizing or recolouring.",
+  "native": "The four original pictograms together form a 172 x 179 pixel raster image. A single pictogram is roughly 50–60 pixels wide at 300 dpi.",
+  "excluded": "The separately credited IBM Research photograph is outside the crop.",
+  "sha256": "c7f44098e35687f1255ef763866d7538714838236fbdac64f7102d267bf19103",
+  "asset": "objecttoolbox",
+  "category": "reference",
+  "changes": "Rectangular extraction from publisher PDF, no relabelling, resizing or recolouring.",
+  "tone": "as-published"
+}

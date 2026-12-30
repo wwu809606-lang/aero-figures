@@ -1,0 +1,19 @@
+{
+  "id": "A2-full",
+  "origin_sha256": "6bfeb2c135a11876c19a032c9dedd21cf894bbf14ba78bbfd3a46340f0364c62",
+  "extract_sha256": "41b16721c23c26a2c65a6ccaf98a41f686a63b3e1bee6fce94d66bf6cd95499e",
+  "page": 8,
+  "region": [
+    140,
+    67,
+    467,
+    360
+  ],
+  "render_size": [
+    1061,
+    950
+  ],
+  "mean_abs_255": 0.0,
+  "over_16": 0.0,
+  "image_count": 1
+}

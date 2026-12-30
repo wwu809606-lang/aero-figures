@@ -1,0 +1,4 @@
+Cropped from N. Tsushima, K. Saitoh, H. Arizono & K. Nakakita, Aerospace 8, 200 (2021), Fig. 4. https://doi.org/10.3390/aerospace8080200. © 2021 The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Exterior axes and software mark omitted.
+
+结构有限元的 NACA 0010 试验翼。不能据题名标成 0008，也不能当成 CFD 网格。
+

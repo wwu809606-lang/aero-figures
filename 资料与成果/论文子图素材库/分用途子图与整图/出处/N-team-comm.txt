@@ -1,0 +1,18 @@
+N-team-comm  ·  团队通信与单个机器人的内部决策
+仅参考 · 整图
+Nature Communications  ·  2026  ·  Fig. 3  ·  PDF 第 5 页
+期刊版，PMC 开放存档  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13376541.1/PMC13376541.1.pdf#page=5
+
+左侧蓝色双向箭头表示协商，红线表示招募，右侧放大一台机器人，收发箭头横跨两框，消息记录向下生成任务摘要。
+内部模块用浅色区分，消息记录中部分灰字较淡，缩小后机器人的细节难辨。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 3, Peiyan Li, Shuyuan Zhang, Wenju Yang, Yitong Hu, Yuhang Wang, Dunzheng Wang, Hang Li, Di Guo, Huaping Liu. Proactive collaboration via autonomous interaction. Nature Communications (2026). https://doi.org/10.1038/s41467-026-72797-8.
+CC BY-NC-ND 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13376541.1/PMC13376541.1.pdf#page=17
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  2273ff66703d6e0c24730b5ddf87869ecba7934b0ddf5302a4b434af2c83c3bf

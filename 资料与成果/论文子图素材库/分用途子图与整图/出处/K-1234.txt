@@ -1,0 +1,18 @@
+K-1234  ·  跨声速流动的视觉 Transformer
+仅参考 · 整图
+Physics of Fluids  ·  2023  ·  Fig. 7  ·  PDF 第 12 页
+arXiv 公开稿  ·  原有期刊图库整图
+https://arxiv.org/pdf/2303.03695
+
+用串行模块连接切块、注意力和流场输出，图中含原文数值场。
+依照图注理解，作者的几何、模型和结果仅供原文对照。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 7, Zhiwen Deng, Jing Wang, Hongsheng Liu, Hairun Xie, BoKai Li, Miao Zhang, Tingmeng Jia, Yi Zhang, Zidong Wang, Bin Dong. Prediction of transonic flow over supercritical airfoils using geometric-encoding and deep-learning strategies. Physics of Fluids (2023). https://doi.org/10.1063/5.0155383.
+本次未核实该版本的单图复用许可
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  db19f381240952e1eab4419ed0c6f77ac0aa1b48d668a90df6c88331a2412b53

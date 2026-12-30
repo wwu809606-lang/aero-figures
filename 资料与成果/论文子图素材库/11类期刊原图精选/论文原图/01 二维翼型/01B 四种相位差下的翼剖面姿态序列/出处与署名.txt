@@ -1,0 +1,17 @@
+01B　四种相位差下的翼剖面姿态序列
+论文原例　·　选区未检出位图
+细点线串起不同时间的黑色剖面，各行沿同一路径排列，姿态差异可直接对照。
+水翼向右运动，四行相位差依次为 0°、90°、180°、270°，各帧并非多个水翼。
+
+Tyler Van Buren, Daniel Floryan, Alexander J. Smits
+Scaling and Performance of Simultaneously Heaving and Pitching Foils
+AIAA Journal (2019)
+https://doi.org/10.2514/1.j056635
+来源版本　作者稿 arXiv 1801.07625v1
+版本位置　PDF 第 8 页，图 4
+https://arxiv.org/pdf/1801.07625#page=8
+许可记录　作者稿插图再利用许可未核实
+
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

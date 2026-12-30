@@ -1,0 +1,95 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>科研原图馆 · 气动、学习与科研智能体</title>
+<style>
+:root{--fg:#111a27;--blue:#103e76;--rule:#222d3f;--jade:#00603d;--red:#872c20;--muted:#3a4655}
+*{box-sizing:border-box}body{margin:0;color:var(--fg);background:white;font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+a,button,select,input{font:inherit;color:var(--blue)}a{text-underline-offset:4px;text-decoration-thickness:1px}a:hover,button:hover{color:var(--red)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button,input,select{background:white;padding:7px 11px;border:1px solid var(--rule);border-radius:0}
+button,select{cursor:pointer}h1,h2,h3,p{margin:0}h1,h2{font-family:"Songti SC","Noto Serif SC",STSong,serif;letter-spacing:-.015em;line-height:1.25}
+header,main,footer,.inner{max-width:1420px;margin:0 auto;padding:0 clamp(16px,4.1vw,72px)}
+header{padding-top:32px;padding-bottom:22px}.topline{font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;border-top:4px solid var(--fg);padding:13px 0 20px}
+.topline span{font-weight:720;letter-spacing:.08em}.row{display:flex;align-items:center;flex-wrap:wrap;gap:7px 17px}
+h1{font-size:clamp(29px,4.6vw,51px);margin-bottom:14px}.lede{font-size:16px;color:var(--muted);max-width:950px}
+nav{border-block:1px solid var(--rule);background:white;position:sticky;top:0;z-index:4}
+nav .row{flex-wrap:nowrap;overflow:auto;gap:24px;scrollbar-width:thin}
+nav button,.plain{font-weight:660;white-space:nowrap;padding:11px 0 8px;border:none;border-bottom:4px solid transparent}
+nav button[aria-current=true]{color:var(--fg);border-color:var(--fg)}
+.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:20px 0 18px}input{min-width:0;flex:1;max-width:550px;color:var(--fg)}select{max-width:100%;text-overflow:ellipsis}#num{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+#info{margin-bottom:20px;max-width:1040px;color:var(--muted)}.section{border-top:2px solid var(--fg);padding-top:20px;margin-bottom:48px;scroll-margin-top:72px}
+.group{display:flex;align-items:center;gap:14px;margin-bottom:12px}.id{color:var(--blue);font:600 16px/1.4 ui-monospace,monospace;letter-spacing:.025em}h2{font-size:clamp(23px,2.4vw,31px)}
+.memo{max-width:1000px;font-size:16px;line-height:1.7;color:var(--muted);margin-bottom:17px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:27px 4.4%}.grid.single{grid-template-columns:minmax(0,1fr)}.grid.dense{grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 2.8%}
+article{min-width:0;overflow-wrap:anywhere;display:flex;flex-direction:column;border-top:1px solid var(--rule);padding-top:12px}
+article .id{font-size:13px}.flag{font-size:13px;display:flex;justify-content:space-between;align-items:baseline;gap:6px;flex-wrap:wrap}.yes{color:var(--jade);font-weight:650}.no{color:#723224}
+h3{font-weight:640;font-size:18px;line-height:1.45;margin:7px 0 12px}
+.pic{border:0;display:flex;justify-content:center;align-items:center;width:100%;height:clamp(220px,24vw,340px);padding:10px 2px 12px;cursor:zoom-in;margin-bottom:8px}
+.dense .pic{height:clamp(190px,17vw,268px)}
+.pic img{display:block;height:100%;width:100%;object-fit:contain}.pic:focus,.pic:hover{outline:1px solid var(--blue)}
+.cite{font-size:14px;font-weight:570;line-height:1.5;color:var(--blue)}.ver,.caption,.limits{font-size:14px;line-height:1.65;margin-top:6px}
+.ver{font-size:13px;color:var(--muted)}.limits{color:var(--red)}article .row{font-size:14px;gap:6px 16px;margin-top:auto;padding-top:13px}
+details{margin-top:14px}summary{cursor:pointer;font-weight:620;color:var(--blue)}.audit{margin-top:17px;font-size:14px}.audit p{margin-top:9px}article details{font-size:13px}.audit summary{font-size:14px}
+dialog{border:2px solid var(--fg);background:white;width:min(1480px,96vw);max-width:96vw;max-height:94vh;display:none;overflow:hidden;padding:18px 22px;line-height:1.5}
+dialog[open]{display:flex;flex-direction:column;gap:14px}dialog::backdrop{background:#08131ee0}dialog .row{font-size:14px}dialog strong{flex:1;min-width:160px}
+#view{overflow:auto;display:block;text-align:center}#view img{display:block;object-fit:contain;width:100%;height:min(69vh,1000px)}
+#view.zoom img{width:max(1650px,125%);height:auto;max-height:none}
+#cap{font-size:14px;overflow:auto;max-height:16vh}.purpose{border-top:1px solid var(--fg);padding:17px 0}.purpose:first-child{border-top:2px solid var(--fg)}.purpose .row{margin:8px 0}.purpose h3{margin:0 0 6px}.purpose p{font-size:14px}.item{padding:12px 0;border-top:1px solid var(--rule);font-size:14px;overflow-wrap:anywhere}.item b{font-size:16px}
+footer{padding-top:35px;padding-bottom:60px;font-size:14px}footer div{padding-top:20px;border-top:1px solid var(--fg)}#more{margin-top:23px}
+@media(max-width:880px){.grid.dense{grid-template-columns:repeat(2,minmax(0,1fr))}.row{gap:7px 12px}.pic{height:235px}.topline{padding-bottom:10px}nav .row{gap:19px}}
+@media(max-width:630px){.grid,.grid.dense{grid-template-columns:minmax(0,1fr);gap:26px}header{padding-top:17px}.pic,.dense .pic{height:218px}.lede,.memo,#info{font-size:14px}dialog{padding:12px}#view img{height:auto;max-height:57vh}#filter{width:100%}#q{flex-basis:68%}.section{margin-bottom:34px}.row{font-size:14px}h3{font-size:17px}.controls{gap:9px}}
+</style></head><body>
+<header><div class="topline"><span>科研原图馆　/　气动与智能科研</span><div class="row"><a href="入选原图.pdf">62 页原图选读</a><a href="选材记录/分用途选择.csv">用途表</a><a href="选材记录/查阅说明.md">筛选说明</a></div></div>
+<h1>从翼型到科研智能体</h1>
+<p class="lede">161 篇论文，167 件子图或对象，43 张整图。点击原图可放大。图号与页码按所列版本，下载 PDF 可保留原有矢量内容。浅色原例保留原貌，另列深色署名件。</p></header>
+<nav><div class="inner"><div id="tabs" class="row"></div></div></nav>
+<main><div class="controls"><select id="filter" aria-label="筛选题材"></select><input id="q" type="search" placeholder="搜索扭转、测点、MLP、论文题名或 DOI" aria-label="搜索"><button id="reset">重置</button><span id="num" aria-live="polite"></span></div>
+<p id="info"></p><div id="list"></div><button id="more" hidden>再看 30 条</button></main>
+<footer><div class="row"><a href="选材记录/新旧合并索引.csv">新旧合并索引</a><a href="选材记录/送审清单.csv">全部出处</a><a href="选材记录/评选结果.json">评选与原始意见</a><a href="选材记录/盲审/原票/">原票</a><a href="选材记录/原图核对.json">原页核对记录</a><a href="选材记录/选读页码.csv">选读页码</a><a href="#">回到顶部</a></div></footer>
+<dialog id="light"><div class="row"><strong id="ltitle"></strong><a id="lpdf" target="_blank" rel="noopener">原 PDF</a><button id="zoom">放大</button><button id="close">关闭</button></div><div id="view"><img id="lpic" alt=""></div><p id="cap"></p></dialog>
+<script src="选材记录/本地索引.js"></script>
+<script>
+const by=s=>document.getElementById(s),el=by('list'),esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const {rows:db,data,focus,direct,purpose,hist,pg}=LIB;
+const modes={focus:'专项复核',panels:'11 类子图',layouts:'6 类整图',uses:'按用途找',ready:'可署名使用',fresh:'本轮采集',all:'全部送审',index:'合并索引'};
+const info={focus:'增加物理含义后，另请 3 位评委复核 7 项用途。先看三维机翼、网络和科研智能体分别能说明什么。图下可展开看实际分歧。',panels:'11 类拆成 15 个可比较的组。各组 3 位评委先看小图再看大图。首票分散时并列展示。大图与缩图选中同一件时，右侧另列备选。',layouts:'保留所有分图、原色和连接。注意步骤分框、跨模块交接、反馈回路、定位线、场量对照和网络输入输出。涉及论文数据的图只供参考。',uses:'共 92 个用途。点击编号看原图。留空的用途保留了原因和相邻参考。三位评委独立选择，遇到物理定义不符时另注专项复核结论。',ready:'19 件均有 CC BY 4.0 记录，三人一致认定符合深色要求。取用前确认物理含义、尺寸和网络拓扑，保留作者、来源、许可与提取说明。',fresh:'共 57 处本轮原图，含从已存论文重新取出的整图和局部。其中 41 篇论文在此前两个来源集合里均未收录。',all:'在 210 件中查找。每件均有署名与版本记录。选用时优先核对原文图注，数字和原论文流场不能用于声称本项目的结果。',index:'1189 条来源记录，按 DOI 合并为 382 篇论文。保留同一论文的不同局部及跨库记录。只对 210 件做了本轮双尺寸复核。旧文件链接依赖本机目录。'};
+const match=(a,b)=>!b||String(a).toLowerCase().includes(b),u=a=>Array.from(new Set(a)),br=k=>db[k],gname=g=>data.find(z=>z.group===g)?.title||g,keywords=k=>[k,br(k).subject,br(k).title,br(k).feature,br(k).limit,br(k).journal,br(k).authors,br(k).doi,br(k).fig,gname(br(k).group),br(k).version].join(' ');
+const card=(k,label='')=>{const r=br(k);return `<article><div class="flag"><span class="id">${esc(label||k)}</span><span class="${r.ready?'yes':'no'}">${esc(r.tag)}</span></div><h3>${esc(r.subject)}</h3><button class="pic" data-k="${k}" aria-label="放大原图 ${esc(r.subject)}"><img loading="lazy" src="预览/${k}.png" alt="${esc(r.subject)}"></button><p class="cite">${esc(r.authors)} · ${esc(r.journal)} · ${esc(r.year)} · Fig. ${esc(r.fig)}</p><p class="ver">${esc(r.version)}　PDF 第 ${r.page} 页　${r.fresh?'新论文来源':esc(r.method)}　${label?k:''}</p><p class="caption">${esc(r.feature)}</p><p class="limits">${esc(r.limit)}</p><details><summary>题名与使用条件</summary><p>${esc(r.title)}</p><p>${esc(r.license)}　${r.license_url?'<a target="_blank" rel="noopener" href="'+esc(r.license_url)+'">查许可</a>':''}　深色判断 ${r.darkCount}/3</p><p>${esc(r.method)} · ${r.rasters.length?'PDF 页面含位图，放大不增加原生细节':'页面未检出栅格图像'}</p></details><div class="row"><a target="_blank" href="原图/${k}.pdf">图 PDF</a><a target="_blank" href="原图/${k}.png">PNG</a><a target="_blank" href="出处/${k}.txt">署名</a><a target="_blank" rel="noopener" href="${esc(r.publication)}">论文</a><a target="_blank" rel="noopener" href="${esc(r.source)}">取图版本</a>${pg[k]?'<a target="_blank" href="入选原图.pdf#page='+pg[k]+'">选读 p.'+pg[k]+'</a>':''}${k==='M-A2'?'<a href="原图/M-A2-full.pdf">共用图例</a>':''}</div></article>`};
+let tab='focus',cap=30;
+function openImage(k){let z=br(k);by('ltitle').textContent=z.subject;by('lpic').src='原图/'+k+'.png';by('lpic').alt=z.subject;by('view').className='';by('zoom').textContent='放大';by('lpdf').href=z.pdf;by('cap').textContent=z.authors+' · '+z.journal+' · '+z.year+' · Fig. '+z.fig+'　'+z.tag+'。'+z.limit;by('light').showModal()}
+const btn=(k,l='')=>`<button data-k="${k}">${esc(l)}${esc(br(k).subject)}　${k}</button>`;
+function compare(z){
+ const seen=new Set(),cards=[];const take=(ls,l)=>{for(let k of ls){if(seen.has(k))continue;seen.add(k);cards.push(card(k,l))}};
+ take(z.main,z.main.length>1?'大图首票并列':z.mini?.includes(z.main[0])&&z.mini.length===1?'大图与缩图首选':z.mini?'大图首选':'专项首选');
+ if(z.mini)take(z.mini,z.mini.length>1?'缩图首票并列':'缩图首选');
+ if(cards.length<2)take(z.back,z.back.length>1?'备选并列':'备选');
+ const report=z.readers.map(a=>`<p><b>${a.job}　首选 ${a.main||a.first}　备选 ${a.second||a.backup}${a.small?'　缩图 '+a.small:''}</b><br>${esc(a.why||a.because)} ${esc(a.caution)}</p>`).join('');
+ return `<section class="section"><div class="group"><span class="id">${z.group}</span><h2>${esc(z.title)}</h2></div><p class="memo">${esc(z.memo)}</p><div class="grid ${cards.length===1?'single':''}">${cards.join('')}</div><details class="audit"><summary>3 份意见与 ${z.pool.length} 件候选</summary>${report}<div class="row" style="margin-top:15px">${z.pool.map(k=>btn(k)).join('')}</div></details></section>`
+}
+function role(z){return `<div class="purpose"><h3><span class="id">${z.group}</span>　${esc(z.role)}</h3><div class="row">${z.primary.length?z.primary.map(k=>btn(k,'首选 · ')).join(''):'<b class="no">首选空缺</b>'}${z.alternate.map(k=>btn(k,'另看 · ')).join('')}</div><p>${esc(z.memo)}</p><p class="ver">首轮提名　${Object.entries(z.tally).map(([k,v])=>k+' × '+v).join('　')}</p></div>`}
+function old(x){let link=x[10]?btn(x[10]):`<a target="_blank" href="${esc(x[12])}">本机 PDF</a>`;return `<div class="item"><b>${esc(x[0])}　${esc(x[7])}</b><p>${esc(x[1])}</p><div class="row"><a target="_blank" rel="noopener" href="https://doi.org/${esc(x[6])}">${esc(x[2])} · ${x[3]} · Fig. ${esc(x[4])}</a><span>${esc(x[11])}</span>${link}</div></div>`}
+function display(){
+ const q=by('q').value.trim().toLowerCase(),f=by('filter').value,accept=g=>!f||f===g;
+ let a=[],out='';
+ if(['focus','panels','layouts'].includes(tab)){
+  a=(tab==='focus'?focus:data.filter(x=>x.group.startsWith('L')===(tab==='layouts'))).filter(x=>accept(x.group)&&match([x.title,x.memo,x.group,...x.pool.map(keywords)].join(' '),q));out=a.map(compare).join('');
+ }else if(tab==='uses'){
+  a=purpose.filter(x=>accept(x.group)&&match([x.role,gname(x.group),x.memo,...x.primary.map(keywords),...x.alternate.map(keywords)].join(' '),q));out=a.map(role).join('');
+ }else if(tab==='index'){
+  a=hist.filter(x=>(!f||f===x[0].split('-')[0])&&match(x.join(' '),q));out=a.slice(0,cap).map(old).join('')
+ }else{
+  a=(tab==='ready'?direct:Object.keys(db)).filter(k=>accept(br(k).group)&&(tab!=='fresh'||k.startsWith('N-'))&&match(keywords(k),q));out='<div class="grid dense">'+a.map(k=>card(k)).join('')+'</div>'
+ }
+ by('more').hidden=!(tab==='index'&&a.length>cap);by('num').textContent=a.length+(['focus','panels','layouts'].includes(tab)?' 组':(tab==='index'||tab==='uses')?' 项':' 件');by('info').textContent=info[tab];el.innerHTML=out||'<p>当前范围没有匹配项。可切换到全部送审或合并索引查找。</p>';
+}
+function start(t,reset=false){
+ tab=t;cap=30;by('q').value='';let a=tab==='index'?[['K','原有期刊图库'],['R','早期原件'],['J','11 类精选'],['M','方法补选'],['N','本轮采集']]:tab==='focus'?focus.map(x=>[x.group,x.title]):data.filter(x=>tab==='panels'?!x.group.startsWith('L'):tab==='layouts'?x.group.startsWith('L'):tab==='ready'?direct.some(k=>br(k).group===x.group):tab==='fresh'?Object.keys(db).some(k=>k.startsWith('N-')&&br(k).group===x.group):true).map(x=>[x.group,x.title]);
+ by('filter').innerHTML='<option value="">全部题材</option>'+a.map(([g,t])=>'<option value="'+g+'">'+esc(g+'　'+t)+'</option>').join('');
+ document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-current',b.dataset.t===t));display();if(reset)window.scrollTo(0,0)
+}
+by('tabs').innerHTML=Object.entries(modes).map(([k,v])=>'<button data-t="'+k+'">'+v+'</button>').join('');
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.k)openImage(b.dataset.k);if(b.dataset.t){location.hash=b.dataset.t;start(b.dataset.t,true);b.scrollIntoView({block:'nearest',inline:'nearest'})}});
+by('close').onclick=()=>by('light').close();by('zoom').onclick=()=>by('zoom').textContent=by('view').classList.toggle('zoom')?'适应窗口':'放大';
+by('reset').onclick=()=>start(tab,true);by('more').onclick=()=>{cap+=30;display()};by('filter').onchange=by('q').oninput=()=>{cap=30;display()};
+window.onhashchange=()=>{let t=location.hash.slice(1);if(t&&Object.hasOwn(modes,t)&&tab!==t)start(t,true)};
+start(Object.hasOwn(modes,location.hash.slice(1))?location.hash.slice(1):'focus')
+</script></body></html>

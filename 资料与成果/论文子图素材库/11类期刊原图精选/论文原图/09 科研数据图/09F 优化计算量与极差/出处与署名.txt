@@ -1,0 +1,17 @@
+09F　优化计算量与极差
+论文原例　·　选区未检出位图
+黑红曲线下方直接标注相对比例。误差棒位于对应样本点，和百分比文字错开。
+误差棒为十次试验的最小值至最大值。红字表示两组均值之比。
+
+Sejin Kim, Innyoung Kim, Donghyun You
+Multi-condition multi-objective optimization using deep reinforcement learning
+Journal of Computational Physics (2022)
+https://doi.org/10.1016/j.jcp.2022.111263
+来源版本　作者稿 arXiv 2110.05945
+版本位置　PDF 第 42 页，图 5
+https://arxiv.org/pdf/2110.05945#page=42
+许可记录　该版本复用许可未核实
+
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

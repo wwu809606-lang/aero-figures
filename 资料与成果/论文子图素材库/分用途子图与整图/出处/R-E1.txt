@@ -1,0 +1,18 @@
+R-E1  ·  推理与工具闭环
+仅参考
+Nature Machine Intelligence  ·  2024  ·  Fig. 1a, central tool-use loop  ·  PDF 第 2 页
+期刊版，旧藏  ·  早期原页裁件
+https://www.nature.com/articles/s42256-024-00832-8
+
+首选小幅图。原图显示 ChemCrow 的推理、工具选择、执行和观察四步循环。侧面箭头通向原图的输入和输出，未包含另受 CC BY-ND 2.0 约束的 IBM 照片。可引用为工具调用循环的既有例子，不表示独立审核或记忆。原宽 59.3 mm；若需保留约 6 pt 文字，建议印刷宽度约 55 mm 及以上。
+只参考该文的工作分工。实际工具、权限和反馈关系需与自己的方法吻合。
+
+
+论文与图源
+M. Bran et al. Nature Machine Intelligence 6, 525–535 (2024), Fig. 1a, central tool-use loop. https://doi.org/10.1038/s42256-024-00832-8. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from the published PDF, original colours and proportions retained.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  d0db51c1b2e6b57be1802e8a60462aba69e15ff405356d31c094fd965beaa254

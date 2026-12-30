@@ -1,0 +1,18 @@
+K-89  ·  螺旋桨多保真设计路线
+仅参考 · 整图
+Aerospace Science and Technology  ·  2023  ·  Fig. 1  ·  PDF 第 3 页
+机构库文件  ·  原有期刊图库整图
+https://eprints.gla.ac.uk/291709/1/291709.pdf#page=3
+
+把低保真设计和高保真核验分别放进虚框。
+依照图注理解，作者的几何、模型和结果仅供原文对照。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Tao Zhang, George N. Barakos, Furqan, Malcolm Foster. Multi-fidelity aerodynamic design and analysis of propellers for a heavy-lift eVTOL. Aerospace Science and Technology (2023). https://doi.org/10.1016/j.ast.2023.108185.
+本次未核实该版本的单图复用许可
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  ec0468c645afa9d21172fcc4752f63d449c284b2445ef587dd38f6d60db994e7

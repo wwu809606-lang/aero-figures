@@ -1,0 +1,18 @@
+K-1185  ·  由翼型和来流条件预测流场的 U-Net
+仅参考 · 整图
+AIAA Journal  ·  2020  ·  Fig. 1  ·  PDF 第 3 页
+arXiv 公开稿  ·  原有期刊图库整图
+https://arxiv.org/pdf/1810.08217
+
+三路输入与三路输出两端相对，跳连跨过瓶颈。图中含原文流场。
+依照图注理解，作者的几何、模型和结果仅供原文对照。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Nils Thuerey, Konstantin Weißenow, Lukas Prantl, Xiangyu Hu. Deep Learning Methods for Reynolds-Averaged Navier–Stokes Simulations of Airfoil Flows. AIAA Journal (2020). https://doi.org/10.2514/1.j058291.
+本次未核实该版本的单图复用许可
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  f7a4d68aa1ff926b0b4919beb41c58f524024c54bba7d674297839359366b0e9

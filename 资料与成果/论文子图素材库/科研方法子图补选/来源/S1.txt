@@ -1,0 +1,14 @@
+S1　生成候选程序、评价并回用于下一轮提示
+三条黑箭头分出候选程序，只有通过评价的一支沿弧线入库，虚线把库内程序送回提示。
+图中程序是示意符号，模型负责生成，外部程序负责评价。图上没有独立的规划智能体。
+
+Bernardino Romera-Paredes, Mohammadamin Barekatain, Alexander Novikov, Matej Balog, M. Pawan Kumar, Emilien Dupont, Francisco J. R. Ruiz, Jordan S. Ellenberg, Pengming Wang, Omar Fawzi, Pushmeet Kohli, Alhussein Fawzi
+Mathematical discoveries from program search with large language models
+Nature (2024)　https://doi.org/10.1038/s41586-023-06924-6
+期刊版，PMC 开放存档。2023 年在线发表，2024 年卷期　PDF 第 2 页　图 1 整图，不含图注
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10794145.1/PMC10794145.1.pdf#page=2
+原文标记　CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10794145.1/PMC10794145.1.pdf#page=8
+只裁取图或连续局部，保留原色、图中文字与纵横比。论文标志、第三方素材和数据均按原文语境查阅。
+
+Bernardino Romera-Paredes, Mohammadamin Barekatain, Alexander Novikov, Matej Balog, M. Pawan Kumar, Emilien Dupont, Francisco J. R. Ruiz, Jordan S. Ellenberg, Pengming Wang, Omar Fawzi, Pushmeet Kohli, Alhussein Fawzi. “Mathematical discoveries from program search with large language models.” Nature (2024). https://doi.org/10.1038/s41586-023-06924-6. Fig. 1, cropped from the source PDF. Original colours and proportions retained. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

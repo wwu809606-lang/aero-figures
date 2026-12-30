@@ -1,0 +1,18 @@
+R-B4  ·  展向周期后掠翼段的计算截面
+仅参考
+Journal of Fluid Mechanics  ·  2021  ·  Fig. 1  ·  PDF 第 6 页
+作者稿 HAL-03131222v1  ·  旧藏原图图元提取
+https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/abs/link-between-subsonic-stall-and-transonic-buffet-on-swept-and-unswept-wings-from-global-stability-analysis-to-nonlinear-dynamics/D17E65C4E2F1EDBB8C50FC00B21BFAD9
+
+展向周期翼段。端面是计算截面，未核到开放转载许可。仅对照原文。
+两个截面都不是实际自由翼尖。原文为周期计算翼段，不能借作整片有限翼。
+Spanwise-periodic swept wing segment, not a physical wing root. Seven original black vector paths, including the construction section and dashed underside, extracted directly from the author PDF by selecting the original drawing commands. All path coordinates, dash arrays, line widths and colours were checked against the original. No re-tracing or drawing.
+
+论文与图源
+For visual reference only. Extract from F. Plante, J. Dandois, S. Beneddine, É. Laurendeau & D. Sipp, J. Fluid Mech. 908, A16 (2021), Fig. 1, HAL-03131222v1, PDF page 6. https://doi.org/10.1017/jfm.2020.848. © 2020 The Authors. Annotations omitted. Reuse permission has not been established.
+© The Author(s) 2020, published by Cambridge University Press. No CC BY licence identified. Reference only pending permission.
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  68ffc39b377c796888f899b12a1fc81934d8137d2dcc913e173bcd9071d2da43

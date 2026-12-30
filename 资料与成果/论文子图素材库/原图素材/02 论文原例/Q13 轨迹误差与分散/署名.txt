@@ -1,0 +1,4 @@
+Kong Yao Chee et al., KNODE-MPC: A Knowledge-Based Data-Driven Predictive Control Framework for Aerial Robots. https://doi.org/10.1109/lra.2022.3144787. Excerpt from author manuscript (https://arxiv.org/pdf/2109.04821#page=7), Fig. 6, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.
+
+保留论文统计定义，区别单次试验、中心值和离散。
+

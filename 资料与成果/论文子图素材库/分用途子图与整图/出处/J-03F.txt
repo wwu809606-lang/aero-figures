@@ -1,0 +1,18 @@
+J-03F  ·  民航客机侧视矢量符号
+深色 · 署名可用
+Nature Communications  ·  2023  ·  Fig. 1(a)（客机侧视符号）  ·  PDF 第 2 页
+期刊版（PubMed Central 开放存档）  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10326079.1/PMC10326079.1.pdf#page=2
+
+连续深色轮廓、舷窗节奏与翼下短舱让机头机尾在小图中仍容易辨认。
+适合流程中的飞行或运输节点。高度简化，不能用于机翼几何或测点定位。
+
+
+论文与图源
+Figure excerpt, Fig. 1(a), aircraft icon, Romain Sacchi, Viola Becattini, Paolo Gabrielli, Brian Cox, Alois Dirnaichner, Christian Bauer, Marco Mazzotti. How to make climate-neutral aviation fly. Nature Communications (2023). https://doi.org/10.1038/s41467-023-39749-y. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10326079.1/PMC10326079.1.pdf#page=17
+
+原文署名与许可链接需保留，注明取自原图的哪部分及有无改动。只在对象和含义匹配时使用。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  1190028861fc171448e62c15d0e2f057a623db79f145fca8ff892c6ee3288ccb

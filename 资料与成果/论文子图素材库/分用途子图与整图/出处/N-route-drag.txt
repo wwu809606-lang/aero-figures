@@ -1,0 +1,18 @@
+N-route-drag  ·  方柱尾面测压与双射流控制
+仅参考 · 整图
+Journal of Fluid Mechanics  ·  2024  ·  Fig. 1  ·  PDF 第 6 页
+作者稿（arXiv 2307.12650v2）  ·  本轮检索原图
+https://arxiv.org/pdf/2307.12650
+
+上方动作线落到射流，底部观测线从方柱背面返回，奖励单走中间短线，三条路径没有交叉。
+灰底蓝框较重，红点只示意原论文的部分测点，不能用点数推断传感器总数。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Chengwei Xia, Junjie Zhang, Eric C. Kerrigan, Georgios Rigas. Active flow control for bluff body drag reduction using reinforcement learning with partial measurements. Journal of Fluid Mechanics (2024). https://doi.org/10.1017/jfm.2024.69.
+该作者稿复用许可未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  77154ce6727b91aae58f9e17067ce9a938435a8a3c7825b1aeeefbbe942c5f37

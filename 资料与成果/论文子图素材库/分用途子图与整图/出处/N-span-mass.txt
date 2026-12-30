@@ -1,0 +1,18 @@
+N-span-mass  ·  矩形半翼的翼盒厚度与三处尾缘配重
+仅参考
+AIAA Journal  ·  2023  ·  Fig. 3  ·  PDF 第 19 页
+作者稿，密歇根大学 MDO Lab 提供，图号与页码按此稿  ·  本轮检索原图
+https://www.umich.edu/~mdolaboratory/pdf/Jonsson2023a.pdf#page=19
+
+深色翼盒沿翼展分区，三颗红点分别落在尾缘三个位置，斜视图将弦长、翼展和质量标注分置于三条边外。
+原文预优化后的无扭转 NACA 0012 基准模型。颜色代表厚度，浅灰翼面、小字和色标需要较大版面。
+
+
+论文与图源
+Figure excerpt, Fig. 3, Eirikur Jonsson, Cristina Riso, Bernardo Bahia Monteiro, Alasdair C. Gray, Joaquim R. R. A. Martins, Carlos E. S. Cesnik. High-Fidelity Gradient-Based Wing Structural Optimization Including Geometrically Nonlinear Flutter Constraint. AIAA Journal (2023). https://doi.org/10.2514/1.j061575.
+该版本复用许可未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  ea155390d42c66ce1b286e4730b570650b59c445705f3115c6273ca1404e5ca3

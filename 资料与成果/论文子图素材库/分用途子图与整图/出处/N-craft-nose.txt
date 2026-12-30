@@ -1,0 +1,18 @@
+N-craft-nose  ·  五孔探针的孔位与三组差压
+仅参考 · 深色未获全票
+Atmospheric Measurement Techniques  ·  2018  ·  Fig. 1(a)  ·  PDF 第 3 页
+期刊版  ·  本轮检索原图
+https://amt.copernicus.org/articles/11/2583/2018/amt-11-2583-2018.pdf#page=3
+
+斜视角同时露出端面五孔和侧壁静压孔。绿、红、蓝把孔号分别配到对应差压式，缩小后仍能辨别孔位。
+原图为带灰阶明暗的位图，保留分图字母。第 6 号是侧壁静压孔，编号及配对沿用原文。
+
+
+论文与图源
+Figure excerpt, Fig. 1(a), Radiance Calmer, Gregory C. Roberts, Jana Preissler, Kevin J. Sanchez, Solène Derrien, Colin O'Dowd. Vertical wind velocity measurements using a five-hole probe with remotely piloted aircraft to study aerosol–cloud interactions. Atmospheric Measurement Techniques (2018). https://doi.org/10.5194/amt-11-2583-2018.
+CC BY 4.0
+https://doi.org/10.5194/amt-11-2583-2018
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  3e8ff2cff235ef657eaf721d38a8e6f538d7a09a95c696b0854793b5189181f3

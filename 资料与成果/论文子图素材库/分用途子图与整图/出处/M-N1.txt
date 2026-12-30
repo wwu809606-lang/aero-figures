@@ -1,0 +1,18 @@
+M-N1  ·  用于 X 射线输出回归的全连接多层感知机
+仅参考
+Nature Communications  ·  2023  ·  Fig. 1(e)  ·  PDF 第 3 页
+期刊出版版（PMC 收录）  ·  上轮补选原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10630459.1/PMC10630459.1.pdf#page=3
+
+白心圆与深灰线构成四列错位网格，蓝、红两端的轮廓分别呼应输入和输出说明，52 条连线齐全。
+两侧注释专指电子束与 X 射线，缩到 40 毫米时约 3 磅。图中 4–5–4–3 仅示意全连接关系，不能据此推断实际训练结构。
+
+
+论文与图源
+Figure excerpt, Fig. 1(e), Kenan Li, Guanqun Zhou, Yanwei Liu, Juhao Wu, Ming-fu Lin, Xinxin Cheng, Alberto A. Lutman, Matthew Seaberg, Howard Smith, Pranav A. Kakhandiki, Anne Sakdinawat. Prediction on X-ray output of free electron laser based on artificial neural networks. Nature Communications (2023). https://doi.org/10.1038/s41467-023-42573-z.
+CC BY 4.0
+http://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  ff7c7d0c795c1978ae026fbc4abc50742ee8780806cd37e1b6cd85d94306e035

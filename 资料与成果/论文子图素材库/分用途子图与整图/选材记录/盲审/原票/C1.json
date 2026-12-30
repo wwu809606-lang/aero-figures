@@ -1,0 +1,160 @@
+{
+  "06a": {
+    "seen": [
+      "5JXSS",
+      "WC6T7",
+      "KR5ZU",
+      "92UUM",
+      "2AMTP",
+      "N225K",
+      "729JK",
+      "77U5S",
+      "4BG4Q"
+    ],
+    "main": "4BG4Q",
+    "second": "77U5S",
+    "small": "77U5S",
+    "ink": [
+      "5JXSS",
+      "2AMTP",
+      "729JK",
+      "4BG4Q"
+    ],
+    "roles": [
+      "4BG4Q",
+      "77U5S",
+      "2AMTP",
+      "729JK"
+    ],
+    "why": "4BG4Q 用粗圆环和细线分清节点与层间连接，收束到单个节点，结构整齐。77U5S 的两端各两个节点，逐条箭头在窄幅仍分得开。",
+    "caution": "4BG4Q 无方向标记，77U5S 圆内填浅灰，729JK 中间各层仅局部相连。"
+  },
+  "06b": {
+    "seen": [
+      "3FZSK",
+      "9RPNG",
+      "MKAEF",
+      "Z2B6J",
+      "EPZBE",
+      "AJPHG",
+      "2PSF7",
+      "727KX",
+      "U54X7",
+      "GPUSW"
+    ],
+    "main": "EPZBE",
+    "second": "9RPNG",
+    "small": "9RPNG",
+    "ink": [],
+    "roles": [
+      "EPZBE",
+      "9RPNG",
+      "AJPHG",
+      "MKAEF",
+      "727KX"
+    ],
+    "why": "EPZBE 用两端的翼型流场、逐级收缩的特征图和中间分出的升力支路说明网络用途。9RPNG 的三路箭头即使缩小也能看清 V 绕行后与注意力图相乘。",
+    "caution": "EPZBE 缩小时升力支路容易漏看。9RPNG 省略 Q、K 点积，不能据此还原运算。"
+  },
+  "07a": {
+    "seen": [
+      "C4WEJ",
+      "GBH6E",
+      "PSBRG",
+      "AWFQH",
+      "PRDT2",
+      "BSMH5",
+      "9QEGU",
+      "NXA2R",
+      "RQBAD",
+      "93P4N"
+    ],
+    "main": "NXA2R",
+    "second": "PRDT2",
+    "small": "93P4N",
+    "ink": [],
+    "roles": [
+      "NXA2R",
+      "PSBRG",
+      "AWFQH",
+      "PRDT2",
+      "PRDT2"
+    ],
+    "why": "NXA2R 以深色规划器为中心，左接实验设备，右接检索和执行，下接网络搜索，位置就能说明工具分工。PRDT2 把一轮选中的分支接到下一轮起点，93P4N 则靠两条短路径保留了调试条件。",
+    "caution": "NXA2R 的双向箭头没有先后次序，PRDT2 的评审只标出节点，未展开判据。"
+  },
+  "07b": {
+    "seen": [
+      "3M2WJ",
+      "JDVAC",
+      "8WZP2",
+      "HK6J5",
+      "JF2JD",
+      "MZBPF",
+      "ZWTX7",
+      "92FEM"
+    ],
+    "main": "HK6J5",
+    "second": "JDVAC",
+    "small": "3M2WJ",
+    "ink": [
+      "3M2WJ"
+    ],
+    "roles": [
+      "HK6J5",
+      "JDVAC",
+      "MZBPF",
+      "92FEM"
+    ],
+    "why": "HK6J5 的黑色外环经过环境，绿色内环经过世界模型，推演和行动可分别追踪。JDVAC 能看见实验管路，3M2WJ 只把所选路径标红，缩小时仍能沿箭头读到终点。",
+    "caution": "JDVAC 的粗箭头压过设备细节，3M2WJ 只显示一条路径，未画出策略如何更新。"
+  },
+  "07c": {
+    "seen": [
+      "G4K3V",
+      "9H5G5",
+      "GWB5S",
+      "EAMET",
+      "F3RK7",
+      "BSN6B",
+      "C4MEH",
+      "9HWMB",
+      "KHCU5",
+      "SAWT9",
+      "3XWSH",
+      "HDGHU",
+      "F4WDB",
+      "GZGJ6",
+      "P9ZC7",
+      "CH65V"
+    ],
+    "main": "SAWT9",
+    "second": "9HWMB",
+    "small": "CH65V",
+    "ink": [
+      "G4K3V",
+      "EAMET",
+      "F3RK7",
+      "C4MEH",
+      "9HWMB",
+      "KHCU5",
+      "SAWT9",
+      "3XWSH",
+      "HDGHU",
+      "F4WDB",
+      "GZGJ6",
+      "P9ZC7",
+      "CH65V"
+    ],
+    "roles": [
+      "G4K3V",
+      "EAMET",
+      null,
+      "CH65V",
+      "SAWT9",
+      "9HWMB"
+    ],
+    "why": "SAWT9 将三页记录错开，露出的轮次编号比单张横线纸多交代了实验顺序。9HWMB 用逐行缩短的横线给笔尖留出空间，CH65V 缩小后仍能辨认三层轮廓。",
+    "caution": "握手仅能示意合作。工具箱或软件包清单都没有画出调用动作。"
+  }
+}

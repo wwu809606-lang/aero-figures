@@ -1,0 +1,18 @@
+J-03E  ·  LisEagle 翼尾变形俯视与侧视
+仅参考
+Communications Engineering  ·  2022  ·  Fig. 2(b–e)  ·  PDF 第 3 页
+期刊版（PubMed Central 开放存档）  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10956009.1/PMC10956009.1.pdf#page=3
+
+黑蓝分左右翼，浅色叠影配合角度弧线，在同一机体上显示不同偏转位置。
+仿生变形翼专用。浅色叠影和细角标需要保留，适合整栏比较。
+
+
+论文与图源
+Figure excerpt, Fig. 2(b–e), Enrico Ajanic, Mir Feroskhan, Valentin Wüest, Dario Floreano. Sharp turning maneuvers with avian-inspired wing and tail morphing. Communications Engineering (2022). https://doi.org/10.1038/s44172-022-00035-2.
+CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10956009.1/PMC10956009.1.pdf#page=9
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  b4b86db7d0921113598fc5d0cc966aa74ded03babbd388235b4dbf104d64f0dd

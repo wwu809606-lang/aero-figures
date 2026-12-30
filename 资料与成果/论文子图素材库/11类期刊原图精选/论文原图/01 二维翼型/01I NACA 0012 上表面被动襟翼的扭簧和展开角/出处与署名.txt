@@ -1,0 +1,17 @@
+01I　NACA 0012 上表面被动襟翼的扭簧和展开角
+论文原例　·　选区涉及位图，放大受原像素限制
+粗黑线勾出轮廓和襟翼，细引线分别落到弹簧和襟翼上，角标在右侧空白中，缩小后两者仍易区分。
+原文攻角为 20°，β 表示被动襟翼的展开角，不能当作干净翼型或尾缘襟翼示意。
+
+Nirmal J. Nair, Andres Goza
+Fluid-structure interaction of a bio-inspired passively deployable flap for lift enhancement
+Physical Review Fluids (2022)
+https://doi.org/10.1103/PhysRevFluids.7.064701
+来源版本　作者稿 arXiv 2203.00037v1，原图轮廓为 2535 × 813 像素位图，标签为矢量文字
+版本位置　PDF 第 4 页，图 1
+https://arxiv.org/pdf/2203.00037#page=4
+许可记录　arXiv 非独占分发许可，未核实插图再用许可
+https://arxiv.org/abs/2203.00037
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

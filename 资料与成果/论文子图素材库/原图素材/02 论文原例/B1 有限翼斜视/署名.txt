@@ -1,0 +1,4 @@
+Adapted from S. Toosi, A. Peplinski, P. Schlatter & R. Vinuesa, J. Fluid Mech. 997, A68 (2024), Fig. 1(a), https://doi.org/10.1017/jfm.2024.667. © The Authors 2024, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from arXiv:2310.10857v4, original overlays omitted.
+
+原论文的灰色实体含亮部，供核对姿态，不进入深色默认件。
+

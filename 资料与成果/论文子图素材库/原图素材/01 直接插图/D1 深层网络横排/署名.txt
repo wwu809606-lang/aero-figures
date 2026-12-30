@@ -1,0 +1,4 @@
+Cropped from Fig. 1(a) in L. Storm, H. Linander, J. Bec, K. Gustavsson and B. Mehlig, “Finite-Time Lyapunov Exponents of Deep Neural Networks,” Physical Review Letters 132, 057301 (2024), https://doi.org/10.1103/PhysRevLett.132.057301. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+保留原文 input 和 output。两个输入、每个隐藏层五节点、一个输出。缩至 40 mm 时线头拥挤。
+55–65 mm

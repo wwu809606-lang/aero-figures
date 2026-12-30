@@ -1,0 +1,18 @@
+J-09E  ·  表面压力与升力包络
+仅参考 · 原文数据
+Journal of Fluid Mechanics  ·  2026  ·  Fig. 1  ·  PDF 第 6 页
+作者稿 arXiv 2505.12798v3  ·  上一轮原始裁页
+https://arxiv.org/pdf/2505.12798#page=6
+
+竖向虚线把压力与升力曲线对齐，橙色虚线给出准静态参照。
+灰带为 39 个周期的极值范围。竖线指迎角上、下穿静态失速角，不能据此判定实际分离和再附时刻。
+
+
+论文与图源
+Figure excerpt, Fig. 1, Sahar Rezapour, Karen Mulleners. Dynamic stall reattachment revisited. Journal of Fluid Mechanics (2026). https://doi.org/10.1017/jfm.2026.11228.
+作者稿非独占分发，期刊版另列 CC BY 4.0
+https://arxiv.org/abs/2505.12798v3
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  988ad0d697ad51939563aa7e888a4a74d5aede7896f3379ec516bdb7cefbf325

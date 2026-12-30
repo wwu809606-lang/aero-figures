@@ -1,0 +1,17 @@
+05A　NACA 0012 圆头翼尖的静压系数与流线
+论文原例　·　选区涉及位图，放大受原像素限制
+翼面与缠绕的流线共用一根蓝色色标，视线可顺着浅蓝卷起区追到翼后。
+颜色表示静压系数，流线不表示涡核边界。远端流线偏浅，色标较小，宜横向展示。
+
+Jean-Eloi W. Lombard, David Moxey, Spencer J. Sherwin, Julien F. A. Hoessler, Sridar Dhandapani, Mark J. Taylor
+Implicit Large-Eddy Simulation of a Wingtip Vortex
+AIAA Journal (2016)
+https://doi.org/10.2514/1.J054181
+来源版本　作者稿 arXiv 1507.06012v1
+版本位置　PDF 第 2 页，图 1
+https://arxiv.org/pdf/1507.06012v1#page=2
+许可记录　未核实
+
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

@@ -1,0 +1,18 @@
+N-geo-folding  ·  折叠翼尖的铰链偏角和折叠角
+仅参考 · 整图
+Journal of Aircraft  ·  2024  ·  Fig. 1  ·  PDF 第 3 页
+布里斯托大学作者接受稿，含封面，正文第 2 页  ·  本轮检索原图
+https://research-information.bris.ac.uk/ws/portalfiles/portal/386551585/manuscript.pdf#page=3
+
+上下两幅整翼同轴排列，俯视图标铰链偏角 Λ，正视图标翼尖折叠角 θ。
+展开位置用浅灰色叠影表示，原图有细分隔线，示意角度与气动扭转角不同。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Fintan Healy, Joe De Courcy, Huaiyuan Gu, Djamel Rezgui, Jonathan Cooper, Thomas Wilson, Andrea Castrichini. On the Dynamic Behavior of Wings Incorporating Floating Wingtip Fuel Tanks. Journal of Aircraft (2024). https://doi.org/10.2514/1.c037519.
+CC BY（布里斯托大学作者接受稿，封面未写版本号）
+https://research-information.bris.ac.uk/ws/portalfiles/portal/386551585/manuscript.pdf#page=1
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  630ed20798aa1a410334adcfe6efdab6377fd395faf5b5e846ffbc89b6200513

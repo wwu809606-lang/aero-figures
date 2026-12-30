@@ -1,0 +1,18 @@
+M-A1  ·  Nelder–Mead 单纯形的四种变换
+仅参考
+The Journal of Physical Chemistry B  ·  2014  ·  Fig. 3(a–d)  ·  PDF 第 3 页
+ACS 期刊版，PMC3983376，原刊第 1605 页  ·  上轮补选原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC3983376.1/PMC3983376.1.pdf#page=3
+
+四格沿用同一个黑线三角形，箭头指向新顶点，点划线勾出变换后的边，反射和扩张的步长差别一眼可辨。
+四格是按目标函数值择用的几何操作，并非四次连续迭代，也不代表粒子群算法。
+
+
+论文与图源
+Figure excerpt, Fig. 3(a–d), Joseph C. Fogarty, See-Wing Chiu, Peter Kirby, Eric Jakobsson, Sagar A. Pandit. Automated Optimization of Water–Water Interaction Parameters for a Coarse-Grained Model. The Journal of Physical Chemistry B (2014). https://doi.org/10.1021/jp409545x.
+© 2014 American Chemical Society，未核实开放复用许可
+https://pmc-oa-opendata.s3.amazonaws.com/PMC3983376.1/PMC3983376.1.xml
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  d9ec0059d01bb9e5e62b8d7f4d52878b40a3b1bd2418e82718da5768554cb5d5

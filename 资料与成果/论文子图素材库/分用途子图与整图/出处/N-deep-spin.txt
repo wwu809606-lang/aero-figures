@@ -1,0 +1,18 @@
+N-deep-spin  ·  三通道晶格图像的相关卷积网络
+仅参考 · 整图
+Nature Communications  ·  2021  ·  Fig. 1  ·  PDF 第 2 页
+期刊出版版（PMC 收录）  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8222395.1/PMC8222395.1.pdf#page=2
+
+三个通道分别框出同一片晶格，沿卷积核汇入一个格点。各阶特征图的颜色一直延续到空间平均后的向量。
+全矢量原图中红、蓝、绿对应自旋向上、自旋向下和空穴，输出为该文的分类任务。缩小时卷积细线和下标较密。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Cole Miles, Annabelle Bohrdt, Ruihan Wu, Christie Chiu, Muqing Xu, Geoffrey Ji, Markus Greiner, Kilian Q. Weinberger, Eugene Demler, Eun-Ah Kim. Correlator convolutional neural networks as an interpretable architecture for image-like quantum matter data. Nature Communications (2021). https://doi.org/10.1038/s41467-021-23952-w.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  05437c71a329bb441af0b4ccb3ed920e1611ab0579ab5f94d03ffd76a8654419

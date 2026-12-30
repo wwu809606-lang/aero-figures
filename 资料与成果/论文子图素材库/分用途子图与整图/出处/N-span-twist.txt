@@ -1,0 +1,18 @@
+N-span-twist  ·  弯曲半翼上的扭转、弦长和上反等设计变量
+仅参考
+AIAA Journal  ·  2019  ·  Fig. 2  ·  PDF 第 5 页
+作者稿，密歇根大学 MDO Lab 提供，图号与页码按此稿  ·  本轮检索原图
+https://www.umich.edu/~mdolaboratory/pdf/Bons2019a.pdf#page=5
+
+把扭转的圆弧、弦长的双向箭头和上反的竖向箭头直接放在同一片半翼上，能区分局部截面转动与翼尖整体上移。
+灰色翼面、部分浅色箭头及多组小标签在窄栏内偏弱。原图示意形状参数，不代表实际飞行时的变形量。
+
+
+论文与图源
+Figure excerpt, Fig. 2, Nicolas P. Bons, Xiaolong He, Charles A. Mader, Joaquim R. R. A. Martins. Multimodality in Aerodynamic Wing Design Optimization. AIAA Journal (2019). https://doi.org/10.2514/1.j057294.
+该版本复用许可未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  e2c4f60869a685fe1904cd920ff08204ae887df28e174a3e1cd698b91239fd34

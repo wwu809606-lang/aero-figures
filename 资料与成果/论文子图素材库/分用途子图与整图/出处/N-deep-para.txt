@@ -1,0 +1,18 @@
+N-deep-para  ·  自注意力的 Q、K、V 三路投影
+仅参考
+Nature Communications  ·  2026  ·  Fig. 3(b)  ·  PDF 第 5 页
+期刊出版版（PMC 收录）  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13759539.1/PMC13759539.1.pdf#page=5
+
+黑色粗线把输入分成三路，Q 与 K 在灰框内形成注意力图，V 沿上边绕行至加权节点。
+原图把打分过程合并在 Softmax 框内，未展开转置和缩放，适合参考分支画法。
+
+
+论文与图源
+Figure excerpt, Fig. 3(b), Man Yao, Yuqi Pan, Yiran Zhong, Shijie Mei, Zhen Qin, Kexin Wang, Jiakui Hu, Siyu Ding, Tianxiang Hu, Yanbin Huang, Siyuan Xu, Lei Deng, Zhong Zheng, Mingqiang Huang, Xuyang Shen, Ning-long Xu, Yachuang Hu, Yuhong Chou, Peng Zhou, Guoliang Sun, Ning Qiao, Junjie Yan, Bo Xu, Guoqi Li. Dendritic computation bridges neuroscience and foundation models. Nature Communications (2026). https://doi.org/10.1038/s41467-026-77929-8.
+CC BY-NC-ND 4.0
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  8f0c682712e995d12f103a00d075dd3f82dca2f84b1c972869561e868e1dd906

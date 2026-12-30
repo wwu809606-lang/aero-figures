@@ -1,0 +1,18 @@
+01J　对称翼型的俯仰、升沉和尾缘脱落涡
+场景组件　·　选区未检出位图
+实心圆标出俯仰轴，弧形和竖直箭头分别表示两种运动，五个小涡沿弦线向右排列，缩小后仍能辨认。
+原文为小幅俯仰和升沉的局部截面，带点的 α 和 h 表示速率，尾涡是理论示意。
+
+Hugh J. A. Bird, Kiran Ramesh
+Unsteady lifting-line theory and the influence of wake vorticity on aerodynamic loads
+Theoretical and Computational Fluid Dynamics (2021)
+https://doi.org/10.1007/s00162-021-00578-8
+来源版本　期刊版，格拉斯哥大学馆藏，刊页 614，全矢量
+版本位置　PDF 第 6 页，图 2
+https://eprints.gla.ac.uk/247248/1/247248.pdf#page=6
+许可记录　CC BY 4.0
+https://eprints.gla.ac.uk/247248/1/247248.pdf#page=21
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Hugh J. A. Bird, Kiran Ramesh. “Unsteady lifting-line theory and the influence of wake vorticity on aerodynamic loads.” Theoretical and Computational Fluid Dynamics (2021). https://doi.org/10.1007/s00162-021-00578-8. Figure 2, p. 6 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://eprints.gla.ac.uk/247248/1/247248.pdf#page=6

@@ -1,0 +1,18 @@
+N-craft-erica-cut  ·  M-55 飞机上的 ERICA 采样管路与入口剖面
+仅参考 · 整图
+Atmospheric Measurement Techniques  ·  2022  ·  Fig. 2  ·  PDF 第 7 页
+期刊版  ·  本轮检索原图
+https://amt.copernicus.org/articles/15/5719/2022/amt-15-5719-2022.pdf#page=7
+
+上半图用机头侧视定位第二设备舱，下方分框展开压力容器内的采样管路与机腹进气头剖面。红线只追踪管路。
+机身线条较细，部分辅助线为浅灰，原文尺寸以毫米计，适合放大看安装关系。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 2, Antonis Dragoneas, Sergej Molleker, Oliver Appel, Andreas Hünig, Thomas Böttger, Markus Hermann, Frank Drewnick, Johannes Schneider, Ralf Weigel, Stephan Borrmann. The realization of autonomous, aircraft-based, real-time aerosol mass spectrometry in the upper troposphere and lower stratosphere. Atmospheric Measurement Techniques (2022). https://doi.org/10.5194/amt-15-5719-2022.
+CC BY 4.0
+https://doi.org/10.5194/amt-15-5719-2022
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  c4acd2d590f1ebfb4b6165d46b59cd2b371e15b45f8954e3354b6cc3d3b5ba6f

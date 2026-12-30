@@ -1,0 +1,18 @@
+R-E3  ·  规划与执行分工
+仅参考
+Nature  ·  2023  ·  Fig. 1a  ·  PDF 第 2 页
+期刊版，旧藏  ·  早期原页裁件
+https://www.nature.com/articles/s41586-023-06792-0
+
+原始架构参考。绿色规划器、蓝色语言模型模块、白色非语言模型模块，灰底为命令。底边短虚线在原图通往 1b 的实验类型。适合整宽观察。
+只参考该文的工作分工。实际工具、权限和反馈关系需与自己的方法吻合。
+
+
+论文与图源
+Boiko et al. Nature 624, 570–578 (2023), Fig. 1a. https://doi.org/10.1038/s41586-023-06792-0. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from the published PDF, original colours and proportions retained.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  9977a088eccb08b6c561111e13f6486bacbbc6c9a10462cf9675c6043951da41

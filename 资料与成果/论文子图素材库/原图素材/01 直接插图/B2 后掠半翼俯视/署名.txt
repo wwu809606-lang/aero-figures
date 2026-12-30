@@ -1,0 +1,4 @@
+Adapted from A. Burtsev, W. He, K. Zhang, V. Theofilis, K. Taira & M. Amitay, J. Fluid Mech. 944, A6 (2022), Fig. 1, https://doi.org/10.1017/jfm.2022.420. © The Authors 2022, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped to the half-wing planform, annotations omitted.
+
+仅为后掠半翼俯视小图。图外标明流向或对称面，原图只有 146 × 97 像素。
+≤ 8 mm

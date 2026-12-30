@@ -1,0 +1,18 @@
+N-flow-forces  ·  有限翼的力元等值面和四个展向剖面
+仅参考 · 原稿时刻矛盾
+Journal of Fluid Mechanics  ·  2020  ·  Fig. 15  ·  PDF 第 16 页
+作者稿 arXiv 1909.04729v1，图号据作者稿  ·  本轮检索原图
+https://arxiv.org/pdf/1909.04729
+
+三列顶端分别展示升力最低、最高时的升力元和后者的阻力元等值面，下接四个同位置剖面，红蓝表示力元正负，黑线标出涡核。
+原文数值结果，剖面有浅灰底，作者稿 (b)(c) 图内标 t = 91.96、图注写 91.60，时刻存疑。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 15, Kai Zhang, Shelby Hayostek, Michael Amitay, Wei He, Vassilios Theofilis, Kunihiko Taira. On the formation of three-dimensional separated flows over wings under tip effects. Journal of Fluid Mechanics (2020). https://doi.org/10.1017/jfm.2020.248.
+arXiv 非独占分发许可，未核实另行复用授权
+https://arxiv.org/abs/1909.04729
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  4e74d24232597fcd75a47d5caa0a13411bc74da3bb51924505f87ccf70bfe9c4

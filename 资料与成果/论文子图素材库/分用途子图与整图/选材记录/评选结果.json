@@ -1,0 +1,3185 @@
+{
+ "focus": [
+  {
+   "group": "W1",
+   "title": "有限机翼的斜视外形",
+   "target": "能直接看清有限半翼本体、翼根至翼尖的斜视图。周期翼段和纯俯视不满足。",
+   "main": [
+    "N-geo-crm"
+   ],
+   "back": [
+    "R-B1"
+   ],
+   "memo": "看翼根宽度、后缘折点与翼尖端面。极简的展向周期翼段在画面盲选中胜出，但两个截面都不代表物理翼尖。",
+   "readers": [
+    {
+     "job": "F1",
+     "first": "N-geo-crm",
+     "backup": "N-geo-clamp",
+     "because": "N-geo-crm 的翼根宽、后缘有折点，斜视下能一直看到窄翼尖的端面，深灰轮廓在缩图中也清楚。N-geo-clamp 的夹具直接指明根部，前缘旁的虚线和粗坐标轴略抢眼。R-B4 的两端均为周期截面。"
+    },
+    {
+     "job": "F2",
+     "first": "N-geo-crm",
+     "backup": "R-B1",
+     "because": "N-geo-crm 的宽翼根、后缘折点和窄翼尖在缩图中仍然分明，翼尖端面和右上坐标显示斜视方向。R-B1 的圆头收边和厚度更突出，等弦外形使根尖方向稍难认。R-B4 两端都是计算截面，轮廓再清楚也不合用。"
+    },
+    {
+     "job": "F3",
+     "first": "N-geo-crm",
+     "backup": "R-B1",
+     "because": "N-geo-crm 的宽翼根、后缘折点和窄翼尖连成一条清楚的轮廓，右下端面和坐标轴交代斜视方向。R-B1 的圆头翼尖有立体感，但翼面偏浅，等弦外形使根尖较难区分。R-B4 两端都是计算截面。"
+    }
+   ],
+   "pool": [
+    "R-B4",
+    "R-B1",
+    "R-B2",
+    "N-geo-crm",
+    "N-geo-clamp",
+    "J-02G",
+    "J-02I",
+    "N-geo-cage",
+    "N-span-black"
+   ]
+  },
+  {
+   "group": "W2",
+   "title": "机翼截面与几何扭转",
+   "target": "面向机翼优化的三维几何设计变量，重在展向、截面或扭转，排除网格与尾迹。",
+   "main": [
+    "J-02F"
+   ],
+   "back": [
+    "N-span-twist"
+   ],
+   "memo": "改变截面角度要先有基准。首选把四条弦线放到同一半翼，备选把扭转、上反、后掠等变化分开。",
+   "readers": [
+    {
+     "job": "F1",
+     "first": "J-02F",
+     "backup": "N-span-twist",
+     "because": "J-02F 用四个截面串起翼根到翼尖，近端黑线把弦长和扭转角的基准交代清楚，远端灰线缩小时偏浅。N-span-twist 将扭转画成绕轴旋转，弦长、上反各有方向，但多色小字和控制线挤在一起。"
+    },
+    {
+     "job": "F2",
+     "first": "J-02F",
+     "backup": "N-span-twist",
+     "because": "J-02F 用一幅斜视图串起四个截面，在近端直接标出弦长与扭转角，缩小时保住了主轮廓，远端角度辅助线偏浅。N-span-twist 将弦长、扭转和上反的调整方向都落在翼面上，但彩色小字和密集控制点在小图里相互干扰。"
+    },
+    {
+     "job": "F3",
+     "first": "J-02F",
+     "backup": "N-span-twist",
+     "because": "J-02F 把四个截面排在同一半翼上，近端用黑线标出弦长和扭转角，缩小后仍见沿展向渐缩，远端灰色角标偏淡。N-span-twist 用转动和直移箭头区分扭转、弦长和上反，变量更全，但彩字、细线与控制点挤在一起。"
+    }
+   ],
+   "pool": [
+    "N-geo-cage",
+    "N-span-twist",
+    "N-geo-fourviews",
+    "J-02D",
+    "J-02F",
+    "N-span-black",
+    "J-02H"
+   ]
+  },
+  {
+   "group": "N1",
+   "title": "横向、无字、纯黑的全连接网络",
+   "target": "横向从左至右、紧凑、白底深色、无其他文字的真正全连接 MLP 图元。不能容忍浅色填充或变换原图方向。",
+   "main": [
+    "N-dense-chem"
+   ],
+   "back": [],
+   "memo": "5 个输入与 4 个隐节点两两相连，再接 1 个输出，共 24 条边。没有第二张同时满足方向、全连接、纯黑与无字。",
+   "readers": [
+    {
+     "job": "F1",
+     "first": "N-dense-chem",
+     "backup": "空",
+     "because": "N-dense-chem 由左侧五点全连至四个隐节点，再汇入右侧一点。白底黑点、无字，交叉处稍密。N-dense-fault 的节点填了浅灰，R-D2 自下向上，J-06I 只有局部连接，其余均带字。"
+    },
+    {
+     "job": "F2",
+     "first": "N-dense-chem",
+     "backup": "空",
+     "because": "N-dense-chem 原图从左向右排成 5→4→1，相邻两层逐点全连，黑实点、白底、无文字。缩小后第一层交线较密。N-dense-fault 有浅灰填充，R-D2 自下而上，J-06I 仅局部连接，故不列备选。"
+    },
+    {
+     "job": "F3",
+     "first": "N-dense-chem",
+     "backup": "空",
+     "because": "N-dense-chem 从左到右五个输入各连四个隐节点，四个隐节点都汇入同一输出，黑点黑线、白底无字，左侧交叉略密。N-dense-fault 有浅灰填充，R-D2 自下向上，J-06I 仅局部连接，均不满足要求。"
+    }
+   ],
+   "pool": [
+    "R-D1",
+    "R-D2",
+    "J-06I",
+    "J-06F",
+    "N-dense-chem",
+    "N-dense-fault",
+    "K-1188",
+    "M-N1"
+   ]
+  },
+  {
+   "group": "N2",
+   "title": "从物理输入到流场的网络",
+   "target": "翼型或流体代理模型。物理输入、网络变换、物理输出三者都可从图读出。",
+   "main": [
+    "K-892"
+   ],
+   "back": [
+    "J-06C"
+   ],
+   "memo": "三个测点对着三个入口，低维状态通过降阶模型还原为场。若要看升力分支，另一张更明确。两图含原文数据。",
+   "readers": [
+    {
+     "job": "F1",
+     "first": "K-892",
+     "backup": "K-1185",
+     "because": "K-892 翼面三个黄点对应三个网络输入，降阶系数经基底恢复为右侧流场，黑线和短标签缩小后仍清楚。图中未标场量名称。K-1185 明列来流两分量和翼型掩膜，经 U 形网络输出压力和速度，横排过长，细字与浅色跨层线难读。"
+    },
+    {
+     "job": "F2",
+     "first": "K-892",
+     "backup": "J-06C",
+     "because": "K-892 在翼面标出三个测点，接到三输入网络，再经降阶状态和基矩阵展开为整场，缩图仍可追踪。图里未注明所测物理量。J-06C 的翼型流场、编解码器与升力支路更具体，但缩小时升力支路和卷积层标签很难辨认。"
+    },
+    {
+     "job": "F3",
+     "first": "K-892",
+     "backup": "J-06C",
+     "because": "K-892 翼面三处黄点对应网络的三个输入，降阶系数经基底映射展开为右侧流场，缩小仍能顺着黑线读完。浅色节点有些弱，流场变量未具名。J-06C 把流场重构与升力支路分开，能看清潜变量如何分流，但中心连线密，涡量名称需结合图注。"
+    }
+   ],
+   "pool": [
+    "J-06C",
+    "J-06B",
+    "N-deep-terrain",
+    "K-892",
+    "K-1185",
+    "K-1212",
+    "N-deep-sfo",
+    "J-06G"
+   ]
+  },
+  {
+   "group": "S1",
+   "title": "一次工具请求如何返回",
+   "target": "科研智能体对工具、资料或实验设备的明确调用与返回，不将强化学习的环境反馈等同于大语言模型工具调用。",
+   "main": [
+    "M-S2"
+   ],
+   "back": [
+    "R-E9"
+   ],
+   "memo": "一幅能追踪规划器发出请求、检索设备文档、返回接口信息的全过程，另一幅适合看哪些工具可以被调用。",
+   "readers": [
+    {
+     "job": "F1",
+     "first": "M-S2",
+     "backup": "R-E9",
+     "because": "M-S2 能追到规划器发出的设备文档请求、向量检索和返回的接口用法，往返虚线偏浅。R-E9 的深绿规划器与读板仪、检索器等通过双向箭头相接，未列具体返回值。N-stat-alpha 的状态和动作属于强化学习。"
+    },
+    {
+     "job": "F2",
+     "first": "M-S2",
+     "backup": "R-E9",
+     "because": "M-S2 画清了规划器提出设备文档请求、检索硬件模块、接收接口用法的全过程，缩图中往返虚线偏浅。R-E9 的深色规划器和设备、检索、代码接口位置更醒目，但双向箭头没有逐项说明返回内容。N-stat-alpha 展示的是强化学习环境反馈。"
+    },
+    {
+     "job": "F3",
+     "first": "M-S2",
+     "backup": "R-E9",
+     "because": "M-S2 从规划器发出具体的设备文档请求，经向量检索找到硬件模块说明，再送回规划器。往返虚线偏浅，图中只展示资料检索。R-E9 用双向箭头把规划器与仪器、文档和代码执行接通，黑字易读，但未标返回内容。N-stat-alpha 的状态反馈属于强化学习。"
+    }
+   ],
+   "pool": [
+    "R-E1",
+    "R-E3",
+    "R-E6",
+    "R-E9",
+    "N-team-pheno",
+    "M-S2",
+    "N-stat-alpha",
+    "N-team-alpha"
+   ]
+  },
+  {
+   "group": "S2",
+   "title": "科研团队如何分工与复核",
+   "target": "科研智能体团队的角色分工、审核与反馈。需区分内部评价、独立验算、真人复核。",
+   "main": [
+    "R-E4"
+   ],
+   "back": [
+    "N-team-pheno"
+   ],
+   "memo": "蓝色对应科学家，粉色标出专门角色，灰色表示调度和资源。团队内部有元评审，图中未证明外部独立复验。",
+   "readers": [
+    {
+     "job": "F1",
+     "first": "R-E4",
+     "backup": "N-team-pheno",
+     "because": "R-E4 把主管分派、团队内反思与元评审、科学家反馈分开，红色交换箭头在缩图中较挤。N-team-pheno 用两条黑虚线标清用户批准或纠正的时点，团队分工较弱。两图均未显示独立重算验证。"
+    },
+    {
+     "job": "F2",
+     "first": "R-E4",
+     "backup": "N-team-pheno",
+     "because": "R-E4 分列生成、反思、排序与元审阅等内部角色，科学家的额外反馈从外侧接入。缩图里细箭头难追，人工反馈也不证明已批准。N-team-pheno 以两条黑虚线明确人工可在计划、工具选择后批准或纠正，但未展开团队分工。两图都未显示独立验算。"
+    },
+    {
+     "job": "F3",
+     "first": "R-E4",
+     "backup": "空",
+     "because": "R-E4 将调度、生成、反思、排序与综合评审分开，科学家反馈从外部接入，内部红箭头在浅底上偏细且交叉。图中没有独立验算或真人签核凭据。N-team-pheno 的两处人工审批很明确，但只画出一个管理者和工具箱，不能据此认定有多智能体分工。"
+    }
+   ],
+   "pool": [
+    "R-E4",
+    "R-E7",
+    "N-curator-P8-07",
+    "N-team-comm",
+    "N-team-robin",
+    "N-team-pheno",
+    "N-curator-E6-L2"
+   ]
+  },
+  {
+   "group": "S3",
+   "title": "实验结果怎样回到下一轮",
+   "target": "真正有实验回传或候选迭代的新一轮科研循环。",
+   "main": [
+    "N-stat-robot"
+   ],
+   "back": [
+    "M-S1"
+   ],
+   "memo": "测得溶解度后，模型给出下一轮配方，箭头回到制样。备选的计算闭环则用筛选后的程序更新提示。",
+   "readers": [
+    {
+     "job": "F1",
+     "first": "N-stat-robot",
+     "backup": "M-S1",
+     "because": "N-stat-robot 用黑箭头把实测溶解度、代理模型训练、采集函数评价与下一轮制样配方连起来，缩图仍能跟读，局部小曲线难辨。M-S1 展示入选程序存入库后以虚线回到下一轮提示，浅色代码较小，限于计算候选迭代。"
+    },
+    {
+     "job": "F2",
+     "first": "N-stat-robot",
+     "backup": "M-S1",
+     "because": "N-stat-robot 用黑箭头把制样、实测、代理模型训练和配方筛选接成一圈，筛出的配方回到制样台。缩图里小曲线难辨，仍能追踪物件和方向。M-S1 将通过评价的程序送入数据库，虚线明确回到下一轮提示，适合解释候选迭代，未展示实物实验。"
+    },
+    {
+     "job": "F3",
+     "first": "N-stat-robot",
+     "backup": "M-S1",
+     "because": "N-stat-robot 用四条黑箭头串起制样、测量、模型训练和采集函数评价，回到制样的箭头写明新配方，缩小仍看得清环路，内部小曲线偏细。M-S1 用勾叉筛选程序，入库后以虚线回到下一轮提示，程序图标较浅，表达的是候选迭代。"
+    }
+   ],
+   "pool": [
+    "N-team-robin",
+    "N-stat-robot",
+    "N-stat-alab",
+    "M-S1",
+    "R-E8",
+    "N-curator-P8-07",
+    "N-team-runs"
+   ]
+  }
+ ],
+ "category": [
+  {
+   "group": "01",
+   "title": "二维翼型",
+   "main": [
+    "J-01E"
+   ],
+   "back": [
+    "J-01J"
+   ],
+   "mini": [
+    "R-A1"
+   ],
+   "memo": "弦线和弯度在同一剖面上容易对照。若只需表达翼型外形，保留一条黑色轮廓更清楚。图内 α 的原文定义为截面扭转角。",
+   "readers": [
+    {
+     "job": "A1",
+     "main": "J-01E",
+     "second": "J-01J",
+     "small": "R-A1",
+     "ink": [
+      "R-A1",
+      "J-01J",
+      "J-01A",
+      "J-01F",
+      "J-01B",
+      "J-01E",
+      "J-01I"
+     ],
+     "roles": [
+      "R-A1",
+      "J-01E",
+      "J-01F",
+      "J-01H",
+      "J-01J"
+     ],
+     "why": "J-01E 把弦长和位置标在上方，弯度与厚度留在翼内，弦线和中弧线靠实虚也能分辨。J-01J 用转轴、弧箭头和直箭头同时交代两种运动，R-A1 则最适合窄栏单独认形。",
+     "caution": "R-A1 只交代外形，无法说明来流、变量或运动。"
+    },
+    {
+     "job": "A2",
+     "main": "J-01E",
+     "second": "J-01J",
+     "small": "R-A1",
+     "ink": [
+      "J-01F",
+      "J-01B",
+      "J-01J",
+      "J-01A",
+      "J-01I",
+      "R-A1"
+     ],
+     "roles": [
+      "R-A1",
+      "J-01E",
+      "J-01F",
+      "J-01H",
+      "J-01J"
+     ],
+     "why": "J-01E 用粗黑外廓、虚线中弧线和实线弦线把几何量落到同一截面上。J-01J 的升沉箭头和绕支点的弧箭头很紧凑，只需辨认翼型时 R-A1 的前后缘最清楚。",
+     "caution": "J-01E 的左侧双坐标系缩小后难分，J-01F 另有后缘小翼。"
+    },
+    {
+     "job": "A3",
+     "main": "J-01J",
+     "second": "J-01E",
+     "small": "R-A1",
+     "ink": [
+      "J-01B",
+      "J-01J",
+      "J-01A",
+      "J-01F",
+      "R-A1",
+      "J-01I"
+     ],
+     "roles": [
+      "R-A1",
+      "J-01E",
+      "J-01F",
+      "J-01H",
+      "J-01J"
+     ],
+     "why": "J-01J 用圆点定位转轴，弧箭头与直箭头分别交代俯仰和升沉，紧接后缘的一列旋向符号还能带出尾迹。J-01E 的中弧线和弦线既分色又分线型，R-A1 则在窄幅仍保有清楚的前缘和弯度。",
+     "caution": "J-01J 最靠近后缘的旋向符号与横轴相交，缩小时易看成刻度。"
+    }
+   ],
+   "pool": [
+    "J-01A",
+    "J-01B",
+    "J-01C",
+    "J-01D",
+    "J-01E",
+    "J-01F",
+    "J-01G",
+    "J-01H",
+    "J-01I",
+    "J-01J",
+    "R-A1",
+    "R-Q1",
+    "K-1196",
+    "K-1221"
+   ]
+  },
+  {
+   "group": "02a",
+   "title": "三维机翼外形",
+   "main": [
+    "R-B4"
+   ],
+   "back": [
+    "N-geo-clamp"
+   ],
+   "mini": [
+    "R-B4"
+   ],
+   "memo": "三票都选了轮廓干净的黑线翼段。核对原文可知两个端面是展向周期截面。有限后掠半翼应看专项复核中的 CRM。",
+   "readers": [
+    {
+     "job": "A1",
+     "main": "R-B4",
+     "second": "J-02B",
+     "small": "R-B4",
+     "ink": [
+      "J-02B",
+      "R-B4"
+     ],
+     "roles": [
+      "R-B4",
+      "空",
+      "N-geo-clamp",
+      "J-02G"
+     ],
+     "why": "R-B4 在近端画全翼型，中段只保留上表面弧线，远端以虚线交代遮挡，缩小后仍有厚度和纵深。J-02B 保持机身和发动机对齐，让上下两图的翼尖偏转直接可比。",
+     "caution": "R-B2 只见斜四边形，缺少机头方向和基准轴，无法确认后掠俯视。"
+    },
+    {
+     "job": "A2",
+     "main": "R-B4",
+     "second": "N-geo-clamp",
+     "small": "R-B4",
+     "ink": [
+      "R-B4",
+      "J-02B"
+     ],
+     "roles": [
+      "R-B4",
+      "空",
+      "N-geo-clamp",
+      "J-02G"
+     ],
+     "why": "R-B4 用近端闭合截面、翼面中段弧线和远端虚线交代厚度与前后遮挡。N-geo-clamp 将来流箭头放在实物翼旁的白地上，两个坐标系的差角也能辨认。",
+     "caution": "R-B2 只有一个斜四边形，缺少判定俯视后掠方向的基准。"
+    },
+    {
+     "job": "A3",
+     "main": "R-B4",
+     "second": "N-geo-clamp",
+     "small": "R-B4",
+     "ink": [
+      "R-B4",
+      "J-02B"
+     ],
+     "roles": [
+      "R-B4",
+      "空",
+      "N-geo-clamp",
+      "J-02G"
+     ],
+     "why": "R-B4 用近端闭合翼型、中部弧线和远端虚线交代翼面纵深，缩小后仍能读出前后缘。N-geo-clamp 把来流箭头放在翼外空白处，实虚两组轴线共用原点，后掠角的参照清楚。",
+     "caution": "R-B2 只有斜四边形，无机身方向或投影基准，无法确认是否为后掠俯视。"
+    }
+   ],
+   "pool": [
+    "J-02B",
+    "J-02G",
+    "J-02I",
+    "R-B1",
+    "R-B2",
+    "R-B4",
+    "N-geo-crm",
+    "N-geo-clamp",
+    "N-span-black"
+   ]
+  },
+  {
+   "group": "02b",
+   "title": "机翼的截面与设计变量",
+   "main": [
+    "J-02H"
+   ],
+   "back": [
+    "J-02F"
+   ],
+   "mini": [
+    "J-02H"
+   ],
+   "memo": "翼面离散与几何扭转需要分开。面元图的开放网格交代尾迹，四截面图则给了扭转角的量取基准。",
+   "readers": [
+    {
+     "job": "A1",
+     "main": "J-02H",
+     "second": "J-02F",
+     "small": "J-02H",
+     "ink": [
+      "J-02H"
+     ],
+     "roles": [
+      "J-02F",
+      "N-span-twist",
+      "N-span-spar",
+      "N-span-twist",
+      "J-02H"
+     ],
+     "why": "J-02H 把单个面元及法向标红，蓝色网线接续后缘，即使缩小也能区分翼面与尾迹。J-02F 用一组截面共用的虚线和弦向标记呈现沿展向的角度变化。",
+     "caution": "J-02F 的远端弦线很淡，N-span-twist 多组彩色箭头在翼尖扎堆。"
+    },
+    {
+     "job": "A2",
+     "main": "J-02H",
+     "second": "J-02F",
+     "small": "J-02H",
+     "ink": [],
+     "roles": [
+      "J-02F",
+      "J-02D",
+      "N-span-spar",
+      "N-span-twist",
+      "J-02H"
+     ],
+     "why": "J-02H 的蓝色尾迹网格从黑色后缘接出，红色小面元和法向箭头把局部与全翼联系起来。J-02F 沿展向重复截面，用最靠前的截面解释弦长和角度，景深感明确。",
+     "caution": "J-02F 的远端角度线过浅，缩小后只能稳定辨认近端截面。"
+    },
+    {
+     "job": "A3",
+     "main": "J-02H",
+     "second": "J-02F",
+     "small": "J-02H",
+     "ink": [
+      "J-02H"
+     ],
+     "roles": [
+      "J-02F",
+      "J-02D",
+      "N-span-spar",
+      "N-span-twist",
+      "J-02H"
+     ],
+     "why": "J-02H 的翼型轮廓与面元网格粗细有别，红色细网只点出一个面元，蓝色尾迹接在后缘，缩小后仍分得清三区。J-02F 让各截面的弦线和角度重复出现，仅近端标符号，能直接对照沿展向的变化。",
+     "caution": "J-02F 的远端角标较浅，N-span-twist 的多组箭头在翼面上交叠，不宜整张缩作小图。"
+    }
+   ],
+   "pool": [
+    "J-02A",
+    "J-02C",
+    "J-02D",
+    "J-02E",
+    "J-02F",
+    "J-02H",
+    "K-176",
+    "N-geo-cage",
+    "N-span-mass",
+    "N-span-twist",
+    "N-span-spar"
+   ]
+  },
+  {
+   "group": "03",
+   "title": "固定翼整机",
+   "main": [
+    "J-03A"
+   ],
+   "back": [
+    "J-03B"
+   ],
+   "mini": [
+    "J-03B"
+   ],
+   "memo": "俯视图便于追踪测点，斜视图便于辨认机形。小图的 V 尾和细尾梁属于特定无人机。",
+   "readers": [
+    {
+     "job": "A1",
+     "main": "J-03A",
+     "second": "J-03B",
+     "small": "J-03B",
+     "ink": [
+      "J-03B",
+      "J-03D",
+      "J-03F",
+      "J-03A",
+      "R-C2"
+     ],
+     "roles": [
+      "J-03A",
+      "J-03C",
+      "J-03B",
+      "J-03A"
+     ],
+     "why": "J-03A 以俯视外形定位探头、入口和翼尖天线，机身右侧的空白还能展开管路。J-03B 只保留翼段接缝、尾梁与机头轮廓，窄栏里仍能辨别构型。",
+     "caution": "J-03A 缩小时引线和管路偏细，J-03B 放大后线缘有锯齿。"
+    },
+    {
+     "job": "A2",
+     "main": "J-03A",
+     "second": "J-03B",
+     "small": "J-03B",
+     "ink": [
+      "J-03B",
+      "J-03D",
+      "R-C2",
+      "J-03F"
+     ],
+     "roles": [
+      "J-03A",
+      "J-03C",
+      "J-03B",
+      "J-03A"
+     ],
+     "why": "J-03A 让探头、入口和翼尖天线直接落在俯视轮廓上，引线短，右侧管路图承接机内细节。J-03B 的斜视线稿即使缩小，机鼻、翼根、尾撑和尾翼也能分开。",
+     "caution": "J-03A 的细字和管路缩小后难认，J-03B 放大后斜线有锯齿。"
+    },
+    {
+     "job": "A3",
+     "main": "J-03A",
+     "second": "J-03B",
+     "small": "J-03B",
+     "ink": [
+      "R-C2",
+      "J-03B",
+      "J-03D",
+      "J-03F"
+     ],
+     "roles": [
+      "J-03A",
+      "J-03C",
+      "J-03B",
+      "J-03A"
+     ],
+     "why": "J-03A 将探针、进气口和翼尖天线定位在俯视轮廓上，再用右侧管路说明舱内部件如何连接。J-03B 的机头、翼面分段和 V 尾相互错开，缩小后仍可辨认构型。",
+     "caution": "J-03A 的阀门代号缩小后难读，J-03B 的斜线在大图上可见锯齿。"
+    }
+   ],
+   "pool": [
+    "J-03A",
+    "J-03B",
+    "J-03C",
+    "J-03D",
+    "J-03E",
+    "J-03F",
+    "J-03G",
+    "R-C2",
+    "N-curator-uplane"
+   ]
+  },
+  {
+   "group": "04",
+   "title": "CFD 计算设置",
+   "main": [
+    "J-04E",
+    "K-1213",
+    "R-F8"
+   ],
+   "back": [
+    "J-04E"
+   ],
+   "mini": [
+    "J-04E"
+   ],
+   "memo": "大图的三张首票各不相同。小图一致选中圆形计算域。局部加密及尾迹关系可放大查看原作红框。",
+   "readers": [
+    {
+     "job": "B1",
+     "main": "J-04E",
+     "second": "K-1213",
+     "small": "J-04E",
+     "ink": [
+      "J-04E"
+     ],
+     "roles": [
+      "K-1213",
+      "J-04D",
+      "R-F7",
+      "J-04B",
+      "R-F8"
+     ],
+     "why": "J-04E 用深蓝线把圆形外边界和多段翼型从三角网格中挑出，缩小仍能辨出几何。K-1213 依次交代域尺度、翼型、孔位与局部输入，适合宽幅阅读。",
+     "caution": "R-F8 和 R-F7 的细网格汇成黑带，窄幅只能辨出加密位置。"
+    },
+    {
+     "job": "B2",
+     "main": "K-1213",
+     "second": "J-04E",
+     "small": "J-04E",
+     "ink": [
+      "J-04E"
+     ],
+     "roles": [
+      "K-1213",
+      "R-F3",
+      "R-F7",
+      "J-04B",
+      "R-F8"
+     ],
+     "why": "K-1213 从带尺度的外域经翼型放大、俯视定位到喷口速度分量，红引线让多种视角相接。J-04E 的深蓝边界、白色翼型和黑色三角网在小幅面仍能分开。",
+     "caution": "K-1213 的放大翼型跨出外域边界，小图容易误读相对尺度。R-F3 的贴壁细网已并成黑带。"
+    },
+    {
+     "job": "B3",
+     "main": "R-F8",
+     "second": "J-04E",
+     "small": "J-04E",
+     "ink": [
+      "J-04E"
+     ],
+     "roles": [
+      "K-1213",
+      "R-F3",
+      "R-F7",
+      "J-04B",
+      "R-F8"
+     ],
+     "why": "R-F8 以红框和虚线把全域中几乎看不见的翼型接到放大图，前缘和尾迹有了位置依据。J-04E 用深蓝轮廓从三角网中分出外边界与多段翼型，缩小后仍能认出几何。",
+     "caution": "贴壁网格并成黑带，不能凭线条浓淡读出首层厚度。"
+    }
+   ],
+   "pool": [
+    "J-04A",
+    "J-04B",
+    "J-04C",
+    "J-04D",
+    "J-04E",
+    "J-04F",
+    "J-04G",
+    "J-04H",
+    "R-F1",
+    "R-F3",
+    "R-F4",
+    "R-F7",
+    "R-F8",
+    "K-1213"
+   ]
+  },
+  {
+   "group": "05",
+   "title": "翼型与机翼流场",
+   "main": [
+    "J-05B"
+   ],
+   "back": [
+    "J-05H"
+   ],
+   "mini": [
+    "J-05H"
+   ],
+   "memo": "成对涡阵风适合比较正负涡和翼根流动。窄图里，深红色的三维涡结构更容易辨认。原论文的变量定义和数据归属始终保留。",
+   "readers": [
+    {
+     "job": "B1",
+     "main": "J-05B",
+     "second": "J-05H",
+     "small": "J-05H",
+     "ink": [],
+     "roles": [
+      "J-05G",
+      "J-05E",
+      "J-05B",
+      "J-05H"
+     ],
+     "why": "J-05B 用相同视角对照正负涡，红蓝涡量底图和透明等值面各自传递信息。J-05H 用单色结构沿翼后展开，缩小后仍能看出近处有序、远处交叠。",
+     "caution": "J-05B 的二维色场和三维等值面容易混读，J-05H 图内未标等值面定义。"
+    },
+    {
+     "job": "B2",
+     "main": "J-05B",
+     "second": "J-05H",
+     "small": "J-05H",
+     "ink": [],
+     "roles": [
+      "J-05G",
+      "J-05E",
+      "J-05B",
+      "J-05H"
+     ],
+     "why": "J-05B 两幅并置，红蓝涡量与半透明等值面叠合，前缘和翼尖的标注帮助比较两种情形。J-05H 用深红色在白底上呈现从翼后分立结构到下游缠绕的变化，缩小后轮廓仍清楚。",
+     "caution": "J-05B 同时包含平面涡量和三维结构。J-05H 未见判据或阈值，不能凭红色读出强度。"
+    },
+    {
+     "job": "B3",
+     "main": "J-05B",
+     "second": "J-05H",
+     "small": "J-05G",
+     "ink": [],
+     "roles": [
+      "J-05G",
+      "J-05E",
+      "J-05B",
+      "J-05B"
+     ],
+     "why": "J-05B 在相同视角下并排呈现正负涡，红蓝色标对应涡量，半透明等值面与短标注定位两类涡。J-05H 沿翼尖向下游展开，轮廓鲜明，J-05G 的前缘压力变化在小图中最易辨认。",
+     "caution": "J-05B 叠加了涡量与三维等值面，缩小后浅灰阈值容易丢失。"
+    }
+   ],
+   "pool": [
+    "J-05A",
+    "J-05B",
+    "J-05C",
+    "J-05D",
+    "J-05E",
+    "J-05F",
+    "J-05G",
+    "J-05H",
+    "R-Q11",
+    "K-289"
+   ]
+  },
+  {
+   "group": "06a",
+   "title": "全连接前馈网络",
+   "main": [
+    "R-D2"
+   ],
+   "back": [
+    "N-dense-fault"
+   ],
+   "mini": [
+    "N-dense-fault"
+   ],
+   "memo": "自下而上的空心节点最适合读层数，带箭头的三层图缩小后方向更清楚。若限定横向纯黑、无字且完全连接，见专项首选。",
+   "readers": [
+    {
+     "job": "C1",
+     "main": "R-D2",
+     "second": "N-dense-fault",
+     "small": "N-dense-fault",
+     "ink": [
+      "N-dense-chem",
+      "R-D1",
+      "J-06I",
+      "R-D2"
+     ],
+     "roles": [
+      "R-D2",
+      "N-dense-fault",
+      "R-D1",
+      "J-06I"
+     ],
+     "why": "R-D2 用粗圆环和细线分清节点与层间连接，收束到单个节点，结构整齐。N-dense-fault 的两端各两个节点，逐条箭头在窄幅仍分得开。",
+     "caution": "R-D2 无方向标记，N-dense-fault 圆内填浅灰，J-06I 中间各层仅局部相连。"
+    },
+    {
+     "job": "C2",
+     "main": "N-dense-fault",
+     "second": "R-D2",
+     "small": "N-dense-fault",
+     "ink": [
+      "N-dense-chem",
+      "R-D1",
+      "R-D2",
+      "J-06I"
+     ],
+     "roles": [
+      "R-D2",
+      "N-dense-fault",
+      "R-D1",
+      "J-06I"
+     ],
+     "why": "N-dense-fault 用两侧各两点、中间三点的对称排列，缩小后仍能逐条看清前向箭头。R-D2 的空心圆轮廓重于连线，多一层仍能分清各层，但没有方向。",
+     "caution": "N-dense-fault 有灰填充。J-06I 中间层只连近邻，不能当作全连接示意。"
+    },
+    {
+     "job": "C3",
+     "main": "R-D2",
+     "second": "N-dense-fault",
+     "small": "N-dense-fault",
+     "ink": [
+      "R-D1",
+      "R-D2",
+      "N-dense-chem",
+      "J-06I"
+     ],
+     "roles": [
+      "R-D2",
+      "N-dense-fault",
+      "R-D1",
+      "J-06I"
+     ],
+     "why": "R-D2 用粗圈细线区分节点与连接，纵向对齐后两段全连接结构可以直接对读。N-dense-fault 只用七个节点，缩小后每条箭头仍能追到端点，但节点带浅灰填色。",
+     "caution": "R-D2 未标方向，J-06I 只连相邻位置，不能代指全连接。"
+    }
+   ],
+   "pool": [
+    "J-06A",
+    "J-06F",
+    "J-06I",
+    "M-N1",
+    "R-D1",
+    "R-D2",
+    "K-1188",
+    "N-dense-chem",
+    "N-dense-fault"
+   ]
+  },
+  {
+   "group": "06b",
+   "title": "特定神经网络架构",
+   "main": [
+    "J-06C"
+   ],
+   "back": [
+    "N-deep-para"
+   ],
+   "mini": [
+    "N-deep-para"
+   ],
+   "memo": "翼型涡量输入、潜在空间和升力支路构成完整结构。只说明注意力时，保留三条投影支路更合适。",
+   "readers": [
+    {
+     "job": "C1",
+     "main": "J-06C",
+     "second": "N-deep-para",
+     "small": "N-deep-para",
+     "ink": [],
+     "roles": [
+      "J-06C",
+      "N-deep-para",
+      "J-06B",
+      "J-06E",
+      "N-deep-sfo"
+     ],
+     "why": "J-06C 用两端的翼型流场、逐级收缩的特征图和中间分出的升力支路说明网络用途。N-deep-para 的三路箭头即使缩小也能看清 V 绕行后与注意力图相乘。",
+     "caution": "J-06C 缩小时升力支路容易漏看。N-deep-para 省略 Q、K 点积，不能据此还原运算。"
+    },
+    {
+     "job": "C2",
+     "main": "J-06C",
+     "second": "N-deep-para",
+     "small": "N-deep-para",
+     "ink": [],
+     "roles": [
+      "J-06C",
+      "N-deep-para",
+      "J-06B",
+      "J-06E",
+      "J-06D"
+     ],
+     "why": "J-06C 让两端流场、逐级收缩的特征图和中央瓶颈相互对应，从瓶颈另引一支通向升力。N-deep-para 仅用三条投影支路和一个合流点，缩小后仍可追踪 V 与 Q、K 的不同路径。",
+     "caution": "J-06C 缩小时中央连线和斜排字挤在一起。N-deep-para 未展开 Q 与 K 的运算。"
+    },
+    {
+     "job": "C3",
+     "main": "J-06C",
+     "second": "N-deep-para",
+     "small": "N-deep-para",
+     "ink": [],
+     "roles": [
+      "J-06H",
+      "N-deep-para",
+      "J-06C",
+      "J-06E",
+      "J-06D"
+     ],
+     "why": "J-06C 两端翼型流场与中间收窄再展开的特征层直接对应，红色潜变量另接升力分支，任务和结构能一起读。N-deep-para 的三路投影与末端汇合更适合窄栏。",
+     "caution": "J-06C 缩小后升力支路易被忽略，N-deep-para 省略了 Q、K 之间的运算。"
+    }
+   ],
+   "pool": [
+    "J-06B",
+    "J-06C",
+    "J-06D",
+    "J-06E",
+    "J-06G",
+    "J-06H",
+    "N-deep-edge",
+    "N-deep-para",
+    "N-deep-sfo",
+    "N-deep-layer"
+   ]
+  },
+  {
+   "group": "07a",
+   "title": "科研智能体如何工作",
+   "main": [
+    "R-E9"
+   ],
+   "back": [
+    "N-curator-P8-07"
+   ],
+   "mini": [
+    "R-E7"
+   ],
+   "memo": "总览适合看规划器能调用哪些工具。追踪一次请求怎样返回，另看专项中的设备文档检索。",
+   "readers": [
+    {
+     "job": "C1",
+     "main": "R-E9",
+     "second": "N-curator-P8-07",
+     "small": "R-E7",
+     "ink": [],
+     "roles": [
+      "R-E9",
+      "R-E4",
+      "R-E6",
+      "N-curator-P8-07",
+      "N-curator-P8-07"
+     ],
+     "why": "R-E9 以深色规划器为中心，左接实验设备，右接检索和执行，下接网络搜索，位置就能说明工具分工。N-curator-P8-07 把一轮选中的分支接到下一轮起点，R-E7 则靠两条短路径保留了调试条件。",
+     "caution": "R-E9 的双向箭头没有先后次序，N-curator-P8-07 的评审只标出节点，未展开判据。"
+    },
+    {
+     "job": "C2",
+     "main": "R-E9",
+     "second": "N-curator-P8-07",
+     "small": "R-E7",
+     "ink": [],
+     "roles": [
+      "R-E9",
+      "R-E7",
+      "R-E6",
+      "N-curator-P8-07",
+      "N-curator-P8-07"
+     ],
+     "why": "R-E9 把实验设备放在左侧，文档和代码放在右侧，居中的深色规划器通过各自指令与工具双向连接。N-curator-P8-07 用小树的彩色节点追踪逐轮入选方案，R-E7 则只保留分工和调试分支，缩小时最易循线。",
+     "caution": "R-E9 的左右箭头短且浅。N-curator-P8-07 标出了检查和评审的环节，未画出评审如何改变实验。"
+    },
+    {
+     "job": "C3",
+     "main": "R-E9",
+     "second": "N-curator-P8-07",
+     "small": "R-E7",
+     "ink": [],
+     "roles": [
+      "R-E9",
+      "R-E7",
+      "R-E6",
+      "N-curator-P8-07",
+      "N-curator-P8-07"
+     ],
+     "why": "R-E9 用唯一的深色块定位规划者，仪器在左，文档与代码在右，调用命令直接落在往返路径上。N-curator-P8-07 用同色节点追踪入选方案如何进入下一轮实验，R-E7 缩小后仍能读出调试分支。",
+     "caution": "R-E9 的双向线能交代通信对象，无法判断调用次序和返回内容。"
+    }
+   ],
+   "pool": [
+    "M-S2",
+    "R-E1",
+    "R-E3",
+    "R-E4",
+    "R-E5",
+    "R-E6",
+    "R-E7",
+    "R-E9",
+    "N-agents-memory",
+    "N-curator-P8-07"
+   ]
+  },
+  {
+   "group": "07b",
+   "title": "智能体的动作与反馈",
+   "main": [
+    "N-agents-think"
+   ],
+   "back": [
+    "N-agents-plan"
+   ],
+   "mini": [
+    "N-agents-plan"
+   ],
+   "memo": "内外循环、实验反馈和一条规划路径分别对应不同动作。路线圆点中的数字属于原文的奖励任务。",
+   "readers": [
+    {
+     "job": "C1",
+     "main": "N-agents-think",
+     "second": "N-stat-alpha",
+     "small": "N-agents-plan",
+     "ink": [
+      "N-agents-plan"
+     ],
+     "roles": [
+      "N-agents-think",
+      "N-stat-alpha",
+      "N-agents-feedback",
+      "N-agents-wall"
+     ],
+     "why": "N-agents-think 的黑色外环经过环境，绿色内环经过世界模型，推演和行动可分别追踪。N-stat-alpha 能看见实验管路，N-agents-plan 只把所选路径标红，缩小时仍能沿箭头读到终点。",
+     "caution": "N-stat-alpha 的粗箭头压过设备细节，N-agents-plan 只显示一条路径，未画出策略如何更新。"
+    },
+    {
+     "job": "C2",
+     "main": "N-agents-think",
+     "second": "N-agents-plan",
+     "small": "N-agents-plan",
+     "ink": [
+      "N-agents-plan"
+     ],
+     "roles": [
+      "N-agents-think",
+      "N-stat-alpha",
+      "N-agents-feedback",
+      "N-agents-plan"
+     ],
+     "why": "N-agents-think 将世界模型推演画在内部，用绕到环境的外环交代实际行动，两条路径可独立追踪。N-agents-plan 只把选中的行动路径画成红箭头，缩小后仍能从起点沿黑色网络找到目标。",
+     "caution": "N-agents-plan 的奖励文字靠近几个节点，归属不够精确。N-stat-alpha 的粗箭头盖过了设备上的细节。"
+    },
+    {
+     "job": "C3",
+     "main": "N-agents-wall",
+     "second": "N-agents-plan",
+     "small": "N-agents-plan",
+     "ink": [
+      "N-agents-plan"
+     ],
+     "roles": [
+      "N-agents-think",
+      "N-stat-alpha",
+      "N-agents-feedback",
+      "N-agents-plan"
+     ],
+     "why": "N-agents-wall 把两个高度上成对的色块单独引出，状态、动作与奖励都能追溯到同一处壁面位置。N-agents-plan 只把选中的路径画成深红箭头，缩小后仍能沿线读到奖励位置。",
+     "caution": "N-agents-wall 下方的回路文字很小，上下两层的位置对应还依赖浅色虚线。"
+    }
+   ],
+   "pool": [
+    "J-07G",
+    "J-07H",
+    "R-E8",
+    "N-agents-plan",
+    "N-agents-think",
+    "N-agents-feedback",
+    "N-agents-wall",
+    "N-stat-alpha"
+   ]
+  },
+  {
+   "group": "07c",
+   "title": "科研任务局部符号",
+   "main": [
+    "N-team-runs"
+   ],
+   "back": [
+    "R-P8"
+   ],
+   "mini": [
+    "R-P4"
+   ],
+   "memo": "三次历史运行、资料库和撰稿各有独立符号。单独的头像没有表达工具调用或审核过程。",
+   "readers": [
+    {
+     "job": "C1",
+     "main": "N-team-runs",
+     "second": "R-P8",
+     "small": "R-P4",
+     "ink": [
+      "J-07I",
+      "J-07B",
+      "R-P11",
+      "R-P13",
+      "R-P8",
+      "R-P10",
+      "N-team-runs",
+      "J-07D",
+      "J-07J",
+      "J-07K",
+      "R-P9",
+      "R-P3",
+      "R-P4"
+     ],
+     "roles": [
+      "J-07I",
+      "J-07B",
+      "空",
+      "R-P4",
+      "N-team-runs",
+      "R-P8"
+     ],
+     "why": "N-team-runs 将三页记录错开，露出的轮次编号比单张横线纸多交代了实验顺序。R-P8 用逐行缩短的横线给笔尖留出空间，R-P4 缩小后仍能辨认三层轮廓。",
+     "caution": "握手仅能示意合作。工具箱或软件包清单都没有画出调用动作。"
+    },
+    {
+     "job": "C2",
+     "main": "N-team-runs",
+     "second": "R-P8",
+     "small": "R-P4",
+     "ink": [
+      "R-P12",
+      "J-07I",
+      "R-P11",
+      "J-07K",
+      "R-P3",
+      "R-P4",
+      "R-P9",
+      "N-team-runs",
+      "J-07J",
+      "R-P10",
+      "R-P8",
+      "R-P13",
+      "J-07B",
+      "J-07D"
+     ],
+     "roles": [
+      "J-07I",
+      "J-07B",
+      "空",
+      "R-P4",
+      "N-team-runs",
+      "R-P8"
+     ],
+     "why": "N-team-runs 三页错开，露出每次运行的编号，较单页横线更能说明记录的来历。R-P8 以笔尖和递短的正文表现撰稿动作，R-P4 仅凭分层轮廓就能在窄栏里认出数据库。",
+     "caution": "握手只能概括协作，看不出消息方向。工具箱和能力列表也未显示调用动作。"
+    },
+    {
+     "job": "C3",
+     "main": "N-team-runs",
+     "second": "R-P8",
+     "small": "R-P4",
+     "ink": [
+      "J-07K",
+      "R-P4",
+      "R-P8",
+      "J-07D",
+      "N-team-runs",
+      "R-P10",
+      "R-P12",
+      "J-07J",
+      "J-07I",
+      "J-07B",
+      "R-P13",
+      "R-P3",
+      "R-P9",
+      "R-P11"
+     ],
+     "roles": [
+      "J-07A",
+      "J-07J",
+      "J-07D",
+      "R-P4",
+      "N-team-runs",
+      "R-P8"
+     ],
+     "why": "N-team-runs 错开三页，恰好露出每次运行的编号，比单页横线更能说明记录来自多次实验。R-P8 的行尾给笔尖让出空间，R-P4 的粗线轮廓在最小尺寸下仍然清楚。",
+     "caution": "J-07J 只显示节点通信，J-07D 只列工具相关动作，具体角色与调用关系须靠上下文确定。"
+    }
+   ],
+   "pool": [
+    "J-07A",
+    "J-07B",
+    "J-07D",
+    "J-07F",
+    "J-07I",
+    "J-07J",
+    "J-07K",
+    "R-P3",
+    "R-P4",
+    "R-P8",
+    "R-P9",
+    "R-P10",
+    "R-P11",
+    "R-P12",
+    "R-P13",
+    "N-team-runs"
+   ]
+  },
+  {
+   "group": "08",
+   "title": "优化方法",
+   "main": [
+    "M-A1"
+   ],
+   "back": [
+    "N-stat-evol",
+    "J-08C",
+    "M-A2"
+   ],
+   "mini": [
+    "N-stat-evol"
+   ],
+   "memo": "单纯形四个操作可逐格比较。五帧密度演化可读出一个设计的变化，两者都不表达粒子群。",
+   "readers": [
+    {
+     "job": "B1",
+     "main": "M-A1",
+     "second": "N-stat-evol",
+     "small": "N-stat-evol",
+     "ink": [
+      "M-A1",
+      "J-08A"
+     ],
+     "roles": [
+      "M-A2",
+      "空",
+      "N-stat-bo",
+      "J-08H",
+      "N-stat-evol",
+      "M-A1"
+     ],
+     "why": "M-A1 用实线、点划线和箭头区分单纯形顶点移动与新旧边界，每格只需一个动词。N-stat-evol 的等幅序列缩小后仍清楚显示孔洞和连接区的变化。",
+     "caution": "N-stat-bo 的蓝峰与竖线提示选点，缺图例确认具体准则。代际外形对照也不能证明用了哪种遗传操作。"
+    },
+    {
+     "job": "B2",
+     "main": "M-A1",
+     "second": "J-08C",
+     "small": "N-stat-evol",
+     "ink": [
+      "M-A1",
+      "J-08A"
+     ],
+     "roles": [
+      "M-A2",
+      "空",
+      "N-stat-bo",
+      "J-08C",
+      "N-stat-evol",
+      "M-A1"
+     ],
+     "why": "M-A1 保持起始三角形与视角不变，用虚实边和箭头逐项区分四种操作。J-08C 借重复坐标比较支配关系和不确定范围，窄幅下 N-stat-evol 的起止箭头和轮廓变化更鲜明。",
+     "caution": "J-08G 仅见代际形态，无法确认交叉与变异。N-stat-bo 可见逐次采样与区间变化，蓝线具体准则未标。"
+    },
+    {
+     "job": "B3",
+     "main": "M-A1",
+     "second": "M-A2",
+     "small": "N-stat-evol",
+     "ink": [
+      "M-A1",
+      "J-08A"
+     ],
+     "roles": [
+      "M-A2",
+      "空",
+      "空",
+      "J-08H",
+      "N-stat-evol",
+      "M-A1"
+     ],
+     "why": "M-A1 用相同起始三角形、虚实边和位移箭头区分四种操作，单词标题足够。M-A2 清楚标出粒子速度的三个分量，缩小后斜排文字较挤，N-stat-evol 的拓扑演进更易读。",
+     "caution": "代际形状没有显示交叉或变异，N-stat-bo 也没有标明蓝线含义，无法仅凭图面确认贝叶斯准则。"
+    }
+   ],
+   "pool": [
+    "J-08A",
+    "J-08B",
+    "J-08C",
+    "J-08D",
+    "J-08E",
+    "J-08F",
+    "J-08G",
+    "J-08H",
+    "J-08I",
+    "M-A1",
+    "M-A2",
+    "K-432",
+    "N-stat-evol",
+    "N-stat-bo"
+   ]
+  },
+  {
+   "group": "09",
+   "title": "科研数据图",
+   "main": [
+    "J-09E"
+   ],
+   "back": [
+    "J-09C"
+   ],
+   "mini": [
+    "J-09C"
+   ],
+   "memo": "大图用同一时间轴对齐压力和升力，灰带为 39 个周期的极差。窄图采用点形和线色共同区分各组升力曲线。",
+   "readers": [
+    {
+     "job": "B1",
+     "main": "J-09E",
+     "second": "J-09C",
+     "small": "J-09C",
+     "ink": [
+      "J-09I"
+     ],
+     "roles": [
+      "J-09C",
+      "J-09D",
+      "J-09A",
+      "J-09I",
+      "J-09F",
+      "J-09G"
+     ],
+     "why": "J-09E 以对齐的竖虚线连接弦向压力分布和升力时程，黑实线与橙虚线的分离位置清楚。J-09C 用不同点形配合颜色，缩小后仍能分辨三条曲线的转折。",
+     "caution": "J-09E 的多个横轴在小图中容易混读，J-09F 的误差棒还需图注交代统计定义。"
+    },
+    {
+     "job": "B2",
+     "main": "J-09E",
+     "second": "J-09C",
+     "small": "J-09C",
+     "ink": [
+      "J-09C",
+      "J-09I"
+     ],
+     "roles": [
+      "J-09C",
+      "J-09D",
+      "J-09A",
+      "J-09I",
+      "J-09F",
+      "R-Q6"
+     ],
+     "why": "J-09E 将弦向压力分布和升力曲线按时间对齐，贯穿两幅的虚线能把局部变化与整体响应联系起来。J-09C 以实心点、空心圈和十字区分曲线，缩小后仍能辨认分叉与峰值。",
+     "caution": "J-09E 的灰带与 J-09F 的误差棒均需图注界定统计含义。J-09C 的绿色星号只有一个点。"
+    },
+    {
+     "job": "B3",
+     "main": "J-09E",
+     "second": "J-09H",
+     "small": "J-09C",
+     "ink": [
+      "J-09I"
+     ],
+     "roles": [
+      "J-09C",
+      "J-09D",
+      "J-09A",
+      "J-09I",
+      "J-09F",
+      "J-09G"
+     ],
+     "why": "J-09E 上下图共用横向位置，竖虚线把压力变化与升力曲线的偏离时段联系起来。J-09H 以粗黑实线突出主曲线，J-09C 的实点、空圈和十字更能经得住缩小。",
+     "caution": "J-09E 的灰带和 J-09F 的误差棒均需配合图注确认统计含义。"
+    }
+   ],
+   "pool": [
+    "J-09A",
+    "J-09B",
+    "J-09C",
+    "J-09D",
+    "J-09E",
+    "J-09F",
+    "J-09G",
+    "J-09H",
+    "J-09I",
+    "J-09J",
+    "R-Q3",
+    "R-Q5",
+    "R-Q6",
+    "R-Q13",
+    "N-stat-conv"
+   ]
+  },
+  {
+   "group": "10",
+   "title": "飞行力学",
+   "main": [
+    "J-10D"
+   ],
+   "back": [
+    "J-10E"
+   ],
+   "mini": [
+    "J-10G",
+    "J-10H",
+    "N-craft-ask-turn"
+   ],
+   "memo": "三张视图各说明一个转动。小图首票分散，机体轴、速度三角形和标定航迹各有用途。P、Q、R 是机体系角速度分量。",
+   "readers": [
+    {
+     "job": "A1",
+     "main": "J-10D",
+     "second": "J-10H",
+     "small": "J-10G",
+     "ink": [
+      "J-10H",
+      "J-10D"
+     ],
+     "roles": [
+      "J-10G",
+      "J-10D",
+      "J-10E",
+      "N-craft-ask-turn"
+     ],
+     "why": "J-10D 的三个投影各自只讲一个转角，粗轮廓、虚基准与两色箭头能分开读。J-10G 把轴端和弧箭头移出机体，缩小时仍能定位。",
+     "caution": "J-10G 的弧箭头对应桨和舵面，不能当作机体姿态角。"
+    },
+    {
+     "job": "A2",
+     "main": "J-10D",
+     "second": "J-10E",
+     "small": "J-10H",
+     "ink": [
+      "J-10H"
+     ],
+     "roles": [
+      "J-10G",
+      "J-10D",
+      "J-10E",
+      "J-10C"
+     ],
+     "why": "J-10D 从三个视角分别画出姿态角和转向，虚线基准、角弧与机身轮廓分明。J-10E 把各力分到对应投影上，横排缩小时文字较难读，J-10H 的风速剖面和升力箭头更醒目。",
+     "caution": "N-craft-ask-turn 上下两段的轨迹箭头与所画机头朝向相反，不能据此直接示范航向。"
+    },
+    {
+     "job": "A3",
+     "main": "J-10D",
+     "second": "J-10E",
+     "small": "N-craft-ask-turn",
+     "ink": [
+      "J-10H",
+      "J-10D"
+     ],
+     "roles": [
+      "J-10G",
+      "J-10D",
+      "J-10E",
+      "N-craft-ask-turn"
+     ],
+     "why": "J-10D 把三种视角错开排布，虚线定基准，紫色角弧与蓝色转向箭头各司其职。J-10E 的力箭头和投影关系更清楚，横排缩小后文字难读，N-craft-ask-turn 仅凭四个机头朝向就能说明航迹走向。",
+     "caution": "N-craft-ask-turn 的航迹线很浅，J-10D 的角弧缩小易与机头重叠。"
+    }
+   ],
+   "pool": [
+    "J-10A",
+    "J-10C",
+    "J-10D",
+    "J-10E",
+    "J-10F",
+    "J-10G",
+    "J-10H",
+    "N-craft-ask-turn"
+   ]
+  },
+  {
+   "group": "11",
+   "title": "实验与验证",
+   "main": [
+    "J-11A"
+   ],
+   "back": [
+    "J-11F"
+   ],
+   "mini": [
+    "N-craft-nose"
+   ],
+   "memo": "第一张是水槽中的涡阵风和 PIV 测区。五孔探针适合看孔位，回流风洞另有双视图。",
+   "readers": [
+    {
+     "job": "B1",
+     "main": "J-11A",
+     "second": "J-11F",
+     "small": "N-craft-nose",
+     "ink": [
+      "J-11F"
+     ],
+     "roles": [
+      "J-11F",
+      "N-craft-nose",
+      "J-11A",
+      "J-11H"
+     ],
+     "why": "J-11A 将两翼、相机和虚线测区放在同一透视图中，测区位置一眼可辨。J-11F 的两视图适合交代风洞尺寸，窄幅更容易读清 N-craft-nose 的孔位与压差配对。",
+     "caution": "J-11A 的导轨细线缩小后易消失，绿色光片与虚线测区范围不同。"
+    },
+    {
+     "job": "B2",
+     "main": "J-11A",
+     "second": "J-11F",
+     "small": "N-craft-nose",
+     "ink": [
+      "J-11F"
+     ],
+     "roles": [
+      "J-11F",
+      "N-craft-nose",
+      "J-11A",
+      "J-11H"
+     ],
+     "why": "J-11A 把两片翼、片光面、虚线视场和下方相机放在同一透视中，能直接定位测区。J-11F 的正投影适合交代风洞尺寸，缩小时 N-craft-nose 的端面孔位与同色压差配对更好认。",
+     "caution": "J-11A 的浅绿面和细导轨缩小后都偏弱，虚线框与片光面代表不同范围。"
+    },
+    {
+     "job": "B3",
+     "main": "J-11A",
+     "second": "J-11F",
+     "small": "N-craft-nose",
+     "ink": [
+      "J-11F"
+     ],
+     "roles": [
+      "J-11F",
+      "N-craft-nose",
+      "J-11A",
+      "J-11H"
+     ],
+     "why": "J-11A 用一个斜视图交代双翼位置、光片、虚线测区和下方相机，空间关系比平面设备接线图清楚。J-11F 的回路与工作段适合看装置全貌，N-craft-nose 的孔位与压差配色在小图中更易对读。",
+     "caution": "J-11A 缩小后导轨细线易消失，浅绿光片也不符合深色限定。"
+    }
+   ],
+   "pool": [
+    "J-11A",
+    "J-11B",
+    "J-11C",
+    "J-11D",
+    "J-11E",
+    "J-11F",
+    "J-11G",
+    "J-11H",
+    "K-369",
+    "N-craft-nose"
+   ]
+  },
+  {
+   "group": "L1",
+   "title": "整图 · 研究路线",
+   "main": [
+    "N-route-droplet",
+    "K-428",
+    "K-358"
+   ],
+   "back": [
+    "N-route-droplet"
+   ],
+   "mini": [
+    "K-358"
+   ],
+   "memo": "大图首票三分。小图均选有四个编号框的阵风控制图，它含原文结果。无结果的工程路线首选双保真流程。",
+   "readers": [
+    {
+     "job": "D1",
+     "main": "N-route-droplet",
+     "second": "K-358",
+     "small": "K-358",
+     "ink": [
+      "K-89"
+     ],
+     "roles": [
+      "K-358",
+      "K-89",
+      "N-route-droplet"
+     ],
+     "why": "N-route-droplet 将通道几何与流动条件分成两路，经装置拆解和工况图汇入同一观测窗口。K-358 的三列分析与通栏控制对照缩小后仍分得清，代价是弱化了步骤间的传递。",
+     "caution": "N-route-droplet 的竖排阶段名难扫读，右下散点是实测结果，无结果路线只能借用双路汇合的结构。"
+    },
+    {
+     "job": "D2",
+     "main": "K-428",
+     "second": "N-route-droplet",
+     "small": "K-358",
+     "ink": [
+      "K-89"
+     ],
+     "roles": [
+      "K-428",
+      "K-89",
+      "N-route-droplet"
+     ],
+     "why": "K-428 用同视角机翼首尾对照，中段用同色簇心衔接离散与控制。N-route-droplet 把通道几何、装置分层和液滴形态连成一条实验线，K-358 的上三格与下方通栏在缩小时更快读清。",
+     "caution": "首尾流场对照会暗示已取得结果；无结果路线可借用阶段边界与对象延续，另需简化右栏说明。"
+    },
+    {
+     "job": "D3",
+     "main": "K-358",
+     "second": "N-route-droplet",
+     "small": "K-358",
+     "ink": [
+      "K-89"
+     ],
+     "roles": [
+      "K-358",
+      "K-89",
+      "N-route-droplet"
+     ],
+     "why": "K-358 的上排三步与下排通栏构成清晰主次，曲线和同一时刻的两幅流场可以相互核对。N-route-droplet 从通道尺寸、分层装配到液滴观测一直保留同一几何特征，双路汇合也有明确对象。",
+     "caution": "K-358 下排依赖结果，且跨步传递主要靠编号推断。K-89 有纯流程骨架，缺少物理对象。"
+    }
+   ],
+   "pool": [
+    "K-89",
+    "K-294",
+    "K-358",
+    "K-428",
+    "N-curator-P8-L1",
+    "N-route-droplet"
+   ]
+  },
+  {
+   "group": "L2",
+   "title": "整图 · 子系统和跨模块交接",
+   "main": [
+    "N-curator-E3-L2"
+   ],
+   "back": [
+    "N-team-comm"
+   ],
+   "mini": [
+    "N-team-pheno"
+   ],
+   "memo": "重点看规划器到设备的连接和下面的工作台照片。需要人工批准与退回时，右侧方案把两处交接分别画出。",
+   "readers": [
+    {
+     "job": "D1",
+     "main": "N-curator-E3-L2",
+     "second": "N-team-comm",
+     "small": "N-team-pheno",
+     "ink": [],
+     "roles": [
+      "N-curator-E4-L2",
+      "N-curator-E3-L2",
+      "N-team-pheno",
+      "N-curator-E6-L2"
+     ],
+     "why": "N-curator-E3-L2 以规划器为中心，在连线上写命令，把外部接口放在边界，底部实物照片定位设备。N-team-comm 用单台机器人的收发箭头连接群体和内部结构，N-team-pheno 的纵向主线与两次虚线复核缩小后最易跟随。",
+     "caution": "N-curator-E3-L2 缩小后灰底命令难读，N-team-comm 的放大引线与跨框通信线挨得太近。"
+    },
+    {
+     "job": "D2",
+     "main": "N-curator-E3-L2",
+     "second": "N-team-comm",
+     "small": "N-team-pheno",
+     "ink": [],
+     "roles": [
+      "N-curator-E6-L2",
+      "N-curator-E3-L2",
+      "N-team-pheno",
+      "N-curator-E6-L2"
+     ],
+     "why": "N-curator-E3-L2 把调度器置于中心，命令写在各条连线上，模块向下对齐具体任务，设备照片给出接入对象。N-team-comm 由一台机器人引出内部结构，N-team-pheno 缩小后仍能分清实线主链和两处人工复核。",
+     "caution": "照片标注与接入连线分开，读者仍须自行核对设备；浅色分区和密排小字不宜照用。"
+    },
+    {
+     "job": "D3",
+     "main": "N-curator-E3-L2",
+     "second": "N-curator-E6-L2",
+     "small": "N-team-pheno",
+     "ink": [],
+     "roles": [
+      "N-curator-E6-L2",
+      "N-curator-E3-L2",
+      "N-team-pheno",
+      "N-curator-E6-L2"
+     ],
+     "why": "N-curator-E3-L2 以中央规划器连接四周工具，边界外的硬件和下方带引线的实物照片可对应。N-curator-E6-L2 用深绿标出下一层将展开的模块，N-team-pheno 则用两条虚线准确标出人工复核的位置。",
+     "caution": "N-curator-E3-L2 的命令标签与图例缩小后吃力，N-team-pheno 右侧工具清单占幅偏大。"
+    }
+   ],
+   "pool": [
+    "K-1187",
+    "N-curator-E3-L2",
+    "N-curator-E4-L2",
+    "N-curator-E6-L2",
+    "N-team-pheno",
+    "N-team-comm",
+    "N-team-alpha"
+   ]
+  },
+  {
+   "group": "L3",
+   "title": "整图 · 闭环迭代",
+   "main": [
+    "N-route-truss"
+   ],
+   "back": [
+    "M-F2"
+   ],
+   "mini": [
+    "N-stat-robot"
+   ],
+   "memo": "编码器与解码器在上下两层位置互换，仍可依颜色辨认。要追踪算法如何回到实验，制样和测量首尾相接的版本更清楚。",
+   "readers": [
+    {
+     "job": "D1",
+     "main": "N-route-truss",
+     "second": "M-F2",
+     "small": "N-stat-robot",
+     "ink": [],
+     "roles": [
+      "N-team-robin",
+      "M-F2",
+      "M-S1",
+      "N-route-truss"
+     ],
+     "why": "N-route-truss 在生成和逆向设计两行复用蓝色编码器与红色解码器，顺序对调让两种过程的区别直接可见。M-F2 把观测与动作连到测点和翼面位置，N-stat-robot 的四角布置在小图中仍显出回路。",
+     "caution": "N-route-truss 底部公式与上方图形重复叙述，更新方向的细箭头缩小后易被粗箭头盖过。"
+    },
+    {
+     "job": "D2",
+     "main": "N-route-truss",
+     "second": "M-F2",
+     "small": "M-F2",
+     "ink": [],
+     "roles": [
+      "N-team-robin",
+      "M-F2",
+      "M-S1",
+      "N-route-truss"
+     ],
+     "why": "N-route-truss 上下两排复用桁架、红蓝编解码器和潜空间，调换顺序就能读出逆向设计的区别。M-F2 将信号线直接接到测点和三处执行位置，缩小后仍能循线辨向。",
+     "caution": "N-route-truss 的公式行重复部分箭头，M-F2 的红绿线还需靠位置或标签区分。"
+    },
+    {
+     "job": "D3",
+     "main": "N-route-truss",
+     "second": "M-F1",
+     "small": "N-stat-robot",
+     "ink": [],
+     "roles": [
+      "N-team-robin",
+      "M-F1",
+      "M-S1",
+      "N-route-truss"
+     ],
+     "why": "N-route-truss 上下两排复用蓝色编码器、红色解码器和桁架，次序变化让逆向设计看得见。M-F1 将状态和动作接到测点与翼面，N-stat-robot 的四角环路在小图上最易追踪。",
+     "caution": "N-route-truss 下排回传线偏细，M-F1 的粗彩线和软件标志容易抢过几何主体。"
+    }
+   ],
+   "pool": [
+    "M-S1",
+    "M-F1",
+    "M-F2",
+    "N-curator-E1-L3",
+    "N-route-truss",
+    "N-route-bilevel",
+    "N-route-drag",
+    "N-route-flap",
+    "N-stat-robot",
+    "N-stat-alab",
+    "N-team-map",
+    "N-team-robin"
+   ]
+  },
+  {
+   "group": "L4",
+   "title": "整图 · 物理对象与局部",
+   "main": [
+    "N-geo-fourviews"
+   ],
+   "back": [
+    "N-craft-lije"
+   ],
+   "mini": [
+    "N-span-uCRM"
+   ],
+   "memo": "几何定义用四视图拆开后掠、扭转和上反。若要装配定位，三面投影加斜视更容易辨认机体关系。",
+   "readers": [
+    {
+     "job": "D1",
+     "main": "N-geo-fourviews",
+     "second": "N-craft-lije",
+     "small": "N-geo-folding",
+     "ink": [],
+     "roles": [
+      "N-span-uCRM",
+      "N-craft-erica-cut",
+      "N-geo-fourviews"
+     ],
+     "why": "N-geo-fourviews 用蓝、红和金色建立翼根、翼尖与前缘在四个视图间的对应，每个视图只承担一组尺寸。N-craft-lije 的局部机构和弧形箭头解释动作，N-geo-folding 仅用俯视与正视就区分两个角度。",
+     "caution": "N-geo-fourviews 是半翼，底排剖面偏小，淡虚线与角标缩印时可能消失。"
+    },
+    {
+     "job": "D2",
+     "main": "N-geo-fourviews",
+     "second": "N-craft-lije",
+     "small": "N-span-uCRM",
+     "ink": [],
+     "roles": [
+      "N-span-uCRM",
+      "N-craft-erica-cut",
+      "N-geo-fourviews"
+     ],
+     "why": "N-geo-fourviews 用蓝色翼根、红色翼尖和赭色前缘串起四个视图，几何量紧邻对应的边。N-craft-lije 从整机上框出关节再用弧箭头交代运动，N-span-uCRM 的四向轮廓缩小后最稳定。",
+     "caution": "N-geo-fourviews 下排翼型小，浅细的尺寸界线和扭转角易消失。"
+    },
+    {
+     "job": "D3",
+     "main": "N-geo-fourviews",
+     "second": "N-craft-erica-cut",
+     "small": "N-span-uCRM",
+     "ink": [],
+     "roles": [
+      "N-span-uCRM",
+      "N-craft-erica-cut",
+      "N-geo-fourviews"
+     ],
+     "why": "N-geo-fourviews 让翼根、翼尖、前缘在立体图与投影中保持同色，少量线条即定位各个参数。N-craft-erica-cut 的侧视、进气口剖面与局部放大层层对应，N-span-uCRM 缩小后仍有鲜明整机轮廓。",
+     "caution": "N-geo-fourviews 的扭转角小图过小，N-craft-erica-cut 细引线在窄栏易消失，N-span-uCRM 红色区域缺少就地说明。"
+    }
+   ],
+   "pool": [
+    "N-craft-lije",
+    "N-craft-sq-layout",
+    "N-craft-erica-cut",
+    "N-geo-folding",
+    "N-geo-fourviews",
+    "N-span-uCRM"
+   ]
+  },
+  {
+   "group": "L5",
+   "title": "整图 · 场与证据",
+   "main": [
+    "N-flow-forces"
+   ],
+   "back": [
+    "N-flow-stages"
+   ],
+   "mini": [
+    "M-F3"
+   ],
+   "memo": "一列内从三维结构落到四个截面。作者稿图内 91.96 与图注 91.60 有出入，只参照排布。对照图可看探针在截面与三维翼段中的对应。",
+   "readers": [
+    {
+     "job": "D1",
+     "main": "N-flow-forces",
+     "second": "N-flow-stages",
+     "small": "M-F3",
+     "ink": [],
+     "roles": [
+      "N-flow-lift",
+      "M-F3",
+      "N-flow-stages"
+     ],
+     "why": "N-flow-forces 的三列各以三维结构起头，四排截面按展向位置对齐，共用色标，便于横向追踪局部差异。N-flow-stages 还能按时刻对照曲线，M-F3 仅用一根折线就指明放大的采样面。",
+     "caution": "N-flow-forces 的第二、三列同一时刻展示不同分量，列标题过小会让人误以为是连续时序。"
+    },
+    {
+     "job": "D2",
+     "main": "N-flow-forces",
+     "second": "M-F3",
+     "small": "N-flow-forces",
+     "ink": [],
+     "roles": [
+      "N-flow-lift",
+      "M-F3",
+      "N-flow-stages"
+     ],
+     "why": "N-flow-forces 每列以同视角三维结构起笔，向下对齐四个截面，共用一条红蓝色标，横读能直接比较同一位置。M-F3 的引线从指定切面连到带测点和坐标的放大图，定位更直接。",
+     "caution": "N-flow-forces 顶排未标各切面位置，且三列同时涉及物理量和时刻变化，不能一概按时间序列读。"
+    },
+    {
+     "job": "D3",
+     "main": "N-flow-forces",
+     "second": "N-flow-stages",
+     "small": "M-F3",
+     "ink": [],
+     "roles": [
+      "N-flow-lift",
+      "M-F3",
+      "N-flow-stages"
+     ],
+     "why": "N-flow-forces 每列以三维结构领起四个同位置截面，统一视角和共用色标便于横读。N-flow-stages 按两种工况、四个时刻排齐并在下方曲线标出对应时间，M-F3 只用一条折线便联系三维切面与二维测点。",
+     "caution": "N-flow-forces 后两列时刻相同但物理量不同，不能读成连续时序。N-flow-stages 的小切片缩小后辨识度低。"
+    }
+   ],
+   "pool": [
+    "M-F3",
+    "N-flow-paired",
+    "N-flow-forces",
+    "N-flow-stages",
+    "N-flow-modes",
+    "N-flow-lift"
+   ]
+  },
+  {
+   "group": "L6",
+   "title": "整图 · 神经网络输入输出",
+   "main": [
+    "N-deep-terrain"
+   ],
+   "back": [
+    "K-892"
+   ],
+   "mini": [
+    "K-892"
+   ],
+   "memo": "从地形与粗网格风到四个三维场，四路输出不混。窄图首选让三个传感器直接对应网络入口的降阶示意。",
+   "readers": [
+    {
+     "job": "D1",
+     "main": "N-deep-terrain",
+     "second": "K-892",
+     "small": "K-892",
+     "ink": [],
+     "roles": [
+      "K-892",
+      "K-1185",
+      "K-1234",
+      "N-deep-terrain"
+     ],
+     "why": "N-deep-terrain 用图块分辨率区分不同输入，共用主干后按变量分四路输出，张量形状也可核对。K-892 将三个测点与三个输入节点同色对应，首尾翼型同向，缩小后仍可读出重构任务。",
+     "caution": "K-892 的灰色展开区比两端的物理对象更抢眼，左边灰度全场可能被误读为网络输入。"
+    },
+    {
+     "job": "D2",
+     "main": "N-deep-terrain",
+     "second": "K-892",
+     "small": "K-892",
+     "ink": [],
+     "roles": [
+      "K-892",
+      "K-1185",
+      "K-1234",
+      "N-deep-terrain"
+     ],
+     "why": "N-deep-terrain 用细密与粗格纹理区分两类输入，主干分出四条并排标物理量的支路，各自对应三维场。K-892 的三个黄色测点和三个输入节点一一呼应，同视角翼型在首尾复现，窄幅仍可辨认。",
+     "caution": "K-892 左端已显示灰度全场，读者可能误以为网络接收了全场输入。"
+    },
+    {
+     "job": "D3",
+     "main": "K-892",
+     "second": "K-1234",
+     "small": "K-892",
+     "ink": [],
+     "roles": [
+      "K-892",
+      "K-1185",
+      "K-1234",
+      "N-deep-terrain"
+     ],
+     "why": "K-892 两端翼型位置与方向一致，左侧三个测点对应三个输入节点，右侧整场构成清楚的尺度变化。K-1234 将九块输入展开、编号、重组，旁列单独解释注意力模块。",
+     "caution": "K-892 的灰色展开区占幅较大，内部没有进一步结构。K-1234 小尺寸下难读旁列的残差连线。"
+    }
+   ],
+   "pool": [
+    "K-892",
+    "K-1185",
+    "K-1212",
+    "K-1234",
+    "N-deep-terrain",
+    "N-deep-spin"
+   ]
+  }
+ ],
+ "roles": [
+  {
+   "group": "01",
+   "role": "纯轮廓",
+   "primary": [
+    "R-A1"
+   ],
+   "alternate": [],
+   "tally": {
+    "R-A1": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "01",
+   "role": "几何参数与弦线",
+   "primary": [
+    "J-01E"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-01E": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "01",
+   "role": "攻角与来流",
+   "primary": [
+    "J-01F"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-01F": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "01",
+   "role": "变形控制点",
+   "primary": [
+    "J-01H"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-01H": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "01",
+   "role": "升沉或俯仰",
+   "primary": [
+    "J-01J"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-01J": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "02a",
+   "role": "孤立斜视半翼",
+   "primary": [
+    "N-geo-crm"
+   ],
+   "alternate": [
+    "R-B1"
+   ],
+   "tally": {
+    "R-B4": 3
+   },
+   "memo": "专项复核 3/3。原先首选是展向周期翼段，不能代表有限翼尖。"
+  },
+  {
+   "group": "02a",
+   "role": "后掠俯视",
+   "primary": [],
+   "alternate": [
+    "R-B2"
+   ],
+   "tally": {
+    "弃选": 3
+   },
+   "memo": "三人均弃选。馆藏里有原论文俯视投影，但孤立后缺少流向和对称面。"
+  },
+  {
+   "group": "02a",
+   "role": "带来流的斜视机翼",
+   "primary": [
+    "N-geo-clamp"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-geo-clamp": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "02a",
+   "role": "可见翼型厚度",
+   "primary": [
+    "J-02G"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-02G": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "02b",
+   "role": "截面和扭转",
+   "primary": [
+    "J-02F"
+   ],
+   "alternate": [
+    "N-span-twist"
+   ],
+   "tally": {
+    "J-02F": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "02b",
+   "role": "后掠及上反角",
+   "primary": [
+    "J-02D"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-span-twist": 1,
+    "J-02D": 2
+   },
+   "memo": ""
+  },
+  {
+   "group": "02b",
+   "role": "翼盒或翼梁",
+   "primary": [
+    "N-span-spar"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-span-spar": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "02b",
+   "role": "变形控制点",
+   "primary": [
+    "N-span-twist"
+   ],
+   "alternate": [
+    "N-geo-cage"
+   ],
+   "tally": {
+    "N-span-twist": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "02b",
+   "role": "翼面与尾迹离散",
+   "primary": [
+    "J-02H"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-02H": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "03",
+   "role": "俯视",
+   "primary": [
+    "J-03A"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-03A": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "03",
+   "role": "侧视",
+   "primary": [
+    "J-03C"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-03C": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "03",
+   "role": "斜视",
+   "primary": [
+    "J-03B"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-03B": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "03",
+   "role": "机载测点",
+   "primary": [
+    "J-03A"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-03A": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "04",
+   "role": "计算域",
+   "primary": [
+    "K-1213"
+   ],
+   "alternate": [],
+   "tally": {
+    "K-1213": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "04",
+   "role": "近壁网格",
+   "primary": [
+    "R-F3"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-04D": 1,
+    "R-F3": 2
+   },
+   "memo": ""
+  },
+  {
+   "group": "04",
+   "role": "尾迹加密",
+   "primary": [
+    "R-F7"
+   ],
+   "alternate": [],
+   "tally": {
+    "R-F7": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "04",
+   "role": "三维表面网格",
+   "primary": [
+    "J-04B"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-04B": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "04",
+   "role": "全局与放大关系",
+   "primary": [
+    "R-F8"
+   ],
+   "alternate": [],
+   "tally": {
+    "R-F8": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "05",
+   "role": "压力场",
+   "primary": [
+    "J-05G"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-05G": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "05",
+   "role": "速度场",
+   "primary": [
+    "J-05E"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-05E": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "05",
+   "role": "二维涡量",
+   "primary": [
+    "J-05B"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-05B": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "05",
+   "role": "三维涡结构",
+   "primary": [
+    "J-05H"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-05H": 2,
+    "J-05B": 1
+   },
+   "memo": ""
+  },
+  {
+   "group": "06a",
+   "role": "紧凑全连接图元",
+   "primary": [
+    "R-D2"
+   ],
+   "alternate": [
+    "N-dense-chem"
+   ],
+   "tally": {
+    "R-D2": 3
+   },
+   "memo": "竖向、横向对应两个拓扑，后者胜出于横向纯黑专项。"
+  },
+  {
+   "group": "06a",
+   "role": "带方向的全连接",
+   "primary": [
+    "N-dense-fault"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-dense-fault": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "06a",
+   "role": "深层全连接",
+   "primary": [
+    "R-D1"
+   ],
+   "alternate": [],
+   "tally": {
+    "R-D1": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "06a",
+   "role": "稀疏或局部连接对照",
+   "primary": [
+    "J-06I"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-06I": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "06b",
+   "role": "卷积或 U-Net",
+   "primary": [
+    "J-06C"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-06C": 2,
+    "J-06H": 1
+   },
+   "memo": ""
+  },
+  {
+   "group": "06b",
+   "role": "Transformer 或注意力",
+   "primary": [
+    "N-deep-para"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-deep-para": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "06b",
+   "role": "自编码器",
+   "primary": [
+    "J-06B"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-06B": 2,
+    "J-06C": 1
+   },
+   "memo": ""
+  },
+  {
+   "group": "06b",
+   "role": "循环网络",
+   "primary": [
+    "J-06E"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-06E": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "06b",
+   "role": "神经算子",
+   "primary": [
+    "J-06D"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-deep-sfo": 1,
+    "J-06D": 2
+   },
+   "memo": ""
+  },
+  {
+   "group": "07a",
+   "role": "计划与工具调用",
+   "primary": [
+    "R-E9"
+   ],
+   "alternate": [
+    "M-S2"
+   ],
+   "tally": {
+    "R-E9": 3
+   },
+   "memo": "设备调用总览与文档检索回传分别给出。"
+  },
+  {
+   "group": "07a",
+   "role": "协作分工",
+   "primary": [
+    "R-E7"
+   ],
+   "alternate": [
+    "R-E4"
+   ],
+   "tally": {
+    "R-E4": 1,
+    "R-E7": 2
+   },
+   "memo": "前者是并行调试子任务。需要研究团队层级时，专项复核首选后者。"
+  },
+  {
+   "group": "07a",
+   "role": "记忆读取与写入",
+   "primary": [
+    "R-E6"
+   ],
+   "alternate": [],
+   "tally": {
+    "R-E6": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "07a",
+   "role": "检查和评审",
+   "primary": [
+    "R-E4"
+   ],
+   "alternate": [
+    "N-team-pheno"
+   ],
+   "tally": {
+    "N-curator-P8-07": 3
+   },
+   "memo": "首轮选中的写作流程着重文稿修改。按职责复核后改用内部元评审，另列人类批准和纠正。独立复算示例留空。"
+  },
+  {
+   "group": "07a",
+   "role": "分析实验与撰稿",
+   "primary": [
+    "N-curator-P8-07"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-curator-P8-07": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "07b",
+   "role": "规划与推演",
+   "primary": [
+    "N-agents-think"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-agents-think": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "07b",
+   "role": "实验环境交互",
+   "primary": [
+    "N-stat-alpha"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-stat-alpha": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "07b",
+   "role": "多步反馈",
+   "primary": [
+    "N-agents-feedback"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-agents-feedback": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "07b",
+   "role": "奖励与行动",
+   "primary": [
+    "N-agents-plan"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-agents-wall": 1,
+    "N-agents-plan": 2
+   },
+   "memo": ""
+  },
+  {
+   "group": "07c",
+   "role": "模型角色",
+   "primary": [
+    "J-07I"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-07I": 2,
+    "J-07A": 1
+   },
+   "memo": ""
+  },
+  {
+   "group": "07c",
+   "role": "团队通信",
+   "primary": [
+    "J-07B"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-07B": 2,
+    "J-07J": 1
+   },
+   "memo": ""
+  },
+  {
+   "group": "07c",
+   "role": "工具调用",
+   "primary": [],
+   "alternate": [
+    "R-P11",
+    "M-S2"
+   ],
+   "tally": {
+    "弃选": 2,
+    "J-07D": 1
+   },
+   "memo": "没有得到两票的独立调用符号。工具箱只表示工具，检索回传见右侧流程。"
+  },
+  {
+   "group": "07c",
+   "role": "资料与记忆库",
+   "primary": [
+    "R-P4"
+   ],
+   "alternate": [],
+   "tally": {
+    "R-P4": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "07c",
+   "role": "实验日志",
+   "primary": [
+    "N-team-runs"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-team-runs": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "07c",
+   "role": "撰稿",
+   "primary": [
+    "R-P8"
+   ],
+   "alternate": [],
+   "tally": {
+    "R-P8": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "08",
+   "role": "粒子群",
+   "primary": [
+    "M-A2"
+   ],
+   "alternate": [],
+   "tally": {
+    "M-A2": 3
+   },
+   "memo": "粒子群原图有浅色等值线，图例在同文图 4B，随附完整图 4。"
+  },
+  {
+   "group": "08",
+   "role": "遗传操作",
+   "primary": [],
+   "alternate": [
+    "J-08B"
+   ],
+   "tally": {
+    "弃选": 3
+   },
+   "memo": "均未选出完整遗传操作。仅保留破坏对称或连通性的两种变异反例。"
+  },
+  {
+   "group": "08",
+   "role": "贝叶斯加点",
+   "primary": [
+    "N-stat-bo"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-stat-bo": 2,
+    "弃选": 1
+   },
+   "memo": ""
+  },
+  {
+   "group": "08",
+   "role": "帕累托前沿",
+   "primary": [
+    "J-08H"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-08H": 2,
+    "J-08C": 1
+   },
+   "memo": ""
+  },
+  {
+   "group": "08",
+   "role": "几何或拓扑演进",
+   "primary": [
+    "N-stat-evol"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-stat-evol": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "08",
+   "role": "单纯形",
+   "primary": [
+    "M-A1"
+   ],
+   "alternate": [],
+   "tally": {
+    "M-A1": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "09",
+   "role": "多条折线辨识",
+   "primary": [
+    "J-09C"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-09C": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "09",
+   "role": "散点与拟合",
+   "primary": [
+    "J-09D"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-09D": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "09",
+   "role": "优化收敛史",
+   "primary": [
+    "J-09A"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-09A": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "09",
+   "role": "箱线图",
+   "primary": [
+    "J-09I"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-09I": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "09",
+   "role": "不确定性",
+   "primary": [
+    "J-09F"
+   ],
+   "alternate": [
+    "N-stat-conv"
+   ],
+   "tally": {
+    "J-09F": 3
+   },
+   "memo": "误差棒是十次试验的极差。另一图标出原文的标准差。"
+  },
+  {
+   "group": "09",
+   "role": "时程与局部",
+   "primary": [
+    "J-09G"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-09G": 2,
+    "R-Q6": 1
+   },
+   "memo": ""
+  },
+  {
+   "group": "10",
+   "role": "机体坐标轴",
+   "primary": [
+    "J-10G"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-10G": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "10",
+   "role": "姿态角与转动方向",
+   "primary": [
+    "J-10D"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-10D": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "10",
+   "role": "受力分解",
+   "primary": [
+    "J-10E"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-10E": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "10",
+   "role": "飞行轨迹",
+   "primary": [
+    "N-craft-ask-turn"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-craft-ask-turn": 2,
+    "J-10C": 1
+   },
+   "memo": ""
+  },
+  {
+   "group": "11",
+   "role": "风洞装置",
+   "primary": [
+    "J-11F"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-11F": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "11",
+   "role": "传感器和探针",
+   "primary": [
+    "N-craft-nose"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-craft-nose": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "11",
+   "role": "PIV 光路或测区",
+   "primary": [
+    "J-11A"
+   ],
+   "alternate": [
+    "J-11D"
+   ],
+   "tally": {
+    "J-11A": 3
+   },
+   "memo": "水槽测区和风洞光路分开使用。"
+  },
+  {
+   "group": "11",
+   "role": "试验与计算对照",
+   "primary": [
+    "J-11H"
+   ],
+   "alternate": [],
+   "tally": {
+    "J-11H": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L1",
+   "role": "步骤边界与主线",
+   "primary": [
+    "K-358"
+   ],
+   "alternate": [],
+   "tally": {
+    "K-358": 2,
+    "K-428": 1
+   },
+   "memo": ""
+  },
+  {
+   "group": "L1",
+   "role": "无结果的研究路线",
+   "primary": [
+    "K-89"
+   ],
+   "alternate": [],
+   "tally": {
+    "K-89": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L1",
+   "role": "物理对象贯穿多个步骤",
+   "primary": [
+    "N-route-droplet"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-route-droplet": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L2",
+   "role": "多智能体分工",
+   "primary": [
+    "N-curator-E6-L2"
+   ],
+   "alternate": [
+    "N-curator-E4-L2"
+   ],
+   "tally": {
+    "N-curator-E4-L2": 1,
+    "N-curator-E6-L2": 2
+   },
+   "memo": ""
+  },
+  {
+   "group": "L2",
+   "role": "工具或设备接入",
+   "primary": [
+    "N-curator-E3-L2"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-curator-E3-L2": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L2",
+   "role": "人的反馈和复核",
+   "primary": [
+    "N-team-pheno"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-team-pheno": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L2",
+   "role": "层级和颜色含义",
+   "primary": [
+    "N-curator-E6-L2"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-curator-E6-L2": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L3",
+   "role": "科研假设与实验回传",
+   "primary": [
+    "N-team-robin"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-team-robin": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L3",
+   "role": "策略与物理环境",
+   "primary": [
+    "M-F2"
+   ],
+   "alternate": [],
+   "tally": {
+    "M-F2": 2,
+    "M-F1": 1
+   },
+   "memo": ""
+  },
+  {
+   "group": "L3",
+   "role": "评价及候选更新",
+   "primary": [
+    "M-S1"
+   ],
+   "alternate": [],
+   "tally": {
+    "M-S1": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L3",
+   "role": "生成和逆向设计",
+   "primary": [
+    "N-route-truss"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-route-truss": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L4",
+   "role": "整机多视图",
+   "primary": [
+    "N-span-uCRM"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-span-uCRM": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L4",
+   "role": "局部剖切及引线",
+   "primary": [
+    "N-craft-erica-cut"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-craft-erica-cut": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L4",
+   "role": "机翼三维几何参数",
+   "primary": [
+    "N-geo-fourviews"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-geo-fourviews": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L5",
+   "role": "云图与定量曲线",
+   "primary": [
+    "N-flow-lift"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-flow-lift": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L5",
+   "role": "三维流场和切片",
+   "primary": [
+    "M-F3"
+   ],
+   "alternate": [],
+   "tally": {
+    "M-F3": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L5",
+   "role": "按工况或时刻对齐",
+   "primary": [
+    "N-flow-stages"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-flow-stages": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L6",
+   "role": "从传感器到流场",
+   "primary": [
+    "K-892"
+   ],
+   "alternate": [],
+   "tally": {
+    "K-892": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L6",
+   "role": "卷积编码解码",
+   "primary": [
+    "K-1185"
+   ],
+   "alternate": [],
+   "tally": {
+    "K-1185": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L6",
+   "role": "注意力与切块",
+   "primary": [
+    "K-1234"
+   ],
+   "alternate": [],
+   "tally": {
+    "K-1234": 3
+   },
+   "memo": ""
+  },
+  {
+   "group": "L6",
+   "role": "跨物理量的输入输出",
+   "primary": [
+    "N-deep-terrain"
+   ],
+   "alternate": [],
+   "tally": {
+    "N-deep-terrain": 3
+   },
+   "memo": ""
+  }
+ ],
+ "ready": [
+  "J-03B",
+  "J-03D",
+  "J-03F",
+  "J-11F",
+  "J-06I",
+  "J-07I",
+  "J-07J",
+  "J-07K",
+  "J-01J",
+  "R-A1",
+  "R-D1",
+  "R-D2",
+  "R-P3",
+  "R-P4",
+  "R-P8",
+  "R-P9",
+  "R-P10",
+  "N-dense-chem",
+  "N-team-runs"
+ ]
+}

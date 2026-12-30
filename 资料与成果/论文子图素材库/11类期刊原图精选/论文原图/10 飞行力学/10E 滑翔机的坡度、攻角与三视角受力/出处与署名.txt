@@ -1,0 +1,18 @@
+10E　滑翔机的坡度、攻角与三视角受力
+场景组件　·　选区未检出位图
+黑色机翼给出姿态，箭头区分升力、阻力、侧力和重力，五个角的颜色与左上图例对应。
+采用质点模型，原文用 σ 表示坡度。保留三视图和图例，窄栏缩排会使小字难读。
+
+Yoav Flato, Roi Harel, Aviv Tamar, Ran Nathan, Tsevi Beatus
+Revealing principles of autonomous thermal soaring in windy conditions using vulture-inspired deep reinforcement-learning
+Nature Communications (2024)
+https://doi.org/10.1038/s41467-024-48670-x
+来源版本　期刊版，PMC11164704，第 3 页图，第 4 页图注
+版本位置　PDF 第 3 页，图 1(e)
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11164704.1/PMC11164704.1.pdf#page=3
+许可记录　CC BY 4.0
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11164704/
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Yoav Flato, Roi Harel, Aviv Tamar, Ran Nathan, Tsevi Beatus. “Revealing principles of autonomous thermal soaring in windy conditions using vulture-inspired deep reinforcement-learning.” Nature Communications (2024). https://doi.org/10.1038/s41467-024-48670-x. Figure 1(e), p. 3 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://pmc-oa-opendata.s3.amazonaws.com/PMC11164704.1/PMC11164704.1.pdf#page=3

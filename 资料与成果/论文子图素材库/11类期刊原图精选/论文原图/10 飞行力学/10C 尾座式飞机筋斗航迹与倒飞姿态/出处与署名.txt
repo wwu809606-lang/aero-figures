@@ -1,0 +1,17 @@
+10C　尾座式飞机筋斗航迹与倒飞姿态
+论文原例　·　选区涉及位图，放大受原像素限制
+沿彩色航迹排列机身姿态，A 至 F 与方向箭头给出入环、倒飞和出环的顺序，速度色标与轨迹同框。
+含参考与实测轨迹，黑方块表示边界点，黑圆点表示中间航点。原图字母对应原文右侧机载画面。
+
+Guozheng Lu, Yixi Cai, Nan Chen, Fanze Kong, Yunfan Ren, Fu Zhang
+Trajectory generation and tracking control for aggressive tail-sitter flights
+The International Journal of Robotics Research (2024)
+https://doi.org/10.1177/02783649231207655
+来源版本　作者稿 arXiv 2212.11552v3，期刊于 2023 年在线发表，2024 年编卷
+版本位置　PDF 第 24 页，图 24(a)
+https://arxiv.org/pdf/2212.11552#page=24
+许可记录　作者稿未核实开放复用许可
+https://arxiv.org/abs/2212.11552v3
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

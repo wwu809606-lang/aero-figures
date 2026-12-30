@@ -1,0 +1,76 @@
+{
+  "title": "CFD Simulations and Phenomenological Modelling of Aerodynamic Stall Hysteresis of NACA 0018 Wing",
+  "authors": [
+    "Mohamed Sereez",
+    "Nikolay Abramov",
+    "Mikhail Goman"
+  ],
+  "journal": "Aerospace 11, 354 (2024)",
+  "doi": "10.3390/aerospace11050354",
+  "url": "https://www.mdpi.com/2226-4310/11/5/354",
+  "pdf_url": "https://mdpi-res.com/d_attachment/aerospace/aerospace-11-00354/article_deploy/aerospace-11-00354.pdf",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "Published source.pdf, page 1, copyright notice. No third-party attribution in Fig. 1 or its caption."
+  ],
+  "fig": "1",
+  "credit": "Cropped from M. Sereez, N. Abramov & M. Goman, Aerospace 11, 354 (2024), Fig. 1. https://doi.org/10.3390/aerospace11050354. © 2024 The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Dimensions and axes omitted.",
+  "note": "Oblique view of the rectangular NACA 0018 wing, AR = 5, from the paper. The near airfoil is the wing end. Original geometry and medium warm-grey colour preserved. Polygonal clipping only in the white margin around the wing to omit external arrows and labels. Original embedded image 813 × 424 px with about 711 × 215 px on the wing.",
+  "source_image_xref": 83,
+  "clip_local_pt": [
+    [
+      178.8,
+      1.3
+    ],
+    [
+      181,
+      0
+    ],
+    [
+      211.5,
+      0
+    ],
+    [
+      211.5,
+      65.5
+    ],
+    [
+      32,
+      65.5
+    ],
+    [
+      0,
+      47.1
+    ],
+    [
+      0,
+      39.5
+    ],
+    [
+      118,
+      13.9
+    ],
+    [
+      168,
+      2.6
+    ]
+  ],
+  "source": "source.pdf",
+  "source_sha256": "71a83489d7e21a8898bfe357fadca0a6b4410ea4703b180f99574eed6c4a9f56",
+  "page": 3,
+  "rect": [
+    186,
+    140,
+    397.5,
+    205.5
+  ],
+  "rect_units": "pt from top left of source PDF page",
+  "pdf": "wing.pdf",
+  "png": "wing.png",
+  "sha256": "99109678f64bbe7375157acbef719c31958b50c9230342dd293a5b123280cecd",
+  "asset": "wing-span",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "On the effect of airfoil geometry on extreme vortex-gust encounters",
+  "authors": [
+    "Barbara Lopez-Doriga",
+    "Anya R. Magaña Jones",
+    "Kunihiko Taira"
+  ],
+  "doi": "10.1017/jfm.2026.11711",
+  "url": "https://arxiv.org/pdf/2510.15154#page=3",
+  "journal": "Journal of Fluid Mechanics",
+  "version": "arXiv author manuscript",
+  "page": 3,
+  "fig": "1",
+  "rect": [
+    207.0,
+    0.0,
+    415.7099914550781,
+    120.70999908447266
+  ],
+  "rect_units": "PDF pt, relative to the figure in local library 389",
+  "figure_page_bounds": [
+    99.85714285714286,
+    81.28571428571429,
+    507.5714285714286,
+    194.0
+  ],
+  "figure_sha256": "a2a146b2e3bd52256e01b3bcb2895c2bb7d8e6f5611ef3557f99403cdcea2181",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "author_license": "https://arxiv.org/abs/2510.15154",
+  "license_scope": "author manuscript, confirm separately credited content before republication",
+  "publisher_cc_by_metadata": true,
+  "credit": "Barbara Lopez-Doriga et al., On the effect of airfoil geometry on extreme vortex-gust encounters. https://doi.org/10.1017/jfm.2026.11711. Excerpt from author manuscript (https://arxiv.org/pdf/2510.15154#page=3), Fig. 1, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+  "note": "保留上、下表面、厚度、弯度及攻角的原作者定义。展示几何参数时可对照，不能按图量取实际翼型。",
+  "display": "弦线与弯度基准",
+  "source_id": 389,
+  "sha256": "8af580ee2b8019d0eb2f451f761fd69cc18c3f78e6ba97373050a35ffc1541b0",
+  "asset": "profile-datum",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

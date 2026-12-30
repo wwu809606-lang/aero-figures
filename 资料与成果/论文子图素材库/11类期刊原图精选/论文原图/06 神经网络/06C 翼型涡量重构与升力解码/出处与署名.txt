@@ -1,0 +1,18 @@
+06C　翼型涡量重构与升力解码
+论文原例　·　选区涉及位图，放大受原像素限制
+两端重复同一流场视角，红色潜变量与下分支把升力约束定位在压缩层。
+涡量场属于原论文，绿色支路仅在加入升力时启用，40 毫米宽时主标注约 2.2 磅。
+
+Kai Fukami, Kunihiko Taira
+Grasping extreme aerodynamics on a low-dimensional manifold
+Nature Communications (2023)
+https://doi.org/10.1038/s41467-023-42213-6
+来源版本　期刊出版版（PMC 收录）
+版本位置　PDF 第 4 页，图 3
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10576750.1/PMC10576750.1.pdf#page=4
+许可记录　CC BY 4.0
+http://creativecommons.org/licenses/by/4.0/
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Kai Fukami, Kunihiko Taira. “Grasping extreme aerodynamics on a low-dimensional manifold.” Nature Communications (2023). https://doi.org/10.1038/s41467-023-42213-6. Figure 3, p. 4 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://pmc-oa-opendata.s3.amazonaws.com/PMC10576750.1/PMC10576750.1.pdf#page=4

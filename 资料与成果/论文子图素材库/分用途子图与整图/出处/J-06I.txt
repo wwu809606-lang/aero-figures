@@ -1,0 +1,18 @@
+J-06I  ·  三层局部连接前馈网络
+深色 · 署名可用
+PLoS Computational Biology  ·  2011  ·  Fig. 1(a) 中央 3 × 4 结构  ·  PDF 第 3 页
+期刊出版版（PMC 收录）  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC3127797.1/PMC3127797.1.pdf#page=3
+
+白底近黑线，圆节点中空，三排四列的结构缩到 110 像素宽仍能数清。
+单输入、单输出，三层隐藏层各含四个节点，层间仅局部连接，不适用于全连接模型。
+
+
+论文与图源
+Figure excerpt, Fig. 1(a), central network, Ann M. Hermundstad, Kevin S. Brown, Danielle S. Bassett, Jean M. Carlson. Learning, Memory, and the Role of Neural Network Architecture. PLoS Computational Biology (2011). https://doi.org/10.1371/journal.pcbi.1002063. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+原文署名与许可链接需保留，注明取自原图的哪部分及有无改动。只在对象和含义匹配时使用。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  2a4f12f5f860291fd97c4dc654fbb5a0fd42bea25bd4479f5ab135357df24ed7

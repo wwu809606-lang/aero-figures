@@ -1,0 +1,18 @@
+R-E5  ·  工具与技能获取
+仅参考
+Nature Machine Intelligence  ·  2026  ·  Fig. 1a  ·  PDF 第 2 页
+期刊版，旧藏  ·  早期原页裁件
+https://www.nature.com/articles/s42256-026-01350-5
+
+对照工具调用与技能获取的方案。左侧专家为智能体配置工具，右侧展示 CASCADE 获取、复用和共享技能的路径。用于说明前人的研究范式，不能替代本项目的实验对照。
+只参考该文的工作分工。实际工具、权限和反馈关系需与自己的方法吻合。
+
+
+论文与图源
+Huang et al. Nature Machine Intelligence 8, 1912–1926 (2026), Fig. 1a. https://doi.org/10.1038/s42256-026-01350-5. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from the published PDF, original colours and proportions retained.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  3495d167c78c6c6bda501031e4aaac9fafb254c69b1f1de17c35d9cca1f6740c

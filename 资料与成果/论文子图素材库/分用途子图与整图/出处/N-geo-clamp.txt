@@ -1,0 +1,18 @@
+N-geo-clamp  ·  OAT15A 后掠 15° 半翼与夹具
+仅参考
+AIAA Journal  ·  2022  ·  Fig. 1（右侧模型）  ·  PDF 第 5 页
+TU Delft 馆藏期刊版，刊页 6717  ·  本轮检索原图
+https://repository.tudelft.nl/file/File_2d890e11-1280-4c9d-b7b3-a93924c485e8
+
+近黑翼面连着翼根金属夹具，蓝实线和红虚线从同一原点分开，直接标出后掠角。
+这是等弦长风洞模型，原图带两套坐标轴，浅蓝坐标和翼尖轮廓在高倍放大时略糊。
+
+
+论文与图源
+Figure excerpt, Fig. 1（右侧模型）, Alessandro D’Aguanno, Ferdinand F. J. Schrijer, Bas W. van Oudheusden. Finite-Wing and Sweep Effects on Transonic Buffet Behavior. AIAA Journal (2022). https://doi.org/10.2514/1.j061974.
+该版本未核实开放复用许可
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  8533b859e4a017837f321e995db4b657887ba8e6c03d381f681e878795c415ef

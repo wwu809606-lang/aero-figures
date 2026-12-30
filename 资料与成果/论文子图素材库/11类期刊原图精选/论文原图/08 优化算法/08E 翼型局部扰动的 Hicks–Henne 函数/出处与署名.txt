@@ -1,0 +1,17 @@
+08E　翼型局部扰动的 Hicks–Henne 函数
+论文原例　·　选区未检出位图
+三条曲线共用归一化弦向坐标，峰位、高度和展宽都能对照右上角的参数查读。
+绿色线条偏亮，三组参数同时变化，只适合作为扰动函数示例。
+
+Runze Li, Yufei Zhang, Haixin Chen
+Learning the Aerodynamic Design of Supercritical Airfoils Through Deep Reinforcement Learning
+AIAA Journal (2021)
+https://doi.org/10.2514/1.J060189
+来源版本　作者稿 arXiv 2010.03651
+版本位置　PDF 第 11 页，图 6
+https://arxiv.org/pdf/2010.03651#page=11
+许可记录　未核实
+
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

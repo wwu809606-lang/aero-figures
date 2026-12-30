@@ -1,0 +1,17 @@
+01H　B 样条翼型的控制点与可调范围
+论文原例　·　选区未检出位图
+灰虚线连接控制点，空心红圈与绿色界限标记沿黑色光滑曲线展开，能看出控制点和型面的位置差别。
+红圈是样条控制点，通常不落在型面上。图中红绿的含义需与原文保持一致。
+
+Cian Conlan-Smith, Néstor Ramos-García, Ole Sigmund, Casper Schousboe Andreasen
+Aerodynamic Shape Optimization of Aircraft Wings Using Panel Methods
+AIAA Journal (2020)
+https://doi.org/10.2514/1.j058979
+来源版本　DTU 同行评审作者稿，含馆藏封面
+版本位置　PDF 第 10 页，图 4
+https://backend.orbit.dtu.dk/ws/files/214106627/main_.pdf#page=10
+许可记录　DTU 馆藏说明仅供个人学习或研究，不得再分发或用于营利或商业活动
+https://backend.orbit.dtu.dk/ws/files/214106627/main_.pdf#page=1
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

@@ -1,0 +1,42 @@
+{
+  "title": "KNODE-MPC: A Knowledge-Based Data-Driven Predictive Control Framework for Aerial Robots",
+  "authors": [
+    "Kong Yao Chee",
+    "Tom Z. Jiahao",
+    "M. Ani Hsieh"
+  ],
+  "doi": "10.1109/lra.2022.3144787",
+  "url": "https://arxiv.org/pdf/2109.04821#page=7",
+  "journal": "IEEE Robotics and Automation Letters",
+  "version": "arXiv author manuscript",
+  "page": 7,
+  "fig": "6",
+  "rect": [
+    0.0,
+    0.0,
+    243.57142639160156,
+    135.0
+  ],
+  "rect_units": "PDF pt, relative to the figure in local library 1061",
+  "figure_page_bounds": [
+    57.00000000000001,
+    59.85714285714286,
+    292.5714285714286,
+    186.85714285714286
+  ],
+  "figure_sha256": "293fdac8ebb8156a63d7f8c8c2652c3cba0212e7b389527308a145db569c8f4f",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "author_license": "https://arxiv.org/abs/2109.04821",
+  "license_scope": "author manuscript, confirm separately credited content before republication",
+  "publisher_cc_by_metadata": false,
+  "credit": "Kong Yao Chee et al., KNODE-MPC: A Knowledge-Based Data-Driven Predictive Control Framework for Aerial Robots. https://doi.org/10.1109/lra.2022.3144787. Excerpt from author manuscript (https://arxiv.org/pdf/2109.04821#page=7), Fig. 6, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+  "note": "保留论文统计定义，区别单次试验、中心值和离散。",
+  "display": "轨迹误差与分散",
+  "source_id": 1061,
+  "sha256": "d30f267d11ab4c07c8eda5417427f53ca4eda43b6c2097c2184102b87d670e06",
+  "asset": "dispersion",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

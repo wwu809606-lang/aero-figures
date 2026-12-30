@@ -1,0 +1,18 @@
+J-04H  ·  翼尖涡与沿尾迹排开的谱元网格
+仅参考
+Journal of Fluid Mechanics  ·  2024  ·  Fig. 3  ·  PDF 第 8 页
+作者稿 arXiv 2310.10857v4  ·  上一轮原始裁页
+https://arxiv.org/pdf/2310.10857
+
+黑色网格切片沿尾迹逐层展开，暖色涡结构穿过切片，直接交代加密区域与涡核的相对位置。
+包含按流向速度着色的瞬时涡结构，属于 RWT-10 算例数据，只宜作原始科学可视化参考。
+
+
+论文与图源
+Figure excerpt, Fig. 3, Siavash Toosi, A. Peplinski, P. Schlatter, R. Vinuesa. The impact of finite span and wing-tip vortices on a turbulent NACA0012 wing. Journal of Fluid Mechanics (2024). https://doi.org/10.1017/jfm.2024.667.
+CC BY 4.0
+https://arxiv.org/abs/2310.10857
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  1bb105d72bb524eb096d1ff722d4cb11b1a68e8b40b49d8f5960dc7fe4b5abbc

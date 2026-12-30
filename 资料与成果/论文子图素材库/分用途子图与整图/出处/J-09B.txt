@@ -1,0 +1,18 @@
+J-09B  ·  气动力时程与逐拍统计
+仅参考 · 原文数据
+Nature Communications  ·  2019  ·  Fig. 3(e–h)  ·  PDF 第 5 页
+期刊版 PMC6877630  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC6877630.1/PMC6877630.1.pdf#page=5
+
+上下两排共用翼拍次序，左右两列分解垂直与水平分量。色彩和空心柱同时标识不同含义。
+鸟类起降实验。原色和误差带只作参考，纵轴归一化到体重。
+
+
+论文与图源
+Figure excerpt, Fig. 3(e–h), Diana D. Chin, David Lentink. Birds repurpose the role of drag and lift to take off and land. Nature Communications (2019). https://doi.org/10.1038/s41467-019-13347-3.
+CC BY 4.0
+https://www.nature.com/articles/s41467-019-13347-3
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  4c81556906fc52fb4b67a4d0e8dda88f59655d079d961a3a121441e04f93b5ae

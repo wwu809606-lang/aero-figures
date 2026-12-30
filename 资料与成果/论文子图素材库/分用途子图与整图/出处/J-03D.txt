@@ -1,0 +1,18 @@
+J-03D  ·  喷气机俯视矢量符号
+深色 · 署名可用
+IEEE Transactions on Control Systems Technology  ·  2025  ·  Fig. 1（左下飞机符号）  ·  PDF 第 1 页
+作者稿 arXiv:2403.02508v3，2025-01-28  ·  上一轮原始裁页
+https://arxiv.org/pdf/2403.02508
+
+原始粗黑线明确区分座舱、后掠翼与平尾，机头朝向右上，适合航迹和姿态说明。
+尾部笔画偏粗，缩小后有粘连。适合标航向，不适合说明尾翼或传感器布局。
+
+
+论文与图源
+Figure excerpt, Fig. 1, lower left aircraft, Tamas G. Molnar, Suresh K. Kannan, James Cunningham, Kyle Dunlap, Kerianne L. Hobbs, Aaron D. Ames. Collision Avoidance and Geofencing for Fixed-Wing Aircraft With Control Barrier Functions. IEEE Transactions on Control Systems Technology (2025). https://doi.org/10.1109/tcst.2025.3536215. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+CC BY 4.0
+https://arxiv.org/abs/2403.02508
+
+原文署名与许可链接需保留，注明取自原图的哪部分及有无改动。只在对象和含义匹配时使用。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  bde73aea0d38df62600b4c02d4a78ba298be9da57dd46b4fe0905a23aa3c7ed7

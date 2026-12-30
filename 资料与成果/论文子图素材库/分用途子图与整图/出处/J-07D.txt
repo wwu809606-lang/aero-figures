@@ -1,0 +1,18 @@
+J-07D  ·  代码生成、检索与多步推理
+仅参考
+Nature Communications  ·  2026  ·  Fig. 5 右上角能力图例  ·  PDF 第 5 页
+期刊版，PMC 开放存档  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12855967.1/PMC12855967.1.pdf#page=5
+
+三个大小接近的黑色符号共用基线，短标签使三种能力容易区分。
+这是图例，顺序不代表控制流程，首项还使用了 Python 标志。
+
+
+论文与图源
+Figure excerpt, Fig. 5 右上角能力图例, Mike A. Merrill, Akshay Paruchuri, Naghmeh Rezaei, Geza Kovacs, Javier Perez, Yun Liu, Erik Schenck, Nova Hammerquist, Jake Sunshine, Shyam Tailor, Kumar Ayush, Hao-Wei Su, Qian He, Cory Y. McLean, Mark Malhotra, Shwetak Patel, Jiening Zhan, Tim Althoff, Daniel McDuff, Xin Liu. Transforming wearable data into personal health insights using large language model agents. Nature Communications (2026). https://doi.org/10.1038/s41467-025-67922-y.
+CC BY-NC-ND 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12855967.1/PMC12855967.1.pdf#page=12
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  8a7710dc805e87d7bf19783106f342164d6a47d182458247510e1b6f81de4fa2

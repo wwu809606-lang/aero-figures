@@ -1,0 +1,4 @@
+J. Jung, R. Bhagwat & A. Towne, J. Fluid Mech. 1016, A41 (2025), Fig. 2(a), doi:10.1017/jfm.2025.10423. Source image extracted and cropped from arXiv:2412.19386v1. © The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+Jung 等的 NACA 0012 求解网格。仅供引用和排版，数值证据要用自己的网格。
+

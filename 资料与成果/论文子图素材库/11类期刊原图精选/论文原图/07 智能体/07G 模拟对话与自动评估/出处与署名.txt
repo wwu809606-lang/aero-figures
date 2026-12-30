@@ -1,0 +1,17 @@
+07G　模拟对话与自动评估
+论文原例　·　选区涉及位图，放大受原像素限制
+上方两条弧线交代往返，虚线将评价信号送回 AMIE，闭环不靠大段文字。
+病人由智能体模拟，图中自动评价不能等同于独立临床评估。
+
+Khaled Saab, Chunjong Park, Tim Strother, Jan Freyberg, David G. T. Barrett, Yong Cheng, Wei-Hung Weng, David Stutz, Nenad Tomasev, Anil Palepu, Valentin Liévin, Yash Sharma, Roma Ruparel, Abdullah Ahmed, Elahe Vedadi, Kimberly Kanada, Cian Hughes, Yun Liu, Geoff Brown, Yang Gao, Sean Li, S. Sara Mahdavi, James Manyika, Katherine Chou, Yossi Matias, Avinatan Hassidim, Dale R. Webster, Joëlle Barral, S. M. Ali Eslami, Pushmeet Kohli, Adam Rodman, Vivek Natarajan, Mike Schaekermann, Tao Tu, Alan Karthikesalingam, Ryutaro Tanno
+Advancing conversational diagnostic AI with multimodal reasoning
+Nature Medicine (2026)
+https://doi.org/10.1038/s41591-026-04371-0
+来源版本　期刊版，PMC 开放存档
+版本位置　PDF 第 3 页，图 1(b) 对话与评估回路
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13190284.1/PMC13190284.1.pdf#page=3
+许可记录　CC BY-NC-ND 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13190284.1/PMC13190284.1.pdf#page=10
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

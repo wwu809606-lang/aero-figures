@@ -1,0 +1,18 @@
+J-05F  ·  NLF(1)-0115 翼段尾迹的两种涡尺度
+仅参考 · 原文数据
+Journal of Fluid Mechanics  ·  2026  ·  Fig. 9(c)  ·  PDF 第 10 页
+作者稿 arXiv 2601.19104v2  ·  上一轮原始裁页
+https://arxiv.org/pdf/2601.19104v2
+
+固定翼段和斜视角后，金紫色涡管在上下两幅中的粗细和连通性差异清楚可见。
+两幅是不同尺度分解下的 Q 场，颜色表示流向速度 u。它们不表示两个时刻。
+
+
+论文与图源
+Figure excerpt, Fig. 9(c), Ryo Koshikawa, Ryo Araki, Qiong Liu, Kai Fukami. Convolutional causal learning for aerodynamic flows. Journal of Fluid Mechanics (2026). https://doi.org/10.1017/jfm.2026.11699.
+期刊版 CC BY 4.0，作者稿许可未核实
+https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/convolutional-causal-learning-for-aerodynamic-flows/9EB5878CE2E4013EB29E2AA2F23CDEE7
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  4730cb85acc1d604f3fff97226de9b3c4746cba0cfd1e4abe33e351c120abc74

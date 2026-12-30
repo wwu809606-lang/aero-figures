@@ -1,0 +1,17 @@
+02E　折叠翼尖的两种迎角切面
+论文原例　·　选区涉及位图，放大受原像素限制
+浅棕色斜切面和竖向虚线在折起段相交，能看出两种迎角各自的参考平面。
+这是局部翼尖几何，主翼延伸至原图右边界，图中折角不能解读为翼型扭转角。
+
+R. C. M. Cheung, D. Rezgui, J. E. Cooper, T. Wilson
+Testing of Folding Wingtip for Gust Load Alleviation of Flexible High-Aspect-Ratio Wing
+Journal of Aircraft (2020)
+https://doi.org/10.2514/1.C035732
+来源版本　作者接受稿，布里斯托大学馆藏含封面，文内第 9 页
+版本位置　PDF 第 10 页，图 7
+https://research-information.bris.ac.uk/ws/files/230496579/GLA_2019_rcheung_accepted.pdf#page=10
+许可记录　未核实开放再用许可，仅供内部查阅
+
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

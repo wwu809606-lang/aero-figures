@@ -1,0 +1,358 @@
+{
+  "X1": {
+    "title": "Link between subsonic stall and transonic buffet on swept and unswept wings: from global stability analysis to nonlinear dynamics",
+    "authors": [
+      "Frédéric Plante",
+      "Julien Dandois",
+      "Samir Beneddine",
+      "Éric Laurendeau",
+      "Denis Sipp"
+    ],
+    "journal": "Journal of Fluid Mechanics 908, A16 (2021)",
+    "doi": "10.1017/jfm.2020.848",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/abs/link-between-subsonic-stall-and-transonic-buffet-on-swept-and-unswept-wings-from-global-stability-analysis-to-nonlinear-dynamics/D17E65C4E2F1EDBB8C50FC00B21BFAD9",
+    "pdf_url": "https://hal.archives-ouvertes.fr/hal-03131222/file/daaa%2021014.pdf",
+    "license": "© The Author(s) 2020, published by Cambridge University Press. No CC BY licence identified. Reference only pending permission.",
+    "license_url": null,
+    "license_evidence": [
+      "The publisher copyright notice. HAL-03131222v1, first page, HAL Authorization."
+    ],
+    "fig": "1",
+    "credit": "For visual reference only. Extract from F. Plante, J. Dandois, S. Beneddine, É. Laurendeau & D. Sipp, J. Fluid Mech. 908, A16 (2021), Fig. 1, HAL-03131222v1, PDF page 6. https://doi.org/10.1017/jfm.2020.848. © 2020 The Authors. Annotations omitted. Reuse permission has not been established.",
+    "note": "Spanwise-periodic swept wing segment, not a physical wing root. Seven original black vector paths, including the construction section and dashed underside, extracted directly from the author PDF by selecting the original drawing commands. All path coordinates, dash arrays, line widths and colours were checked against the original. No re-tracing or drawing.",
+    "retained_original_stream_lines": [
+      [
+        7,
+        13
+      ],
+      [
+        32,
+        38
+      ],
+      [
+        85,
+        91
+      ],
+      [
+        105,
+        107
+      ],
+      [
+        208,
+        213
+      ],
+      [
+        220,
+        222
+      ]
+    ],
+    "source": "source.pdf",
+    "source_sha256": "449577e6e07acb0e2a03da21bc0a41a7c2187601dc7e5e7de600614240eda09c",
+    "page": 6,
+    "rect": [
+      220,
+      92,
+      419,
+      264
+    ],
+    "rect_units": "pt from top left of source PDF page",
+    "pdf": "wing.pdf",
+    "png": "wing.png"
+  },
+  "X2": {
+    "title": "The impact of finite span and wing-tip vortices on a turbulent NACA0012 wing",
+    "authors": [
+      "Siavash Toosi",
+      "Adam Peplinski",
+      "Philipp Schlatter",
+      "Ricardo Vinuesa"
+    ],
+    "journal": "Journal of Fluid Mechanics 997, A68 (2024)",
+    "doi": "10.1017/jfm.2024.667",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/impact-of-finite-span-and-wingtip-vortices-on-a-turbulent-naca0012-wing/1290CE7D1970612D688E3A4D8CEDF7CE",
+    "pdf_url": "https://arxiv.org/pdf/2310.10857v4",
+    "version": "Author manuscript, arXiv:2310.10857v4, 11 June 2024",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": [
+      "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/impact-of-finite-span-and-wingtip-vortices-on-a-turbulent-naca0012-wing/1290CE7D1970612D688E3A4D8CEDF7CE",
+      "https://arxiv.org/abs/2310.10857v4"
+    ],
+    "page": 2,
+    "fig": "1(a)",
+    "rect": [
+      65.5,
+      70.0,
+      206.5,
+      148.5
+    ],
+    "rect_units": "pt, origin at the top left of manuscript page 2",
+    "credit": "Adapted from S. Toosi, A. Peplinski, P. Schlatter & R. Vinuesa, J. Fluid Mech. 997, A68 (2024), Fig. 1(a), https://doi.org/10.1017/jfm.2024.667. © The Authors 2024, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from arXiv:2310.10857v4, original overlays omitted.",
+    "source": "source.pdf",
+    "source_sha256": "43028a51f07343a7ed0fc2058c13f76753c6c97c9fa499d9ccb7577220dd7d61",
+    "pdf": "wing.pdf",
+    "png": "wing.png",
+    "pdf_xref": 167,
+    "source_image_pixels": [
+      560,
+      726
+    ],
+    "note": "Original grey shaded finite wing (oblique view), a schematic, not a measured or project-specific geometry. Isolated the embedded raster image in the author PDF, omitting annotation overlays. The original placement matrix, image samples and colour have been preserved. PNG is a 432 dpi rendering. No third-party ownership, reproduction or exclusion notice appears in the Fig. 1 caption. The reference to Houghton et al. (2013) accompanies the downwash calculation."
+  },
+  "X3": {
+    "title": "Laminar post-stall wakes of tapered swept wings",
+    "authors": [
+      "Jean Hélder Marques Ribeiro",
+      "Jacob Neal",
+      "Anton Burtsev",
+      "Michael Amitay",
+      "Vassilios Theofilis",
+      "Kunihiko Taira"
+    ],
+    "doi": "10.1017/jfm.2023.890",
+    "url": "https://arxiv.org/pdf/2304.07587v2",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": 4,
+    "fig": "1(a)",
+    "rect": [
+      205.52619,
+      78.58007,
+      370.9081,
+      229.55113
+    ],
+    "credit": "Adapted from J. H. M. Ribeiro et al., Laminar post-stall wakes of tapered swept wings, Fig. 1(a), arXiv:2304.07587v2, https://doi.org/10.1017/jfm.2023.890. CC BY 4.0. Selected original outline pixels, omitted labels and fills.",
+    "note": "Author manuscript. Figure 1 is one 1115 × 1172 RGB bitmap (PDF xref 308, source figs/taperedWing_v5.png). The unscaled crop occupies [424, 61, 906, 501) pixels from the top left of the image. Original RGB values preserved at every retained pixel. Pixel selection only, no vector paths, no interpolation or inpainting. Coordinates and dimension lines intersect the contours. The overlaps cannot be unambiguously separated. Gray root contour and artifacts near the root and tip remain. Use as a small raster reference only.",
+    "source_pixels": [
+      424,
+      61,
+      906,
+      501
+    ],
+    "rect_units": "PDF points from page top left",
+    "retained_pixels": 5655,
+    "native_size_px": [
+      482,
+      440
+    ],
+    "width_mm_300ppi": 40.81,
+    "width_mm_600ppi": 20.4,
+    "component_count_8_connected": 1
+  },
+  "X4": {
+    "title": "Linear modal instabilities around post-stall swept finite wings at low Reynolds numbers",
+    "authors": [
+      "Anton Burtsev",
+      "Wei He",
+      "Kai Zhang",
+      "Vassilios Theofilis",
+      "Kunihiko Taira",
+      "Michael Amitay"
+    ],
+    "journal": "Journal of Fluid Mechanics 944, A6 (2022)",
+    "doi": "10.1017/jfm.2022.420",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/linear-modal-instabilities-around-poststall-swept-finite-wings-at-low-reynolds-numbers/6E35A1AAD41AE70210E64222DF011502",
+    "pdf_url": "https://openaccess.city.ac.uk/id/eprint/28466/1/linear-modal-instabilities-around-post-stall-swept-finite-wings-at-low-reynolds-numbers.pdf",
+    "version": "Published version in the City Research Online repository. The institutional cover precedes the journal pages.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": [
+      "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/linear-modal-instabilities-around-poststall-swept-finite-wings-at-low-reynolds-numbers/6E35A1AAD41AE70210E64222DF011502",
+      "Published article, source.pdf physical page 2 (944 A6-1), copyright and CC BY 4.0 notice."
+    ],
+    "page": 8,
+    "journal_page": "944 A6-7",
+    "fig": "1 (lower right)",
+    "rect": [
+      313.8,
+      137.3,
+      357.0,
+      206.8
+    ],
+    "rect_units": "pt from top left of source PDF page 8",
+    "clip_local_pt": [
+      [
+        2.2,
+        0
+      ],
+      [
+        24.55,
+        0
+      ],
+      [
+        24.97,
+        2.92
+      ],
+      [
+        43.2,
+        2.92
+      ],
+      [
+        43.2,
+        69.5
+      ],
+      [
+        17.53,
+        69.5
+      ],
+      [
+        17.53,
+        61.4
+      ],
+      [
+        1.82,
+        61.4
+      ],
+      [
+        1.82,
+        2.8
+      ],
+      [
+        2.2,
+        2.8
+      ]
+    ],
+    "credit": "Adapted from A. Burtsev, W. He, K. Zhang, V. Theofilis, K. Taira & M. Amitay, J. Fluid Mech. 944, A6 (2022), Fig. 1, https://doi.org/10.1017/jfm.2022.420. © The Authors 2022, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped to the half-wing planform, annotations omitted.",
+    "source": "source.pdf",
+    "source_sha256": "961a42e224f02ea375dee279cbca8bc16dd6fddf9f201f36aeb77cffbfeb6a1c",
+    "pdf": "wing.pdf",
+    "png": "wing.png",
+    "pdf_xref": 267,
+    "source_image_pixels": [
+      146,
+      97
+    ],
+    "note": "Dark-grey swept half-wing, plan view only, not to scale. The authors use a NACA 0015 section. Original raster image stream preserved in the publisher PDF orientation. The nonrectangular crop excludes overlaid text, dimension arrows and axes. No redrawing or recolouring. Native image resolution is modest. The 720 dpi PNG is a rendering for small inserts. No third-party rights or attribution notice in Fig. 1. The article carries CC BY 4.0 on its first page. The arXiv preprint has a different licence and was not used for this crop."
+  },
+  "X5": {
+    "title": "CFD Simulations and Phenomenological Modelling of Aerodynamic Stall Hysteresis of NACA 0018 Wing",
+    "authors": [
+      "Mohamed Sereez",
+      "Nikolay Abramov",
+      "Mikhail Goman"
+    ],
+    "journal": "Aerospace 11, 354 (2024)",
+    "doi": "10.3390/aerospace11050354",
+    "url": "https://www.mdpi.com/2226-4310/11/5/354",
+    "pdf_url": "https://mdpi-res.com/d_attachment/aerospace/aerospace-11-00354/article_deploy/aerospace-11-00354.pdf",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": [
+      "Published source.pdf, page 1, copyright notice. No third-party attribution in Fig. 1 or its caption."
+    ],
+    "fig": "1",
+    "credit": "Cropped from M. Sereez, N. Abramov & M. Goman, Aerospace 11, 354 (2024), Fig. 1. https://doi.org/10.3390/aerospace11050354. © 2024 The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Dimensions and axes omitted.",
+    "note": "Oblique view of the rectangular NACA 0018 wing, AR = 5, from the paper. The near airfoil is the wing end. Original geometry and medium warm-grey colour preserved. Polygonal clipping only in the white margin around the wing to omit external arrows and labels. Original embedded image 813 × 424 px with about 711 × 215 px on the wing.",
+    "source_image_xref": 83,
+    "clip_local_pt": [
+      [
+        178.8,
+        1.3
+      ],
+      [
+        181,
+        0
+      ],
+      [
+        211.5,
+        0
+      ],
+      [
+        211.5,
+        65.5
+      ],
+      [
+        32,
+        65.5
+      ],
+      [
+        0,
+        47.1
+      ],
+      [
+        0,
+        39.5
+      ],
+      [
+        118,
+        13.9
+      ],
+      [
+        168,
+        2.6
+      ]
+    ],
+    "source": "source.pdf",
+    "source_sha256": "71a83489d7e21a8898bfe357fadca0a6b4410ea4703b180f99574eed6c4a9f56",
+    "page": 3,
+    "rect": [
+      186,
+      140,
+      397.5,
+      205.5
+    ],
+    "rect_units": "pt from top left of source PDF page",
+    "pdf": "wing.pdf",
+    "png": "wing.png"
+  },
+  "X6": {
+    "title": "Structural and Aeroelastic Studies of Wing Model with Metal Additive Manufacturing for Transonic Wind Tunnel Test by NACA 0008 Example",
+    "authors": [
+      "Natsuki Tsushima",
+      "Kenichi Saitoh",
+      "Hitoshi Arizono",
+      "Kazuyuki Nakakita"
+    ],
+    "journal": "Aerospace 8, 200 (2021)",
+    "doi": "10.3390/aerospace8080200",
+    "url": "https://www.mdpi.com/2226-4310/8/8/200",
+    "pdf_url": "https://mdpi-res.com/d_attachment/aerospace/aerospace-08-00200/article_deploy/aerospace-08-00200.pdf",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": [
+      "Published source.pdf, p. 1. Fig. 4 depicts the authors’ finite element model. No separate credit in the caption."
+    ],
+    "fig": "4",
+    "credit": "Cropped from N. Tsushima, K. Saitoh, H. Arizono & K. Nakakita, Aerospace 8, 200 (2021), Fig. 4. https://doi.org/10.3390/aerospace8080200. © 2021 The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Exterior axes and software mark omitted.",
+    "note": "Although the article title mentions NACA 0008, p. 4 identifies the Fig. 4 structural test article as a NACA 0010 tapered wing with 2096 triangular shell elements. Original finite element mesh in blue, with a visible dark root section. This is the authors’ structural model, not a CFD grid or the geometry of another study. Source image 643 × 421 px. Only the white margins are clipped to omit the axes and software mark. No transformation, redrawing or colour change.",
+    "source_image_xref": 54,
+    "clip_local_pt": [
+      [
+        0,
+        0
+      ],
+      [
+        142,
+        0
+      ],
+      [
+        142,
+        88
+      ],
+      [
+        45,
+        88
+      ],
+      [
+        21,
+        81
+      ],
+      [
+        0,
+        76
+      ]
+    ],
+    "source": "source.pdf",
+    "source_sha256": "5a25782caa510616f09d9f40fa7d780672e1a2ca233beb42489990bdb762cf28",
+    "page": 5,
+    "rect": [
+      178,
+      229,
+      320,
+      317
+    ],
+    "rect_units": "pt from top left of source PDF page",
+    "pdf": "wing.pdf",
+    "png": "wing.png"
+  }
+}

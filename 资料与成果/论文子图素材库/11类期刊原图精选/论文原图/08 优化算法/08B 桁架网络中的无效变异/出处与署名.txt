@@ -1,0 +1,18 @@
+08B　桁架网络中的无效变异
+论文原例　·　选区未检出位图
+两对桁架保持相同视角，方块牵线定位被改动的杆件，红叉标出两种不允许的变异。
+只取破坏对称性和连通性的两个反例，色块代表驱动网络分组。
+
+Jianzhe Gu, Ziwen Ye, Tucker Rae-Grant, Shuhong Wang, Ding Zhao, Josiah Hester, Victoria A. Webster-Wood, Lining Yao
+Optimization and control of actuator networks in variable geometry truss systems using genetic algorithms
+Nature Communications (2025)
+https://doi.org/10.1038/s41467-025-63373-7
+来源版本　期刊版（PMC 开放全文）
+版本位置　PDF 第 6 页，图 5(l–m)
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12484673.1/PMC12484673.1.pdf#page=6
+许可记录　CC BY 4.0
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12484673/#copyright
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Jianzhe Gu, Ziwen Ye, Tucker Rae-Grant, Shuhong Wang, Ding Zhao, Josiah Hester, Victoria A. Webster-Wood, Lining Yao. “Optimization and control of actuator networks in variable geometry truss systems using genetic algorithms.” Nature Communications (2025). https://doi.org/10.1038/s41467-025-63373-7. Figure 5(l–m), p. 6 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://pmc-oa-opendata.s3.amazonaws.com/PMC12484673.1/PMC12484673.1.pdf#page=6

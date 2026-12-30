@@ -1,0 +1,17 @@
+10F　倾转双桨尾座机的旋翼倾角与舵面偏转
+论文原例　·　选区涉及位图，放大受原像素限制
+虚线贴着桨盘标出倾转基准，弧箭头对应左右旋翼和升降副翼，右侧保留倾转机构分解图。
+机体轴方向按该尾座机约定。右侧机构图分辨率低于主视图，不宜单独放大。
+
+Ziqing Ma, Ewoud J.J. Smeur, Guido C.H.E. de Croon
+Design and Control of a Tilt-Rotor Tailsitter Aircraft With Pivoting VTOL Capability
+IEEE Robotics and Automation Letters (2025)
+https://doi.org/10.1109/LRA.2025.3563821
+来源版本　作者稿 arXiv 2503.02158v1
+版本位置　PDF 第 2 页，图 3
+https://arxiv.org/pdf/2503.02158#page=2
+许可记录　作者稿未核实开放复用许可
+https://arxiv.org/abs/2503.02158v1
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

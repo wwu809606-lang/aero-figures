@@ -1,0 +1,18 @@
+N-agents-feedback  ·  检索智能体的逐步反馈
+仅参考
+Nature Communications  ·  2026  ·  Fig. 5(a)  ·  PDF 第 7 页
+期刊版 PMC13809059  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13809059.1/PMC13809059.1.pdf#page=7
+
+两组分支都从同一问题出发。上排只在答案端标出反馈，下排把每次检索的取舍也显出来。
+浅绿和浅粉对应原图中的正负反馈，灰度下不易区分。它展示训练监督方式，反馈来源另见正文。
+
+
+论文与图源
+Figure excerpt, Fig. 5(a), Guangzhi Xiong, Qiao Jin, Xiao Wang, Yin Fang, Haolin Liu, Yifan Yang, Fangyuan Chen, Zhixing Song, Dengyu Wang, Minjia Zhang, Zhiyong Lu, Aidong Zhang. Supervising the search process produces reliable and generalizable information-seeking agents. Nature Communications (2026). https://doi.org/10.1038/s41467-026-78807-z.
+CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13809059.1/PMC13809059.1.pdf#page=16
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  f622b81c066a917e609efdc8b2dd782436554e6ecdc34a6ab7c4a4e8e0e3fa2b

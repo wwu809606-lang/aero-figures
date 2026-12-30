@@ -1,0 +1,18 @@
+J-06E  ·  用于卡尔曼滤波的循环网络
+仅参考 · 深色未获全票
+Nature Communications  ·  2017  ·  Fig. 1(e) 含共享图例  ·  PDF 第 2 页
+期刊出版版（PMC 收录）  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC5527101.1/PMC5527101.1.pdf#page=2
+
+紫色节点围成短回路，输入和输出分居上下，箭头直接交代反馈。
+40 毫米宽时共享图例仅约 3.8 磅，红色 Sigmoid 用于相邻子图，本图输出为黄色线性单元。
+
+
+论文与图源
+Figure excerpt, Fig. 1(e) 含共享图例, A. Emin Orhan, Wei Ji Ma. Efficient probabilistic inference in generic neural networks trained with non-probabilistic feedback. Nature Communications (2017). https://doi.org/10.1038/s41467-017-00181-8.
+CC BY 4.0
+http://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  68c9ba1c29fb9cd9a53a34c08f9278a0334d5777426f03b52b542ecf3c09b367

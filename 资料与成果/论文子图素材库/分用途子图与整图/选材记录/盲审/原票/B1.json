@@ -1,0 +1,159 @@
+{
+  "11": {
+    "seen": [
+      "RPXGZ",
+      "XKV6V",
+      "VKRGT",
+      "Z5V4H",
+      "VZD5S",
+      "X4VG4",
+      "6VBBV",
+      "NGZDE",
+      "M6D4S",
+      "QU6AA"
+    ],
+    "main": "M6D4S",
+    "second": "6VBBV",
+    "small": "NGZDE",
+    "ink": [
+      "6VBBV"
+    ],
+    "roles": [
+      "6VBBV",
+      "NGZDE",
+      "M6D4S",
+      "X4VG4"
+    ],
+    "why": "M6D4S 将两翼、相机和虚线测区放在同一透视图中，测区位置一眼可辨。6VBBV 的两视图适合交代风洞尺寸，窄幅更容易读清 NGZDE 的孔位与压差配对。",
+    "caution": "M6D4S 的导轨细线缩小后易消失，绿色光片与虚线测区范围不同。"
+  },
+  "04": {
+    "seen": [
+      "6HM5R",
+      "9277J",
+      "FJPGZ",
+      "HT5PV",
+      "MM8MP",
+      "DBQ39",
+      "938HQ",
+      "FAAZJ",
+      "FE44Q",
+      "F742D",
+      "N529T",
+      "GMQCZ",
+      "MHHBK",
+      "5AJGC"
+    ],
+    "main": "9277J",
+    "second": "DBQ39",
+    "small": "9277J",
+    "ink": [
+      "9277J"
+    ],
+    "roles": [
+      "DBQ39",
+      "938HQ",
+      "MHHBK",
+      "6HM5R",
+      "FAAZJ"
+    ],
+    "why": "9277J 用深蓝线把圆形外边界和多段翼型从三角网格中挑出，缩小仍能辨出几何。DBQ39 依次交代域尺度、翼型、孔位与局部输入，适合宽幅阅读。",
+    "caution": "FAAZJ 和 MHHBK 的细网格汇成黑带，窄幅只能辨出加密位置。"
+  },
+  "05": {
+    "seen": [
+      "E43H7",
+      "3DW2P",
+      "V5KH8",
+      "QGE5B",
+      "ZNCNV",
+      "WM78W",
+      "8DD6D",
+      "UT42Q",
+      "QJCKA",
+      "MXURH"
+    ],
+    "main": "MXURH",
+    "second": "ZNCNV",
+    "small": "ZNCNV",
+    "ink": [],
+    "roles": [
+      "QGE5B",
+      "WM78W",
+      "MXURH",
+      "ZNCNV"
+    ],
+    "why": "MXURH 用相同视角对照正负涡，红蓝涡量底图和透明等值面各自传递信息。ZNCNV 用单色结构沿翼后展开，缩小后仍能看出近处有序、远处交叠。",
+    "caution": "MXURH 的二维色场和三维等值面容易混读，ZNCNV 图内未标等值面定义。"
+  },
+  "08": {
+    "seen": [
+      "H9ZDW",
+      "M3HMD",
+      "JBBJU",
+      "2B67R",
+      "TSCNZ",
+      "SXKF5",
+      "W6CMH",
+      "3H2QW",
+      "3DQCT",
+      "4DVQB",
+      "JRUQA",
+      "FJTRJ",
+      "J4VD4",
+      "GE84D"
+    ],
+    "main": "M3HMD",
+    "second": "GE84D",
+    "small": "GE84D",
+    "ink": [
+      "M3HMD",
+      "2B67R"
+    ],
+    "roles": [
+      "TSCNZ",
+      null,
+      "JRUQA",
+      "H9ZDW",
+      "GE84D",
+      "M3HMD"
+    ],
+    "why": "M3HMD 用实线、点划线和箭头区分单纯形顶点移动与新旧边界，每格只需一个动词。GE84D 的等幅序列缩小后仍清楚显示孔洞和连接区的变化。",
+    "caution": "JRUQA 的蓝峰与竖线提示选点，缺图例确认具体准则。代际外形对照也不能证明用了哪种遗传操作。"
+  },
+  "09": {
+    "seen": [
+      "UTZMK",
+      "MG9B3",
+      "FNTZJ",
+      "RM3XJ",
+      "PK8JV",
+      "BXXSH",
+      "N6E4Q",
+      "ZJJXV",
+      "GWJAX",
+      "Q7Z3F",
+      "HXGTF",
+      "9M56R",
+      "ZREQ4",
+      "32WT2",
+      "VW5ST"
+    ],
+    "main": "ZJJXV",
+    "second": "BXXSH",
+    "small": "BXXSH",
+    "ink": [
+      "Q7Z3F"
+    ],
+    "roles": [
+      "BXXSH",
+      "UTZMK",
+      "FNTZJ",
+      "Q7Z3F",
+      "9M56R",
+      "32WT2"
+    ],
+    "why": "ZJJXV 以对齐的竖虚线连接弦向压力分布和升力时程，黑实线与橙虚线的分离位置清楚。BXXSH 用不同点形配合颜色，缩小后仍能分辨三条曲线的转折。",
+    "caution": "ZJJXV 的多个横轴在小图中容易混读，9M56R 的误差棒还需图注交代统计定义。"
+  }
+}

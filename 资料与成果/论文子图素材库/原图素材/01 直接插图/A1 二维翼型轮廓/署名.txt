@@ -1,0 +1,4 @@
+Airfoil outline isolated from Fig. 1 of C. Strangfeld et al., Airfoil synchronous surging and pitching, J. Fluid Mech. 1009, A41 (2025), https://doi.org/10.1017/jfm.2025.220. Author manuscript arXiv:2408.10675v1. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Other elements omitted.
+
+轮廓示意。原文研究 NACA 0018，不能代替特定剖面的坐标。
+15–45 mm

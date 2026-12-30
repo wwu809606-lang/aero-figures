@@ -1,0 +1,18 @@
+N-agents-wall  ·  近壁流动中单个智能体的观测与反馈
+仅参考
+Nature Communications  ·  2022  ·  Fig. 1  ·  PDF 第 3 页
+期刊版 PMC8931082  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8931082.1/PMC8931082.1.pdf#page=3
+
+红线从近壁阵列引出一对采样点，标明状态取自离壁高度，奖励取自壁面，策略据此给出动作。
+上方带原文的流场纹理和浅色标记。300 像素宽时公式偏小，宜放大查看。
+
+
+论文与图源
+Figure excerpt, Fig. 1, H. Jane Bae, Petros Koumoutsakos. Scientific multi-agent reinforcement learning for wall-models of turbulent flows. Nature Communications (2022). https://doi.org/10.1038/s41467-022-28957-7.
+CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8931082.1/PMC8931082.1.pdf#page=9
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  9685ae90169adea510e71352dcabe8f23dc3bce3d74b3091dcb1ebca76303e63

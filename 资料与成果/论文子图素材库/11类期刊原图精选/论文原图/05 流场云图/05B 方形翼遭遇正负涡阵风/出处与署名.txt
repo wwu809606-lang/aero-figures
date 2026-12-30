@@ -1,0 +1,18 @@
+05B　方形翼遭遇正负涡阵风
+论文原例　·　选区涉及位图，放大受原像素限制
+同一视角下，半透明等值面保留三维轮廓，红蓝翼根切面和原图标注区分前缘涡、翼尖涡。
+红蓝表示翼根展向涡量，灰色表示 Q 等值面。两幅的阵风旋向与初始高度同时改变。
+
+Hiroto Odaka, Luke Smith, Kunihiko Taira
+Extreme vortex gust encounters by a square wing
+Journal of Fluid Mechanics (2026)
+https://doi.org/10.1017/jfm.2026.11728
+来源版本　作者稿 arXiv 2511.17845v1
+版本位置　PDF 第 14 页，图 9
+https://arxiv.org/pdf/2511.17845v1#page=14
+许可记录　CC BY 4.0（作者稿 v1 及期刊版）
+https://arxiv.org/abs/2511.17845v1
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Hiroto Odaka, Luke Smith, Kunihiko Taira. “Extreme vortex gust encounters by a square wing.” Journal of Fluid Mechanics (2026). https://doi.org/10.1017/jfm.2026.11728. Figure 9, p. 14 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://arxiv.org/pdf/2511.17845v1#page=14

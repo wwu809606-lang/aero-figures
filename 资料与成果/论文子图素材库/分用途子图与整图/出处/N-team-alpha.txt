@@ -1,0 +1,18 @@
+N-team-alpha  ·  证明智能体如何调用 Lean 并搜索下一步
+仅参考 · 整图
+Nature  ·  2026  ·  Fig. 1  ·  PDF 第 2 页
+期刊版，PMC 开放存档  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12999475.1/PMC12999475.1.pdf#page=2
+
+上方展示执行一次策略前后的状态，左下展示网络给出的两种输出，右下用同样的颜色把策略和状态放回搜索树。
+橙蓝浅底搭配细箭头，缩小后不易读代码。此图展示工具交互和搜索，未展示多个评审。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Thomas Hubert, Rishi Mehta, Laurent Sartran, Miklós Z. Horváth, Goran Žužić, Eric Wieser, Aja Huang, Julian Schrittwieser, Yannick Schroecker, Hussain Masoom, Ottavia Bertolli, Tom Zahavy, Amol Mandhane, Jessica Yung, Iuliya Beloshapka, Borja Ibarz, Vivek Veeriah, Lei Yu, Oliver Nash, Paul Lezeau, Salvatore Mercuri, Calle Sönne, Bhavik Mehta, Alex Davies, Daniel Zheng, Fabian Pedregosa, Yin Li, Ingrid von Glehn, Mark Rowland, Samuel Albanie, Ameya Velingker, Simon Schmitt, Edward Lockhart, Edward Hughes, Henryk Michalewski, Nicolas Sonnerat, Demis Hassabis, Pushmeet Kohli, David Silver. Olympiad-level formal mathematical reasoning with reinforcement learning. Nature (2026). https://doi.org/10.1038/s41586-025-09833-y.
+CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12999475.1/PMC12999475.1.pdf#page=7
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  e5b9c9345fe9ac706138a6a4c04c77a1a7e9ff96213f84c60fe47efbf2e70b8b

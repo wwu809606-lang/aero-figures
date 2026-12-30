@@ -1,0 +1,18 @@
+N-agents-plan  ·  智能体的奖励路径规划
+仅参考
+Nature Communications  ·  2025  ·  Fig. 3(A) 右侧 Valuepath  ·  PDF 第 5 页
+期刊版 PMC12485071  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12485071.1/PMC12485071.1.pdf#page=5
+
+黑线给出所有可行连接，红箭头从节点 10 经过 1、11 和 2 指向高奖励节点 8。
+10 和 50 是原文的任务奖励设定，红线示意目标路径。图中未展示实际推理过程。
+
+
+论文与图源
+Figure excerpt, Fig. 3(A) 右侧 Valuepath, Taylor Webb, Shanka Subhra Mondal, Ida Momennejad. A brain-inspired agentic architecture to improve planning with LLMs. Nature Communications (2025). https://doi.org/10.1038/s41467-025-63804-5.
+CC BY-NC-ND 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12485071.1/PMC12485071.1.pdf#page=12
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  9e761de70988677f92bf036972fa2a93e79d4c4f28f5adbe23e578385f27dc81

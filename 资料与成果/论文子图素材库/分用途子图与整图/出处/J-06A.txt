@@ -1,0 +1,18 @@
+J-06A  ·  复值多层感知机
+仅参考 · 深色未获全票
+Nature Communications  ·  2021  ·  Fig. 6(a) 右侧网络  ·  PDF 第 8 页
+期刊出版版（PMC 收录）  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC7815828.1/PMC7815828.1.pdf#page=8
+
+实心圆与对应权重连线同色，红、蓝、灰三段映射在小幅下仍易区分。
+原图为 784 维手写数字输入、10 类输出，省略号有明确含义，窄幅时先核对两端数字。
+
+
+论文与图源
+Figure excerpt, Fig. 6(a) 右侧网络, H. Zhang, M. Gu, X. D. Jiang, J. Thompson, H. Cai, S. Paesani, R. Santagati, A. Laing, Y. Zhang, M. H. Yung, Y. Z. Shi, F. K. Muhammad, G. Q. Lo, X. S. Luo, B. Dong, D. L. Kwong, L. C. Kwek, A. Q. Liu. An optical neural chip for implementing complex-valued neural network. Nature Communications (2021). https://doi.org/10.1038/s41467-020-20719-7.
+CC BY 4.0
+http://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  3cecb06431db929b7b7b7862de84e17398f823430cb09c899bab74818d655213

@@ -1,0 +1,18 @@
+J-05C  ·  V2C 超临界翼型的流向密度梯度
+仅参考 · 原文数据
+Journal of Fluid Mechanics  ·  2022  ·  Fig. 17(d)（期刊版 18d）  ·  PDF 第 21 页
+作者稿 arXiv 2110.13237v1  ·  上一轮原始裁页
+https://arxiv.org/pdf/2110.13237v1
+
+暗底中，细灰线标出声速线，红青两色把激波和尾迹里的正负梯度分开。
+攻角 6°，抖振周期的低升力相位。色标是流向密度梯度，不能按压力或涡量解读。
+
+
+论文与图源
+Figure excerpt, Fig. 17(d)（期刊版 18d）, Pradeep Moise, Markus Zauner, Neil D. Sandham. Large-eddy simulations and modal reconstruction of laminar transonic buffet. Journal of Fluid Mechanics (2022). https://doi.org/10.1017/jfm.2022.471.
+期刊版 CC BY 4.0，作者稿许可未核实
+https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/largeeddy-simulations-and-modal-reconstruction-of-laminar-transonic-buffet/8CA47A79BBDB5E32DAB5B5896861C137
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  ea29b45d890764359b2f2b49d7a5cb27768ccdfe1c6999d78fc8280963db5197

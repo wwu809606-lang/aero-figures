@@ -1,0 +1,18 @@
+R-P4  ·  案例记忆库
+深色 · 署名可用
+Nature Medicine  ·  2026  ·  Fig. 1a, knowledge base and case memory  ·  PDF 第 3 页
+期刊版，旧藏  ·  旧藏原图图元提取
+https://www.nature.com/articles/s41591-026-04494-4
+
+标出读写对象。只有持久记录或检索存在时才用。
+保留原文定义，仅在语义吻合时署名使用。
+原图中代表知识库和案例记忆的黑色矢量图元，省略独立底色。
+
+论文与图源
+Zoller et al. Nature Medicine 32, 3224–3234 (2026), Fig. 1a, knowledge base and case memory. https://doi.org/10.1038/s41591-026-04494-4. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Isolated the original black vector icon, omitting the separate beige background rectangle.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+原文署名与许可链接需保留，注明取自原图的哪部分及有无改动。只在对象和含义匹配时使用。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  c324f3f7a0613e6965badc2db5fbdd0458b8e3fea1232bf18fbc068ab18dfa56

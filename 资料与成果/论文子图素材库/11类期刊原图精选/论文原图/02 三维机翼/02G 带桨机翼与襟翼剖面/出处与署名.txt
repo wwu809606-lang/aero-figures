@@ -1,0 +1,18 @@
+02G　带桨机翼与襟翼剖面
+场景组件　·　选区涉及位图，放大受原像素限制
+前缘和外端轮廓有连续明暗变化，近侧红色切面显示主翼与襟翼的间隙。
+原文为格子玻尔兹曼法模型几何，红色是剖切面，桨毂与叶片偏浅，适合桨翼构型说明。
+
+André F.P. Ribeiro, Carlos Ferreira, Damiano Casalino
+On the use of filament-based free wake panel methods for preliminary design of propeller-wing configurations
+Aerospace Science and Technology (2024)
+https://doi.org/10.1016/j.ast.2023.108775
+来源版本　期刊版，TU Delft 馆藏含封面，文内第 5 页，仅取原图左侧几何子图
+版本位置　PDF 第 6 页，图 5(a)
+https://repository.tudelft.nl/file/File_a0a1cc4c-d828-40f2-b50a-1f6b6b5c1cee#page=6
+许可记录　CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to André F.P. Ribeiro, Carlos Ferreira, Damiano Casalino. “On the use of filament-based free wake panel methods for preliminary design of propeller-wing configurations.” Aerospace Science and Technology (2024). https://doi.org/10.1016/j.ast.2023.108775. Figure 5(a), p. 6 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://repository.tudelft.nl/file/File_a0a1cc4c-d828-40f2-b50a-1f6b6b5c1cee#page=6

@@ -1,0 +1,18 @@
+J-11G  ·  风洞实景与 NACA 0012 正负压传感阵列
+仅参考
+Nature Communications  ·  2024  ·  Fig. 5(a,b)  ·  PDF 第 7 页
+期刊版（PMC 开放存档）  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11330526.1/PMC11330526.1.pdf#page=7
+
+红虚线将整套采集装置中的小段翼模对应到右侧近景，金色柔性阵列和两处比例尺保留了实体尺度。
+原文采用禁止演绎的许可，仅作原文查阅和局部观察，图中为柔性传感阵列。
+
+
+论文与图源
+Figure excerpt, Fig. 5(a,b), Jingxiao Wang, Xueyong Wei, Junli Shi, Ningning Bai, Xiao Wan, Bing Li, Yingchun Chen, Zhuangde Jiang, Chuan Fei Guo. High-resolution flexible iontronic skins for both negative and positive pressure measurement in room temperature wind tunnel applications. Nature Communications (2024). https://doi.org/10.1038/s41467-024-51415-5.
+CC BY-NC-ND 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11330526.1/PMC11330526.1.pdf#page=10
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  8b69c15f26d4c2f09abeadb29e79b0d9ec9417dcdfd6dfeaf11b3898fcecf538

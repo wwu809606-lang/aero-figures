@@ -1,0 +1,18 @@
+J-07K  ·  负责判分的智能体
+深色 · 署名可用
+npj Digital Medicine  ·  2026  ·  Fig. 1 左侧工作流的 Moderator 智能体图形  ·  PDF 第 2 页
+期刊版，PMC 开放存档  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13324710.1/PMC13324710.1.pdf#page=2
+
+黑色人物剪影用反白法槌标出判定职责，白底没有多余连线。
+原文用语言模型核对模拟诊断与标准答案，须标明是模型。源图为位图，建议按原尺寸使用。
+
+
+论文与图源
+Figure excerpt, Fig. 1, Moderator icon, Samuel Schmidgall, Rojin Ziaei, Carl Harris, Ji Woong Kim, Eduardo Pontes Reis, Jeffrey Jopling, Michael Moor. AgentClinic: a multimodal benchmark for tool-using clinical AI agents. npj Digital Medicine (2026). https://doi.org/10.1038/s41746-026-02674-7. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13324710.1/PMC13324710.1.pdf#page=12
+
+原文署名与许可链接需保留，注明取自原图的哪部分及有无改动。只在对象和含义匹配时使用。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  a7cee877298f717017c084f83ae61d2ad1b8150a38cfa8aabed738d3cb659eb6

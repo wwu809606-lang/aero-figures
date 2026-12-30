@@ -1,0 +1,18 @@
+N-span-uCRM  ·  uCRM-13.5 的三视图与整机斜视图
+仅参考 · 整图
+AIAA Journal  ·  2018  ·  Fig. 13  ·  PDF 第 19 页
+作者稿，密歇根大学 MDO Lab 提供，图号与页码按此稿  ·  本轮检索原图
+https://www.umich.edu/~mdolaboratory/pdf/Brooks2018a.pdf#page=19
+
+三个正投影视图和深灰斜视图排成两行。红色翼盒只出现在俯视图上，正视图保留上反角，侧视图交代机翼与机身的高度关系。
+原文的气动结构基准构型，坐标轴与浅灰俯视机身对比较弱。没有发动机，不适合作为完整客机的外形依据。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 13, Timothy R. Brooks, Gaetan K. W. Kenway, Joaquim R. R. A. Martins. Benchmark Aerostructural Models for the Study of Transonic Aircraft Wings. AIAA Journal (2018). https://doi.org/10.2514/1.j056603.
+该版本复用许可未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  61a5ad0e51eb0a05466e442812ba6a62cdaf0b0d2e6b529d2c4ae86f22a99647

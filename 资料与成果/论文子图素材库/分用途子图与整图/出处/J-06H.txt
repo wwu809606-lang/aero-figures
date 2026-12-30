@@ -1,0 +1,18 @@
+J-06H  ·  三维湍流扩散模型的 U-Net
+仅参考
+Nature Communications  ·  2026  ·  Fig. 9  ·  PDF 第 10 页
+期刊出版版（PMC 收录）  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13737206.1/PMC13737206.1.pdf#page=10
+
+对应尺度的模块上下正对，短竖线标明跳接，左右箭头表示去噪方向。
+包含论文里的湍流体图，宽图缩到 40 毫米后图例和拼接符号过小。
+
+
+论文与图源
+Figure excerpt, Fig. 9, Tianyi Li, Michele Buzzicotti, Fabio Bonaccorso, Luca Biferale. A generative diffusion framework for physically consistent 3D turbulence. Nature Communications (2026). https://doi.org/10.1038/s41467-026-78265-7.
+CC BY 4.0
+http://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  f4063694aa3d54eb16088d83dad688ff2198162bdcbf955c161a69463efdb224

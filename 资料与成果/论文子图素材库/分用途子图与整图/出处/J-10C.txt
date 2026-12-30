@@ -1,0 +1,18 @@
+J-10C  ·  尾座式飞机筋斗航迹与倒飞姿态
+仅参考
+The International Journal of Robotics Research  ·  2024  ·  Fig. 24(a)  ·  PDF 第 24 页
+作者稿 arXiv 2212.11552v3，期刊于 2023 年在线发表，2024 年编卷  ·  上一轮原始裁页
+https://arxiv.org/pdf/2212.11552
+
+沿彩色航迹排列机身姿态，A 至 F 与方向箭头给出入环、倒飞和出环的顺序，速度色标与轨迹同框。
+含参考与实测轨迹，黑方块表示边界点，黑圆点表示中间航点。原图字母对应原文右侧机载画面。
+
+
+论文与图源
+Figure excerpt, Fig. 24(a), Guozheng Lu, Yixi Cai, Nan Chen, Fanze Kong, Yunfan Ren, Fu Zhang. Trajectory generation and tracking control for aggressive tail-sitter flights. The International Journal of Robotics Research (2024). https://doi.org/10.1177/02783649231207655.
+作者稿未核实开放复用许可
+https://arxiv.org/abs/2212.11552v3
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  b83f6821558414a3c4a7d1df96d563c5552b5697e930f51701919a1c04dd09fe

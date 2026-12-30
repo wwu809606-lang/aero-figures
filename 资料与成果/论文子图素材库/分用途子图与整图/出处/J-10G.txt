@@ -1,0 +1,18 @@
+J-10G  ·  双桨尾座式固定翼飞机的机体轴与操纵输入
+仅参考
+IEEE Transactions on Robotics  ·  2023  ·  Fig. 2  ·  PDF 第 3 页
+作者稿 arXiv 2207.03524v1  ·  上一轮原始裁页
+https://arxiv.org/pdf/2207.03524
+
+深灰机翼上用直箭头标轴向，桨盘和舵面则各用一对弧箭头标转向，黑色标注落在留白处。
+特定双桨构型。机体与箭头为同一幅位图，放大时边缘会变软。
+
+
+论文与图源
+Figure excerpt, Fig. 2, Ezra Tal, Gilhyun Ryou, Sertac Karaman. Aerobatic Trajectory Generation for a VTOL Fixed-Wing Aircraft Using Differential Flatness. IEEE Transactions on Robotics (2023). https://doi.org/10.1109/tro.2023.3301312.
+作者稿未核实开放复用许可，期刊版另列 CC BY-NC-ND 4.0
+https://arxiv.org/abs/2207.03524v1
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  401a0a942de19e8ca94ead6862d29096698943abb5ae526d41ab01c8b56fc416

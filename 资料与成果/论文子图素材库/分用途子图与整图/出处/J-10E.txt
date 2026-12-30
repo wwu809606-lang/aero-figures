@@ -1,0 +1,18 @@
+J-10E  ·  滑翔机的坡度、攻角与三视角受力
+仅参考 · 深色未获全票
+Nature Communications  ·  2024  ·  Fig. 1(e)  ·  PDF 第 3 页
+期刊版，PMC11164704，第 3 页图，第 4 页图注  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11164704.1/PMC11164704.1.pdf#page=3
+
+黑色机翼给出姿态，箭头区分升力、阻力、侧力和重力，五个角的颜色与左上图例对应。
+采用质点模型，原文用 σ 表示坡度。保留三视图和图例，窄栏缩排会使小字难读。
+
+
+论文与图源
+Figure excerpt, Fig. 1(e), Yoav Flato, Roi Harel, Aviv Tamar, Ran Nathan, Tsevi Beatus. Revealing principles of autonomous thermal soaring in windy conditions using vulture-inspired deep reinforcement-learning. Nature Communications (2024). https://doi.org/10.1038/s41467-024-48670-x.
+CC BY 4.0
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11164704/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  30abffcfaf6b08e22b210c382f826234878b0410a5dfae4bd21c9d222bc0deba

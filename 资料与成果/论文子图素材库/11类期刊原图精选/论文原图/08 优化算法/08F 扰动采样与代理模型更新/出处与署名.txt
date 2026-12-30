@@ -1,0 +1,18 @@
+08F　扰动采样与代理模型更新
+论文原例　·　选区涉及位图，放大受原像素限制
+虚实线区分代理和目标函数，星形定位极小值，橙色箭头把新采样点连回首次估计。
+原文用一维示意解释局部加点，图中的轨迹和误差没有定量含义。
+
+Changyu Deng, Yizhou Wang, Can Qin, Yun Fu, Wei Lu
+Self-directed online machine learning for topology optimization
+Nature Communications (2022)
+https://doi.org/10.1038/s41467-021-27713-7
+来源版本　期刊版（PMC 开放全文）
+版本位置　PDF 第 3 页，图 1(a)
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8770634.1/PMC8770634.1.pdf#page=3
+许可记录　CC BY 4.0
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8770634/#copyright
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Changyu Deng, Yizhou Wang, Can Qin, Yun Fu, Wei Lu. “Self-directed online machine learning for topology optimization.” Nature Communications (2022). https://doi.org/10.1038/s41467-021-27713-7. Figure 1(a), p. 3 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://pmc-oa-opendata.s3.amazonaws.com/PMC8770634.1/PMC8770634.1.pdf#page=3

@@ -1,0 +1,18 @@
+J-01A  ·  NACA 0016 的升沉、俯仰与耦合运动
+仅参考
+Journal of Fluid Mechanics  ·  2019  ·  Fig. 2  ·  PDF 第 3 页
+作者稿 arXiv 1903.03050v2  ·  上一轮原始裁页
+https://arxiv.org/pdf/1903.03050
+
+三组深蓝剖面用实线和虚线显示不同位置，幅值标注落在每组右侧，可直接比较运动范围。
+同组的多个轮廓代表同一剖面的不同姿态，需保留运动方式与幅值定义。
+
+
+论文与图源
+Figure excerpt, Fig. 2, N. S. Lagopoulos, G. D. Weymouth, B. Ganapathisubramani. Universal scaling law for drag-to-thrust wake transition in flapping foils. Journal of Fluid Mechanics (2019). https://doi.org/10.1017/jfm.2019.361.
+作者稿插图再利用许可未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  c035be089afc9b0b760f691df514549c666e0e55da783aa0d728f4e17dab5d9d

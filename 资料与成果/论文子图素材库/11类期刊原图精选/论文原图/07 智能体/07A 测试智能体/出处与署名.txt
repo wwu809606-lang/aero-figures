@@ -1,0 +1,17 @@
+07A　测试智能体
+论文原例　·　选区涉及位图，放大受原像素限制
+铅笔、检查标记和任务单都靠近深灰主体，小图中也能认出测试分工。
+原指对论文工具的迭代测试，勾号不能作为实际通过测试的证据。
+
+Jiacheng Miao, Joe R. Davis, Yaohui Zhang, Jonathan K. Pritchard, James Zou
+Reimagining research papers as interactive and reliable AI agents
+Nature (2026)
+https://doi.org/10.1038/s41586-026-11044-y
+来源版本　期刊版，PMC 开放存档
+版本位置　PDF 第 3 页，图 1(b) Testing agent 图形
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13716825.1/PMC13716825.1.pdf#page=3
+许可记录　CC BY-NC-ND 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13716825.1/PMC13716825.1.pdf#page=9
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

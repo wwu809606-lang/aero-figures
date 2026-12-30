@@ -1,0 +1,18 @@
+N-geo-cage  ·  CRM 半翼的展向变形控制点
+仅参考
+Journal of Aircraft  ·  2026  ·  Fig. 4  ·  PDF 第 12 页
+布里斯托大学作者接受稿，含封面，正文第 11 页  ·  本轮检索原图
+https://research-information.bris.ac.uk/ws/portalfiles/portal/483120084/JoA_mldwing_2024_R2.pdf#page=12
+
+红色主控制点沿十个展向站位包围翼面，蓝色中间点说明站位间怎样平滑过渡。
+浅灰翼面透出背面的点，翼尖附近标记密集，控制点用于形变插值，不能解读为测点。
+
+
+论文与图源
+Figure excerpt, Fig. 4, Daniel J. Poole, Christian B. Allen, Thomas C. S. Rendall. Range-Based Problem with Varying Design Point for Transonic Aerodynamic Wing Optimization. Journal of Aircraft (2026). https://doi.org/10.2514/1.c038630.
+CC BY（布里斯托大学作者接受稿，封面未写版本号）
+https://research-information.bris.ac.uk/ws/portalfiles/portal/483120084/JoA_mldwing_2024_R2.pdf#page=1
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  a98e72b1058a3e3f2dcdf0d424979992e2367d09e2e456731d7edec121c331b1

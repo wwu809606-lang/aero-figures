@@ -1,0 +1,18 @@
+03F　民航客机侧视矢量符号
+场景组件　·　选区未检出位图
+连续深色轮廓、舷窗节奏与翼下短舱让机头机尾在小图中仍容易辨认。
+适合流程中的飞行或运输节点。高度简化，不能用于机翼几何或测点定位。
+
+Romain Sacchi, Viola Becattini, Paolo Gabrielli, Brian Cox, Alois Dirnaichner, Christian Bauer, Marco Mazzotti
+How to make climate-neutral aviation fly
+Nature Communications (2023)
+https://doi.org/10.1038/s41467-023-39749-y
+来源版本　期刊版（PubMed Central 开放存档）
+版本位置　PDF 第 2 页，图 1(a)（客机侧视符号）
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10326079.1/PMC10326079.1.pdf#page=2
+许可记录　CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10326079.1/PMC10326079.1.pdf#page=17
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Romain Sacchi, Viola Becattini, Paolo Gabrielli, Brian Cox, Alois Dirnaichner, Christian Bauer, Marco Mazzotti. “How to make climate-neutral aviation fly.” Nature Communications (2023). https://doi.org/10.1038/s41467-023-39749-y. Figure 1(a), p. 2 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://pmc-oa-opendata.s3.amazonaws.com/PMC10326079.1/PMC10326079.1.pdf#page=2

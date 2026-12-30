@@ -1,0 +1,40 @@
+{
+  "title": "Augmenting large language models with chemistry tools",
+  "authors": [
+    "Andres M. Bran",
+    "Sam Cox",
+    "Oliver Schilter",
+    "Carlo Baldassari",
+    "Andrew D. White",
+    "Philippe Schwaller"
+  ],
+  "doi": "10.1038/s42256-024-00832-8",
+  "url": "https://www.nature.com/articles/s42256-024-00832-8",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": 2,
+  "fig": "Fig. 1a, central tool-use loop",
+  "rect": [
+    217,
+    54.5,
+    385,
+    171.5
+  ],
+  "credit": "M. Bran et al. Nature Machine Intelligence 6, 525–535 (2024), Fig. 1a, central tool-use loop. https://doi.org/10.1038/s42256-024-00832-8. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from the published PDF, original colours and proportions retained.",
+  "note": "首选小幅图。原图显示 ChemCrow 的推理、工具选择、执行和观察四步循环。侧面箭头通向原图的输入和输出，未包含另受 CC BY-ND 2.0 约束的 IBM 照片。可引用为工具调用循环的既有例子，不表示独立审核或记忆。原宽 59.3 mm；若需保留约 6 pt 文字，建议印刷宽度约 55 mm 及以上。",
+  "journal": "Nature Machine Intelligence 6, 525–535 (2024)",
+  "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11116106.1/PMC11116106.1.pdf",
+  "source_file": "article.pdf",
+  "source_sha256": "3b97df0a3d4fa1c73cd7ad97b60ea129388ece2b6b505aefa30a809b67946993",
+  "page_on_paper": "526",
+  "license_page": 11,
+  "rect_units": "PDF points, top-left origin, [left, top, right, bottom], source page 1-based.",
+  "usage": "Attribution and indication of crop required. Identifies the cited work, not our own implementation.",
+  "modification": "Rectangular extraction from publisher PDF, no relabelling, resizing or recolouring.",
+  "excluded": "IBM Research photograph in Fig. 1a, separately credited CC BY-ND 2.0, lies outside the crop.",
+  "sha256": "1bb55f547adb3528679044615c808c7c1a94e106f9529ee9558ef00de63cd306",
+  "asset": "agent-loop",
+  "category": "reference",
+  "changes": "Rectangular extraction from publisher PDF, no relabelling, resizing or recolouring.",
+  "tone": "as-published"
+}

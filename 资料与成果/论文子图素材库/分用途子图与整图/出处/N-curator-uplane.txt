@@ -1,0 +1,18 @@
+N-curator-uplane  ·  uCRM-13.5 机翼与机身的斜视图
+仅参考
+AIAA Journal  ·  2018  ·  Fig. 13（右上斜视）  ·  PDF 第 19 页
+作者稿，密歇根大学 MDO Lab 提供，图号与页码按此稿  ·  本轮新截原图
+https://www.umich.edu/~mdolaboratory/pdf/Brooks2018a.pdf#page=19
+
+深灰曲面显示后掠角、翼根过渡和机身，右上角为原坐标架。
+原论文基准构型省略发动机，坐标架发浅。无单图复用依据。
+
+
+论文与图源
+Figure excerpt, Fig. 13（右上斜视）, Timothy R. Brooks, Gaetan K. W. Kenway, Joaquim R. R. A. Martins. Benchmark Aerostructural Models for the Study of Transonic Aircraft Wings. AIAA Journal (2018). https://doi.org/10.2514/1.j056603.
+该版本复用许可未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  92ecf20b7049da10f0f66dc9da7bf69b76ab8633e5c729d81b729678f5ee7cf5

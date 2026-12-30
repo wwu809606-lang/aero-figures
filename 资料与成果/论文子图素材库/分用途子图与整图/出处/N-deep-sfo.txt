@@ -1,0 +1,18 @@
+N-deep-sfo  ·  空间卷积与傅里叶分支并行计算
+仅参考
+Nature Communications  ·  2025  ·  Fig. 2(c)  ·  PDF 第 4 页
+期刊出版版（PMC 收录）  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12368012.1/PMC12368012.1.pdf#page=4
+
+上下两条路径共享输入曲面，上路以频谱与两个乘号展示频域调制，下路以卷积核标出空间操作，末端 C 表示拼接。
+原图含浅绿色和渐变，适合作结构参考。图注仅为 2(a) 另列图片来源。
+
+
+论文与图源
+Figure excerpt, Fig. 2(c), Ninghe Liu, Kexuan Liu, Yixin Yang, Yifan Peng, Liangcai Cao. Propagation-adaptive 4K computer-generated holography using physics-constrained spatial and Fourier neural operator. Nature Communications (2025). https://doi.org/10.1038/s41467-025-62997-z.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  0bc3b488980c516037bccad3a11b4fd0974c0ea562a1de8f0f29526b6fb4da5f

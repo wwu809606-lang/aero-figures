@@ -1,0 +1,17 @@
+04F　冰面粗糙元外侧与内部网格
+论文原例　·　选区涉及位图，放大受原像素限制
+左图的深浅灰面交代冰面起伏，右图用黑色多边形网线显出粗糙元内部的离散方式。
+两幅展示不同剖切位置，不能沿拼接线把单元一一相接。
+
+F. Zabaleta, B. Bornhoft, S. S. Jain, S. T. Bose, P. Moin
+Large-eddy simulations of conjugate heat transfer in boundary layers over laser-scanned ice roughness
+Physical Review Fluids (2025)
+https://doi.org/10.1103/fkg4-y3vf
+来源版本　作者稿 arXiv 2506.08413v2
+版本位置　PDF 第 14 页，图 5
+https://arxiv.org/pdf/2506.08413#page=14
+许可记录　arXiv 非独占分发许可，图件另行复用权未核实
+https://arxiv.org/abs/2506.08413
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

@@ -1,0 +1,18 @@
+J-02G  ·  带桨机翼与襟翼剖面
+仅参考 · 深色未获全票
+Aerospace Science and Technology  ·  2024  ·  Fig. 5(a)  ·  PDF 第 6 页
+期刊版，TU Delft 馆藏含封面，文内第 5 页，仅取原图左侧几何子图  ·  上一轮原始裁页
+https://repository.tudelft.nl/file/File_a0a1cc4c-d828-40f2-b50a-1f6b6b5c1cee
+
+前缘和外端轮廓有连续明暗变化，近侧红色切面显示主翼与襟翼的间隙。
+原文为格子玻尔兹曼法模型几何，红色是剖切面，桨毂与叶片偏浅，适合桨翼构型说明。
+
+
+论文与图源
+Figure excerpt, Fig. 5(a), André F.P. Ribeiro, Carlos Ferreira, Damiano Casalino. On the use of filament-based free wake panel methods for preliminary design of propeller-wing configurations. Aerospace Science and Technology (2024). https://doi.org/10.1016/j.ast.2023.108775.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  cf70c3f9deaade2bad181314c9aae81c8e9b8a10ab486d5e21b9132a53ee69f2

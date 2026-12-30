@@ -1,0 +1,4 @@
+Cropped from Fig. 16(a) in Jack Griffiths, Steven A. Wrathmall and Simon A. Gardiner, “Solving physics-based initial value problems with unsupervised machine learning,” Physical Review E 111, 055302 (2025), https://doi.org/10.1103/PhysRevE.111.055302. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+自下而上，四层为 4、4、4、1。只代表这个拓扑或明确标注的结构示意。
+35–45 mm

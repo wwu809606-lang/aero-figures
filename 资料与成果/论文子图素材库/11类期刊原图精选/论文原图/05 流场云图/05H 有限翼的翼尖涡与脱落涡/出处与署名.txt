@@ -1,0 +1,18 @@
+05H　有限翼的翼尖涡与脱落涡
+论文原例　·　选区涉及位图，放大受原像素限制
+暗红色涡管与机翼分开，细长的翼尖涡和成列脱落的结构在同一视角下可辨。
+Re = 10⁴，原文使用归一化 Q 判据等值面，阈值为 −0.5。单色仅标形状，不编码强度。
+
+T. A. Smith, Y. Ventikos
+Wing-tip vortex dynamics at moderate Reynolds numbers
+Physics of Fluids (2021)
+https://doi.org/10.1063/5.0039492
+来源版本　期刊版（UCL Discovery）
+版本位置　PDF 第 6 页，图 3(a)
+https://discovery.ucl.ac.uk/id/eprint/10123800/1/5.0039492.pdf#page=6
+许可记录　CC BY 4.0
+https://discovery.ucl.ac.uk/id/eprint/10123800/
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to T. A. Smith, Y. Ventikos. “Wing-tip vortex dynamics at moderate Reynolds numbers.” Physics of Fluids (2021). https://doi.org/10.1063/5.0039492. Figure 3(a), p. 6 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://discovery.ucl.ac.uk/id/eprint/10123800/1/5.0039492.pdf#page=6

@@ -1,0 +1,18 @@
+J-03B  ·  Black Swift S2 固定翼无人机斜视
+深色 · 署名可用
+Atmospheric Measurement Techniques  ·  2021  ·  Fig. 2（左下斜视图）  ·  PDF 第 5 页
+期刊版（Copernicus）  ·  上一轮原始裁页
+https://amt.copernicus.org/articles/14/7045/2021/amt-14-7045-2021.pdf#page=5
+
+黑线勾出机头舱、翼面分段、细尾梁和 V 形尾翼，机头朝向清晰。
+原图是约 380 像素宽的位图，适合小幅说明。特定无人机构型，不宜代表常规平尾飞机。
+
+
+论文与图源
+Figure excerpt, Fig. 2, lower left aircraft, Kevin S. Rozmiarek, Bruce H. Vaughn, Tyler R. Jones, Valerie Morris, William B. Skorski, Abigail G. Hughes, Jack Elston, Sonja Wahl, Anne-Katrine Faber, Hans Christian Steen-Larsen. An unmanned aerial vehicle sampling platform for atmospheric water vapor isotopes in polar environments. Atmospheric Measurement Techniques (2021). https://doi.org/10.5194/amt-14-7045-2021. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+CC BY 4.0
+https://amt.copernicus.org/articles/14/7045/2021/amt-14-7045-2021.pdf#page=1
+
+原文署名与许可链接需保留，注明取自原图的哪部分及有无改动。只在对象和含义匹配时使用。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  bce4de12b371fde3edb190ae3e0d4dc003332449fe218adeed8aa05222395404

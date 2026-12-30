@@ -1,0 +1,18 @@
+N-agents-think  ·  内部预演与外部行动
+仅参考
+Nature Neuroscience  ·  2024  ·  Fig. 1(a)  ·  PDF 第 2 页
+期刊版 PMC11239510  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11239510.1/PMC11239510.1.pdf#page=2
+
+策略节点引出两条回路，绿色经世界模型预演后返回输入，黑色经环境执行动作后获得新观测。
+原图有浅蓝和浅绿填充，研究对象是循环神经网络强化学习智能体。
+
+
+论文与图源
+Figure excerpt, Fig. 1(a), Kristopher T. Jensen, Guillaume Hennequin, Marcelo G. Mattar. A recurrent network model of planning explains hippocampal replay and human behavior. Nature Neuroscience (2024). https://doi.org/10.1038/s41593-024-01675-7.
+CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11239510.1/PMC11239510.1.pdf#page=9
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  e305544b126f17d604a6300d6625cb25dfdf21874a72d8833b6387f12ba29526

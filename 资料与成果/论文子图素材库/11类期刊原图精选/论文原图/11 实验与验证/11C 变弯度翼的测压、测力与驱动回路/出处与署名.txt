@@ -1,0 +1,18 @@
+11C　变弯度翼的测压、测力与驱动回路
+论文原例　·　选区涉及位图，放大受原像素限制
+测压管从翼面测点直接引向差压传感器，黑线连接测力通道，橙线把放大器接回变形后缘。
+框图对应特定的阵风发生器、转台和 MFC 驱动，不能把测力训练通道解释为飞行中必需的输入。
+
+Kevin P. T. Haughn, Christina Harvey, Daniel J. Inman
+Deep learning reduces sensor requirements for gust rejection on a small uncrewed aerial vehicle morphing wing
+Communications Engineering (2024)
+https://doi.org/10.1038/s44172-024-00201-8
+来源版本　期刊版（PMC 开放存档）
+版本位置　PDF 第 7 页，图 5
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10957986.1/PMC10957986.1.pdf#page=7
+许可记录　CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10957986.1/PMC10957986.1.pdf#page=11
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Kevin P. T. Haughn, Christina Harvey, Daniel J. Inman. “Deep learning reduces sensor requirements for gust rejection on a small uncrewed aerial vehicle morphing wing.” Communications Engineering (2024). https://doi.org/10.1038/s44172-024-00201-8. Figure 5, p. 7 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://pmc-oa-opendata.s3.amazonaws.com/PMC10957986.1/PMC10957986.1.pdf#page=7

@@ -1,0 +1,42 @@
+{
+  "title": "On the effect of airfoil geometry on extreme vortex-gust encounters",
+  "authors": [
+    "Barbara Lopez-Doriga",
+    "Anya R. Magaña Jones",
+    "Kunihiko Taira"
+  ],
+  "doi": "10.1017/jfm.2026.11711",
+  "url": "https://arxiv.org/pdf/2510.15154#page=8",
+  "journal": "Journal of Fluid Mechanics",
+  "version": "arXiv author manuscript",
+  "page": 8,
+  "fig": "4",
+  "rect": [
+    0.0,
+    0.0,
+    240.3000030517578,
+    119.0
+  ],
+  "rect_units": "PDF pt, relative to the figure in local library 392",
+  "figure_page_bounds": [
+    68.42857142857143,
+    71.28571428571429,
+    539.7142857142858,
+    543.2857142857143
+  ],
+  "figure_sha256": "4df52315e5cabe6d4507b603a622df428ebd75234fb56688ae4ca4015df4d9ac",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "author_license": "https://arxiv.org/abs/2510.15154",
+  "license_scope": "author manuscript, confirm separately credited content before republication",
+  "publisher_cc_by_metadata": true,
+  "credit": "Barbara Lopez-Doriga et al., On the effect of airfoil geometry on extreme vortex-gust encounters. https://doi.org/10.1017/jfm.2026.11711. Excerpt from author manuscript (https://arxiv.org/pdf/2510.15154#page=8), Fig. 4, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+  "note": "只保留升力及其对应事件。用于讨论怎么把时刻标在曲线上。",
+  "display": "单条升力时程",
+  "source_id": 392,
+  "sha256": "7b454cdef0c12d5fa22b67aa4933aa57f15fa64fddbcbb0293f9756d5b2e2d1e",
+  "asset": "lift",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

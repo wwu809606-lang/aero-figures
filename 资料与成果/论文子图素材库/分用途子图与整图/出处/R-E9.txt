@@ -1,0 +1,18 @@
+R-E9  ·  Coscientist 规划器和设备、文档、代码接口
+仅参考
+Nature  ·  2023  ·  Fig. 5a  ·  PDF 第 6 页
+期刊版，旧藏  ·  早期原页裁件
+https://www.nature.com/articles/s41586-023-06792-0
+
+深绿色规划器布置任务，周围是文档检索、代码执行、联网搜索、实验设备。原文为化学实验，框图内无实验结果。
+只参考该文的工作分工。实际工具、权限和反馈关系需与自己的方法吻合。
+
+
+论文与图源
+Boiko et al. Nature 624, 570–578 (2023), Fig. 5a. https://doi.org/10.1038/s41586-023-06792-0. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from the published PDF, original colours and proportions retained.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  9c16fadece33658ee684f53a572dbc3a9c1719722ac2c9cf5dddecd82499c645

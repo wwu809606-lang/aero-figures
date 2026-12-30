@@ -1,0 +1,45 @@
+{
+  "title": "Laminar post-stall wakes of tapered swept wings",
+  "authors": [
+    "Jean Hélder Marques Ribeiro",
+    "Jacob Neal",
+    "Anton Burtsev",
+    "Michael Amitay",
+    "Vassilios Theofilis",
+    "Kunihiko Taira"
+  ],
+  "doi": "10.1017/jfm.2023.890",
+  "url": "https://arxiv.org/pdf/2304.07587v2",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": 4,
+  "fig": "1(a)",
+  "rect": [
+    205.52619,
+    78.58007,
+    370.9081,
+    229.55113
+  ],
+  "credit": "Adapted from J. H. M. Ribeiro et al., Laminar post-stall wakes of tapered swept wings, Fig. 1(a), arXiv:2304.07587v2, https://doi.org/10.1017/jfm.2023.890. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Selected original outline pixels, omitted labels and fills.",
+  "note": "Author manuscript. Figure 1 is one 1115 × 1172 RGB bitmap (PDF xref 308, source figs/taperedWing_v5.png). The unscaled crop occupies [424, 61, 906, 501) pixels from the top left of the image. Original RGB values preserved at every retained pixel. Pixel selection only, no vector paths, no interpolation or inpainting. Coordinates and dimension lines intersect the contours. The overlaps cannot be unambiguously separated. Gray root contour and artifacts near the root and tip remain. Use as a small raster reference only.",
+  "source_pixels": [
+    424,
+    61,
+    906,
+    501
+  ],
+  "rect_units": "PDF points from page top left",
+  "retained_pixels": 5655,
+  "native_size_px": [
+    482,
+    440
+  ],
+  "width_mm_300ppi": 40.81,
+  "width_mm_600ppi": 20.4,
+  "component_count_8_connected": 1,
+  "sha256": "40266816953960c06c382e778429abd9ff690193fc0ece8daf7911f698bd6c39",
+  "asset": "wing-taper",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

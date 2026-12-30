@@ -1,0 +1,18 @@
+N-team-runs  ·  供模型读取的历次实验记录
+深色 · 署名可用
+Nature Machine Intelligence  ·  2026  ·  Fig. 1(c) 左端 Previous experiments 的三份运行记录  ·  PDF 第 2 页
+期刊版，PMC 开放存档  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13585549.1/PMC13585549.1.pdf#page=2
+
+三张纸沿对角错开，每张保留运行编号。纯黑矢量轮廓与粗横线在缩图中仍能辨认。
+图中 Run 1 至 Run 3 的字样固定。适用语义是既往实验记录，单看它无法判断是否有记忆更新。
+
+
+论文与图源
+Figure excerpt, Fig. 1(c), previous experiments, Bojana Ranković, Ryan-Rhys Griffiths, Philippe Schwaller. Large language models as uncertainty-calibrated optimizers for experimental discovery. Nature Machine Intelligence (2026). https://doi.org/10.1038/s42256-026-01283-z. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13585549.1/PMC13585549.1.pdf#page=12
+
+原文署名与许可链接需保留，注明取自原图的哪部分及有无改动。只在对象和含义匹配时使用。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  ace14ca0f764e9389048edbfd12efda452d985f4b5dc306eb33a02fd8fca11ad

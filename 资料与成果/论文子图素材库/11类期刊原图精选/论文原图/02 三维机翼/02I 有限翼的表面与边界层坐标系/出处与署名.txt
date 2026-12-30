@@ -1,0 +1,17 @@
+02I　有限翼的表面与边界层坐标系
+论文原例　·　选区涉及位图，放大受原像素限制
+把前缘、展向剖切线和弦线置于同一斜视图，坐标原点和方向各有依托。
+全局、机翼及边界层是三个不同坐标系，原图含浅灰翼面。
+
+Siavash Toosi, A. Peplinski, P. Schlatter, R. Vinuesa
+The impact of finite span and wing-tip vortices on a turbulent NACA0012 wing
+Journal of Fluid Mechanics (2024)
+https://doi.org/10.1017/jfm.2024.667
+来源版本　arXiv 公开稿
+版本位置　PDF 第 5 页，图 2
+https://arxiv.org/pdf/2310.10857#page=5
+许可记录　作者稿图件复用许可未核实
+
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

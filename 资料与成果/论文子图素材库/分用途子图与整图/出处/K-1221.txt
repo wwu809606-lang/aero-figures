@@ -1,0 +1,18 @@
+K-1221  ·  NACA 0012 迎角与局部加热控制
+仅参考
+Journal of Fluid Mechanics  ·  2019  ·  Fig. 2  ·  PDF 第 4 页
+arXiv 公开稿  ·  原有期刊图库整图
+https://arxiv.org/pdf/1805.02128
+
+来流和弦长定义与前缘局部加热图直接关联，放大框只包含控制位置。
+依照图注理解，作者的几何、模型和结果仅供原文对照。
+
+
+论文与图源
+Figure excerpt, Fig. 2, Chi-An Yeh, Kunihiko Taira. Resolvent-analysis-based design of airfoil separation control. Journal of Fluid Mechanics (2019). https://doi.org/10.1017/jfm.2019.163.
+本次未核实该版本的单图复用许可
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  1681bf5b724c475bd2f6991e29c7a6464a4a7ed4f8b9ba51d62d71c7ea4cd1dd

@@ -1,0 +1,18 @@
+N-span-spar  ·  CRM 半翼内的三根翼梁与上下蒙皮
+仅参考
+Structural and Multidisciplinary Optimization  ·  2022  ·  Fig. 5  ·  PDF 第 9 页
+期刊版，代尔夫特理工大学馆藏含封面，正文第 8 页  ·  本轮检索原图
+https://repository.tudelft.nl/file/File_f1697b8d-a9f6-418a-af40-9b397706c599
+
+斜视图保留了近侧截面，三根翼梁和两层蒙皮各有一根引线。红色翼盒在折点附近收窄，能看出中梁的终止位置。
+翼盒为浅红半透明填色，翼型外框细且浅蓝，只作翼盒结构说明参考。
+
+
+论文与图源
+Figure excerpt, Fig. 5, Zhijun Wang, Daniël Peeters, Roeland De Breuker. An aeroelastic optimisation framework for manufacturable variable stiffness composite wings including critical gust loads. Structural and Multidisciplinary Optimization (2022). https://doi.org/10.1007/s00158-022-03375-x.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  a770a5855a29221358ddcd1a16bf51546946ad27d2c79139c58a36c2a73e2863

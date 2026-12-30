@@ -1,0 +1,18 @@
+06E　用于卡尔曼滤波的循环网络
+场景组件　·　选区未检出位图
+紫色节点围成短回路，输入和输出分居上下，箭头直接交代反馈。
+40 毫米宽时共享图例仅约 3.8 磅，红色 Sigmoid 用于相邻子图，本图输出为黄色线性单元。
+
+A. Emin Orhan, Wei Ji Ma
+Efficient probabilistic inference in generic neural networks trained with non-probabilistic feedback
+Nature Communications (2017)
+https://doi.org/10.1038/s41467-017-00181-8
+来源版本　期刊出版版（PMC 收录）
+版本位置　PDF 第 2 页，图 1(e) 含共享图例
+https://pmc-oa-opendata.s3.amazonaws.com/PMC5527101.1/PMC5527101.1.pdf#page=2
+许可记录　CC BY 4.0
+http://creativecommons.org/licenses/by/4.0/
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to A. Emin Orhan, Wei Ji Ma. “Efficient probabilistic inference in generic neural networks trained with non-probabilistic feedback.” Nature Communications (2017). https://doi.org/10.1038/s41467-017-00181-8. Figure 1(e), p. 2 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://pmc-oa-opendata.s3.amazonaws.com/PMC5527101.1/PMC5527101.1.pdf#page=2

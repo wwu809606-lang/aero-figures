@@ -1,0 +1,18 @@
+J-09F  ·  优化计算量与极差
+仅参考 · 原文数据
+Journal of Computational Physics  ·  2022  ·  Fig. 5  ·  PDF 第 42 页
+作者稿 arXiv 2110.05945  ·  上一轮原始裁页
+https://arxiv.org/pdf/2110.05945#page=42
+
+黑红曲线下方直接标注相对比例。误差棒位于对应样本点，和百分比文字错开。
+误差棒为十次试验的最小值到最大值，红色百分比为两组均值之比。
+
+
+论文与图源
+Figure excerpt, Fig. 5, Sejin Kim, Innyoung Kim, Donghyun You. Multi-condition multi-objective optimization using deep reinforcement learning. Journal of Computational Physics (2022). https://doi.org/10.1016/j.jcp.2022.111263.
+该版本复用许可未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  377e7cefbba2d2cd07a184cef211e642d0895412af021c057aee9cad374982aa

@@ -1,0 +1,4 @@
+Yan et al. Cell Reports Medicine 7, 103171 (2026), Fig. 2B, local memory. https://doi.org/10.1016/j.xcrm.2026.103171. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.
+
+区分存储位置和实际可读取的状态。
+

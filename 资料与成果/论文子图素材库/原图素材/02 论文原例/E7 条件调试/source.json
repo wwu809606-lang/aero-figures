@@ -1,0 +1,39 @@
+{
+  "title": "Cumulative agentic skill creation through autonomous development and evolution",
+  "authors": [
+    "Xu Huang",
+    "Junwu Chen",
+    "Yuxing Fei",
+    "Zhuohan Li",
+    "Philippe Schwaller",
+    "Gerbrand Ceder"
+  ],
+  "doi": "10.1038/s42256-026-01350-5",
+  "url": "https://www.nature.com/articles/s42256-026-01350-5",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": 2,
+  "fig": "Fig. 1c, DeepSolver execution path",
+  "rect": [
+    228,
+    358.5,
+    481.5,
+    452.4
+  ],
+  "credit": "Huang et al. Nature Machine Intelligence 8, 1912–1926 (2026), Fig. 1c, DeepSolver execution path. https://doi.org/10.1038/s42256-026-01350-5. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from the published PDF, original colours and proportions retained.",
+  "note": "原图 1c 右侧分支。代码智能体可直接交付结果处理模块，或先交由并行调试智能体处理。适合表现条件分支，图中没有独立审核结论。",
+  "journal": "Nature Machine Intelligence 8, 1912–1926 (2026)",
+  "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881620.1/PMC13881620.1.pdf",
+  "source_file": "article.pdf",
+  "source_sha256": "9b0460e71b7eac8b14a9854cbf050acd8bca984a164ac64c02600d37d023d883",
+  "page_on_paper": "1913",
+  "license_page": 15,
+  "rect_units": "PDF points, top-left origin, [left, top, right, bottom], source page 1-based.",
+  "usage": "Attribution and indication of crop required. Identifies the cited work, not our own implementation.",
+  "modification": "Rectangular extraction from publisher PDF, no relabelling, resizing or recolouring.",
+  "sha256": "5625277093b59717e74b75fbe125fdceebc1bacb3fa5bbb5f889d7445048e239",
+  "asset": "agent-skilldebug",
+  "category": "reference",
+  "changes": "Rectangular extraction from publisher PDF, no relabelling, resizing or recolouring.",
+  "tone": "as-published"
+}

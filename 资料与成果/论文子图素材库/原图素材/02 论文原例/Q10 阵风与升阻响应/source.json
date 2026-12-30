@@ -1,0 +1,43 @@
+{
+  "title": "Optimally time-dependent modes of vortex gust–airfoil interactions",
+  "authors": [
+    "Yonghong Zhong",
+    "Alireza Amiri-Margavi",
+    "Hessam Babaee",
+    "Kunihiko Taira"
+  ],
+  "doi": "10.1017/jfm.2025.9",
+  "url": "https://arxiv.org/pdf/2501.02095#page=10",
+  "journal": "Journal of Fluid Mechanics",
+  "version": "arXiv author manuscript",
+  "page": 10,
+  "fig": "4",
+  "rect": [
+    0.0,
+    0.0,
+    393.54998779296875,
+    119.0
+  ],
+  "rect_units": "PDF pt, relative to the figure in local library 384",
+  "figure_page_bounds": [
+    60.57142857142858,
+    56.28571428571429,
+    446.14285714285717,
+    286.8571428571429
+  ],
+  "figure_sha256": "2baeceec79a0a7e3b68ef3e601b8bf766318b277494219fcab6a8fdffa36c451",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "author_license": "https://arxiv.org/abs/2501.02095",
+  "license_scope": "author manuscript, confirm separately credited content before republication",
+  "publisher_cc_by_metadata": true,
+  "credit": "Yonghong Zhong et al., Optimally time-dependent modes of vortex gust–airfoil interactions. https://doi.org/10.1017/jfm.2025.9. Excerpt from author manuscript (https://arxiv.org/pdf/2501.02095#page=10), Fig. 4, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+  "note": "一组正阵风的两种强度，涡量快照和气动力并列，保留色标、时刻、图例。",
+  "display": "阵风与升阻响应",
+  "source_id": 384,
+  "sha256": "f531744d583ce528d94eb326228ed43b81411cf1c1a1b1f0a77fc96e53c65248",
+  "asset": "gust-pair",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

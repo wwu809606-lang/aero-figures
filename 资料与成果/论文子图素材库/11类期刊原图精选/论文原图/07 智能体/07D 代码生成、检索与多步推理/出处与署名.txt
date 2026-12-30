@@ -1,0 +1,17 @@
+07D　代码生成、检索与多步推理
+论文原例　·　选区涉及位图，放大受原像素限制
+三个大小接近的黑色符号共用基线，短标签使三种能力容易区分。
+这是图例，顺序不代表控制流程，首项还使用了 Python 标志。
+
+Mike A. Merrill, Akshay Paruchuri, Naghmeh Rezaei, Geza Kovacs, Javier Perez, Yun Liu, Erik Schenck, Nova Hammerquist, Jake Sunshine, Shyam Tailor, Kumar Ayush, Hao-Wei Su, Qian He, Cory Y. McLean, Mark Malhotra, Shwetak Patel, Jiening Zhan, Tim Althoff, Daniel McDuff, Xin Liu
+Transforming wearable data into personal health insights using large language model agents
+Nature Communications (2026)
+https://doi.org/10.1038/s41467-025-67922-y
+来源版本　期刊版，PMC 开放存档
+版本位置　PDF 第 5 页，图 5 右上角能力图例
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12855967.1/PMC12855967.1.pdf#page=5
+许可记录　CC BY-NC-ND 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12855967.1/PMC12855967.1.pdf#page=12
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

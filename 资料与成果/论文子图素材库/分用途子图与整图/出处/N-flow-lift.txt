@@ -1,0 +1,18 @@
+N-flow-lift  ·  低展弦比翼的尾迹、升力时程与频谱
+仅参考 · 整图
+Journal of Fluid Mechanics  ·  2024  ·  Fig. 2  ·  PDF 第 3 页
+作者稿 arXiv 2408.04801v1，期刊版同为图 2  ·  本轮检索原图
+https://arxiv.org/pdf/2408.04801
+
+四个雷诺数各占一格，格内左侧上下对齐尾迹俯视与侧视，右侧配升力时程与频谱，可同时检查涡脱落和载荷的周期性。
+原文数值模拟结果，浅蓝细线在缩略图中偏弱，(b) 时窗与其他三格不同。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 2, Luke Smith, Kunihiko Taira. The effect of Reynolds number on the separated flow over a low-aspect-ratio wing. Journal of Fluid Mechanics (2024). https://doi.org/10.1017/jfm.2024.748.
+CC BY 4.0
+https://arxiv.org/abs/2408.04801
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  40989bf754e81823627cba05b07fc0a1182144dced5f23eece88650ce9541fe2

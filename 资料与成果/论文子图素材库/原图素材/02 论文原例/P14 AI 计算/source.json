@@ -1,0 +1,45 @@
+{
+  "title": "Toward agentic AI co-practitioners in dermatology",
+  "authors": [
+    "Siyuan Yan",
+    "Victoria Mar",
+    "Harald Kittler",
+    "Zongyuan Ge"
+  ],
+  "doi": "10.1016/j.xcrm.2026.103171",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13811292/",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": 5,
+  "fig": "Fig. 2B, agentic AI",
+  "rect": [
+    138.37841796875,
+    222.34463500976562,
+    166.89041137695312,
+    250.85662841796875
+  ],
+  "credit": "Yan et al. Cell Reports Medicine 7, 103171 (2026), Fig. 2B, agentic AI. https://doi.org/10.1016/j.xcrm.2026.103171. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.",
+  "note": "黑色 AI 芯片，原文用于表示生成初始方案的智能体。原生透明图元 118 × 118 像素，芯片内含 AI 二字。",
+  "journal": "Cell Reports Medicine 7, 103171 (2026)",
+  "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13811292.1/PMC13811292.1.pdf",
+  "source_file": "article.pdf",
+  "source_sha256": "c88089b66946cf0f4046c79f726d128cc01b49e88b83a9b66ec1da8d8d949806",
+  "page_on_paper": "5",
+  "license_page": 1,
+  "rect_units": "PDF points, top-left origin, [left, top, right, bottom], 1-based page.",
+  "modification": "Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.",
+  "rights_check": "CC BY 4.0 printed on p. 1. No separate icon credit or exclusion found in the captions or article. The licence identifies article-level terms. A separate provenance chain for the icon is not documented.",
+  "file": "ai.pdf",
+  "source_image_xref": 71,
+  "source_smask_xref": 70,
+  "native_pixels": [
+    118,
+    118
+  ],
+  "format": "Original embedded bitmap in PDF and native-resolution transparent PNG.",
+  "sha256": "f50574e3cc587ed489eadc5830cf49c29aa0ab91045b22676b746ae16342e4ad",
+  "asset": "agent-ai",
+  "category": "reference",
+  "changes": "Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.",
+  "tone": "as-published"
+}

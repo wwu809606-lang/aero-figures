@@ -1,0 +1,18 @@
+N-deep-edge  ·  由图的边集构造掩码点积注意力
+仅参考 · 深色未获全票
+Nature Communications  ·  2025  ·  Fig. 4(A)  ·  PDF 第 12 页
+期刊出版版（PMC 收录）  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12141427.1/PMC12141427.1.pdf#page=12
+
+左侧同一组边生成特征和掩码两路输入，黑线沿矩阵下缘汇入加法节点，明确掩码在 Softmax 之前加入。
+完整矢量图。缩到 300 像素时仍能沿箭头核对两路输入，矩阵下标和掩码元素需要放大。
+
+
+论文与图源
+Figure excerpt, Fig. 4(A), David Buterez, Jon Paul Janet, Dino Oglic, Pietro Liò. An end-to-end attention-based approach for learning on graphs. Nature Communications (2025). https://doi.org/10.1038/s41467-025-60252-z.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  7550648bc273c3e40fb33fe88ee6d39c64940f64f1a5a0425df40623560f4f21

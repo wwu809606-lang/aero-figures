@@ -1,0 +1,161 @@
+{
+  "06a": {
+    "seen": [
+      "2AMTP",
+      "N225K",
+      "4BG4Q",
+      "KR5ZU",
+      "5JXSS",
+      "WC6T7",
+      "729JK",
+      "77U5S",
+      "92UUM"
+    ],
+    "main": "4BG4Q",
+    "second": "77U5S",
+    "small": "77U5S",
+    "ink": [
+      "2AMTP",
+      "4BG4Q",
+      "5JXSS",
+      "729JK"
+    ],
+    "roles": [
+      "4BG4Q",
+      "77U5S",
+      "2AMTP",
+      "729JK"
+    ],
+    "why": "4BG4Q 用粗圈细线区分节点与连接，纵向对齐后两段全连接结构可以直接对读。77U5S 只用七个节点，缩小后每条箭头仍能追到端点，但节点带浅灰填色。",
+    "caution": "4BG4Q 未标方向，729JK 只连相邻位置，不能代指全连接。"
+  },
+  "06b": {
+    "seen": [
+      "9RPNG",
+      "AJPHG",
+      "727KX",
+      "2PSF7",
+      "GPUSW",
+      "3FZSK",
+      "U54X7",
+      "EPZBE",
+      "Z2B6J",
+      "MKAEF"
+    ],
+    "main": "EPZBE",
+    "second": "9RPNG",
+    "small": "9RPNG",
+    "ink": [],
+    "roles": [
+      "U54X7",
+      "9RPNG",
+      "EPZBE",
+      "MKAEF",
+      "Z2B6J"
+    ],
+    "why": "EPZBE 两端翼型流场与中间收窄再展开的特征层直接对应，红色潜变量另接升力分支，任务和结构能一起读。9RPNG 的三路投影与末端汇合更适合窄栏。",
+    "caution": "EPZBE 缩小后升力支路易被忽略，9RPNG 省略了 Q、K 之间的运算。"
+  },
+  "07a": {
+    "seen": [
+      "C4WEJ",
+      "RQBAD",
+      "9QEGU",
+      "93P4N",
+      "GBH6E",
+      "PSBRG",
+      "PRDT2",
+      "AWFQH",
+      "NXA2R",
+      "BSMH5"
+    ],
+    "main": "NXA2R",
+    "second": "PRDT2",
+    "small": "93P4N",
+    "ink": [],
+    "roles": [
+      "NXA2R",
+      "93P4N",
+      "AWFQH",
+      "PRDT2",
+      "PRDT2"
+    ],
+    "why": "NXA2R 用唯一的深色块定位规划者，仪器在左，文档与代码在右，调用命令直接落在往返路径上。PRDT2 用同色节点追踪入选方案如何进入下一轮实验，93P4N 缩小后仍能读出调试分支。",
+    "caution": "NXA2R 的双向线能交代通信对象，无法判断调用次序和返回内容。"
+  },
+  "07b": {
+    "seen": [
+      "92FEM",
+      "ZWTX7",
+      "3M2WJ",
+      "8WZP2",
+      "JF2JD",
+      "MZBPF",
+      "HK6J5",
+      "JDVAC"
+    ],
+    "main": "92FEM",
+    "second": "3M2WJ",
+    "small": "3M2WJ",
+    "ink": [
+      "3M2WJ"
+    ],
+    "roles": [
+      "HK6J5",
+      "JDVAC",
+      "MZBPF",
+      "3M2WJ"
+    ],
+    "why": "92FEM 把两个高度上成对的色块单独引出，状态、动作与奖励都能追溯到同一处壁面位置。3M2WJ 只把选中的路径画成深红箭头，缩小后仍能沿线读到奖励位置。",
+    "caution": "92FEM 下方的回路文字很小，上下两层的位置对应还依赖浅色虚线。"
+  },
+  "07c": {
+    "seen": [
+      "F4WDB",
+      "CH65V",
+      "9HWMB",
+      "3XWSH",
+      "SAWT9",
+      "KHCU5",
+      "BSN6B",
+      "GWB5S",
+      "HDGHU",
+      "G4K3V",
+      "EAMET",
+      "C4MEH",
+      "P9ZC7",
+      "GZGJ6",
+      "F3RK7",
+      "9H5G5"
+    ],
+    "main": "SAWT9",
+    "second": "9HWMB",
+    "small": "CH65V",
+    "ink": [
+      "F4WDB",
+      "CH65V",
+      "9HWMB",
+      "3XWSH",
+      "SAWT9",
+      "KHCU5",
+      "BSN6B",
+      "HDGHU",
+      "G4K3V",
+      "EAMET",
+      "C4MEH",
+      "P9ZC7",
+      "GZGJ6",
+      "F3RK7"
+    ],
+    "roles": [
+      "9H5G5",
+      "HDGHU",
+      "3XWSH",
+      "CH65V",
+      "SAWT9",
+      "9HWMB"
+    ],
+    "why": "SAWT9 错开三页，恰好露出每次运行的编号，比单页横线更能说明记录来自多次实验。9HWMB 的行尾给笔尖让出空间，CH65V 的粗线轮廓在最小尺寸下仍然清楚。",
+    "caution": "HDGHU 只显示节点通信，3XWSH 只列工具相关动作，具体角色与调用关系须靠上下文确定。"
+  }
+}

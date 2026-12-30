@@ -1,0 +1,18 @@
+K-294  ·  NACA 0012 分离流的预解分析
+仅参考 · 整图
+Journal of Fluid Mechanics  ·  2025  ·  Fig. 1  ·  PDF 第 2 页
+arXiv 公开稿  ·  原有期刊图库整图
+https://arxiv.org/pdf/2501.04255
+
+把输入、频率响应和翼面模式放在一个物理对象上。有浅色底。
+依照图注理解，作者的几何、模型和结果仅供原文对照。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Laura Victoria Rolandi, Luke Smith, Michael Amitay, Vassilis Theofilis, Kunihiko Taira. Biglobal resolvent analysis of separated flow over a NACA0012 airfoil. Journal of Fluid Mechanics (2025). https://doi.org/10.1017/jfm.2025.10728.
+本次未核实该版本的单图复用许可
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  174fe6d46e311b4e036e1c75c8330dec45982cbba956537d95360a9bd251fc34

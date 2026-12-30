@@ -1,0 +1,18 @@
+K-369  ·  开环俯仰试验的装置与局部
+仅参考
+Journal of Fluid Mechanics  ·  2022  ·  Fig. 5  ·  PDF 第 9 页
+机构库文件  ·  原有期刊图库整图
+https://drum.lib.umd.edu/bitstreams/448661e5-8888-40e6-af70-d9becd19e9e5/download
+
+整套装置、翼段驱动和阵风发生器分开展示。
+依照图注理解，作者的几何、模型和结果仅供原文对照。
+
+
+论文与图源
+Figure excerpt, Fig. 5, Girguis Sedky, Antonios Gementzopoulos, Ignacio Andreu-Angulo, Francis D. Lagor, Anya R. Jones. Physics of gust response mitigation in open-loop pitching manoeuvres. Journal of Fluid Mechanics (2022). https://doi.org/10.1017/jfm.2022.509.
+本次未核实该版本的单图复用许可
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  b62f77216c952151f1e5b3c9d04cab34e7a915c6d86436dc539c3160342c2dc0

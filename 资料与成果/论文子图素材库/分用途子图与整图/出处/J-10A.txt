@@ -1,0 +1,18 @@
+J-10A  ·  LisEagle 变形翼无人机的八个控制量
+仅参考 · 深色未获全票
+Nature Communications  ·  2024  ·  Fig. 2(a)  ·  PDF 第 3 页
+期刊版，PMC11437188  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11437188.1/PMC11437188.1.pdf#page=3
+
+深蓝羽片和炭黑机身形成清楚的斜视轮廓，控制项编号集中在各活动部件旁的白底上。
+这是 LisEagle 特定原型的照片，保留原机标识和子图字母。八个控制量并非都参与文中的纵向轨迹优化。
+
+
+论文与图源
+Figure excerpt, Fig. 2(a), Valentin Wüest, Simon Jeger, Mir Feroskhan, Enrico Ajanic, Fabio Bergonti, Dario Floreano. Agile perching maneuvers in birds and morphing-wing drones. Nature Communications (2024). https://doi.org/10.1038/s41467-024-52369-4.
+CC BY 4.0
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11437188/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  155c2eecba8dc629fe9bfb1acf454daa4a98e3f343045df9a2924f492bad1c9b

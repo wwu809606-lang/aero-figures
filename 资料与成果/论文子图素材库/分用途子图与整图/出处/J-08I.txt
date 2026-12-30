@@ -1,0 +1,18 @@
+J-08I  ·  粒子群搜索与代际变化
+仅参考
+Nature Communications  ·  2022  ·  Fig. 3  ·  PDF 第 4 页
+期刊版 PMC9525276  ·  上一轮原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9525276.1/PMC9525276.1.pdf#page=4
+
+从参数范围跟到十组初始种群，再比较每代最优值和平均值。
+光学传感器设计案例。原色含浅色，只作优化过程参考，不代表气动优化数据。
+
+
+论文与图源
+Figure excerpt, Fig. 3, Ferry Anggoro Ardy Nugroho, Ping Bai, Iwan Darmadi, Gabriel W. Castellanos, Joachim Fritzsche, Christoph Langhammer, Jaime Gómez Rivas, Andrea Baldi. Inverse designed plasmonic metasurface with parts per billion optical hydrogen detection. Nature Communications (2022). https://doi.org/10.1038/s41467-022-33466-8.
+CC BY 4.0
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9525276/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  d666226a88f5701d781f1d3fca62e3ab845bd60289fcdaf8f0a1761b9b8433bb

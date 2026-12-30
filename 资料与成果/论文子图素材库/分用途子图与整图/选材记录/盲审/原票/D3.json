@@ -1,0 +1,140 @@
+{
+  "L1": {
+    "seen": [
+      "TU776",
+      "U46ZH",
+      "TNP4X",
+      "264AC",
+      "SM3K7",
+      "ZAN6C"
+    ],
+    "main": "264AC",
+    "second": "U46ZH",
+    "small": "264AC",
+    "ink": [
+      "TU776"
+    ],
+    "roles": [
+      "264AC",
+      "TU776",
+      "U46ZH"
+    ],
+    "why": "264AC 的上排三步与下排通栏构成清晰主次，曲线和同一时刻的两幅流场可以相互核对。U46ZH 从通道尺寸、分层装配到液滴观测一直保留同一几何特征，双路汇合也有明确对象。",
+    "caution": "264AC 下排依赖结果，且跨步传递主要靠编号推断。TU776 有纯流程骨架，缺少物理对象。"
+  },
+  "L2": {
+    "seen": [
+      "8WNH8",
+      "7KBHT",
+      "8BTFA",
+      "P5SUG",
+      "SN5EW",
+      "8X2JK",
+      "VGM2P"
+    ],
+    "main": "P5SUG",
+    "second": "8WNH8",
+    "small": "VGM2P",
+    "ink": [],
+    "roles": [
+      "8WNH8",
+      "P5SUG",
+      "VGM2P",
+      "8WNH8"
+    ],
+    "why": "P5SUG 以中央规划器连接四周工具，边界外的硬件和下方带引线的实物照片可对应。8WNH8 用深绿标出下一层将展开的模块，VGM2P 则用两条虚线准确标出人工复核的位置。",
+    "caution": "P5SUG 的命令标签与图例缩小后吃力，VGM2P 右侧工具清单占幅偏大。"
+  },
+  "L3": {
+    "seen": [
+      "ZZCHF",
+      "EK764",
+      "C6WT7",
+      "KNEMV",
+      "5QBE8",
+      "HGRUK",
+      "8QKPK",
+      "RCXEH",
+      "H9H8E",
+      "UEAN2",
+      "BNZWE",
+      "T4VUW"
+    ],
+    "main": "8QKPK",
+    "second": "ZZCHF",
+    "small": "UEAN2",
+    "ink": [],
+    "roles": [
+      "EK764",
+      "ZZCHF",
+      "KNEMV",
+      "8QKPK"
+    ],
+    "why": "8QKPK 上下两排复用蓝色编码器、红色解码器和桁架，次序变化让逆向设计看得见。ZZCHF 将状态和动作接到测点与翼面，UEAN2 的四角环路在小图上最易追踪。",
+    "caution": "8QKPK 下排回传线偏细，ZZCHF 的粗彩线和软件标志容易抢过几何主体。"
+  },
+  "L4": {
+    "seen": [
+      "BB3ZR",
+      "JR56N",
+      "QRBKA",
+      "M9743",
+      "TS6PP",
+      "KVAJX"
+    ],
+    "main": "KVAJX",
+    "second": "M9743",
+    "small": "BB3ZR",
+    "ink": [],
+    "roles": [
+      "BB3ZR",
+      "M9743",
+      "KVAJX"
+    ],
+    "why": "KVAJX 让翼根、翼尖、前缘在立体图与投影中保持同色，少量线条即定位各个参数。M9743 的侧视、进气口剖面与局部放大层层对应，BB3ZR 缩小后仍有鲜明整机轮廓。",
+    "caution": "KVAJX 的扭转角小图过小，M9743 细引线在窄栏易消失，BB3ZR 红色区域缺少就地说明。"
+  },
+  "L5": {
+    "seen": [
+      "E6UGM",
+      "WXWG7",
+      "3CUQU",
+      "M2D39",
+      "2TDC6",
+      "36A9E"
+    ],
+    "main": "WXWG7",
+    "second": "36A9E",
+    "small": "E6UGM",
+    "ink": [],
+    "roles": [
+      "3CUQU",
+      "E6UGM",
+      "36A9E"
+    ],
+    "why": "WXWG7 每列以三维结构领起四个同位置截面，统一视角和共用色标便于横读。36A9E 按两种工况、四个时刻排齐并在下方曲线标出对应时间，E6UGM 只用一条折线便联系三维切面与二维测点。",
+    "caution": "WXWG7 后两列时刻相同但物理量不同，不能读成连续时序。36A9E 的小切片缩小后辨识度低。"
+  },
+  "L6": {
+    "seen": [
+      "G9XEX",
+      "V2Q7R",
+      "WS9KP",
+      "7GU5Q",
+      "S6GVK",
+      "JQQM6"
+    ],
+    "main": "S6GVK",
+    "second": "G9XEX",
+    "small": "S6GVK",
+    "ink": [],
+    "roles": [
+      "S6GVK",
+      "V2Q7R",
+      "G9XEX",
+      "JQQM6"
+    ],
+    "why": "S6GVK 两端翼型位置与方向一致，左侧三个测点对应三个输入节点，右侧整场构成清楚的尺度变化。G9XEX 将九块输入展开、编号、重组，旁列单独解释注意力模块。",
+    "caution": "S6GVK 的灰色展开区占幅较大，内部没有进一步结构。G9XEX 小尺寸下难读旁列的残差连线。"
+  }
+}

@@ -1,0 +1,18 @@
+K-176  ·  直翼的展向条带分区
+仅参考
+Journal of Aircraft  ·  2021  ·  Fig. 5  ·  PDF 第 8 页
+arXiv 公开稿  ·  原有期刊图库整图
+https://arxiv.org/pdf/2006.00107
+
+用红色定位中心线，条带显示左右翼的编号。无真实翼型厚度。
+依照图注理解，作者的几何、模型和结果仅供原文对照。
+
+
+论文与图源
+Figure excerpt, Fig. 5, Pranav Hosangadi, Ashok Gopalarathnam. Low-Order Method for Prediction of Separation and Stall on Unswept Wings. Journal of Aircraft (2021). https://doi.org/10.2514/1.c036027.
+本次未核实该版本的单图复用许可
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  892678c95d13b13afbceb7f49ec303f5a6243eaeb2671ab1ae65afe8ae86d83c

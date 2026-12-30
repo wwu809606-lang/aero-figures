@@ -1,0 +1,17 @@
+08A　四种参数化方法生成的翼型样本
+论文原例　·　选区未检出位图
+相同网格里只放黑色剖面轮廓，读者能直接比较四组形状的离散程度和畸变。
+每组是随机样本，行列没有迭代次序，部分轮廓不满足实际设计要求。
+
+Wei Chen, Kevin Chiu, Mark D. Fuge
+Airfoil Design Parameterization and Optimization Using Bézier Generative Adversarial Networks
+AIAA Journal (2020)
+https://doi.org/10.2514/1.J059317
+来源版本　作者稿 arXiv 2006.12496v2
+版本位置　PDF 第 19 页，图 11
+https://arxiv.org/pdf/2006.12496#page=19
+许可记录　未核实
+
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

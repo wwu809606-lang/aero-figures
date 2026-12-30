@@ -1,0 +1,18 @@
+J-08D  ·  贝叶斯批量选点与采集函数的帕累托集
+仅参考
+IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems  ·  2022  ·  Fig. 1  ·  PDF 第 5 页
+作者稿 arXiv 2106.15412v1  ·  上一轮原始裁页
+https://arxiv.org/pdf/2106.15412
+
+黑框内叠放真值、预测与两倍标准差带，洋红色候选区段单独贴在横轴上。
+下沿标记的是多采集函数的非支配输入集合，灰带是模型不确定性。
+
+
+论文与图源
+Figure excerpt, Fig. 1, Shuhan Zhang, Fan Yang, Changhao Yan, Dian Zhou, Xuan Zeng. An Efficient Batch-Constrained Bayesian Optimization Approach for Analog Circuit Synthesis via Multiobjective Acquisition Ensemble. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (2022). https://doi.org/10.1109/tcad.2021.3054811.
+未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  f9ef77e271e933ffbba667bc6e7f44ca893acc107593bcfb0b4b6bb3682033ef

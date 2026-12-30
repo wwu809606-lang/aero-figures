@@ -1,0 +1,18 @@
+J-02B  ·  上翘与下垂翼尖的正视对照
+仅参考
+Journal of Aircraft  ·  2022  ·  Fig. 1(a,b)  ·  PDF 第 5 页
+作者同行评审稿，DTU 馆藏含封面，文内第 4 页  ·  上一轮原始裁页
+https://backend.orbit.dtu.dk/ws/files/265732755/NonplanarOpt_clean.pdf#page=5
+
+纯黑轮廓保留机鼻、发动机和翼尖，重复同一视角，翼尖曲率的方向一眼可见。
+原图为半机正视示意，只表达翼尖弯曲方向，无法表现后掠或截面扭转。
+
+
+论文与图源
+Figure excerpt, Fig. 1(a,b), Cian Conlan-Smith, Néstor Ramos-García, Casper Schousboe Andreasen. Aerodynamic Shape Optimization of Highly Nonplanar Raised and Drooped Wings. Journal of Aircraft (2022). https://doi.org/10.2514/1.c036403.
+未核实开放再用许可，仅供内部查阅
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  ebd806331d739a363ffa69f94cc2b05b903b55f7cb5ec4f4093e708d6e2c88d7

@@ -1,0 +1,18 @@
+J-03A  ·  Long-EZ 俯视测点与机内采样气路
+仅参考
+Atmospheric Measurement Techniques  ·  2013  ·  Fig. 1  ·  PDF 第 2 页
+期刊版（Copernicus）  ·  上一轮原始裁页
+https://amt.copernicus.org/articles/6/2703/2013/amt-6-2703-2013.pdf#page=2
+
+黑线描出鸭翼、后掠翼和后置螺旋桨，短红引线指明探头及两侧天线，括号将机内采样管对应到右侧气路。
+左翼 AIMMS-20 为测量探头，两侧翼尖是 GPS 天线。WASP 管路用于采样，图中没有分布式风速阵列。
+
+
+论文与图源
+Figure excerpt, Fig. 1, J. E. Mak, L. Su, A. Guenther, T. Karl. A novel Whole Air Sample Profiler (WASP) for the quantification of volatile organic compounds in the boundary layer. Atmospheric Measurement Techniques (2013). https://doi.org/10.5194/amt-6-2703-2013.
+CC BY 3.0
+https://amt.copernicus.org/articles/6/2703/2013/amt-6-2703-2013.pdf#page=1
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  ce168817eefd1defe8d2ad3a003e3dc6b5b92e3ebe20f40c3bc6fb8f0dd712c8

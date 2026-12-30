@@ -1,0 +1,18 @@
+10A　LisEagle 变形翼无人机的八个控制量
+场景组件　·　选区涉及位图，放大受原像素限制
+深蓝羽片和炭黑机身形成清楚的斜视轮廓，控制项编号集中在各活动部件旁的白底上。
+这是 LisEagle 特定原型的照片，保留原机标识和子图字母。八个控制量并非都参与文中的纵向轨迹优化。
+
+Valentin Wüest, Simon Jeger, Mir Feroskhan, Enrico Ajanic, Fabio Bergonti, Dario Floreano
+Agile perching maneuvers in birds and morphing-wing drones
+Nature Communications (2024)
+https://doi.org/10.1038/s41467-024-52369-4
+来源版本　期刊版，PMC11437188
+版本位置　PDF 第 3 页，图 2(a)
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11437188.1/PMC11437188.1.pdf#page=3
+许可记录　CC BY 4.0
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11437188/
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Valentin Wüest, Simon Jeger, Mir Feroskhan, Enrico Ajanic, Fabio Bergonti, Dario Floreano. “Agile perching maneuvers in birds and morphing-wing drones.” Nature Communications (2024). https://doi.org/10.1038/s41467-024-52369-4. Figure 2(a), p. 3 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://pmc-oa-opendata.s3.amazonaws.com/PMC11437188.1/PMC11437188.1.pdf#page=3

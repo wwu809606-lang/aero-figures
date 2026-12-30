@@ -1,0 +1,18 @@
+M-A2  ·  粒子群速度的三项合成
+仅参考
+Nanophotonics  ·  2022  ·  Fig. 4(C)  ·  PDF 第 8 页
+期刊版，PMC11501783，原刊第 1816 页  ·  上轮补选原始裁页
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11501783.1/PMC11501783.1.pdf#page=8
+
+三支虚线箭头从同一粒子出发，分别标明惯性、个体和群体项，橙色实箭头单独表示下一步速度。
+原有浅色等高线，仅作彩色示意参考。共用图例在 B，蓝绿灰圈表示当前、下一及中间步，红点表示最后一步。示意位置经原作者调整。
+
+
+论文与图源
+Figure excerpt, Fig. 4(C), Juho Park, Sanmun Kim, Daniel Wontae Nam, Haejun Chung, Chan Y. Park, Min Seok Jang. Free‐form optimization of nanophotonic devices: from classical methods to deep learning. Nanophotonics (2022). https://doi.org/10.1515/nanoph-2021-0713.
+CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11501783.1/PMC11501783.1.pdf#page=1
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  1246c29e5316c914e2aafc73f4b6a39331f3c8e83000bfd4d92f558f15a28857

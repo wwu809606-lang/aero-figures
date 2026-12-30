@@ -1,0 +1,18 @@
+J-01D  ·  对称翼型的前缘半径、厚度与弦长
+仅参考 · 深色未获全票
+Wind Energy Science  ·  2023  ·  Fig. 3  ·  PDF 第 5 页
+期刊版  ·  上一轮原始裁页
+https://wes.copernicus.org/articles/8/1403/2023/wes-8-1403-2023.pdf#page=5
+
+黑色剖面内只放前缘虚线圆和厚度尺寸，文字沿上下缘排开，能追到每一处量取位置。
+图中定义的是改型 NACA 四位数对称翼型的几何参数，不能据图反推坐标。
+
+
+论文与图源
+Figure excerpt, Fig. 3, Mohammad Rasoul Tirandaz, Abdolrahim Rezaeiha, Daniel Micallef. Towards smart blades for vertical axis wind turbines: different airfoil shapes and tip speed ratios. Wind Energy Science (2023). https://doi.org/10.5194/wes-8-1403-2023.
+CC BY 4.0
+https://wes.copernicus.org/articles/8/1403/2023/wes-8-1403-2023.pdf#page=1
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  f73a378867fae4b24cac1bccf86e7245b9102a9239bc4b531326ea2b337e4d48

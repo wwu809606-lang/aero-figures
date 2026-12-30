@@ -1,0 +1,18 @@
+R-Q13  ·  轨迹误差与分散
+仅参考 · 原文数据
+IEEE Robotics and Automation Letters  ·  2022  ·  Fig. 6  ·  PDF 第 7 页
+作者稿，旧藏  ·  早期原页裁件
+https://arxiv.org/pdf/2109.04821#page=7
+
+保留论文统计定义，区别单次试验、中心值和离散。
+保留原文定义，仅作参考。
+
+
+论文与图源
+Kong Yao Chee et al., KNODE-MPC: A Knowledge-Based Data-Driven Predictive Control Framework for Aerial Robots. https://doi.org/10.1109/lra.2022.3144787. Excerpt from author manuscript (https://arxiv.org/pdf/2109.04821#page=7), Fig. 6, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  34d12a36c57eaac66a7a3846eec60046c7cdbdfd9a9cd6aeb90a878f0691bc0a

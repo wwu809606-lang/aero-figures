@@ -1,0 +1,18 @@
+01G　多段翼型的襟翼间隙与搭接量
+场景组件　·　选区涉及位图，放大受原像素限制
+四个灰色剪影先交代布局，红圈引至局部，用正交尺寸线分开两种间距。
+下方独立剖面为支撑构件，局部图说明的是前后襟翼的几何关系。
+
+Gianluca De Fezza, Sarah Barber
+Parameter analysis of a multi-element airfoil  for application to airborne wind energy
+Wind Energy Science (2022)
+https://doi.org/10.5194/wes-7-1627-2022
+来源版本　期刊版
+版本位置　PDF 第 8 页，图 12
+https://wes.copernicus.org/articles/7/1627/2022/wes-7-1627-2022.pdf#page=8
+许可记录　CC BY 4.0
+https://wes.copernicus.org/articles/7/1627/2022/wes-7-1627-2022.pdf#page=1
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Gianluca De Fezza, Sarah Barber. “Parameter analysis of a multi-element airfoil  for application to airborne wind energy.” Wind Energy Science (2022). https://doi.org/10.5194/wes-7-1627-2022. Figure 12, p. 8 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://wes.copernicus.org/articles/7/1627/2022/wes-7-1627-2022.pdf#page=8

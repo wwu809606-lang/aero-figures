@@ -1,0 +1,18 @@
+K-1213  ·  翼型计算域、局部吹气和计算设置
+仅参考
+AIAA Journal  ·  2018  ·  Fig. 1  ·  PDF 第 5 页
+arXiv 公开稿  ·  原有期刊图库整图
+https://arxiv.org/pdf/1711.09469
+
+全域、侧视和局部切面由引线相连，另含速度分布。
+依照图注理解，作者的几何、模型和结果仅供原文对照。
+
+
+论文与图源
+Figure excerpt, Fig. 1, Phillip M. Munday, Kunihiko Taira. Effects of Wall-Normal and Angular Momentum Injections in Airfoil Separation Control. AIAA Journal (2018). https://doi.org/10.2514/1.j056303.
+本次未核实该版本的单图复用许可
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  e996ebfdd691eac2fde34027d19f29ded514d7db516b138452f3e7716853ef91

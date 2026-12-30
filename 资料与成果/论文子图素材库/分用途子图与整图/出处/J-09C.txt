@@ -1,0 +1,18 @@
+J-09C  ·  失速前后的升力曲线
+仅参考 · 原文数据
+Physical Review Fluids  ·  2021  ·  Fig. 2  ·  PDF 第 6 页
+巴斯大学同行评审作者稿，含库封面  ·  上一轮原始裁页
+https://purehost.bath.ac.uk/ws/files/226494838/PRFluids_Airfoil_With_Vibrating_Flag_Revised.pdf#page=6
+
+三种符号配合线色，星号单列不同雷诺数工况。直接看出升力峰值与转折。
+纵轴为时均升力系数。绿星仅为 Re = 33 000、迎角 20° 的单个测点。文中未测阻力与俯仰力矩。
+
+
+论文与图源
+Figure excerpt, Fig. 2, Junchen Tan, Zhijin Wang, Ismet Gursul. Self-excited flag vibrations produce post-stall flow control. Physical Review Fluids (2021). https://doi.org/10.1103/physrevfluids.6.l102701.
+© APS 2021，未核实开放复用许可
+https://purehost.bath.ac.uk/ws/portalfiles/portal/226494838/PRFluids_Airfoil_With_Vibrating_Flag_Revised.pdf#page=1
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  ab2f507c03cb9e1e76851f932a91c3a0ad394e221685db2e57ac0da76b8991ca

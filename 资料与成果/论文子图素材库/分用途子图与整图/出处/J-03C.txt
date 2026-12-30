@@ -1,0 +1,18 @@
+J-03C  ·  HALO 机背与机腹光学接收器位置
+仅参考
+Atmospheric Measurement Techniques  ·  2023  ·  Fig. 3  ·  PDF 第 5 页
+期刊版（Copernicus）  ·  上一轮原始裁页
+https://amt.copernicus.org/articles/16/209/2023/amt-16-209-2023.pdf#page=5
+
+机身轮廓外的蓝色箭头上下相向，三组缩写直接对准对应机身位置，保留原机涂装细节。
+三种配置相互对照，不能当作同时安装的测点。图注注明底图经 DLR 许可改编，单独复用权未核实。
+
+
+论文与图源
+Figure excerpt, Fig. 3, Birger Bohn, Insa Lohse. Optical receiver characterizations and corrections for ground-based and airborne measurements of spectral actinic flux densities. Atmospheric Measurement Techniques (2023). https://doi.org/10.5194/amt-16-209-2023.
+正文 CC BY 4.0，图 3 的 DLR 底图授权范围未核实
+https://amt.copernicus.org/articles/16/209/2023/amt-16-209-2023.pdf#page=5
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  e0803da8b2e099bdc4efb46301e4a5fdec1c523038c4cabc908eb397126af99e

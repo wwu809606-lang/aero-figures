@@ -1,0 +1,43 @@
+{
+  "title": "Active flow control for bluff body drag reduction using reinforcement learning with partial measurements",
+  "authors": [
+    "Chengwei Xia",
+    "Junjie Zhang",
+    "Eric C. Kerrigan",
+    "Georgios Rigas"
+  ],
+  "doi": "10.1017/jfm.2024.69",
+  "url": "https://arxiv.org/pdf/2307.12650#page=13",
+  "journal": "Journal of Fluid Mechanics",
+  "version": "arXiv author manuscript",
+  "page": 13,
+  "fig": "2",
+  "rect": [
+    0.0,
+    0.0,
+    377.8571472167969,
+    149.2857208251953
+  ],
+  "rect_units": "PDF pt, relative to the figure in local library 441",
+  "figure_page_bounds": [
+    63.42857142857143,
+    55.57142857142858,
+    433.28571428571433,
+    196.85714285714286
+  ],
+  "figure_sha256": "f30bc5f1f0f70c0b7e441a5f5047b5048f901fcb5bfdc0f4138ae1b510ba4d31",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "author_license": "https://arxiv.org/abs/2307.12650",
+  "license_scope": "author manuscript, confirm separately credited content before republication",
+  "publisher_cc_by_metadata": true,
+  "credit": "Chengwei Xia et al., Active flow control for bluff body drag reduction using reinforcement learning with partial measurements. https://doi.org/10.1017/jfm.2024.69. Excerpt from author manuscript (https://arxiv.org/pdf/2307.12650#page=13), Fig. 2, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+  "note": "沿用同一物体位置和方法，分别指出全部、局部、带历史的可用观测。",
+  "display": "可用观测与历史",
+  "source_id": 441,
+  "sha256": "77a1b4fb34fc1c19ee8fc8dc6cde5acd0cb5a08cda00369cdea3394a1ac85bd8",
+  "asset": "sampling",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

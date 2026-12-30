@@ -1,0 +1,42 @@
+{
+  "title": "On the effect of airfoil geometry on extreme vortex-gust encounters",
+  "authors": [
+    "Barbara Lopez-Doriga",
+    "Anya R. Magaña Jones",
+    "Kunihiko Taira"
+  ],
+  "doi": "10.1017/jfm.2026.11711",
+  "url": "https://arxiv.org/pdf/2510.15154#page=8",
+  "journal": "Journal of Fluid Mechanics",
+  "version": "arXiv author manuscript",
+  "page": 8,
+  "fig": "4",
+  "rect": [
+    0.0,
+    118.5,
+    479.0,
+    201.5
+  ],
+  "rect_units": "PDF pt, relative to the figure in local library 392",
+  "figure_page_bounds": [
+    68.42857142857143,
+    71.28571428571429,
+    539.7142857142858,
+    543.2857142857143
+  ],
+  "figure_sha256": "4df52315e5cabe6d4507b603a622df428ebd75234fb56688ae4ca4015df4d9ac",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "author_license": "https://arxiv.org/abs/2510.15154",
+  "license_scope": "author manuscript, confirm separately credited content before republication",
+  "publisher_cc_by_metadata": true,
+  "credit": "Barbara Lopez-Doriga et al., On the effect of airfoil geometry on extreme vortex-gust encounters. https://doi.org/10.1017/jfm.2026.11711. Excerpt from author manuscript (https://arxiv.org/pdf/2510.15154#page=8), Fig. 4, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+  "note": "底色表示动能 k，流线由面内速度分量确定。左图色标适用于四个时刻，按图 4 的曲线标记配对。",
+  "display": "动能与速度流线",
+  "source_id": 392,
+  "sha256": "55caa1f094d5c3722e0bf389053be6949ab5e6c96c77e9f34bee50c484846eaf",
+  "asset": "flow-key",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

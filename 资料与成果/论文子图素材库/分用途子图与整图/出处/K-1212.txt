@@ -1,0 +1,18 @@
+K-1212  ·  跨工况翼型流场预测的先验变分自编码器
+仅参考 · 整图
+AIAA Journal  ·  2022  ·  Fig. 10  ·  PDF 第 16 页
+arXiv 公开稿  ·  原有期刊图库整图
+https://arxiv.org/pdf/2204.07934
+
+前后两支共享飞行条件，上路重构、下路预测。
+依照图注理解，作者的几何、模型和结果仅供原文对照。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 10, Yunjia Yang, Runze Li, Yufei Zhang, Haixin Chen. Flowfield Prediction of Airfoil Off-Design Conditions Based on a Modified Variational Autoencoder. AIAA Journal (2022). https://doi.org/10.2514/1.j061972.
+本次未核实该版本的单图复用许可
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  d580bca463d886e659c0506f313f9bf5e0942b39dbb6ec285760c103a1e40789

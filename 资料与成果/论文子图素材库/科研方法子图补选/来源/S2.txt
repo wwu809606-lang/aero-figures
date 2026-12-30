@@ -1,0 +1,14 @@
+S2　规划智能体检索设备文档并接收接口说明
+深绿框标出调用方，查询和检索写在黑箭头旁，顶部虚线分别标明请求和返回的内容。
+浅灰色请求框和虚线在小尺寸下较弱。该面板展示文档检索，设备执行和实验反馈另见原文。
+
+Daniil A. Boiko, Robert MacKnight, Ben Kline, Gabe Gomes
+Autonomous chemical research with large language models
+Nature (2023)　https://doi.org/10.1038/s41586-023-06792-0
+期刊版，PMC 开放存档　PDF 第 4 页　图 3(a) 规划器检索 OT-2 接口文档
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10733136.1/PMC10733136.1.pdf#page=4
+原文标记　CC BY 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10733136.1/PMC10733136.1.pdf#page=9
+只裁取图或连续局部，保留原色、图中文字与纵横比。论文标志、第三方素材和数据均按原文语境查阅。
+
+Daniil A. Boiko, Robert MacKnight, Ben Kline, Gabe Gomes. “Autonomous chemical research with large language models.” Nature (2023). https://doi.org/10.1038/s41586-023-06792-0. Fig. 3(a), cropped from the source PDF. Original colours and proportions retained. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

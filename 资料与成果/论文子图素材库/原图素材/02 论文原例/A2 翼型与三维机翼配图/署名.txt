@@ -1,0 +1,4 @@
+Airfoil outline extracted from Fig. 1(b), S. Toosi, A. Peplinski, P. Schlatter & R. Vinuesa, J. Fluid Mech. 997, A68 (2024), https://doi.org/10.1017/jfm.2024.667, author manuscript arXiv:2310.10857v4. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Original embedded image isolated, whitespace cropped.
+
+原色偏浅，保留为来源对照。
+

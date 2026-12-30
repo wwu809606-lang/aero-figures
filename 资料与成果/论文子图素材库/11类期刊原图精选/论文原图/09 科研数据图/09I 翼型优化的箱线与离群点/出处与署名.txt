@@ -1,0 +1,17 @@
+09I　翼型优化的箱线与离群点
+论文原例　·　选区未检出位图
+蓝色空心箱、黑色须线、红色中位线和独立的十字标记，紧凑横排七种方法。
+只取亚声速算例的分布面板，箱须定义需查原文。
+
+Zhendong Guo, Haitao Liu, Yew-Soon Ong, Xinghua Qu, Yuzhe Zhang, Jianmin Zheng
+Generative Multiform Bayesian Optimization
+IEEE Transactions on Cybernetics (2023)
+https://doi.org/10.1109/TCYB.2022.3165044
+来源版本　作者稿 arXiv 2501.13337，稿题写作 Multi-Form
+版本位置　PDF 第 12 页，图 9(c)
+https://arxiv.org/pdf/2501.13337#page=12
+许可记录　该版本复用许可未核实
+
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

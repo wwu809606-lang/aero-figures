@@ -1,0 +1,18 @@
+N-flow-paired  ·  小翼羽模型的流动拓扑与实测涡量
+仅参考 · 整图
+Journal of Fluid Mechanics  ·  2020  ·  Fig. 10  ·  PDF 第 16 页
+期刊版，佛罗里达大学作者课题组公开存档  ·  本轮检索原图
+https://enstrophy.mae.ufl.edu/publications/MyPapers/2020_Tom_JFM_AlulaModel.pdf#page=16
+
+每行的绿色切面标出一个展向测站，左侧画分离流线和临界点，右侧配实测流线与展向涡量，另放大前缘速度矢量。
+原文风洞实验与作者解释图，定位面为浅绿色，前缘矢量和拓扑标记需放大辨认。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 10, Thomas Linehan, Kamran Mohseni. On the maintenance of an attached leading-edge vortex via model bird alula. Journal of Fluid Mechanics (2020). https://doi.org/10.1017/jfm.2020.364.
+© The Author(s), 2020，未核实另行复用授权
+https://enstrophy.mae.ufl.edu/publications/MyPapers/2020_Tom_JFM_AlulaModel.pdf
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  6dce32cda89f13a0fdff7f573c22b829c6d6b8172de3330d0a520412f289b278

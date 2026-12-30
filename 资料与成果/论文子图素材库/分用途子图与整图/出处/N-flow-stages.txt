@@ -1,0 +1,18 @@
+N-flow-stages  ·  两种正涡阵风下的方形翼与截面升力
+仅参考 · 整图
+Journal of Fluid Mechanics  ·  2026  ·  Fig. 4  ·  PDF 第 7 页
+作者稿 arXiv 2511.17845v1，期刊版同为图 4  ·  本轮检索原图
+https://arxiv.org/pdf/2511.17845
+
+两列分别比较阵风强度，每列顺时间排四个三维视图及翼根、近翼尖切片，底部曲线用相同的时刻编号对照截面升力。
+原文数值结果，灰色半透明等值面与浅色切片缩小后较弱，曲线另含初始时刻。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 4, Hiroto Odaka, Luke Smith, Kunihiko Taira. Extreme vortex gust encounters by a square wing. Journal of Fluid Mechanics (2026). https://doi.org/10.1017/jfm.2026.11728.
+CC BY 4.0
+https://arxiv.org/abs/2511.17845
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  192d993391b2e61b69e6ed33e909733362633f54b0ccb01422dd6b9827eb11ba

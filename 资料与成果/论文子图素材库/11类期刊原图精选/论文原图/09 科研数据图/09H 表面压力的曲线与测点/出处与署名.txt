@@ -1,0 +1,17 @@
+09H　表面压力的曲线与测点
+论文原例　·　选区未检出位图
+两种迎角并排，黑线与蓝橙空心测点逐面比较，图例放入相对空白处。
+左图方点为实验，两图均含数值结果，注意纵轴朝上为负。
+
+Chi-An Yeh, Kunihiko Taira
+Resolvent-analysis-based design of airfoil separation control
+Journal of Fluid Mechanics (2019)
+https://doi.org/10.1017/jfm.2019.163
+来源版本　arXiv 公开稿
+版本位置　PDF 第 7 页，图 4
+https://arxiv.org/pdf/1805.02128#page=7
+许可记录　该版本复用许可未核实
+
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

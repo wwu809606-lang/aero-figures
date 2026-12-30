@@ -1,0 +1,17 @@
+10B　四旋翼机体坐标系与旋翼转向
+论文原例　·　选区涉及位图，放大受原像素限制
+细灰线勾勒构型，黑色实箭头和虚线把桨盘转向、重心与机臂几何关系凸显出来。
+β 在这张图中为机臂几何角，不能沿用为固定翼侧滑角。
+
+Sihao Sun, Xuerui Wang, Qiping Chu, Coen de Visser
+Incremental Nonlinear Fault-Tolerant Control of a Quadrotor With Complete Loss of Two Opposing Rotors
+IEEE Transactions on Robotics (2021)
+https://doi.org/10.1109/TRO.2020.3010626
+来源版本　作者稿 arXiv 2002.07837v2，期刊 2021 年编卷
+版本位置　PDF 第 3 页，图 3
+https://arxiv.org/pdf/2002.07837#page=3
+许可记录　作者稿未核实开放复用许可
+https://arxiv.org/abs/2002.07837v2
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

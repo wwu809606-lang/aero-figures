@@ -1,0 +1,18 @@
+N-geo-crm  ·  NASA CRM 后掠半翼斜视
+仅参考 · 翼尖有浅灰
+Journal of Aircraft  ·  2026  ·  Fig. 1（左上斜视图）  ·  PDF 第 7 页
+布里斯托大学作者接受稿，含封面，正文第 6 页  ·  本轮检索原图
+https://research-information.bris.ac.uk/ws/portalfiles/portal/483120084/JoA_mldwing_2024_R2.pdf#page=7
+
+深灰曲面从宽翼根收至右下方翼尖，后缘折点和小坐标架在缩图中仍能辨认。
+作者接受稿封面标 CC BY。翼尖端面与坐标架有浅灰，按配色要求只列外形参考。栅格放大不能增加细节。
+
+
+论文与图源
+Figure excerpt, Fig. 1（左上斜视图）, Daniel J. Poole, Christian B. Allen, Thomas C. S. Rendall. Range-Based Problem with Varying Design Point for Transonic Aerodynamic Wing Optimization. Journal of Aircraft (2026). https://doi.org/10.2514/1.c038630.
+CC BY（布里斯托大学作者接受稿，封面未写版本号）
+https://research-information.bris.ac.uk/ws/portalfiles/portal/483120084/JoA_mldwing_2024_R2.pdf#page=1
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  8329fc42d9f6ad444077abd88844a0e226c7cefa29f63ff56a4e58decb9bcd2f

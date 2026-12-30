@@ -1,0 +1,18 @@
+N-flow-modes  ·  尾迹涡错位的时空图、瞬时结构与模态
+仅参考 · 整图
+Journal of Fluid Mechanics  ·  2020  ·  Fig. 11  ·  PDF 第 12 页
+作者稿 arXiv 1909.04729v1，图号据作者稿  ·  本轮检索原图
+https://arxiv.org/pdf/1909.04729
+
+左上时空图的三条虚线对应中排三个瞬时涡结构，右上频谱的两个峰值分别对应底排两个动态模态。
+原文数值结果，灰色等值面与浅色谱峰细节需放大，三个时刻靠标注对应，横向位置并未严格对齐。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 11, Kai Zhang, Shelby Hayostek, Michael Amitay, Wei He, Vassilios Theofilis, Kunihiko Taira. On the formation of three-dimensional separated flows over wings under tip effects. Journal of Fluid Mechanics (2020). https://doi.org/10.1017/jfm.2020.248.
+arXiv 非独占分发许可，未核实另行复用授权
+https://arxiv.org/abs/1909.04729
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  7e7ee29dd983c1080e1be79d6e1b7e4622a78bace4becdaa2c25b83a3398577c

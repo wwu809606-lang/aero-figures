@@ -1,0 +1,18 @@
+R-P10  ·  检索文档
+深色 · 署名可用
+Nature  ·  2023  ·  Fig. 3a, retrieved document  ·  PDF 第 4 页
+期刊版，旧藏  ·  旧藏原图图元提取
+https://www.nature.com/articles/s41586-023-06792-0
+
+表示检索得到的资料，不能暗示已核验。
+保留原文定义，仅在语义吻合时署名使用。
+原文中的 API 文档，矢量原件，黑线条。可表达检索到的资料，不能说明数值已核验。
+
+论文与图源
+Boiko et al. Nature 624, 570–578 (2023), Fig. 3a, retrieved document. https://doi.org/10.1038/s41586-023-06792-0. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from the published PDF, original colours and proportions retained.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+原文署名与许可链接需保留，注明取自原图的哪部分及有无改动。只在对象和含义匹配时使用。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  a92ceb284dab7c95508d52f95f1ab96e9ac8ee414927875c8ad3f8e60e939a97

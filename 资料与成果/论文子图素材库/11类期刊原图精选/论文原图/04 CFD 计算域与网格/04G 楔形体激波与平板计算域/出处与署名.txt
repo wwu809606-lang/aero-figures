@@ -1,0 +1,17 @@
+04G　楔形体激波与平板计算域
+论文原例　·　选区涉及位图，放大受原像素限制
+黑色粗线交代激波路径，红色虚线框圈出计算范围，底部箭头与各流向位置对齐。
+图中含特定来流和壁温参数，适合宽栏整图，缩为小图时下标较难读。
+
+Lin Fu, Michael Karp, Sanjeeb T. Bose, Parviz Moin, Javier Urzay
+Shock-induced heating and transition to turbulence in a hypersonic boundary layer
+Journal of Fluid Mechanics (2021)
+https://doi.org/10.1017/jfm.2020.935
+来源版本　作者稿 arXiv 2010.10571v1（期刊卷年 2021）
+版本位置　PDF 第 6 页，图 2
+https://arxiv.org/pdf/2010.10571#page=6
+许可记录　arXiv 非独占分发许可，图件另行复用权未核实
+https://arxiv.org/abs/2010.10571
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

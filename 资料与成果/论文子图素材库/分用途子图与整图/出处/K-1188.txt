@@ -1,0 +1,18 @@
+K-1188  ·  湍流模型的三输入前馈网络
+仅参考
+AIAA Journal  ·  2017  ·  Fig. 6  ·  PDF 第 13 页
+arXiv 公开稿  ·  原有期刊图库整图
+https://arxiv.org/pdf/1608.03990
+
+隐藏层用省略号表示，细线与淡色节点不宜过度缩小。
+依照图注理解，作者的几何、模型和结果仅供原文对照。
+
+
+论文与图源
+Figure excerpt, Fig. 6, Anand Pratap Singh, Shivaji Medida, Karthik Duraisamy. Machine-Learning-Augmented Predictive Modeling of Turbulent Separated Flows over Airfoils. AIAA Journal (2017). https://doi.org/10.2514/1.j055595.
+本次未核实该版本的单图复用许可
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  ac56d4a2304b165a51415797e53fada77945a5cd3ca4c8e418abc21c8561419f

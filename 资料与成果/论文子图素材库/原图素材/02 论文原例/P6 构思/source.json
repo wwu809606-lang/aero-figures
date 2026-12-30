@@ -1,0 +1,43 @@
+{
+  "title": "Towards end-to-end automation of AI research",
+  "authors": [
+    "Lu C",
+    "Lu C",
+    "Lange RT",
+    "Yamada Y",
+    "Hu S",
+    "Foerster J",
+    "Ha D",
+    "Clune J"
+  ],
+  "doi": "10.1038/s41586-026-10265-5",
+  "url": "https://www.nature.com/articles/s41586-026-10265-5",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": 2,
+  "fig": "Fig. 1a, ideation",
+  "rect": [
+    42.5,
+    68.0,
+    58.0,
+    87.0
+  ],
+  "credit": "Lu et al. Nature 651, 914–919 (2026), Fig. 1a, ideation. https://doi.org/10.1038/s41586-026-10265-5. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped, retaining the original colours and proportions.",
+  "note": "原图中的构思阶段符号。适合表示提出方案。",
+  "journal": "Nature 651, 914–919 (2026)",
+  "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13017497.1/PMC13017497.1.pdf",
+  "source_file": "article.pdf",
+  "source_sha256": "a75e0d93447f400179136bf18d909df29e0c8ccaeba076a1dfb1beeef0e0e10d",
+  "page_on_paper": "915",
+  "license_page": 6,
+  "rect_units": "PDF points, top-left origin, [left, top, right, bottom], 1-based page.",
+  "modification": "Cropped, retaining the original colours and proportions.",
+  "rights_check": "The article states that images are covered unless separately credited. No separate credit or exclusion found for this element in the article. Credit the authors, source, licence and extraction.",
+  "file": "idea.pdf",
+  "format": "Clipped vector PDF with original paths and a transparent PNG render.",
+  "sha256": "69ad0e3ca9de46f2b9078429dae3418105940eee3cb4ee9ec177bab0f3cd15a4",
+  "asset": "idea",
+  "category": "reference",
+  "changes": "Cropped, retaining the original colours and proportions.",
+  "tone": "as-published"
+}

@@ -1,0 +1,17 @@
+11B　三角翼五个站位的压力系数验证
+论文原例　·　选区涉及位图，放大受原像素限制
+五组横轴随三角翼宽度展开，空心圆、黑实线与红虚线在同一站位上分别对照实验、壁模大涡模拟和数据同化。
+图中各局部纵轴的刻度范围需分别读取，实验点来自原文引文 23，禁止演绎的图仅供查阅。
+
+Weiwei Zhang, Xianglin Shan, Yilang Liu, Xiao Zhang, Zhenhua Wan, Xinliang Li, Xinguo Sha, Junbo Zhao, Hui Xu, Chuangxin He, Yingzheng Liu, Zhenhua Xia, Wenfeng Li, Limin Gao, Xiaowei Jin, Hui Li, Fei Liao, Yufei Zhang, Gang Chen
+High-Reynolds-Number Turbulence Database: AeroFlowData
+Scientific Data (2025)
+https://doi.org/10.1038/s41597-025-05846-4
+来源版本　期刊版（PMC 开放存档）
+版本位置　PDF 第 19 页，图 38
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12391523.1/PMC12391523.1.pdf#page=19
+许可记录　CC BY-NC-ND 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12391523.1/PMC12391523.1.pdf#page=23
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

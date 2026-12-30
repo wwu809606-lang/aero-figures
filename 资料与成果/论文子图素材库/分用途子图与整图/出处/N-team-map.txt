@@ -1,0 +1,18 @@
+N-team-map  ·  规划智能体的动作检查与状态预测
+仅参考 · 整图
+Nature Communications  ·  2025  ·  Fig. 1  ·  PDF 第 2 页
+期刊版，PMC 开放存档  ·  本轮检索原图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12485071.1/PMC12485071.1.pdf#page=2
+
+把动作提议框嵌进搜索框，监控反馈和预测状态分别沿两条弧线回到执行者，子目标单独走上方长线。
+模块以浅底和彩色字区分，部分对比较低。六个模块通过提示分工，图中分框本身不足以证明独立复核。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Taylor Webb, Shanka Subhra Mondal, Ida Momennejad. A brain-inspired agentic architecture to improve planning with LLMs. Nature Communications (2025). https://doi.org/10.1038/s41467-025-63804-5.
+CC BY-NC-ND 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12485071.1/PMC12485071.1.pdf#page=12
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  65652d5f1490bf15cb5880383d232b4f345626716b1ad1c9416978abf35951d5

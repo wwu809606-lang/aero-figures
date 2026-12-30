@@ -1,0 +1,866 @@
+{
+  "F1": {
+    "title": "Resolvent-based estimation and control of a laminar airfoil wake",
+    "authors": [
+      "Junoh Jung",
+      "Rutvij Bhagwat",
+      "Aaron Towne"
+    ],
+    "doi": "10.1017/jfm.2025.10423",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/resolventbased-estimation-and-control-of-a-laminar-airfoil-wake/35280AB0E35213088248787DDA5D58BC",
+    "journal": "Journal of Fluid Mechanics",
+    "year": 2025,
+    "volume": "1016",
+    "article": "A41",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_pdf_url": "https://arxiv.org/pdf/2412.19386v1",
+    "source_license_page": "https://arxiv.org/abs/2412.19386v1",
+    "version": "Author manuscript, arXiv:2412.19386v1, 27 December 2024",
+    "page": 5,
+    "published_page": 5,
+    "fig": "2(a)",
+    "credit": "J. Jung, R. Bhagwat & A. Towne, J. Fluid Mech. 1016, A41 (2025), Fig. 2(a), doi:10.1017/jfm.2025.10423. Source image extracted and cropped from arXiv:2412.19386v1. © The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "original_sha256": "3ea88efb5d36a5d9c32154d4ef789bdeff0451925df40b713c0658ef865348bc",
+    "rect": [
+      93.339615,
+      84.104034,
+      284.660736,
+      273.65332
+    ],
+    "rect_units": "PDF points, top-left page origin, computed from embedded image transform. Extract xref for the unobscured image.",
+    "rect_pixels": [
+      56,
+      16,
+      1216,
+      1178
+    ],
+    "xref": 466,
+    "native_pixels": [
+      1232,
+      1188
+    ],
+    "size": [
+      1160,
+      1162
+    ],
+    "original_pdf": "../original.pdf",
+    "note": "Full C-shaped computational domain, extracted from the base layer beneath the zoom inset. Original image layer directly extracted from the PDF, with no overlays, no recolouring, no interpolation and no redrawing. The source concerns DNS at 6.5° incidence, Re = 5000 and Mach = 0.3. This is a published example and does not document a new simulation."
+  },
+  "F2": {
+    "title": "Resolvent-based estimation and control of a laminar airfoil wake",
+    "authors": [
+      "Junoh Jung",
+      "Rutvij Bhagwat",
+      "Aaron Towne"
+    ],
+    "doi": "10.1017/jfm.2025.10423",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/resolventbased-estimation-and-control-of-a-laminar-airfoil-wake/35280AB0E35213088248787DDA5D58BC",
+    "journal": "Journal of Fluid Mechanics",
+    "year": 2025,
+    "volume": "1016",
+    "article": "A41",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_pdf_url": "https://arxiv.org/pdf/2412.19386v1",
+    "source_license_page": "https://arxiv.org/abs/2412.19386v1",
+    "version": "Author manuscript, arXiv:2412.19386v1, 27 December 2024",
+    "page": 5,
+    "published_page": 5,
+    "fig": "2(a)",
+    "credit": "J. Jung, R. Bhagwat & A. Towne, J. Fluid Mech. 1016, A41 (2025), Fig. 2(a), doi:10.1017/jfm.2025.10423. Source image extracted and cropped from arXiv:2412.19386v1. © The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "original_sha256": "3ea88efb5d36a5d9c32154d4ef789bdeff0451925df40b713c0658ef865348bc",
+    "rect": [
+      138.860428,
+      127.698669,
+      187.894669,
+      152.031281
+    ],
+    "rect_units": "PDF points, top-left page origin, computed from embedded image transform. Extract xref for the unobscured image.",
+    "rect_pixels": [
+      165,
+      218,
+      744,
+      504
+    ],
+    "xref": 469,
+    "native_pixels": [
+      2114,
+      758
+    ],
+    "size": [
+      579,
+      286
+    ],
+    "original_pdf": "original.pdf",
+    "note": "NACA 0012 near-airfoil grid, with the complete profile and the start of the wake. Original image layer directly extracted from the PDF, with no overlays, no recolouring, no interpolation and no redrawing. The source concerns DNS at 6.5° incidence, Re = 5000 and Mach = 0.3. This is a published example and does not document a new simulation."
+  },
+  "F3": {
+    "title": "Resolvent-based estimation and control of a laminar airfoil wake",
+    "authors": [
+      "Junoh Jung",
+      "Rutvij Bhagwat",
+      "Aaron Towne"
+    ],
+    "doi": "10.1017/jfm.2025.10423",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/resolventbased-estimation-and-control-of-a-laminar-airfoil-wake/35280AB0E35213088248787DDA5D58BC",
+    "journal": "Journal of Fluid Mechanics",
+    "year": 2025,
+    "volume": "1016",
+    "article": "A41",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_pdf_url": "https://arxiv.org/pdf/2412.19386v1",
+    "source_license_page": "https://arxiv.org/abs/2412.19386v1",
+    "version": "Author manuscript, arXiv:2412.19386v1, 27 December 2024",
+    "page": 5,
+    "published_page": 5,
+    "fig": "2(a)",
+    "credit": "J. Jung, R. Bhagwat & A. Towne, J. Fluid Mech. 1016, A41 (2025), Fig. 2(a), doi:10.1017/jfm.2025.10423. Source image extracted and cropped from arXiv:2412.19386v1. © The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "original_sha256": "3ea88efb5d36a5d9c32154d4ef789bdeff0451925df40b713c0658ef865348bc",
+    "rect": [
+      131.661957,
+      127.103119,
+      163.758636,
+      149.223679
+    ],
+    "rect_units": "PDF points, top-left page origin, computed from embedded image transform. Extract xref for the unobscured image.",
+    "rect_pixels": [
+      80,
+      211,
+      459,
+      471
+    ],
+    "xref": 469,
+    "native_pixels": [
+      2114,
+      758
+    ],
+    "size": [
+      379,
+      260
+    ],
+    "original_pdf": "../original.pdf",
+    "note": "Leading-edge region and near-wall grid. Original image layer directly extracted from the PDF, with no overlays, no recolouring, no interpolation and no redrawing. The source concerns DNS at 6.5° incidence, Re = 5000 and Mach = 0.3. This is a published example and does not document a new simulation."
+  },
+  "F4": {
+    "title": "Resolvent-based estimation and control of a laminar airfoil wake",
+    "authors": [
+      "Junoh Jung",
+      "Rutvij Bhagwat",
+      "Aaron Towne"
+    ],
+    "doi": "10.1017/jfm.2025.10423",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/resolventbased-estimation-and-control-of-a-laminar-airfoil-wake/35280AB0E35213088248787DDA5D58BC",
+    "journal": "Journal of Fluid Mechanics",
+    "year": 2025,
+    "volume": "1016",
+    "article": "A41",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_pdf_url": "https://arxiv.org/pdf/2412.19386v1",
+    "source_license_page": "https://arxiv.org/abs/2412.19386v1",
+    "version": "Author manuscript, arXiv:2412.19386v1, 27 December 2024",
+    "page": 5,
+    "published_page": 5,
+    "fig": "2(a)",
+    "credit": "J. Jung, R. Bhagwat & A. Towne, J. Fluid Mech. 1016, A41 (2025), Fig. 2(a), doi:10.1017/jfm.2025.10423. Source image extracted and cropped from arXiv:2412.19386v1. © The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "original_sha256": "3ea88efb5d36a5d9c32154d4ef789bdeff0451925df40b713c0658ef865348bc",
+    "rect": [
+      159.185501,
+      131.357071,
+      192.721878,
+      150.584946
+    ],
+    "rect_units": "PDF points, top-left page origin, computed from embedded image transform. Extract xref for the unobscured image.",
+    "rect_pixels": [
+      405,
+      261,
+      801,
+      487
+    ],
+    "xref": 469,
+    "native_pixels": [
+      2114,
+      758
+    ],
+    "size": [
+      396,
+      226
+    ],
+    "original_pdf": "../original.pdf",
+    "note": "Trailing-edge region and transition into the wake. Original image layer directly extracted from the PDF, with no overlays, no recolouring, no interpolation and no redrawing. The source concerns DNS at 6.5° incidence, Re = 5000 and Mach = 0.3. This is a published example and does not document a new simulation."
+  },
+  "F5": {
+    "title": "Resolvent-based estimation and control of a laminar airfoil wake",
+    "authors": [
+      "Junoh Jung",
+      "Rutvij Bhagwat",
+      "Aaron Towne"
+    ],
+    "doi": "10.1017/jfm.2025.10423",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/resolventbased-estimation-and-control-of-a-laminar-airfoil-wake/35280AB0E35213088248787DDA5D58BC",
+    "journal": "Journal of Fluid Mechanics",
+    "year": 2025,
+    "volume": "1016",
+    "article": "A41",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_pdf_url": "https://arxiv.org/pdf/2412.19386v1",
+    "source_license_page": "https://arxiv.org/abs/2412.19386v1",
+    "version": "Author manuscript, arXiv:2412.19386v1, 27 December 2024",
+    "page": 5,
+    "published_page": 5,
+    "fig": "2(a)",
+    "credit": "J. Jung, R. Bhagwat & A. Towne, J. Fluid Mech. 1016, A41 (2025), Fig. 2(a), doi:10.1017/jfm.2025.10423. Source image extracted and cropped from arXiv:2412.19386v1. © The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "original_sha256": "3ea88efb5d36a5d9c32154d4ef789bdeff0451925df40b713c0658ef865348bc",
+    "rect": [
+      141.993866,
+      131.867538,
+      182.8134,
+      147.351929
+    ],
+    "rect_units": "PDF points, top-left page origin, computed from embedded image transform. Extract xref for the unobscured image.",
+    "rect_pixels": [
+      202,
+      267,
+      684,
+      449
+    ],
+    "xref": 469,
+    "native_pixels": [
+      2114,
+      758
+    ],
+    "size": [
+      482,
+      182
+    ],
+    "original_pdf": "../original.pdf",
+    "note": "Tight crop of the complete airfoil profile and adjacent wall mesh. Original image layer directly extracted from the PDF, with no overlays, no recolouring, no interpolation and no redrawing. The source concerns DNS at 6.5° incidence, Re = 5000 and Mach = 0.3. This is a published example and does not document a new simulation."
+  },
+  "F6": {
+    "title": "Resolvent-based estimation and control of a laminar airfoil wake",
+    "authors": [
+      "Junoh Jung",
+      "Rutvij Bhagwat",
+      "Aaron Towne"
+    ],
+    "doi": "10.1017/jfm.2025.10423",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/resolventbased-estimation-and-control-of-a-laminar-airfoil-wake/35280AB0E35213088248787DDA5D58BC",
+    "journal": "Journal of Fluid Mechanics",
+    "year": 2025,
+    "volume": "1016",
+    "article": "A41",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_pdf_url": "https://arxiv.org/pdf/2412.19386v1",
+    "source_license_page": "https://arxiv.org/abs/2412.19386v1",
+    "version": "Author manuscript, arXiv:2412.19386v1, 27 December 2024",
+    "page": 5,
+    "published_page": 5,
+    "fig": "2(a)",
+    "credit": "J. Jung, R. Bhagwat & A. Towne, J. Fluid Mech. 1016, A41 (2025), Fig. 2(a), doi:10.1017/jfm.2025.10423. Source image extracted and cropped from arXiv:2412.19386v1. © The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "original_sha256": "3ea88efb5d36a5d9c32154d4ef789bdeff0451925df40b713c0658ef865348bc",
+    "rect": [
+      130.899765,
+      123.529793,
+      210.67569,
+      157.816666
+    ],
+    "rect_units": "PDF points, top-left page origin, computed from embedded image transform. Extract xref for the unobscured image.",
+    "rect_pixels": [
+      71,
+      169,
+      1013,
+      572
+    ],
+    "xref": 469,
+    "native_pixels": [
+      2114,
+      758
+    ],
+    "size": [
+      942,
+      403
+    ],
+    "original_pdf": "../original.pdf",
+    "note": "Complete profile and a longer section of wake. Original image layer directly extracted from the PDF, with no overlays, no recolouring, no interpolation and no redrawing. The source concerns DNS at 6.5° incidence, Re = 5000 and Mach = 0.3. This is a published example and does not document a new simulation."
+  },
+  "F7": {
+    "title": "Resolvent-based estimation and control of a laminar airfoil wake",
+    "authors": [
+      "Junoh Jung",
+      "Rutvij Bhagwat",
+      "Aaron Towne"
+    ],
+    "doi": "10.1017/jfm.2025.10423",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/resolventbased-estimation-and-control-of-a-laminar-airfoil-wake/35280AB0E35213088248787DDA5D58BC",
+    "journal": "Journal of Fluid Mechanics",
+    "year": 2025,
+    "volume": "1016",
+    "article": "A41",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_pdf_url": "https://arxiv.org/pdf/2412.19386v1",
+    "source_license_page": "https://arxiv.org/abs/2412.19386v1",
+    "version": "Author manuscript, arXiv:2412.19386v1, 27 December 2024",
+    "page": 5,
+    "published_page": 5,
+    "fig": "2(a)",
+    "credit": "J. Jung, R. Bhagwat & A. Towne, J. Fluid Mech. 1016, A41 (2025), Fig. 2(a), doi:10.1017/jfm.2025.10423. Source image extracted and cropped from arXiv:2412.19386v1. © The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "original_sha256": "3ea88efb5d36a5d9c32154d4ef789bdeff0451925df40b713c0658ef865348bc",
+    "rect": [
+      124.886932,
+      109.151428,
+      303.916992,
+      173.641373
+    ],
+    "rect_units": "PDF points, top-left page origin, computed from embedded image transform. Extract xref for the unobscured image.",
+    "rect_pixels": [
+      0,
+      0,
+      2114,
+      758
+    ],
+    "xref": 469,
+    "native_pixels": [
+      2114,
+      758
+    ],
+    "size": [
+      2114,
+      758
+    ],
+    "original_pdf": "../original.pdf",
+    "note": "Entire original near-wall and wake image layer, including the margins clipped in print. Original image layer directly extracted from the PDF, with no overlays, no recolouring, no interpolation and no redrawing. The source concerns DNS at 6.5° incidence, Re = 5000 and Mach = 0.3. This is a published example and does not document a new simulation."
+  },
+  "Q1": {
+    "title": "On the effect of airfoil geometry on extreme vortex-gust encounters",
+    "authors": [
+      "Barbara Lopez-Doriga",
+      "Anya R. Magaña Jones",
+      "Kunihiko Taira"
+    ],
+    "doi": "10.1017/jfm.2026.11711",
+    "url": "https://arxiv.org/pdf/2510.15154#page=3",
+    "journal": "Journal of Fluid Mechanics",
+    "version": "arXiv author manuscript",
+    "page": 3,
+    "fig": "1",
+    "rect": [
+      207.0,
+      0.0,
+      415.7099914550781,
+      120.70999908447266
+    ],
+    "rect_units": "PDF pt, relative to the figure in local library 389",
+    "figure_page_bounds": [
+      99.85714285714286,
+      81.28571428571429,
+      507.5714285714286,
+      194.0
+    ],
+    "figure_sha256": "a2a146b2e3bd52256e01b3bcb2895c2bb7d8e6f5611ef3557f99403cdcea2181",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "author_license": "https://arxiv.org/abs/2510.15154",
+    "license_scope": "author manuscript, confirm separately credited content before republication",
+    "publisher_cc_by_metadata": true,
+    "credit": "Barbara Lopez-Doriga et al., On the effect of airfoil geometry on extreme vortex-gust encounters. https://doi.org/10.1017/jfm.2026.11711. Excerpt from author manuscript (https://arxiv.org/pdf/2510.15154#page=3), Fig. 1, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+    "note": "保留上、下表面、厚度、弯度及攻角的原作者定义。展示几何参数时可对照，不能按图量取实际翼型。",
+    "display": "弦线与弯度基准",
+    "source_id": 389
+  },
+  "Q2": {
+    "title": "Laminar post-stall wakes of tapered swept wings",
+    "authors": [
+      "Jean Hélder Marques Ribeiro",
+      "Jacob Neal",
+      "Anton Burtsev",
+      "Michael Amitay",
+      "Vassilios Theofilis",
+      "Kunihiko Taira"
+    ],
+    "doi": "10.1017/jfm.2023.890",
+    "url": "https://arxiv.org/pdf/2304.07587#page=4",
+    "journal": "Journal of Fluid Mechanics",
+    "version": "arXiv author manuscript",
+    "page": 4,
+    "fig": "1",
+    "rect": [
+      0.0,
+      0.0,
+      388.5714416503906,
+      411.0
+    ],
+    "rect_units": "PDF pt, relative to the figure in local library 249",
+    "figure_page_bounds": [
+      62.71428571428572,
+      57.714285714285715,
+      443.28571428571433,
+      460.7142857142857
+    ],
+    "figure_sha256": "bae5e77f5b5b36843dfdca9afcba9b3ebf2bbc046ef07fbf2f5aa6f060835943",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "author_license": "https://arxiv.org/abs/2304.07587",
+    "license_scope": "author manuscript, confirm separately credited content before republication",
+    "publisher_cc_by_metadata": false,
+    "credit": "Jean Hélder Marques Ribeiro et al., Laminar post-stall wakes of tapered swept wings. https://doi.org/10.1017/jfm.2023.890. Excerpt from author manuscript (https://arxiv.org/pdf/2304.07587#page=4), Fig. 1, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+    "note": "半翼的根梢、后掠位置和弦线基准。保留原稿参数定义。",
+    "display": "三维后掠翼参数",
+    "source_id": 249
+  },
+  "Q3": {
+    "title": "On the effect of airfoil geometry on extreme vortex-gust encounters",
+    "authors": [
+      "Barbara Lopez-Doriga",
+      "Anya R. Magaña Jones",
+      "Kunihiko Taira"
+    ],
+    "doi": "10.1017/jfm.2026.11711",
+    "url": "https://arxiv.org/pdf/2510.15154#page=8",
+    "journal": "Journal of Fluid Mechanics",
+    "version": "arXiv author manuscript",
+    "page": 8,
+    "fig": "4",
+    "rect": [
+      0.0,
+      0.0,
+      479.0,
+      119.0
+    ],
+    "rect_units": "PDF pt, relative to the figure in local library 392",
+    "figure_page_bounds": [
+      68.42857142857143,
+      71.28571428571429,
+      539.7142857142858,
+      543.2857142857143
+    ],
+    "figure_sha256": "4df52315e5cabe6d4507b603a622df428ebd75234fb56688ae4ca4015df4d9ac",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "author_license": "https://arxiv.org/abs/2510.15154",
+    "license_scope": "author manuscript, confirm separately credited content before republication",
+    "publisher_cc_by_metadata": true,
+    "credit": "Barbara Lopez-Doriga et al., On the effect of airfoil geometry on extreme vortex-gust encounters. https://doi.org/10.1017/jfm.2026.11711. Excerpt from author manuscript (https://arxiv.org/pdf/2510.15154#page=8), Fig. 4, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+    "note": "共用时间轴，比较两项系数在相同事件的表现。原文中时刻还关联下方流场。",
+    "display": "升阻力时程与事件线",
+    "source_id": 392
+  },
+  "Q4": {
+    "title": "On the effect of airfoil geometry on extreme vortex-gust encounters",
+    "authors": [
+      "Barbara Lopez-Doriga",
+      "Anya R. Magaña Jones",
+      "Kunihiko Taira"
+    ],
+    "doi": "10.1017/jfm.2026.11711",
+    "url": "https://arxiv.org/pdf/2510.15154#page=8",
+    "journal": "Journal of Fluid Mechanics",
+    "version": "arXiv author manuscript",
+    "page": 8,
+    "fig": "4",
+    "rect": [
+      0.0,
+      0.0,
+      240.3000030517578,
+      119.0
+    ],
+    "rect_units": "PDF pt, relative to the figure in local library 392",
+    "figure_page_bounds": [
+      68.42857142857143,
+      71.28571428571429,
+      539.7142857142858,
+      543.2857142857143
+    ],
+    "figure_sha256": "4df52315e5cabe6d4507b603a622df428ebd75234fb56688ae4ca4015df4d9ac",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "author_license": "https://arxiv.org/abs/2510.15154",
+    "license_scope": "author manuscript, confirm separately credited content before republication",
+    "publisher_cc_by_metadata": true,
+    "credit": "Barbara Lopez-Doriga et al., On the effect of airfoil geometry on extreme vortex-gust encounters. https://doi.org/10.1017/jfm.2026.11711. Excerpt from author manuscript (https://arxiv.org/pdf/2510.15154#page=8), Fig. 4, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+    "note": "只保留升力及其对应事件。用于讨论怎么把时刻标在曲线上。",
+    "display": "单条升力时程",
+    "source_id": 392
+  },
+  "Q5": {
+    "title": "Optimally time-dependent modes of vortex gust–airfoil interactions",
+    "authors": [
+      "Yonghong Zhong",
+      "Alireza Amiri-Margavi",
+      "Hessam Babaee",
+      "Kunihiko Taira"
+    ],
+    "doi": "10.1017/jfm.2025.9",
+    "url": "https://arxiv.org/pdf/2501.02095#page=9",
+    "journal": "Journal of Fluid Mechanics",
+    "version": "arXiv author manuscript",
+    "page": 9,
+    "fig": "3",
+    "rect": [
+      0.0,
+      0.0,
+      190.89999389648438,
+      161.39999389648438
+    ],
+    "rect_units": "PDF pt, relative to the figure in local library 383",
+    "figure_page_bounds": [
+      59.85714285714286,
+      57.00000000000001,
+      446.14285714285717,
+      210.42857142857144
+    ],
+    "figure_sha256": "49b604bddb4d96f56f19ffc7e1dce358684b5a51845614728b2d25f7ca97bbb1",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "author_license": "https://arxiv.org/abs/2501.02095",
+    "license_scope": "author manuscript, confirm separately credited content before republication",
+    "publisher_cc_by_metadata": true,
+    "credit": "Yonghong Zhong et al., Optimally time-dependent modes of vortex gust–airfoil interactions. https://doi.org/10.1017/jfm.2025.9. Excerpt from author manuscript (https://arxiv.org/pdf/2501.02095#page=9), Fig. 3, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+    "note": "工况和文献的升力对照。图例含外部数据系列，仅作为论文原例。",
+    "display": "升力与攻角",
+    "source_id": 383
+  },
+  "Q6": {
+    "title": "Nonlinear fluid damping of elastically mounted pitching wings in quiescent water",
+    "authors": [
+      "Yuanhang Zhu",
+      "Varghese Mathai",
+      "Kenneth Breuer"
+    ],
+    "doi": "10.1017/jfm.2021.578",
+    "url": "https://arxiv.org/pdf/2108.02090#page=4",
+    "journal": "Journal of Fluid Mechanics",
+    "version": "arXiv author manuscript",
+    "page": 4,
+    "fig": "2",
+    "rect": [
+      0.0,
+      0.0,
+      193.0,
+      152.8000030517578
+    ],
+    "rect_units": "PDF pt, relative to the figure in local library 1225",
+    "figure_page_bounds": [
+      61.28571428571429,
+      57.00000000000001,
+      434.7142857142857,
+      201.85714285714286
+    ],
+    "figure_sha256": "39010357013fc445f82bdc8155a4b43c27c908ef63945485aa98300cd37286b9",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "author_license": "https://arxiv.org/abs/2108.02090",
+    "license_scope": "author manuscript, confirm separately credited content before republication",
+    "publisher_cc_by_metadata": false,
+    "credit": "Yuanhang Zhu et al., Nonlinear fluid damping of elastically mounted pitching wings in quiescent water. https://doi.org/10.1017/jfm.2021.578. Excerpt from author manuscript (https://arxiv.org/pdf/2108.02090#page=4), Fig. 2, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+    "note": "单次响应、峰值和局部振动周期。截断后不可用作独立测量。",
+    "display": "时程与局部放大",
+    "source_id": 1225
+  },
+  "Q7": {
+    "title": "On the effect of airfoil geometry on extreme vortex-gust encounters",
+    "authors": [
+      "Barbara Lopez-Doriga",
+      "Anya R. Magaña Jones",
+      "Kunihiko Taira"
+    ],
+    "doi": "10.1017/jfm.2026.11711",
+    "url": "https://arxiv.org/pdf/2510.15154#page=24",
+    "journal": "Journal of Fluid Mechanics",
+    "version": "arXiv author manuscript",
+    "page": 24,
+    "fig": "16",
+    "rect": [
+      0.0,
+      0.0,
+      457.0,
+      117.5
+    ],
+    "rect_units": "PDF pt, relative to the figure in local library 395",
+    "figure_page_bounds": [
+      77.71428571428572,
+      69.85714285714286,
+      526.8571428571429,
+      358.28571428571433
+    ],
+    "figure_sha256": "ca24f3a037b7f90fb8573486a40fee7bf4d2c28e904e998aa944fb8398ab53d9",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "author_license": "https://arxiv.org/abs/2510.15154",
+    "license_scope": "author manuscript, confirm separately credited content before republication",
+    "publisher_cc_by_metadata": true,
+    "credit": "Barbara Lopez-Doriga et al., On the effect of airfoil geometry on extreme vortex-gust encounters. https://doi.org/10.1017/jfm.2026.11711. Excerpt from author manuscript (https://arxiv.org/pdf/2510.15154#page=24), Fig. 16, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+    "note": "三种网格共用时间和事件。左侧升力，右侧阻力。",
+    "display": "网格变化与系数响应",
+    "source_id": 395
+  },
+  "Q8": {
+    "title": "On the effect of airfoil geometry on extreme vortex-gust encounters",
+    "authors": [
+      "Barbara Lopez-Doriga",
+      "Anya R. Magaña Jones",
+      "Kunihiko Taira"
+    ],
+    "doi": "10.1017/jfm.2026.11711",
+    "url": "https://arxiv.org/pdf/2510.15154#page=8",
+    "journal": "Journal of Fluid Mechanics",
+    "version": "arXiv author manuscript",
+    "page": 8,
+    "fig": "4",
+    "rect": [
+      0.0,
+      118.5,
+      479.0,
+      201.5
+    ],
+    "rect_units": "PDF pt, relative to the figure in local library 392",
+    "figure_page_bounds": [
+      68.42857142857143,
+      71.28571428571429,
+      539.7142857142858,
+      543.2857142857143
+    ],
+    "figure_sha256": "4df52315e5cabe6d4507b603a622df428ebd75234fb56688ae4ca4015df4d9ac",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "author_license": "https://arxiv.org/abs/2510.15154",
+    "license_scope": "author manuscript, confirm separately credited content before republication",
+    "publisher_cc_by_metadata": true,
+    "credit": "Barbara Lopez-Doriga et al., On the effect of airfoil geometry on extreme vortex-gust encounters. https://doi.org/10.1017/jfm.2026.11711. Excerpt from author manuscript (https://arxiv.org/pdf/2510.15154#page=8), Fig. 4, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+    "note": "同一色标的四个时刻。色标位于左图。事件顺序和原文时程相对应。",
+    "display": "速度与流线",
+    "source_id": 392
+  },
+  "Q9": {
+    "title": "On the effect of airfoil geometry on extreme vortex-gust encounters",
+    "authors": [
+      "Barbara Lopez-Doriga",
+      "Anya R. Magaña Jones",
+      "Kunihiko Taira"
+    ],
+    "doi": "10.1017/jfm.2026.11711",
+    "url": "https://arxiv.org/pdf/2510.15154#page=24",
+    "journal": "Journal of Fluid Mechanics",
+    "version": "arXiv author manuscript",
+    "page": 24,
+    "fig": "16",
+    "rect": [
+      0.0,
+      118.5,
+      457.0,
+      296.0
+    ],
+    "rect_units": "PDF pt, relative to the figure in local library 395",
+    "figure_page_bounds": [
+      77.71428571428572,
+      69.85714285714286,
+      526.8571428571429,
+      358.28571428571433
+    ],
+    "figure_sha256": "ca24f3a037b7f90fb8573486a40fee7bf4d2c28e904e998aa944fb8398ab53d9",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "author_license": "https://arxiv.org/abs/2510.15154",
+    "license_scope": "author manuscript, confirm separately credited content before republication",
+    "publisher_cc_by_metadata": true,
+    "credit": "Barbara Lopez-Doriga et al., On the effect of airfoil geometry on extreme vortex-gust encounters. https://doi.org/10.1017/jfm.2026.11711. Excerpt from author manuscript (https://arxiv.org/pdf/2510.15154#page=24), Fig. 16, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+    "note": "行分别对应原图中的两个时刻，列依次是粗、常规和加密网格。保留色标，需连同时程理解时刻。",
+    "display": "涡量与网格比较",
+    "source_id": 395
+  },
+  "Q10": {
+    "title": "Optimally time-dependent modes of vortex gust–airfoil interactions",
+    "authors": [
+      "Yonghong Zhong",
+      "Alireza Amiri-Margavi",
+      "Hessam Babaee",
+      "Kunihiko Taira"
+    ],
+    "doi": "10.1017/jfm.2025.9",
+    "url": "https://arxiv.org/pdf/2501.02095#page=10",
+    "journal": "Journal of Fluid Mechanics",
+    "version": "arXiv author manuscript",
+    "page": 10,
+    "fig": "4",
+    "rect": [
+      0.0,
+      0.0,
+      393.54998779296875,
+      119.0
+    ],
+    "rect_units": "PDF pt, relative to the figure in local library 384",
+    "figure_page_bounds": [
+      60.57142857142858,
+      56.28571428571429,
+      446.14285714285717,
+      286.8571428571429
+    ],
+    "figure_sha256": "2baeceec79a0a7e3b68ef3e601b8bf766318b277494219fcab6a8fdffa36c451",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "author_license": "https://arxiv.org/abs/2501.02095",
+    "license_scope": "author manuscript, confirm separately credited content before republication",
+    "publisher_cc_by_metadata": true,
+    "credit": "Yonghong Zhong et al., Optimally time-dependent modes of vortex gust–airfoil interactions. https://doi.org/10.1017/jfm.2025.9. Excerpt from author manuscript (https://arxiv.org/pdf/2501.02095#page=10), Fig. 4, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+    "note": "一组正阵风的两种强度，涡量快照和气动力并列，保留色标、时刻、图例。",
+    "display": "阵风与升阻响应",
+    "source_id": 384
+  },
+  "Q11": {
+    "title": "Compact representation of transonic airfoil buffet flows with observable-augmented machine learning",
+    "authors": [
+      "Kai Fukami",
+      "Yuta Iwatani",
+      "Soju Maejima",
+      "Hiroyuki Asada",
+      "Soshi Kawai"
+    ],
+    "doi": "10.1017/jfm.2025.10741",
+    "url": "https://arxiv.org/pdf/2509.17306#page=4",
+    "journal": "Journal of Fluid Mechanics",
+    "version": "arXiv author manuscript",
+    "page": 4,
+    "fig": "2",
+    "rect": [
+      0.0,
+      0.0,
+      496.4285583496094,
+      213.57142639160156
+    ],
+    "rect_units": "PDF pt, relative to the figure in local library 279",
+    "figure_page_bounds": [
+      74.14285714285715,
+      75.57142857142857,
+      562.5714285714286,
+      281.14285714285717
+    ],
+    "figure_sha256": "b2cc82239359de11eb5f2024c62a7e15bdbb19b20194fd6941da7a84e5a19174",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "author_license": "https://arxiv.org/abs/2509.17306",
+    "license_scope": "author manuscript, confirm separately credited content before republication",
+    "publisher_cc_by_metadata": true,
+    "credit": "Kai Fukami et al., Compact representation of transonic airfoil buffet flows with observable-augmented machine learning. https://doi.org/10.1017/jfm.2025.10741. Excerpt from author manuscript (https://arxiv.org/pdf/2509.17306#page=4), Fig. 2, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+    "note": "两种马赫数下的压力和升力。原图中的点与相应快照同号。",
+    "display": "跨声速压力快照",
+    "source_id": 279
+  },
+  "Q12": {
+    "title": "Compact representation of transonic airfoil buffet flows with observable-augmented machine learning",
+    "authors": [
+      "Kai Fukami",
+      "Yuta Iwatani",
+      "Soju Maejima",
+      "Hiroyuki Asada",
+      "Soshi Kawai"
+    ],
+    "doi": "10.1017/jfm.2025.10741",
+    "url": "https://arxiv.org/pdf/2509.17306#page=3",
+    "journal": "Journal of Fluid Mechanics",
+    "version": "arXiv author manuscript",
+    "page": 3,
+    "fig": "1",
+    "rect": [
+      0.0,
+      0.0,
+      475.0,
+      264.28570556640625
+    ],
+    "rect_units": "PDF pt, relative to the figure in local library 278",
+    "figure_page_bounds": [
+      74.14285714285715,
+      68.42857142857143,
+      541.1428571428572,
+      324.7142857142857
+    ],
+    "figure_sha256": "bff18f146471c4a2bcd109375f534a61c49c7b15d03f551c62aecbbd809f1782",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "author_license": "https://arxiv.org/abs/2509.17306",
+    "license_scope": "author manuscript, confirm separately credited content before republication",
+    "publisher_cc_by_metadata": true,
+    "credit": "Kai Fukami et al., Compact representation of transonic airfoil buffet flows with observable-augmented machine learning. https://doi.org/10.1017/jfm.2025.10741. Excerpt from author manuscript (https://arxiv.org/pdf/2509.17306#page=3), Fig. 1, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+    "note": "全翼截面上的局部窗口。网格与数值场叠加。不能引作本项目的激波。",
+    "display": "近壁网格定位",
+    "source_id": 278
+  },
+  "Q13": {
+    "title": "KNODE-MPC: A Knowledge-Based Data-Driven Predictive Control Framework for Aerial Robots",
+    "authors": [
+      "Kong Yao Chee",
+      "Tom Z. Jiahao",
+      "M. Ani Hsieh"
+    ],
+    "doi": "10.1109/lra.2022.3144787",
+    "url": "https://arxiv.org/pdf/2109.04821#page=7",
+    "journal": "IEEE Robotics and Automation Letters",
+    "version": "arXiv author manuscript",
+    "page": 7,
+    "fig": "6",
+    "rect": [
+      0.0,
+      0.0,
+      243.57142639160156,
+      135.0
+    ],
+    "rect_units": "PDF pt, relative to the figure in local library 1061",
+    "figure_page_bounds": [
+      57.00000000000001,
+      59.85714285714286,
+      292.5714285714286,
+      186.85714285714286
+    ],
+    "figure_sha256": "293fdac8ebb8156a63d7f8c8c2652c3cba0212e7b389527308a145db569c8f4f",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "author_license": "https://arxiv.org/abs/2109.04821",
+    "license_scope": "author manuscript, confirm separately credited content before republication",
+    "publisher_cc_by_metadata": false,
+    "credit": "Kong Yao Chee et al., KNODE-MPC: A Knowledge-Based Data-Driven Predictive Control Framework for Aerial Robots. https://doi.org/10.1109/lra.2022.3144787. Excerpt from author manuscript (https://arxiv.org/pdf/2109.04821#page=7), Fig. 6, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+    "note": "保留论文统计定义，区别单次试验、中心值和离散。",
+    "display": "轨迹误差与分散",
+    "source_id": 1061
+  },
+  "Q14": {
+    "title": "Active flow control for bluff body drag reduction using reinforcement learning with partial measurements",
+    "authors": [
+      "Chengwei Xia",
+      "Junjie Zhang",
+      "Eric C. Kerrigan",
+      "Georgios Rigas"
+    ],
+    "doi": "10.1017/jfm.2024.69",
+    "url": "https://arxiv.org/pdf/2307.12650#page=13",
+    "journal": "Journal of Fluid Mechanics",
+    "version": "arXiv author manuscript",
+    "page": 13,
+    "fig": "2",
+    "rect": [
+      0.0,
+      0.0,
+      377.8571472167969,
+      149.2857208251953
+    ],
+    "rect_units": "PDF pt, relative to the figure in local library 441",
+    "figure_page_bounds": [
+      63.42857142857143,
+      55.57142857142858,
+      433.28571428571433,
+      196.85714285714286
+    ],
+    "figure_sha256": "f30bc5f1f0f70c0b7e441a5f5047b5048f901fcb5bfdc0f4138ae1b510ba4d31",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "author_license": "https://arxiv.org/abs/2307.12650",
+    "license_scope": "author manuscript, confirm separately credited content before republication",
+    "publisher_cc_by_metadata": true,
+    "credit": "Chengwei Xia et al., Active flow control for bluff body drag reduction using reinforcement learning with partial measurements. https://doi.org/10.1017/jfm.2024.69. Excerpt from author manuscript (https://arxiv.org/pdf/2307.12650#page=13), Fig. 2, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+    "note": "沿用同一物体位置和方法，分别指出全部、局部、带历史的可用观测。",
+    "display": "可用观测与历史",
+    "source_id": 441
+  }
+}

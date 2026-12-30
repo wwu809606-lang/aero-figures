@@ -1,0 +1,18 @@
+R-P3  ·  技能选择
+深色 · 署名可用
+Nature Medicine  ·  2026  ·  Fig. 1a, skill mode selection  ·  PDF 第 3 页
+期刊版，旧藏  ·  旧藏原图图元提取
+https://www.nature.com/articles/s41591-026-04494-4
+
+须标清“择一”还是“分发”。图中已明确画出分支时可省去。
+保留原文定义，仅在语义吻合时署名使用。
+原图中指选择技能模式，黑色矢量图元。
+
+论文与图源
+Zoller et al. Nature Medicine 32, 3224–3234 (2026), Fig. 1a, skill mode selection. https://doi.org/10.1038/s41591-026-04494-4. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Isolated the original black vector icon, omitting the separate beige background rectangle.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+原文署名与许可链接需保留，注明取自原图的哪部分及有无改动。只在对象和含义匹配时使用。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  846e7f6cad51ca439233e6e0aa8c284827c4ac5c93f725e9b64d9abc8f94cb49

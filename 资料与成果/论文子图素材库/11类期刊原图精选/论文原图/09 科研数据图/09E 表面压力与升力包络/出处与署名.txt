@@ -1,0 +1,17 @@
+09E　表面压力与升力包络
+论文原例　·　选区涉及位图，放大受原像素限制
+竖向虚线把压力与升力曲线对齐，橙色虚线给出准静态参照。
+灰带为 39 个周期的极值范围。竖线指迎角上、下穿静态失速角，不能据此判定实际分离和再附时刻。
+
+Sahar Rezapour, Karen Mulleners
+Dynamic stall reattachment revisited
+Journal of Fluid Mechanics (2026)
+https://doi.org/10.1017/jfm.2026.11228
+来源版本　作者稿 arXiv 2505.12798v3
+版本位置　PDF 第 6 页，图 1
+https://arxiv.org/pdf/2505.12798v3#page=6
+许可记录　作者稿非独占分发，期刊版另列 CC BY 4.0
+https://arxiv.org/abs/2505.12798v3
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

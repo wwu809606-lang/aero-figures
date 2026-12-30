@@ -1,0 +1,18 @@
+10D　固定翼飞机的滚转、俯仰与偏航
+场景组件　·　选区未检出位图
+三幅黑线视图把姿态角和相应角速度分开画，翼尖、机头和虚线基准一眼可辨。
+原文简化运动学模型忽略攻角与侧滑角。P、Q、R 是机体系角速度分量，通常不等于欧拉角变化率。
+
+Tamas G. Molnar, Suresh K. Kannan, James Cunningham, Kyle Dunlap, Kerianne L. Hobbs, Aaron D. Ames
+Collision Avoidance and Geofencing for Fixed-Wing Aircraft With Control Barrier Functions
+IEEE Transactions on Control Systems Technology (2025)
+https://doi.org/10.1109/TCST.2025.3536215
+来源版本　作者稿 arXiv 2403.02508v3
+版本位置　PDF 第 2 页，图 2
+https://arxiv.org/pdf/2403.02508v3#page=2
+许可记录　CC BY 4.0（所用作者稿）
+https://arxiv.org/abs/2403.02508v3
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Tamas G. Molnar, Suresh K. Kannan, James Cunningham, Kyle Dunlap, Kerianne L. Hobbs, Aaron D. Ames. “Collision Avoidance and Geofencing for Fixed-Wing Aircraft With Control Barrier Functions.” IEEE Transactions on Control Systems Technology (2025). https://doi.org/10.1109/TCST.2025.3536215. Figure 2, p. 2 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://arxiv.org/pdf/2403.02508v3#page=2

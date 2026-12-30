@@ -1,0 +1,18 @@
+K-358  ·  翼型阵风控制的建模与验证
+仅参考 · 整图
+Journal of Fluid Mechanics  ·  2024  ·  Fig. 1  ·  PDF 第 2 页
+arXiv 公开稿  ·  原有期刊图库整图
+https://arxiv.org/pdf/2403.00263
+
+编号与细框串联数据压缩、动力学建模、控制与流场对照。含论文结果。
+依照图注理解，作者的几何、模型和结果仅供原文对照。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Kai Fukami, Hiroya Nakao, Kunihiko Taira. Data-driven transient lift attenuation for extreme vortex gust–airfoil interactions. Journal of Fluid Mechanics (2024). https://doi.org/10.1017/jfm.2024.592.
+本次未核实该版本的单图复用许可
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  9c0b1034b35c6faf4c8101da04d8a964e4a33d8b2886db75d821fced1a75a28e

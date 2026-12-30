@@ -1,0 +1,65 @@
+{
+  "title": "Link between subsonic stall and transonic buffet on swept and unswept wings: from global stability analysis to nonlinear dynamics",
+  "authors": [
+    "Frédéric Plante",
+    "Julien Dandois",
+    "Samir Beneddine",
+    "Éric Laurendeau",
+    "Denis Sipp"
+  ],
+  "journal": "Journal of Fluid Mechanics 908, A16 (2021)",
+  "doi": "10.1017/jfm.2020.848",
+  "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/abs/link-between-subsonic-stall-and-transonic-buffet-on-swept-and-unswept-wings-from-global-stability-analysis-to-nonlinear-dynamics/D17E65C4E2F1EDBB8C50FC00B21BFAD9",
+  "pdf_url": "https://hal.archives-ouvertes.fr/hal-03131222/file/daaa%2021014.pdf",
+  "license": "© The Author(s) 2020, published by Cambridge University Press. No CC BY licence identified. Reference only pending permission.",
+  "license_url": null,
+  "license_evidence": [
+    "The publisher copyright notice. HAL-03131222v1, first page, HAL Authorization."
+  ],
+  "fig": "1",
+  "credit": "For visual reference only. Extract from F. Plante, J. Dandois, S. Beneddine, É. Laurendeau & D. Sipp, J. Fluid Mech. 908, A16 (2021), Fig. 1, HAL-03131222v1, PDF page 6. https://doi.org/10.1017/jfm.2020.848. © 2020 The Authors. Annotations omitted. Reuse permission has not been established.",
+  "note": "Spanwise-periodic swept wing segment, not a physical wing root. Seven original black vector paths, including the construction section and dashed underside, extracted directly from the author PDF by selecting the original drawing commands. All path coordinates, dash arrays, line widths and colours were checked against the original. No re-tracing or drawing.",
+  "retained_original_stream_lines": [
+    [
+      7,
+      13
+    ],
+    [
+      32,
+      38
+    ],
+    [
+      85,
+      91
+    ],
+    [
+      105,
+      107
+    ],
+    [
+      208,
+      213
+    ],
+    [
+      220,
+      222
+    ]
+  ],
+  "source": "source.pdf",
+  "source_sha256": "449577e6e07acb0e2a03da21bc0a41a7c2187601dc7e5e7de600614240eda09c",
+  "page": 6,
+  "rect": [
+    220,
+    92,
+    419,
+    264
+  ],
+  "rect_units": "pt from top left of source PDF page",
+  "pdf": "wing.pdf",
+  "png": "wing.png",
+  "sha256": "babbddcc8c4ca6ff4fc9f9a1a1460a47d3e51e1c8fcbf476211cec2ffda69ff5",
+  "asset": "wing-line",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

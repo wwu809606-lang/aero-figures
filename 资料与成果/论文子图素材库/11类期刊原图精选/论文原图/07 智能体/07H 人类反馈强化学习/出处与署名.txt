@@ -1,0 +1,17 @@
+07H　人类反馈强化学习
+论文原例　·　选区未检出位图
+人、网络与策略沿三角形排布，三支橙色箭头逐一标明交换的信息。
+原图有浅粉标题带，机械臂代表策略。仅表示一种奖励模型路径，不适合作为单个智能体图标。
+
+Haoyang Li, Weishen Pan, Suraj Rajendran, Chengxi Zang, Fei Wang
+Empowering clinical trial design with agentic intelligence and real-world data
+Nature Communications (2026)
+https://doi.org/10.1038/s41467-026-74501-2
+来源版本　期刊版，PMC 开放存档
+版本位置　PDF 第 3 页，图 1(d) RLHF 小图
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13341881.1/PMC13341881.1.pdf#page=3
+许可记录　CC BY-NC-ND 4.0
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13341881.1/PMC13341881.1.pdf#page=19
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

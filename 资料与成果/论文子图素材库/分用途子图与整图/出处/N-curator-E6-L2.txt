@@ -1,0 +1,18 @@
+N-curator-E6-L2  ·  CASCADE 的技能、记忆和调试分工
+仅参考 · 整图
+Nature Machine Intelligence  ·  2026  ·  Fig. 1  ·  PDF 第 2 页
+期刊版，已存原论文重新取图  ·  本轮新截原图
+https://www.nature.com/articles/s42256-026-01350-5.pdf#page=2
+
+三层由人与工具关系转到两种记忆，再放大求解与调试。
+浅绿底和长句在小版面难读，适合大幅观察分工。
+
+
+论文与图源
+Original figure, caption omitted, Fig. 1, Xu Huang, Junwu Chen, Yuxing Fei, Zhuohan Li, Philippe Schwaller, Gerbrand Ceder. Cumulative agentic skill creation through autonomous development and evolution. Nature Machine Intelligence (2026). https://doi.org/10.1038/s42256-026-01350-5.
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  579c2a71e135014ab5de6deb1ac7d2f8dd2ee7029cc35219baaab5c9e4483310

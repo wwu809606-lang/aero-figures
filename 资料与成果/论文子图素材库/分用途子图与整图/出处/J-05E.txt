@@ -1,0 +1,18 @@
+J-05E  ·  NACA 0012 的瞬时速度大小
+仅参考 · 原文数据
+Computers &amp; Fluids  ·  2018  ·  Fig. 14  ·  PDF 第 12 页
+作者稿 arXiv 2006.10487v1  ·  上一轮原始裁页
+https://arxiv.org/pdf/2006.10487v1
+
+暗红远场衬出贴着白色翼型的蓝色低速层，尾缘后的速度亏损带连成一线。
+零攻角，Re = 10⁴。图中只有速度大小，色标未标物理单位，不能给出局部流向或换算为 m/s。
+
+
+论文与图源
+Figure excerpt, Fig. 14, G. Di Ilio, D. Chiappini, S. Ubertini, G. Bella, S. Succi. Fluid flow around NACA 0012 airfoil at low-Reynolds numbers with hybrid lattice Boltzmann method. Computers &amp; Fluids (2018). https://doi.org/10.1016/j.compfluid.2018.02.014.
+未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  84aae0abe0129d6250588030981a2e8c02704abcaa6c1ffefc8bc462e5a7eba9

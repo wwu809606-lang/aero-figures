@@ -1,0 +1,17 @@
+04A　RAE 2822 翼型附近的初始三角网格
+论文原例　·　选区涉及位图，放大受原像素限制
+翼型留白紧贴一圈黑色密网，外圈单元逐渐放大，灰底让疏密变化更容易辨认。
+自适应前的局部网格。论文中 2713 个节点对应整域，不能从本裁件读取首层高度。
+
+Stefano Colombo, Barbara Re
+An ALE residual distribution scheme for the unsteady Euler equations over triangular grids with local mesh adaptation
+Computers & Fluids (2022)
+https://doi.org/10.1016/j.compfluid.2022.105414
+来源版本　接收稿 arXiv 2204.11668v1
+版本位置　PDF 第 22 页，图 12（右图）
+https://arxiv.org/pdf/2204.11668v1#page=22
+许可记录　CC BY-NC-ND 4.0
+https://arxiv.org/abs/2204.11668
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。

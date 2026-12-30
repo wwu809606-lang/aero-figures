@@ -1,0 +1,18 @@
+J-09A  ·  跨声速阻力优化收敛史
+仅参考 · 原文数据
+AIAA Journal  ·  2020  ·  Fig. 9  ·  PDF 第 23 页
+机构库文件  ·  上一轮原始裁页
+https://research-information.bris.ac.uk/ws/files/232208894/Gradient_LimitingShapeControl_forE_cientAerodynamicOptimisation.pdf#page=23
+
+三条曲线在半对数轴上对比不同约束下的优化历程，图例避开下降段。
+只反映该目标函数的演变，不能用作网格收敛证明。
+
+
+论文与图源
+Figure excerpt, Fig. 9, L. J. Kedward, C. B. Allen, T. C. S. Rendall. Gradient-Limiting Shape Control for Efficient Aerodynamic Optimization. AIAA Journal (2020). https://doi.org/10.2514/1.j058977.
+该版本复用许可未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  ebd83c6225aab9dfcbaee1b19dc3518ded20eacbb51003122675b92ff8692778

@@ -1,0 +1,65 @@
+{
+  "title": "Structural and Aeroelastic Studies of Wing Model with Metal Additive Manufacturing for Transonic Wind Tunnel Test by NACA 0008 Example",
+  "authors": [
+    "Natsuki Tsushima",
+    "Kenichi Saitoh",
+    "Hitoshi Arizono",
+    "Kazuyuki Nakakita"
+  ],
+  "journal": "Aerospace 8, 200 (2021)",
+  "doi": "10.3390/aerospace8080200",
+  "url": "https://www.mdpi.com/2226-4310/8/8/200",
+  "pdf_url": "https://mdpi-res.com/d_attachment/aerospace/aerospace-08-00200/article_deploy/aerospace-08-00200.pdf",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": [
+    "Published source.pdf, p. 1. Fig. 4 depicts the authors’ finite element model. No separate credit in the caption."
+  ],
+  "fig": "4",
+  "credit": "Cropped from N. Tsushima, K. Saitoh, H. Arizono & K. Nakakita, Aerospace 8, 200 (2021), Fig. 4. https://doi.org/10.3390/aerospace8080200. © 2021 The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Exterior axes and software mark omitted.",
+  "note": "Although the article title mentions NACA 0008, p. 4 identifies the Fig. 4 structural test article as a NACA 0010 tapered wing with 2096 triangular shell elements. Original finite element mesh in blue, with a visible dark root section. This is the authors’ structural model, not a CFD grid or the geometry of another study. Source image 643 × 421 px. Only the white margins are clipped to omit the axes and software mark. No transformation, redrawing or colour change.",
+  "source_image_xref": 54,
+  "clip_local_pt": [
+    [
+      0,
+      0
+    ],
+    [
+      142,
+      0
+    ],
+    [
+      142,
+      88
+    ],
+    [
+      45,
+      88
+    ],
+    [
+      21,
+      81
+    ],
+    [
+      0,
+      76
+    ]
+  ],
+  "source": "source.pdf",
+  "source_sha256": "5a25782caa510616f09d9f40fa7d780672e1a2ca233beb42489990bdb762cf28",
+  "page": 5,
+  "rect": [
+    178,
+    229,
+    320,
+    317
+  ],
+  "rect_units": "pt from top left of source PDF page",
+  "pdf": "wing.pdf",
+  "png": "wing.png",
+  "sha256": "570f1cff79f98f5f271d31fe9134ec6cbfcf7f66ce62f759eff7c9cb1aa34779",
+  "asset": "wing-mesh",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

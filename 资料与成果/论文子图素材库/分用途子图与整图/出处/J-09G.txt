@@ -1,0 +1,18 @@
+J-09G  ·  激波位置时程、局部与频谱
+仅参考 · 原文数据
+Nature Communications  ·  2024  ·  Fig. 4  ·  PDF 第 7 页
+作者稿 arXiv 2401.08894  ·  上一轮原始裁页
+https://arxiv.org/pdf/2401.08894#page=7
+
+局部放大由两根短引线精确定位，下排三幅独立频谱复用同一颜色顺序。
+横轴分别为时间、概率密度和频率，原色含浅色。
+
+
+论文与图源
+Figure excerpt, Fig. 4, Esther Lagemann, Steven L. Brunton, Wolfgang Schröder, Christian Lagemann. Towards extending the aircraft flight envelope by mitigating transonic airfoil buffet. Nature Communications (2024). https://doi.org/10.1038/s41467-024-49361-3.
+该版本复用许可未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  0e5b733c9e413c17af87a53e3495a84d55ce1cff232445ea61db7cf2cf03c84e

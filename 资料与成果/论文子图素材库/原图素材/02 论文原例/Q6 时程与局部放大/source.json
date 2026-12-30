@@ -1,0 +1,42 @@
+{
+  "title": "Nonlinear fluid damping of elastically mounted pitching wings in quiescent water",
+  "authors": [
+    "Yuanhang Zhu",
+    "Varghese Mathai",
+    "Kenneth Breuer"
+  ],
+  "doi": "10.1017/jfm.2021.578",
+  "url": "https://arxiv.org/pdf/2108.02090#page=4",
+  "journal": "Journal of Fluid Mechanics",
+  "version": "arXiv author manuscript",
+  "page": 4,
+  "fig": "2",
+  "rect": [
+    0.0,
+    0.0,
+    193.0,
+    152.8000030517578
+  ],
+  "rect_units": "PDF pt, relative to the figure in local library 1225",
+  "figure_page_bounds": [
+    61.28571428571429,
+    57.00000000000001,
+    434.7142857142857,
+    201.85714285714286
+  ],
+  "figure_sha256": "39010357013fc445f82bdc8155a4b43c27c908ef63945485aa98300cd37286b9",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "author_license": "https://arxiv.org/abs/2108.02090",
+  "license_scope": "author manuscript, confirm separately credited content before republication",
+  "publisher_cc_by_metadata": false,
+  "credit": "Yuanhang Zhu et al., Nonlinear fluid damping of elastically mounted pitching wings in quiescent water. https://doi.org/10.1017/jfm.2021.578. Excerpt from author manuscript (https://arxiv.org/pdf/2108.02090#page=4), Fig. 2, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped at original aspect ratio. See source for definitions and data credits.",
+  "note": "单次响应、峰值和局部振动周期。截断后不可用作独立测量。",
+  "display": "时程与局部放大",
+  "source_id": 1225,
+  "sha256": "b634ad7591789e05ad09be2162a40d272185fd90ea9f616a3047f67851106c01",
+  "asset": "decay",
+  "category": "reference",
+  "changes": "Excerpt or isolation from the original paper. Preserve the original subject, colour and aspect. See credit and note.",
+  "tone": "as-published"
+}

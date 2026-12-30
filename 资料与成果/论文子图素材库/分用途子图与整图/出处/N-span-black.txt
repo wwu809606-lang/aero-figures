@@ -1,0 +1,18 @@
+N-span-black  ·  后掠半翼与平尾的自由形变控制点
+仅参考
+AIAA Journal  ·  2018  ·  Fig. 1  ·  PDF 第 6 页
+作者稿，密歇根大学 MDO Lab 提供，图号与页码按此稿  ·  本轮检索原图
+https://www.umich.edu/~mdolaboratory/pdf/Brooks2018a.pdf#page=6
+
+深色半机模型的斜视角使后掠半翼和水平尾翼错开。红点沿翼展分站排列，可直接区分几何控制点与表面网格。
+原图只画了对称模型的一侧，红点是自由形变控制点，不是测点。小图可辨轮廓，网格细节需放大。
+
+
+论文与图源
+Figure excerpt, Fig. 1, Timothy R. Brooks, Gaetan K. W. Kenway, Joaquim R. R. A. Martins. Benchmark Aerostructural Models for the Study of Transonic Aircraft Wings. AIAA Journal (2018). https://doi.org/10.2514/1.j056603.
+该版本复用许可未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  9f0ace6cd22e831148dc467b8a81e5dffbd882994397c20ac788116817b74c4c

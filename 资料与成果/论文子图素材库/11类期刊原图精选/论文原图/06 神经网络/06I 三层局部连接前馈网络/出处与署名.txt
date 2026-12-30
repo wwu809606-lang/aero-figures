@@ -1,0 +1,18 @@
+06I　三层局部连接前馈网络
+场景组件　·　选区未检出位图
+白底近黑线，圆节点中空，三排四列的结构缩到 110 像素宽仍能数清。
+单输入、单输出，三层隐藏层各含四个节点，层间仅局部连接，不适用于全连接模型。
+
+Ann M. Hermundstad, Kevin S. Brown, Danielle S. Bassett, Jean M. Carlson
+Learning, Memory, and the Role of Neural Network Architecture
+PLOS Computational Biology (2011)
+https://doi.org/10.1371/journal.pcbi.1002063
+来源版本　期刊出版版（PMC 收录）
+版本位置　PDF 第 3 页，图 1(a) 中央 3 × 4 结构
+https://pmc-oa-opendata.s3.amazonaws.com/PMC3127797.1/PMC3127797.1.pdf#page=3
+许可记录　CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+Credit for this excerpt, subject to the original figure-specific credits
+Credit to Ann M. Hermundstad, Kevin S. Brown, Danielle S. Bassett, Jean M. Carlson. “Learning, Memory, and the Role of Neural Network Architecture.” PLOS Computational Biology (2011). https://doi.org/10.1371/journal.pcbi.1002063. Figure 1(a), p. 3 of the linked PDF. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Cropped from the linked version. Original aspect ratio and colours retained. https://pmc-oa-opendata.s3.amazonaws.com/PMC3127797.1/PMC3127797.1.pdf#page=3

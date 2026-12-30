@@ -1,0 +1,157 @@
+{
+  "10": {
+    "seen": [
+      "2VMUV",
+      "R5QFH",
+      "HZCPT",
+      "GTDNU",
+      "N5QP4",
+      "BHHD7",
+      "TCBND",
+      "V3M89"
+    ],
+    "main": "BHHD7",
+    "second": "HZCPT",
+    "small": "N5QP4",
+    "ink": [
+      "HZCPT",
+      "BHHD7"
+    ],
+    "roles": [
+      "N5QP4",
+      "BHHD7",
+      "GTDNU",
+      "TCBND"
+    ],
+    "why": "BHHD7 的三个投影各自只讲一个转角，粗轮廓、虚基准与两色箭头能分开读。N5QP4 把轴端和弧箭头移出机体，缩小时仍能定位。",
+    "caution": "N5QP4 的弧箭头对应桨和舵面，不能当作机体姿态角。"
+  },
+  "01": {
+    "seen": [
+      "H3F6P",
+      "97FZZ",
+      "HV5NP",
+      "HQD93",
+      "W9EJ9",
+      "TVE4B",
+      "CKQ3R",
+      "MXFX2",
+      "7J62G",
+      "FFBVH",
+      "MNF7C",
+      "5QD7U",
+      "3C8DS",
+      "WKE57"
+    ],
+    "main": "3C8DS",
+    "second": "CKQ3R",
+    "small": "TVE4B",
+    "ink": [
+      "TVE4B",
+      "CKQ3R",
+      "MXFX2",
+      "FFBVH",
+      "MNF7C",
+      "3C8DS",
+      "WKE57"
+    ],
+    "roles": [
+      "TVE4B",
+      "3C8DS",
+      "FFBVH",
+      "HQD93",
+      "CKQ3R"
+    ],
+    "why": "3C8DS 把弦长和位置标在上方，弯度与厚度留在翼内，弦线和中弧线靠实虚也能分辨。CKQ3R 用转轴、弧箭头和直箭头同时交代两种运动，TVE4B 则最适合窄栏单独认形。",
+    "caution": "TVE4B 只交代外形，无法说明来流、变量或运动。"
+  },
+  "02a": {
+    "seen": [
+      "8WU59",
+      "FMEZX",
+      "26SW3",
+      "9X7NF",
+      "D428T",
+      "KF7Z7",
+      "B5WW5",
+      "GHV2Q",
+      "94A6H"
+    ],
+    "main": "KF7Z7",
+    "second": "D428T",
+    "small": "KF7Z7",
+    "ink": [
+      "D428T",
+      "KF7Z7"
+    ],
+    "roles": [
+      "KF7Z7",
+      null,
+      "GHV2Q",
+      "9X7NF"
+    ],
+    "why": "KF7Z7 在近端画全翼型，中段只保留上表面弧线，远端以虚线交代遮挡，缩小后仍有厚度和纵深。D428T 保持机身和发动机对齐，让上下两图的翼尖偏转直接可比。",
+    "caution": "FMEZX 只见斜四边形，缺少机头方向和基准轴，无法确认后掠俯视。"
+  },
+  "02b": {
+    "seen": [
+      "BBV8P",
+      "CCUJ5",
+      "32J2C",
+      "GWBKZ",
+      "NJBSK",
+      "ETX94",
+      "FF6Q5",
+      "ZSCCZ",
+      "6Q8G3",
+      "NAB2N",
+      "JCHHX"
+    ],
+    "main": "NJBSK",
+    "second": "FF6Q5",
+    "small": "NJBSK",
+    "ink": [
+      "NJBSK"
+    ],
+    "roles": [
+      "FF6Q5",
+      "ZSCCZ",
+      "ETX94",
+      "ZSCCZ",
+      "NJBSK"
+    ],
+    "why": "NJBSK 把单个面元及法向标红，蓝色网线接续后缘，即使缩小也能区分翼面与尾迹。FF6Q5 用一组截面共用的虚线和弦向标记呈现沿展向的角度变化。",
+    "caution": "FF6Q5 的远端弦线很淡，ZSCCZ 多组彩色箭头在翼尖扎堆。"
+  },
+  "03": {
+    "seen": [
+      "TQZBN",
+      "FHWC7",
+      "HR4RE",
+      "9NFUC",
+      "T83RA",
+      "MZ3XU",
+      "RSNUH",
+      "4VC8H",
+      "J43CB"
+    ],
+    "main": "MZ3XU",
+    "second": "FHWC7",
+    "small": "FHWC7",
+    "ink": [
+      "FHWC7",
+      "HR4RE",
+      "T83RA",
+      "MZ3XU",
+      "RSNUH"
+    ],
+    "roles": [
+      "MZ3XU",
+      "J43CB",
+      "FHWC7",
+      "MZ3XU"
+    ],
+    "why": "MZ3XU 以俯视外形定位探头、入口和翼尖天线，机身右侧的空白还能展开管路。FHWC7 只保留翼段接缝、尾梁与机头轮廓，窄栏里仍能辨别构型。",
+    "caution": "MZ3XU 缩小时引线和管路偏细，FHWC7 放大后线缘有锯齿。"
+  }
+}

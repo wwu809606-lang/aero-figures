@@ -1,0 +1,988 @@
+{
+  "A1": {
+    "title": "Airfoil synchronous surging and pitching",
+    "authors": [
+      "C. Strangfeld",
+      "H. F. Müller-Vahl",
+      "C. N. Nayeri",
+      "C. O. Paschereit",
+      "D. Greenblatt"
+    ],
+    "doi": "10.1017/jfm.2025.220",
+    "url": "https://arxiv.org/pdf/2408.10675v1",
+    "journal": "Journal of Fluid Mechanics 1009, A41 (2025)",
+    "published_url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/airfoil-synchronous-surging-and-pitching/E7685333F34EA99AC8740307458B8F78",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": [
+      "https://arxiv.org/abs/2408.10675v1",
+      "https://doi.org/10.1017/jfm.2025.220"
+    ],
+    "page": 4,
+    "fig": "1",
+    "rect": [
+      203.15,
+      88.5,
+      264.8,
+      101.6
+    ],
+    "units": "PDF pt, origin at top left of author manuscript page",
+    "fig_rect_pt": [
+      60.0,
+      55.0,
+      445.0,
+      116.0
+    ],
+    "credit": "Airfoil outline isolated from Fig. 1 of C. Strangfeld et al., Airfoil synchronous surging and pitching, J. Fluid Mech. 1009, A41 (2025), https://doi.org/10.1017/jfm.2025.220. Author manuscript arXiv:2408.10675v1. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Other elements omitted.",
+    "note": "作者稿第 4 页，图 1。仅保留原图中央黑色翼型矢量轮廓，其他相位、弦线、箭头和涡列未取用。原始 PDF Form XObject 224 内原始操作符逐字节提取，路径、原色、线宽、线帽、线连接参数经比对全部一致。期刊版 §2.1 提到研究采用 NACA 0018，图为概念示意，不能充当精确翼型几何或标作 NACA 0012。作者稿及出版页均标 CC BY 4.0，图注未见第三方权利声明。",
+    "source_file": "paper.pdf",
+    "sha256": "37adf36a3c04f197b734b16b4d5dd63d5ad5c6de1c3f09d0015efee2195b3810",
+    "pdf": "airfoil.pdf",
+    "png": "airfoil.png",
+    "xref": 224,
+    "stream_segment": [
+      76553,
+      76738
+    ]
+  },
+  "A2": {
+    "title": "The impact of finite span and wing-tip vortices on a turbulent NACA0012 wing",
+    "authors": [
+      "Siavash Toosi",
+      "Adam Peplinski",
+      "Philipp Schlatter",
+      "Ricardo Vinuesa"
+    ],
+    "doi": "10.1017/jfm.2024.667",
+    "url": "https://arxiv.org/pdf/2310.10857v4",
+    "journal": "Journal of Fluid Mechanics 997, A68 (2024)",
+    "published_url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/impact-of-finite-span-and-wingtip-vortices-on-a-turbulent-naca0012-wing/1290CE7D1970612D688E3A4D8CEDF7CE",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": [
+      "https://arxiv.org/abs/2310.10857v4",
+      "https://doi.org/10.1017/jfm.2024.667"
+    ],
+    "page": 2,
+    "published_page": 3,
+    "fig": "1(b)",
+    "rect": [
+      66,
+      165,
+      514,
+      240
+    ],
+    "units": "pixels, embedded PDF image XObject 188, before the page rotation/placement, top-left origin",
+    "fig_rect_pt": [
+      63.42857142857143,
+      57.00000000000001,
+      429.7142857142857,
+      154.0
+    ],
+    "credit": "Airfoil outline extracted from Fig. 1(b), S. Toosi, A. Peplinski, P. Schlatter & R. Vinuesa, J. Fluid Mech. 997, A68 (2024), https://doi.org/10.1017/jfm.2024.667, author manuscript arXiv:2310.10857v4. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Original embedded image isolated, whitespace cropped.",
+    "note": "作者稿第 2 页，期刊版 A68-3。图 1(b) 的独立灰色轮廓底图。直接提取原生 560 × 420 像素图像对象，裁白边为 448 × 75，逐像素核对一致。未沿用页面对该图层的额外旋转。未重绘、描摹或改色。论文研究 NACA0012，图 1(b) 是有效迎角与诱导阻力示意，图注未指定轮廓坐标，不作为精确几何或特定项目几何。图 1(a) 释义提到 Houghton et al. (2013)，未见图 1(b) 第三方版权标注或例外。",
+    "source_file": "286-original.pdf",
+    "sha256": "43028a51f07343a7ed0fc2058c13f76753c6c97c9fa499d9ccb7577220dd7d61",
+    "pdf": "airfoil.pdf",
+    "png": "airfoil.png"
+  },
+  "B1": {
+    "title": "The impact of finite span and wing-tip vortices on a turbulent NACA0012 wing",
+    "authors": [
+      "Siavash Toosi",
+      "Adam Peplinski",
+      "Philipp Schlatter",
+      "Ricardo Vinuesa"
+    ],
+    "journal": "Journal of Fluid Mechanics 997, A68 (2024)",
+    "doi": "10.1017/jfm.2024.667",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/impact-of-finite-span-and-wingtip-vortices-on-a-turbulent-naca0012-wing/1290CE7D1970612D688E3A4D8CEDF7CE",
+    "pdf_url": "https://arxiv.org/pdf/2310.10857v4",
+    "version": "Author manuscript, arXiv:2310.10857v4, 11 June 2024",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": [
+      "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/impact-of-finite-span-and-wingtip-vortices-on-a-turbulent-naca0012-wing/1290CE7D1970612D688E3A4D8CEDF7CE",
+      "https://arxiv.org/abs/2310.10857v4"
+    ],
+    "page": 2,
+    "fig": "1(a)",
+    "rect": [
+      65.5,
+      70.0,
+      206.5,
+      148.5
+    ],
+    "rect_units": "pt, origin at the top left of manuscript page 2",
+    "credit": "Adapted from S. Toosi, A. Peplinski, P. Schlatter & R. Vinuesa, J. Fluid Mech. 997, A68 (2024), Fig. 1(a), https://doi.org/10.1017/jfm.2024.667. © The Authors 2024, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped from arXiv:2310.10857v4, original overlays omitted.",
+    "source": "source.pdf",
+    "source_sha256": "43028a51f07343a7ed0fc2058c13f76753c6c97c9fa499d9ccb7577220dd7d61",
+    "pdf": "wing.pdf",
+    "png": "wing.png",
+    "pdf_xref": 167,
+    "source_image_pixels": [
+      560,
+      726
+    ],
+    "note": "Original grey shaded finite wing (oblique view), a schematic, not a measured or project-specific geometry. Isolated the embedded raster image in the author PDF, omitting annotation overlays. The original placement matrix, image samples and colour have been preserved. PNG is a 432 dpi rendering. No third-party ownership, reproduction or exclusion notice appears in the Fig. 1 caption. The reference to Houghton et al. (2013) accompanies the downwash calculation."
+  },
+  "B2": {
+    "title": "Linear modal instabilities around post-stall swept finite wings at low Reynolds numbers",
+    "authors": [
+      "Anton Burtsev",
+      "Wei He",
+      "Kai Zhang",
+      "Vassilios Theofilis",
+      "Kunihiko Taira",
+      "Michael Amitay"
+    ],
+    "journal": "Journal of Fluid Mechanics 944, A6 (2022)",
+    "doi": "10.1017/jfm.2022.420",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/linear-modal-instabilities-around-poststall-swept-finite-wings-at-low-reynolds-numbers/6E35A1AAD41AE70210E64222DF011502",
+    "pdf_url": "https://openaccess.city.ac.uk/id/eprint/28466/1/linear-modal-instabilities-around-post-stall-swept-finite-wings-at-low-reynolds-numbers.pdf",
+    "version": "Published version in the City Research Online repository. The institutional cover precedes the journal pages.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": [
+      "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/linear-modal-instabilities-around-poststall-swept-finite-wings-at-low-reynolds-numbers/6E35A1AAD41AE70210E64222DF011502",
+      "Published article, source.pdf physical page 2 (944 A6-1), copyright and CC BY 4.0 notice."
+    ],
+    "page": 8,
+    "journal_page": "944 A6-7",
+    "fig": "1 (lower right)",
+    "rect": [
+      313.8,
+      137.3,
+      357.0,
+      206.8
+    ],
+    "rect_units": "pt from top left of source PDF page 8",
+    "clip_local_pt": [
+      [
+        2.2,
+        0
+      ],
+      [
+        24.55,
+        0
+      ],
+      [
+        24.97,
+        2.92
+      ],
+      [
+        43.2,
+        2.92
+      ],
+      [
+        43.2,
+        69.5
+      ],
+      [
+        17.53,
+        69.5
+      ],
+      [
+        17.53,
+        61.4
+      ],
+      [
+        1.82,
+        61.4
+      ],
+      [
+        1.82,
+        2.8
+      ],
+      [
+        2.2,
+        2.8
+      ]
+    ],
+    "credit": "Adapted from A. Burtsev, W. He, K. Zhang, V. Theofilis, K. Taira & M. Amitay, J. Fluid Mech. 944, A6 (2022), Fig. 1, https://doi.org/10.1017/jfm.2022.420. © The Authors 2022, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cropped to the half-wing planform, annotations omitted.",
+    "source": "source.pdf",
+    "source_sha256": "961a42e224f02ea375dee279cbca8bc16dd6fddf9f201f36aeb77cffbfeb6a1c",
+    "pdf": "wing.pdf",
+    "png": "wing.png",
+    "pdf_xref": 267,
+    "source_image_pixels": [
+      146,
+      97
+    ],
+    "note": "Dark-grey swept half-wing, plan view only, not to scale. The authors use a NACA 0015 section. Original raster image stream preserved in the publisher PDF orientation. The nonrectangular crop excludes overlaid text, dimension arrows and axes. No redrawing or recolouring. Native image resolution is modest. The 720 dpi PNG is a rendering for small inserts. No third-party rights or attribution notice in Fig. 1. The article carries CC BY 4.0 on its first page. The arXiv preprint has a different licence and was not used for this crop."
+  },
+  "C1": {
+    "title": "Revealing principles of autonomous thermal soaring in windy conditions using vulture-inspired deep reinforcement-learning",
+    "authors": [
+      "Yoav Flato",
+      "Roi Harel",
+      "Aviv Tamar",
+      "Ran Nathan",
+      "Tsevi Beatus"
+    ],
+    "doi": "10.1038/s41467-024-48670-x",
+    "url": "https://www.nature.com/articles/s41467-024-48670-x",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": 3,
+    "fig": "Fig. 1e, right-hand Top View",
+    "rect": [
+      454,
+      399,
+      492,
+      435
+    ],
+    "credit": "Glider silhouette excerpted and rotated from Fig. 1e of Flato et al., Nature Communications 15, 4942 (2024), https://doi.org/10.1038/s41467-024-48670-x. © The Author(s) 2024, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.",
+    "note": "原文为热气流盘旋数值模型的固定翼滑翔机示意符号，不能据此识别机型或认定机体尺寸。Fig. 1 图版在第 3 页，图注在第 4 页，未见 (e) 单独署名或排除许可。图注中引自文献 1 的野生秃鹫轨迹仅在 (f) 左图与 (h)。第 14 页注明 CC BY 4.0，图像适用，另有声明者除外。original.pdf 和 original.png 仅提取原图中机身、机翼和尾翼的填充与描边，保留原朝向，剔除坐标、标注和其他图元。plane.pdf 和透明底 plane.png 额外逆时针旋转至机头朝上，未重绘、改色或变形。",
+    "source_file": "s41467-024-48670-x.pdf",
+    "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11164704.1/PMC11164704.1.pdf",
+    "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11164704/",
+    "journal": "Nature Communications 15, 4942 (2024)",
+    "coordinate_system": "[left, top, right, bottom] in PDF points from upper-left corner of p. 3",
+    "rotation_ccw_degrees": 42.64072672028167,
+    "stream_xref": 88,
+    "stream_decoded_byte_range": [
+      3909435,
+      3910268
+    ],
+    "source_sha256": "f27080aa0c667cab61f18cceb66e724b55346abefb4398760a15f7ee528e4720",
+    "verbatim_path_stream_sha256": "21f6ed41388a01f1aa7d112b49a50ae3b8bc0579fa3e48f204caf52606b76854"
+  },
+  "C2": {
+    "title": "Revealing principles of autonomous thermal soaring in windy conditions using vulture-inspired deep reinforcement-learning",
+    "authors": [
+      "Yoav Flato",
+      "Roi Harel",
+      "Aviv Tamar",
+      "Ran Nathan",
+      "Tsevi Beatus"
+    ],
+    "doi": "10.1038/s41467-024-48670-x",
+    "url": "https://www.nature.com/articles/s41467-024-48670-x",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": 3,
+    "fig": "Fig. 1e, right-hand Top View",
+    "rect": [
+      454,
+      399,
+      492,
+      435
+    ],
+    "credit": "Glider silhouette excerpted from Fig. 1e of Flato et al., Nature Communications 15, 4942 (2024), https://doi.org/10.1038/s41467-024-48670-x. © The Author(s) 2024, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.",
+    "note": "原文为热气流盘旋数值模型的固定翼滑翔机示意符号，不能据此识别机型或认定机体尺寸。Fig. 1 图版在第 3 页，图注在第 4 页，未见 (e) 单独署名或排除许可。图注中引自文献 1 的野生秃鹫轨迹仅在 (f) 左图与 (h)。第 14 页注明 CC BY 4.0，图像适用，另有声明者除外。original.pdf 和 original.png 仅提取原图中机身、机翼和尾翼的填充与描边，保留原朝向，剔除坐标、标注和其他图元。plane.pdf 和透明底 plane.png 额外逆时针旋转至机头朝上，未重绘、改色或变形。",
+    "source_file": "s41467-024-48670-x.pdf",
+    "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11164704.1/PMC11164704.1.pdf",
+    "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11164704/",
+    "journal": "Nature Communications 15, 4942 (2024)",
+    "coordinate_system": "[left, top, right, bottom] in PDF points from upper-left corner of p. 3",
+    "rotation_ccw_degrees": 0,
+    "stream_xref": 88,
+    "stream_decoded_byte_range": [
+      3909435,
+      3910268
+    ],
+    "source_sha256": "f27080aa0c667cab61f18cceb66e724b55346abefb4398760a15f7ee528e4720",
+    "verbatim_path_stream_sha256": "21f6ed41388a01f1aa7d112b49a50ae3b8bc0579fa3e48f204caf52606b76854"
+  },
+  "F2": {
+    "title": "Resolvent-based estimation and control of a laminar airfoil wake",
+    "authors": [
+      "Junoh Jung",
+      "Rutvij Bhagwat",
+      "Aaron Towne"
+    ],
+    "doi": "10.1017/jfm.2025.10423",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/resolventbased-estimation-and-control-of-a-laminar-airfoil-wake/35280AB0E35213088248787DDA5D58BC",
+    "journal": "Journal of Fluid Mechanics",
+    "year": 2025,
+    "volume": "1016",
+    "article": "A41",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_pdf_url": "https://arxiv.org/pdf/2412.19386v1",
+    "source_license_page": "https://arxiv.org/abs/2412.19386v1",
+    "version": "Author manuscript, arXiv:2412.19386v1, 27 December 2024",
+    "page": 5,
+    "published_page": 5,
+    "fig": "2(a)",
+    "credit": "J. Jung, R. Bhagwat & A. Towne, J. Fluid Mech. 1016, A41 (2025), Fig. 2(a), doi:10.1017/jfm.2025.10423. Source image extracted and cropped from arXiv:2412.19386v1. © The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "original_sha256": "3ea88efb5d36a5d9c32154d4ef789bdeff0451925df40b713c0658ef865348bc",
+    "rect": [
+      138.860428,
+      127.698669,
+      187.894669,
+      152.031281
+    ],
+    "rect_units": "PDF points, top-left page origin, computed from embedded image transform. Extract xref for the unobscured image.",
+    "rect_pixels": [
+      165,
+      218,
+      744,
+      504
+    ],
+    "xref": 469,
+    "native_pixels": [
+      2114,
+      758
+    ],
+    "size": [
+      579,
+      286
+    ],
+    "original_pdf": "original.pdf",
+    "note": "NACA 0012 near-airfoil grid, with the complete profile and the start of the wake. Original image layer directly extracted from the PDF, with no overlays, no recolouring, no interpolation and no redrawing. The source concerns DNS at 6.5° incidence, Re = 5000 and Mach = 0.3. This is a published example and does not document a new simulation."
+  },
+  "P1": {
+    "title": "The anatomy of a personal health agent",
+    "authors": [
+      "Heydari AA",
+      "Gu K",
+      "Srinivas V",
+      "Yu H",
+      "Paruchuri A",
+      "Zhang Z",
+      "Zhang Y",
+      "He Q",
+      "Palangi H",
+      "Hammerquist N",
+      "Metwally AA",
+      "Winslow B",
+      "Kim Y",
+      "Ayush K",
+      "Yang Y",
+      "Narayanswamy G",
+      "Xu MA",
+      "Garrison J",
+      "Schmidgall S",
+      "Armento Lee A",
+      "Vafeiadou J",
+      "Graef B",
+      "Galatzer-Levy IR",
+      "Schenck E",
+      "Barakat A",
+      "Perez J",
+      "Shreibati J",
+      "Hernandez J",
+      "Faranesh AZ",
+      "Rezaei N",
+      "Prieto JL",
+      "Heneghan C",
+      "Zhan J",
+      "Malhotra M",
+      "Patel S",
+      "Liu Y",
+      "Althoff T",
+      "Liu X",
+      "McDuff D",
+      "Xu XO"
+    ],
+    "doi": "10.1038/s41586-026-11161-8",
+    "url": "https://www.nature.com/articles/s41586-026-11161-8",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": 3,
+    "fig": "Fig. 1b, data science agent",
+    "rect": [
+      82.99263000488281,
+      339.0341796875,
+      114.50139617919922,
+      382.312744140625
+    ],
+    "credit": "Heydari et al. Nature 659, 197–207 (2026), Fig. 1b, data science agent. https://doi.org/10.1038/s41586-026-11161-8. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.",
+    "note": "真实论文的数据科学智能体，黄色机器人胸前的小图案来自原图，未包含旁边的定量雷达图。原生透明位图 257 × 353 像素，适合小尺寸。",
+    "journal": "Nature 659, 197–207 (2026)",
+    "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13736220.1/PMC13736220.1.pdf",
+    "source_file": "article.pdf",
+    "source_sha256": "ce5faab66940ff080942242f8c3f64e13764fbcfec159093a7eb95ae0865d4e5",
+    "page_on_paper": "199",
+    "license_page": 11,
+    "rect_units": "PDF points, top-left origin, [left, top, right, bottom], 1-based page.",
+    "modification": "Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.",
+    "rights_check": "The article states that images are covered unless separately credited. No separate credit or exclusion found for this element in the article. Credit the authors, source, licence and extraction.",
+    "file": "agent.pdf",
+    "source_image_xref": 2179,
+    "source_smask_xref": 2177,
+    "native_pixels": [
+      257,
+      353
+    ]
+  },
+  "P2": {
+    "title": "The anatomy of a personal health agent",
+    "authors": [
+      "Heydari AA",
+      "Gu K",
+      "Srinivas V",
+      "Yu H",
+      "Paruchuri A",
+      "Zhang Z",
+      "Zhang Y",
+      "He Q",
+      "Palangi H",
+      "Hammerquist N",
+      "Metwally AA",
+      "Winslow B",
+      "Kim Y",
+      "Ayush K",
+      "Yang Y",
+      "Narayanswamy G",
+      "Xu MA",
+      "Garrison J",
+      "Schmidgall S",
+      "Armento Lee A",
+      "Vafeiadou J",
+      "Graef B",
+      "Galatzer-Levy IR",
+      "Schenck E",
+      "Barakat A",
+      "Perez J",
+      "Shreibati J",
+      "Hernandez J",
+      "Faranesh AZ",
+      "Rezaei N",
+      "Prieto JL",
+      "Heneghan C",
+      "Zhan J",
+      "Malhotra M",
+      "Patel S",
+      "Liu Y",
+      "Althoff T",
+      "Liu X",
+      "McDuff D",
+      "Xu XO"
+    ],
+    "doi": "10.1038/s41586-026-11161-8",
+    "url": "https://www.nature.com/articles/s41586-026-11161-8",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": 3,
+    "fig": "Fig. 1b, memory update symbol",
+    "rect": [
+      408.0110778808594,
+      173.15338134765625,
+      424.8075866699219,
+      189.94989013671875
+    ],
+    "credit": "Heydari et al. Nature 659, 197–207 (2026), Fig. 1b, memory update symbol. https://doi.org/10.1038/s41586-026-11161-8. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.",
+    "note": "图 1b 中 Memory update 上方的黑色芯片，原生透明图元。这里代表更新记忆，不能据此认定已经实施独立审核。",
+    "journal": "Nature 659, 197–207 (2026)",
+    "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13736220.1/PMC13736220.1.pdf",
+    "source_file": "article.pdf",
+    "source_sha256": "ce5faab66940ff080942242f8c3f64e13764fbcfec159093a7eb95ae0865d4e5",
+    "page_on_paper": "199",
+    "license_page": 11,
+    "rect_units": "PDF points, top-left origin, [left, top, right, bottom], 1-based page.",
+    "modification": "Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.",
+    "rights_check": "The article states that images are covered unless separately credited. No separate credit or exclusion found for this element in the article. Credit the authors, source, licence and extraction.",
+    "file": "memory-chip.pdf",
+    "source_image_xref": 2053,
+    "source_smask_xref": 2050,
+    "native_pixels": [
+      137,
+      137
+    ]
+  },
+  "P3": {
+    "title": "Clinical decision support in hematological malignancies using a case-grounded AI agent",
+    "authors": [
+      "Zoller J",
+      "Kalz M",
+      "Wu X",
+      "Cuntz S",
+      "Kruk L",
+      "Kehl N",
+      "Michel JJ",
+      "Funk C",
+      "Richter S",
+      "Tix T",
+      "Sedloev D",
+      "Naboschni J",
+      "Frenking JH",
+      "Barbosa S",
+      "Saldanha OL",
+      "Kirschner A",
+      "Metzler AD",
+      "Schach A",
+      "Onken R",
+      "Wagner TR",
+      "Dugas M",
+      "Trumpp A",
+      "Dreyling M",
+      "von Bergwelt-Baildon M",
+      "Rejeski K",
+      "Sauer T",
+      "Dreger P",
+      "Raab MS",
+      "Müller-Tidow C",
+      "Kather JN",
+      "Friedrich MJ"
+    ],
+    "doi": "10.1038/s41591-026-04494-4",
+    "url": "https://www.nature.com/articles/s41591-026-04494-4",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": 3,
+    "fig": "Fig. 1a, skill mode selection",
+    "rect": [
+      95.6,
+      432.3,
+      122.0,
+      464.3
+    ],
+    "credit": "Zoller et al. Nature Medicine 32, 3224–3234 (2026), Fig. 1a, skill mode selection. https://doi.org/10.1038/s41591-026-04494-4. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Isolated the original black vector icon, omitting the separate beige background rectangle.",
+    "note": "原图中指选择技能模式，黑色矢量图元。",
+    "journal": "Nature Medicine 32, 3224–3234 (2026)",
+    "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13577921.1/PMC13577921.1.pdf",
+    "source_file": "article.pdf",
+    "source_sha256": "90f20c76de1de1865e29e47e4bcacf24f5a0ec7fef0670f25f4230f8ab2013cf",
+    "page_on_paper": "3226",
+    "license_page": 11,
+    "rect_units": "PDF points, top-left origin, [left, top, right, bottom], 1-based page.",
+    "modification": "Isolated the original black vector icon, omitting the separate beige background rectangle.",
+    "rights_check": "The article states that images are covered unless separately credited. No separate credit or exclusion found for this element in the article. Credit the authors, source, licence and extraction.",
+    "file": "skill.pdf"
+  },
+  "P4": {
+    "title": "Clinical decision support in hematological malignancies using a case-grounded AI agent",
+    "authors": [
+      "Zoller J",
+      "Kalz M",
+      "Wu X",
+      "Cuntz S",
+      "Kruk L",
+      "Kehl N",
+      "Michel JJ",
+      "Funk C",
+      "Richter S",
+      "Tix T",
+      "Sedloev D",
+      "Naboschni J",
+      "Frenking JH",
+      "Barbosa S",
+      "Saldanha OL",
+      "Kirschner A",
+      "Metzler AD",
+      "Schach A",
+      "Onken R",
+      "Wagner TR",
+      "Dugas M",
+      "Trumpp A",
+      "Dreyling M",
+      "von Bergwelt-Baildon M",
+      "Rejeski K",
+      "Sauer T",
+      "Dreger P",
+      "Raab MS",
+      "Müller-Tidow C",
+      "Kather JN",
+      "Friedrich MJ"
+    ],
+    "doi": "10.1038/s41591-026-04494-4",
+    "url": "https://www.nature.com/articles/s41591-026-04494-4",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": 3,
+    "fig": "Fig. 1a, knowledge base and case memory",
+    "rect": [
+      94.5,
+      147.4,
+      122.8,
+      178.2
+    ],
+    "credit": "Zoller et al. Nature Medicine 32, 3224–3234 (2026), Fig. 1a, knowledge base and case memory. https://doi.org/10.1038/s41591-026-04494-4. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Isolated the original black vector icon, omitting the separate beige background rectangle.",
+    "note": "原图中代表知识库和案例记忆的黑色矢量图元，省略独立底色。",
+    "journal": "Nature Medicine 32, 3224–3234 (2026)",
+    "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13577921.1/PMC13577921.1.pdf",
+    "source_file": "article.pdf",
+    "source_sha256": "90f20c76de1de1865e29e47e4bcacf24f5a0ec7fef0670f25f4230f8ab2013cf",
+    "page_on_paper": "3226",
+    "license_page": 11,
+    "rect_units": "PDF points, top-left origin, [left, top, right, bottom], 1-based page.",
+    "modification": "Isolated the original black vector icon, omitting the separate beige background rectangle.",
+    "rights_check": "The article states that images are covered unless separately credited. No separate credit or exclusion found for this element in the article. Credit the authors, source, licence and extraction.",
+    "file": "memory.pdf"
+  },
+  "B3": {
+    "title": "CFD Simulations and Phenomenological Modelling of Aerodynamic Stall Hysteresis of NACA 0018 Wing",
+    "authors": [
+      "Mohamed Sereez",
+      "Nikolay Abramov",
+      "Mikhail Goman"
+    ],
+    "journal": "Aerospace 11, 354 (2024)",
+    "doi": "10.3390/aerospace11050354",
+    "url": "https://www.mdpi.com/2226-4310/11/5/354",
+    "pdf_url": "https://mdpi-res.com/d_attachment/aerospace/aerospace-11-00354/article_deploy/aerospace-11-00354.pdf",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": [
+      "Published source.pdf, page 1, copyright notice. No third-party attribution in Fig. 1 or its caption."
+    ],
+    "fig": "1",
+    "credit": "Cropped from M. Sereez, N. Abramov & M. Goman, Aerospace 11, 354 (2024), Fig. 1. https://doi.org/10.3390/aerospace11050354. © 2024 The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Dimensions and axes omitted.",
+    "note": "Oblique view of the rectangular NACA 0018 wing, AR = 5, from the paper. The near airfoil is the wing end. Original geometry and medium warm-grey colour preserved. Polygonal clipping only in the white margin around the wing to omit external arrows and labels. Original embedded image 813 × 424 px with about 711 × 215 px on the wing.",
+    "clip_local_pt": [
+      [
+        178.8,
+        1.3
+      ],
+      [
+        181,
+        0
+      ],
+      [
+        211.5,
+        0
+      ],
+      [
+        211.5,
+        65.5
+      ],
+      [
+        32,
+        65.5
+      ],
+      [
+        0,
+        47.1
+      ],
+      [
+        0,
+        39.5
+      ],
+      [
+        118,
+        13.9
+      ],
+      [
+        168,
+        2.6
+      ]
+    ],
+    "source": "source.pdf",
+    "source_sha256": "71a83489d7e21a8898bfe357fadca0a6b4410ea4703b180f99574eed6c4a9f56",
+    "page": 3,
+    "rect": [
+      186,
+      140,
+      397.5,
+      205.5
+    ],
+    "rect_units": "pt from top left of source PDF page",
+    "pdf": "wing.pdf",
+    "png": "wing.png"
+  },
+  "B4": {
+    "title": "Link between subsonic stall and transonic buffet on swept and unswept wings: from global stability analysis to nonlinear dynamics",
+    "authors": [
+      "Frédéric Plante",
+      "Julien Dandois",
+      "Samir Beneddine",
+      "Éric Laurendeau",
+      "Denis Sipp"
+    ],
+    "journal": "Journal of Fluid Mechanics 908, A16 (2021)",
+    "doi": "10.1017/jfm.2020.848",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/abs/link-between-subsonic-stall-and-transonic-buffet-on-swept-and-unswept-wings-from-global-stability-analysis-to-nonlinear-dynamics/D17E65C4E2F1EDBB8C50FC00B21BFAD9",
+    "pdf_url": "https://hal.archives-ouvertes.fr/hal-03131222/file/daaa%2021014.pdf",
+    "license": "© The Author(s) 2020, published by Cambridge University Press. No CC BY licence identified. Reference only pending permission.",
+    "license_url": null,
+    "license_evidence": [
+      "The publisher copyright notice. HAL-03131222v1, first page, HAL Authorization."
+    ],
+    "fig": "1",
+    "credit": "For visual reference only. Extract from F. Plante, J. Dandois, S. Beneddine, É. Laurendeau & D. Sipp, J. Fluid Mech. 908, A16 (2021), Fig. 1, HAL-03131222v1, PDF page 6. https://doi.org/10.1017/jfm.2020.848. © 2020 The Authors. Annotations omitted. Reuse permission has not been established.",
+    "note": "Spanwise-periodic swept wing segment, not a physical wing root. Seven original black vector paths, including the construction section and dashed underside, extracted directly from the author PDF by selecting the original drawing commands. All path coordinates, dash arrays, line widths and colours were checked against the original. No re-tracing or drawing.",
+    "retained_original_stream_lines": [
+      [
+        7,
+        13
+      ],
+      [
+        32,
+        38
+      ],
+      [
+        85,
+        91
+      ],
+      [
+        105,
+        107
+      ],
+      [
+        208,
+        213
+      ],
+      [
+        220,
+        222
+      ]
+    ],
+    "source": "source.pdf",
+    "source_sha256": "449577e6e07acb0e2a03da21bc0a41a7c2187601dc7e5e7de600614240eda09c",
+    "page": 6,
+    "rect": [
+      220,
+      92,
+      419,
+      264
+    ],
+    "rect_units": "pt from top left of source PDF page",
+    "pdf": "wing.pdf",
+    "png": "wing.png"
+  },
+  "B5": {
+    "title": "Structural and Aeroelastic Studies of Wing Model with Metal Additive Manufacturing for Transonic Wind Tunnel Test by NACA 0008 Example",
+    "authors": [
+      "Natsuki Tsushima",
+      "Kenichi Saitoh",
+      "Hitoshi Arizono",
+      "Kazuyuki Nakakita"
+    ],
+    "journal": "Aerospace 8, 200 (2021)",
+    "doi": "10.3390/aerospace8080200",
+    "url": "https://www.mdpi.com/2226-4310/8/8/200",
+    "pdf_url": "https://mdpi-res.com/d_attachment/aerospace/aerospace-08-00200/article_deploy/aerospace-08-00200.pdf",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": [
+      "Published source.pdf, p. 1. Fig. 4 depicts the authors’ finite element model. No separate credit in the caption."
+    ],
+    "fig": "4",
+    "credit": "Cropped from N. Tsushima, K. Saitoh, H. Arizono & K. Nakakita, Aerospace 8, 200 (2021), Fig. 4. https://doi.org/10.3390/aerospace8080200. © 2021 The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Exterior axes and software mark omitted.",
+    "note": "Original finite element mesh in blue, with a visible dark root section. This is the authors’ structural model, not a CFD grid or the geometry of another study. Source image 643 × 421 px. Only the white margins are clipped to omit the axes and software mark. No transformation, redrawing or colour change.",
+    "clip_local_pt": [
+      [
+        0,
+        0
+      ],
+      [
+        142,
+        0
+      ],
+      [
+        142,
+        88
+      ],
+      [
+        45,
+        88
+      ],
+      [
+        21,
+        81
+      ],
+      [
+        0,
+        76
+      ]
+    ],
+    "source": "source.pdf",
+    "source_sha256": "5a25782caa510616f09d9f40fa7d780672e1a2ca233beb42489990bdb762cf28",
+    "page": 5,
+    "rect": [
+      178,
+      229,
+      320,
+      317
+    ],
+    "rect_units": "pt from top left of source PDF page",
+    "pdf": "wing.pdf",
+    "png": "wing.png"
+  },
+  "P14": {
+    "title": "Toward agentic AI co-practitioners in dermatology",
+    "authors": [
+      "Siyuan Yan",
+      "Victoria Mar",
+      "Harald Kittler",
+      "Zongyuan Ge"
+    ],
+    "doi": "10.1016/j.xcrm.2026.103171",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13811292/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": 5,
+    "fig": "Fig. 2B, agentic AI",
+    "rect": [
+      138.37841796875,
+      222.34463500976562,
+      166.89041137695312,
+      250.85662841796875
+    ],
+    "credit": "Yan et al. Cell Reports Medicine 7, 103171 (2026), Fig. 2B, agentic AI. https://doi.org/10.1016/j.xcrm.2026.103171. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.",
+    "note": "黑色 AI 芯片，原文用于表示生成初始方案的智能体。原生透明图元 118 × 118 像素，芯片内含 AI 二字。",
+    "journal": "Cell Reports Medicine 7, 103171 (2026)",
+    "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13811292.1/PMC13811292.1.pdf",
+    "source_file": "article.pdf",
+    "source_sha256": "c88089b66946cf0f4046c79f726d128cc01b49e88b83a9b66ec1da8d8d949806",
+    "page_on_paper": "5",
+    "license_page": 1,
+    "rect_units": "PDF points, top-left origin, [left, top, right, bottom], 1-based page.",
+    "modification": "Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.",
+    "rights_check": "CC BY 4.0 printed on p. 1. No separate icon credit or exclusion found in the captions or article. The licence identifies article-level terms. A separate provenance chain for the icon is not documented.",
+    "file": "ai.pdf",
+    "source_image_xref": 71,
+    "source_smask_xref": 70,
+    "native_pixels": [
+      118,
+      118
+    ]
+  },
+  "P15": {
+    "title": "Toward agentic AI co-practitioners in dermatology",
+    "authors": [
+      "Siyuan Yan",
+      "Victoria Mar",
+      "Harald Kittler",
+      "Zongyuan Ge"
+    ],
+    "doi": "10.1016/j.xcrm.2026.103171",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13811292/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": 3,
+    "fig": "Fig. 1B, specialized tools",
+    "rect": [
+      275.7137145996094,
+      303.3880310058594,
+      296.2974853515625,
+      323.9718017578125
+    ],
+    "credit": "Yan et al. Cell Reports Medicine 7, 103171 (2026), Fig. 1B, specialized tools. https://doi.org/10.1016/j.xcrm.2026.103171. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.",
+    "note": "无字黑色双齿轮，原文表示可调用的专用工具。原生透明图元 85 × 85 像素，适合小幅插图。",
+    "journal": "Cell Reports Medicine 7, 103171 (2026)",
+    "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13811292.1/PMC13811292.1.pdf",
+    "source_file": "article.pdf",
+    "source_sha256": "c88089b66946cf0f4046c79f726d128cc01b49e88b83a9b66ec1da8d8d949806",
+    "page_on_paper": "3",
+    "license_page": 1,
+    "rect_units": "PDF points, top-left origin, [left, top, right, bottom], 1-based page.",
+    "modification": "Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.",
+    "rights_check": "CC BY 4.0 printed on p. 1. No separate icon credit or exclusion found in the captions or article. The licence identifies article-level terms. A separate provenance chain for the icon is not documented.",
+    "file": "tool.pdf",
+    "source_image_xref": 21,
+    "source_smask_xref": 20,
+    "native_pixels": [
+      85,
+      85
+    ]
+  },
+  "P16": {
+    "title": "Toward agentic AI co-practitioners in dermatology",
+    "authors": [
+      "Siyuan Yan",
+      "Victoria Mar",
+      "Harald Kittler",
+      "Zongyuan Ge"
+    ],
+    "doi": "10.1016/j.xcrm.2026.103171",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13811292/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": 5,
+    "fig": "Fig. 2B, local memory",
+    "rect": [
+      368.2024230957031,
+      308.16864013671875,
+      397.2904357910156,
+      338.1206359863281
+    ],
+    "credit": "Yan et al. Cell Reports Medicine 7, 103171 (2026), Fig. 2B, local memory. https://doi.org/10.1016/j.xcrm.2026.103171. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.",
+    "note": "无字黑色本地记忆图元，原文用于表示存储复核后的处置决定和经验规则。",
+    "journal": "Cell Reports Medicine 7, 103171 (2026)",
+    "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13811292.1/PMC13811292.1.pdf",
+    "source_file": "article.pdf",
+    "source_sha256": "c88089b66946cf0f4046c79f726d128cc01b49e88b83a9b66ec1da8d8d949806",
+    "page_on_paper": "5",
+    "license_page": 1,
+    "rect_units": "PDF points, top-left origin, [left, top, right, bottom], 1-based page.",
+    "modification": "Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.",
+    "rights_check": "CC BY 4.0 printed on p. 1. No separate icon credit or exclusion found in the captions or article. The licence identifies article-level terms. A separate provenance chain for the icon is not documented.",
+    "file": "local-memory.pdf",
+    "source_image_xref": 64,
+    "source_smask_xref": 63,
+    "native_pixels": [
+      121,
+      125
+    ]
+  },
+  "P17": {
+    "title": "Toward agentic AI co-practitioners in dermatology",
+    "authors": [
+      "Siyuan Yan",
+      "Victoria Mar",
+      "Harald Kittler",
+      "Zongyuan Ge"
+    ],
+    "doi": "10.1016/j.xcrm.2026.103171",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13811292/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": 5,
+    "fig": "Fig. 2B, calibration",
+    "rect": [
+      136.9384307861328,
+      308.88861083984375,
+      166.17042541503906,
+      338.6966247558594
+    ],
+    "credit": "Yan et al. Cell Reports Medicine 7, 103171 (2026), Fig. 2B, calibration. https://doi.org/10.1016/j.xcrm.2026.103171. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.",
+    "note": "无字黑色校准图元，原文用于表示依据已审阅规则进行调整，不能据此表示独立审核。",
+    "journal": "Cell Reports Medicine 7, 103171 (2026)",
+    "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13811292.1/PMC13811292.1.pdf",
+    "source_file": "article.pdf",
+    "source_sha256": "c88089b66946cf0f4046c79f726d128cc01b49e88b83a9b66ec1da8d8d949806",
+    "page_on_paper": "5",
+    "license_page": 1,
+    "rect_units": "PDF points, top-left origin, [left, top, right, bottom], 1-based page.",
+    "modification": "Isolated the original embedded image and its transparency mask, preserving colour and aspect ratio.",
+    "rights_check": "CC BY 4.0 printed on p. 1. No separate icon credit or exclusion found in the captions or article. The licence identifies article-level terms. A separate provenance chain for the icon is not documented.",
+    "file": "calibration.pdf",
+    "source_image_xref": 66,
+    "source_smask_xref": 65,
+    "native_pixels": [
+      122,
+      124
+    ]
+  },
+  "F8": {
+    "title": "Resolvent-based estimation and control of a laminar airfoil wake",
+    "authors": [
+      "Junoh Jung",
+      "Rutvij Bhagwat",
+      "Aaron Towne"
+    ],
+    "doi": "10.1017/jfm.2025.10423",
+    "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/resolventbased-estimation-and-control-of-a-laminar-airfoil-wake/35280AB0E35213088248787DDA5D58BC",
+    "journal": "Journal of Fluid Mechanics",
+    "year": 2025,
+    "volume": "1016",
+    "article": "A41",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_pdf_url": "https://arxiv.org/pdf/2412.19386v1",
+    "source_license_page": "https://arxiv.org/abs/2412.19386v1",
+    "version": "Author manuscript, arXiv:2412.19386v1, 27 December 2024",
+    "page": 5,
+    "published_page": 5,
+    "fig": "2(a)",
+    "credit": "J. Jung, R. Bhagwat & A. Towne, J. Fluid Mech. 1016, A41 (2025), Fig. 2(a), doi:10.1017/jfm.2025.10423. Source image extracted and cropped from arXiv:2412.19386v1. © The Authors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "original_sha256": "3ea88efb5d36a5d9c32154d4ef789bdeff0451925df40b713c0658ef865348bc",
+    "rect": [
+      91.5,
+      81.0,
+      285.5,
+      275.0
+    ],
+    "rect_units": "PDF points from top-left page origin.",
+    "size": [
+      1164,
+      1164
+    ],
+    "original_pdf": "../original.pdf",
+    "note": "A direct crop of Fig. 2(a) without the letter label. Red callout and connecting lines are retained from the original. PDF preserves the native embedded images and vector annotations. PNG is a 432 dpi preview."
+  }
+}

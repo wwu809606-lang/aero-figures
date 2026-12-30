@@ -1,0 +1,18 @@
+J-09I  ·  翼型优化的箱线与离群点
+仅参考 · 原文数据
+IEEE Transactions on Cybernetics  ·  2023  ·  Fig. 9(c)  ·  PDF 第 12 页
+作者稿 arXiv 2501.13337，稿题写作 Multi-Form  ·  上一轮原始裁页
+https://arxiv.org/pdf/2501.13337#page=12
+
+蓝色空心箱、黑色须线、红色中位线和独立的十字标记，紧凑横排七种方法。
+只取亚声速算例的分布面板，箱须定义需查原文。
+
+
+论文与图源
+Figure excerpt, Fig. 9(c), Zhendong Guo, Haitao Liu, Yew-Soon Ong, Xinghua Qu, Yuzhe Zhang, Jianmin Zheng. Generative Multiform Bayesian Optimization. IEEE Transactions on Cybernetics (2023). https://doi.org/10.1109/tcyb.2022.3165044.
+该版本复用许可未核实
+
+
+仅为本地学习参考。研究数据归原作者，不能作为本项目结果。
+图号、局部位置和页码按所列版本。早期图元的分离方式详见上方出处说明。
+SHA-256  4353bc46f550a30e4e41c345e7d2c219ea9751a29ac415eb58cd9e84373b655a

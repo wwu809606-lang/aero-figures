@@ -1,0 +1,17 @@
+05D　NACA 0012 跨声速尾迹的瞬时涡量
+论文原例　·　选区涉及位图，放大受原像素限制
+翼型的黑色细边把白色实体和浅色涡带分开，深浅两条涡带从尾缘起伏到远处。
+马赫数 0.85，Re = 2000。原图注用弦长和来流声速归一化展向涡量，蓝色和白色分别代表正负值。
+
+Yoimi Kojima, Chi-An Yeh, Kunihiko Taira, Masaharu Kameda
+Resolvent analysis on the origin of two-dimensional transonic buffet
+Journal of Fluid Mechanics (2020)
+https://doi.org/10.1017/jfm.2019.992
+来源版本　作者稿 arXiv 2103.12920v1
+版本位置　PDF 第 5 页，图 2(a)
+https://arxiv.org/pdf/2103.12920v1#page=5
+许可记录　未核实
+
+保留原图文字、颜色和比例，仅截取所列图或局部。PNG 由同份 PDF 渲染。适用范围以原文、第三方署名和所列版本为准。涉及结果的图仅供阅读原研究。
+
+此项未按开放署名组件发放，保留作个人查阅。
