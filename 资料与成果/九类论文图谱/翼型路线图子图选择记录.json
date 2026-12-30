@@ -1,0 +1,57 @@
+{
+  "human": {
+    "kind": "geometry",
+    "source": "inputs/profile0.dat",
+    "object": "CST input sections",
+    "difference": "Distinct shapes enter one design workflow",
+    "mark": "Three section outlines feed the CFD and force-check path",
+    "anchor": "CST shape identity retained with lift and drag",
+    "loss": "Without the sections the origin of the checks is unclear."
+  },
+  "skills": {
+    "kind": "mapping",
+    "source": "inputs/skills.md",
+    "object": "Geometry-linked records",
+    "difference": "Different rows preserve the same two output channels",
+    "mark": "A section, a disc and a diamond occupy each row",
+    "anchor": "Row binds section to its own two force labels",
+    "loss": "Without rows, swapped records look like valid model inputs."
+  },
+  "audit": {
+    "kind": "operation",
+    "source": "inputs/study.txt",
+    "object": "Mesh check and independent sampling defect",
+    "difference": "Blocked versus bypassed path. Required versus shortened sample window.",
+    "mark": "A bar blocks the path, a dashed detour reaches the solver. A repeated prefix occupies three of ten slots.",
+    "anchor": "Same solver port. The three audit arms receive the same faulty window.",
+    "loss": "Without a detour the failure is opaque. Without repeated prefixes the input may vary between audits."
+  },
+  "screen": {
+    "kind": "mapping",
+    "source": "inputs/study.txt",
+    "object": "Surrogate output assignment",
+    "difference": "Correct and reversed outputs with and without Skills",
+    "mark": "Straight and crossed paths between circles and diamonds",
+    "anchor": "Same model and cases for the two groups",
+    "loss": "A channel reversal could look like a change of model."
+  },
+  "run": {
+    "kind": "configuration",
+    "source": "inputs/study.txt",
+    "object": "CFD setup, admissible shapes and matched reference",
+    "difference": "Verification precedes local search and a paired solve",
+    "mark": "Cell edges at the trailing edge, dashed neighbourhoods and a reference section",
+    "anchor": "Reference and candidate share incidence and Reynolds number",
+    "loss": "Search bounds and independent verification would collapse into one optimization claim."
+  },
+  "criteria": {
+    "kind": "criterion",
+    "source": "inputs/study.txt",
+    "object": "Three evaluation criteria",
+    "difference": "Detection, screening and performance have distinct endpoints",
+    "mark": "Vertical alignment and one termination arrow per branch",
+    "anchor": "Left defect evidence, centre screening decision, right paired difference",
+    "loss": "A screening verdict might be read as a performance result.",
+    "supported_by": "audit"
+  }
+}

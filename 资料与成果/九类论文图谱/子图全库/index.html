@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>子图选材 · 九类论文图谱</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:26px 4vw 6vh;max-width:1580px;color:#172933;background:#fafafa;font:16px/1.65 system-ui,sans-serif}
+h1,h2,h3,p{margin:0 0 .6em}h1{letter-spacing:-1px;font-size:clamp(28px,3.5vw,40px)}h2{font-size:22px;line-height:1.4}h3{font-size:17px}a{color:#005f76;text-underline-offset:4px}small,.meta,summary{font-size:14px;color:#526472}summary,button{cursor:pointer}nav,header,.flex,footer{display:flex;flex-wrap:wrap;align-items:center;gap:7px 12px}header,footer{justify-content:space-between}header{border-bottom:1px solid #acb8be;padding-bottom:12px;margin-bottom:17px}a,button,input,select{font:inherit}button,input,select{border:1px solid #c0cace;border-radius:4px;background:white;color:inherit;padding:7px 11px}button:hover,.chosen{background:#10485e;color:white;border-color:#10485e}button:disabled{opacity:.38;pointer-events:none}nav{margin:18px 0}main{display:grid;grid-template-columns:282px 1fr;gap:24px}aside button{display:flex;justify-content:space-between;width:100%;text-align:left;gap:8px;border:0;border-bottom:1px solid #dfe5e6;border-radius:0;font-size:15px;padding:10px}aside button span:last-child{font-variant-numeric:tabular-nums}aside small{display:block;margin:12px 0}
+#guide{background:#fff;border-left:3px solid #126581;padding:14px 19px;margin-bottom:16px}#guide p{margin:0}#q{flex:1;min-width:150px}#bar{margin:12px 0}#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(295px,100%),1fr));gap:14px}.item{background:white;cursor:pointer;border:1px solid #d9dfe2;padding:13px;min-width:0}.item:hover{border-color:#007593}.item img{object-fit:contain;width:100%;height:180px;display:block;margin-bottom:10px}.item h3{margin:.25em 0}.clamp{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.badge{color:#983900;font-size:14px}.links{display:flex;flex-wrap:wrap;gap:15px}footer{margin-top:18px}dialog{width:min(1350px,96vw);max-width:96vw;max-height:94vh;border:0;border-radius:5px;padding:24px;color:inherit}dialog::backdrop{background:#162530b8}#body{display:grid;grid-template-columns:1.05fr 1fr;gap:22px}#body img{width:100%;object-fit:contain;max-height:72vh}#body article{overflow-wrap:anywhere}mark{background:#ffe097;font-weight:600}#body .meta{margin-bottom:12px}#body strong{color:#863500}#body a{display:inline-block}#cap{font:16px/1.6 Georgia,serif}details{max-width:1020px}details p{margin:8px 0}#dhead{position:sticky;top:-24px;padding:14px 0;background:white}#topic{max-width:190px}
+@media(max-width:880px){main,#body{grid-template-columns:1fr}aside button{width:auto;display:inline-flex;margin:2px;font-size:14px;padding:6px}dialog{padding:14px}#dhead{top:-14px}#cards{grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}}
+</style>
+<header><strong>科研绘图　/　子图选材</strong><div class="links"><a href="../index.html">九类图库</a><a href="子图选材总结.md">选材总结</a><a href="逐图分析.csv" download>逐图记录 CSV</a><a href="子图图注分段.csv" download>图注分段 CSV</a><a href="../子图怎么选.html">27 幅精读</a></div></header>
+<h1>每一幅子图解决什么问题</h1><p>9 类　·　4,500 张候选图　·　2,772 个 DOI　　选择一类，再按读者需要辨认的差异筛选。</p>
+<details><summary>分析范围与阅读方法</summary><p>逐格看缩略图，按最主要的一种内容关系归类。每类 500 张，原始类别保留。字母、方位和主题词由图注自动提取，仅供定位，图注可能截断或误匹配。一个字母可能多次出现，未识别字母也可能有多个功能区。例图另核对过图注。1,563 张图的图注可按连续字母初步分段，共 6,213 段，供按字母定位。分段数量不等于实际子图数。未逐张核实全文及每个数值。点击缩略图查看原图、来源和对应图注。</p><p>图数反映这批候选的构成，不能代表期刊偏好。不同 DOI 仍可能复用图件。跨学科、无法辨别和含结果的案例需按实际任务取舍。选材建议是本项目的迁移判断。</p></details>
+<nav id="nav"></nav><main><aside><h3>主要内容关系 <small style="display:inline">　图数</small></h3><div id="roles"></div><small>一图一个主标签。点击某个关系查看适用条件。数字不表示质量或推荐顺序。</small></aside>
+<section><div id="guide"></div><div class="flex"><input type="search" id="q" placeholder="按题名、图注、DOI 或序号查找"><select id="topic"></select><select id="cue"><option value="">全部定位方式</option><option>字母线索</option><option>方位线索</option><option>整体观察</option></select><label><input type="checkbox" id="ex">仅例图</label><label><input type="checkbox" id="parts">有图注分段</label><button id="reset">重置</button></div>
+<div id="bar" class="flex"></div><div id="cards"></div><footer><button id="prev">← 上一页</button><span id="page"></span><button id="next">下一页 →</button></footer></section></main>
+<dialog id="modal"><header id="dhead"><strong id="position"></strong><div class="flex"><button id="back">← 上张</button><button id="forward">下张 →</button><button id="close">关闭</button></div></header><div id="body"></div></dialog>
+<script src="子图记录.js"></script><script>
+const $=id=>document.getElementById(id),e=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+let family='roadmap',role='',list=[],p=0,ix=0;const size=12;
+const thumb=r=>'../预览/'+r.f+'/'+String(r.n).padStart(3,'0')+'.jpg';
+const label=r=>catalog[r.f].roles[r.k],num=r=>catalog[r.f].name+' · '+String(r.n).padStart(3,'0');
+$('topic').innerHTML='<option value="">全部图注主题</option>'+[...new Set(records.flatMap(r=>r.terms))].sort((a,b)=>a.localeCompare(b,'zh-CN')).map(t=>'<option>'+e(t)+'</option>').join('');
+function reset(){role='';$('q').value=$('topic').value=$('cue').value='';$('ex').checked=$('parts').checked=false;render()}
+function render(page=0){
+ p=page;let f=catalog[family],v=f.roles[role],q=$('q').value.trim().toLowerCase();
+ $('nav').innerHTML=Object.entries(catalog).map(([k,t])=>'<button data-f="'+k+'" class="'+(k===family?'chosen':'')+'">'+t.name+'</button>').join('');
+ $('roles').innerHTML=[['',{zh:'全部关系',count:500}],...Object.entries(f.roles).sort((a,b)=>b[1].count-a[1].count)].filter(([k,o])=>o.count).map(([k,o])=>'<button class="'+(k===role?'chosen':'')+'" data-k="'+k+'"><span>'+e(o.zh)+'</span><span>'+o.count+'</span></button>').join('');
+ $('guide').innerHTML='<h2>'+e(v?v.zh:f.headline)+'</h2><p>'+e(v?v.advice:f.advice)+'</p>';
+ list=records.filter(r=>r.f===family&&(!role||r.k===role)&&(!$('ex').checked||r.ex)&&(!$('parts').checked||r.views.length)&&(!$('topic').value||r.terms.includes($('topic').value))&&(!$('cue').value||r.method===$('cue').value)&&(!q||(/^\d{1,3}$/.test(q)?r.n===+q:[r.title,r.journal,r.cap,r.doi,r.fig,r.terms.join(' '),label(r).zh].join(' ').toLowerCase().includes(q))));
+ const pages=Math.ceil(list.length/size);
+ $('bar').innerHTML='<span class="meta">'+list.length+' 张　·　'+new Set(list.map(r=>r.doi)).size+' 个 DOI　·　'+list.filter(r=>r.ex).length+' 张例图</span>';
+ $('cards').innerHTML=list.slice(p*size,(p+1)*size).map((r,j)=>'<article tabindex="0" class="item" data-i="'+(p*size+j)+'"><img src="'+thumb(r)+'" alt="'+e(r.fig)+'"><div class="meta">'+r.n+'　'+e(r.fig)+' · '+e(r.year)+'　'+r.method+(r.ex?'　<span class="badge">例图</span>':'')+'</div><h3>'+e(label(r).zh)+'</h3><div class="clamp meta" title="'+e(r.title)+'">'+e(r.title)+'</div><div class="clamp meta">'+e(r.terms.slice(0,3).join(' · ')||r.journal)+'</div></article>').join('')||'<p>当前条件没有匹配项。可更换关键词或重置筛选。</p>';
+ $('page').textContent=pages?(p+1)+' / '+pages:'—';$('prev').disabled=!p;$('next').disabled=p+1>=pages;
+}
+function show(i){
+ ix=i;const r=list[i],v=label(r);if(!r)return;
+ const splits=r.views.length?'<details open><summary>图注分段 · 自动提取，需对照原图</summary>'+r.views.map(([a,b,t])=>'<p><b>('+e(a)+')</b>　'+e(b)+(t.length?'<br><small>'+e(t.join(' · '))+'</small>':'')+'</p>').join('')+'</details>':'';
+ let out='',cur=0;for(let [k,a,b] of r.parts){out+=e(r.cap.slice(cur,a))+'<mark>'+e(r.cap.slice(a,b))+'</mark>';cur=b}out+=e(r.cap.slice(cur));
+ const path='../'+encodeURI(r.file);
+ $('position').textContent=num(r)+'　/　'+r.fig;
+ $('body').innerHTML='<div><a href="'+path+'" target="_blank"><img src="'+thumb(r)+'" alt="原图预览"></a><div class="links"><a target="_blank" href="'+path+'">放大原图 ↗</a><a target="_blank" href="https://doi.org/'+e(r.doi)+'">论文 DOI ↗</a>'+(/^https?:/.test(r.src)?'<a target="_blank" href="'+e(r.src)+'">图件来源 ↗</a>':'')+'</div><small>'+e(r.version)+'</small></div><article><h2>'+e(v.zh)+'</h2><p><strong>选材建议　</strong>'+e(v.advice)+'</p><p>'+e(r.title)+'</p><div class="meta">'+e(r.journal)+' · '+r.year+' · '+e(r.doi)+'</div>'+(r.note?'<p><strong>复核记录　</strong>'+e(r.note)+'</p>':'')+splits+'<h3>原图注 · '+r.method+'</h3><div class="meta">'+e(r.terms.join(' · '))+'</div><div id="cap">'+out+'</div><p class="meta">图注可能为节选。高亮只辅助定位，需对照原图核实。</p></article>';
+ $('back').disabled=!i;$('forward').disabled=i+1===list.length;
+ if(!$('modal').open)$('modal').showModal();$('modal').scrollTop=0;
+ history.replaceState(null,'','#'+family+'/'+r.n)
+}
+$('nav').onclick=x=>{if(x.target.dataset.f){family=x.target.dataset.f;reset()}};
+$('roles').onclick=x=>{let b=x.target.closest('button');if(b){role=b.dataset.k;render()}};
+$('q').oninput=$('topic').onchange=$('cue').onchange=$('ex').onchange=$('parts').onchange=()=>render();$('reset').onclick=reset;
+function pick(x){let a=x.target.closest('.item');if(a)show(+a.dataset.i)}
+$('cards').onclick=pick;$('cards').onkeydown=x=>{if(x.key==='Enter')pick(x)};
+function flip(n){render(n);$('bar').scrollIntoView({block:'start'})}
+$('next').onclick=()=>flip(p+1);$('prev').onclick=()=>flip(p-1);
+$('close').onclick=()=>$('modal').close();$('modal').onclose=()=>{history.replaceState(null,'','#'+family);if(Math.floor(ix/size)!==p)flip(Math.floor(ix/size))};
+$('back').onclick=()=>show(ix-1);$('forward').onclick=()=>show(ix+1);
+$('modal').onkeydown=x=>{if(x.key==='ArrowRight'&&!$('forward').disabled)show(ix+1);if(x.key==='ArrowLeft'&&ix)show(ix-1)};
+let [f,n]=location.hash.slice(1).split('/');if(Object.hasOwn(catalog,f))family=f;render();if(n>0&&n<=500&&Number.isInteger(+n))show(+n-1);
+</script></html>

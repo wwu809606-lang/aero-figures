@@ -1,0 +1,69 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>九类论文图谱</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f7f4;color:#101b25;font:15px/1.6 system-ui;margin:0 auto;padding:25px 3%;max-width:1590px}h1{font:700 30px/1.25 system-ui;margin:5px 0 10px}a{color:#005773;text-underline-offset:3px}nav,header,.bar,footer{display:flex;gap:9px;align-items:center;flex-wrap:wrap}header,footer{justify-content:space-between}nav{margin:16px 0 12px;gap:5px}button,select,input,textarea{background:white;border:1px solid #a9b4b8;border-radius:4px;color:inherit;padding:7px 10px;font:inherit}button,summary{cursor:pointer}button:hover{border-color:#005776;color:#005776}button.on{color:white;background:#124655;border-color:#124655}button:disabled{opacity:.45}small{font-size:13px;color:#465d6a}section,details{background:white;border:1px solid #cbd2d4;padding:12px 18px}section{border-top:3px solid #14546a}details{border-top:none}summary,strong{font-weight:650}p{margin:5px 0 7px}#obs,#style{display:grid;gap:22px;grid-template-columns:1fr 1fr}b{color:#044961}.bar{margin:18px 0 10px}.bar input{flex:1;min-width:170px}.bar select{max-width:290px}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(295px,100%),1fr));gap:15px}article{background:white;border:1px solid #cbd2d4;cursor:zoom-in;padding:12px;max-width:650px}article:hover{border-color:#006883}article img{width:100%;height:205px;object-fit:contain;margin-bottom:5px}article p{font:500 16px/1.35 Georgia,serif;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}article div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}footer{padding:16px 0}dialog{width:min(1550px,97vw);max-height:96vh;border:none;padding:18px}dialog::backdrop{background:#001324b0}.split{display:grid;grid-template-columns:minmax(0,2.8fr) minmax(250px,1fr);gap:18px}#art{height:78vh;overflow:auto}#art img,#art iframe{width:100%;height:100%;object-fit:contain;border:none}#art img{cursor:zoom-in}#art img.big{width:190%;height:auto;cursor:zoom-out}aside{max-height:77vh;overflow:auto;overflow-wrap:anywhere}h2{font:700 20px/1.26 Georgia,serif}#text{font:17px/1.52 Georgia,serif}form{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}textarea{display:block;width:100%;resize:vertical;font:14px/1.4 system-ui}#meta{color:#00556b;font-weight:600}#warn{color:#903e1d}#counter{margin-left:auto} @media(max-width:800px){.split,#obs,#style,form{grid-template-columns:1fr;gap:5px}#art{height:48vh}aside{max-height:30vh}body{padding:13px}.bar select{max-width:100%}}
+#tray{padding:5px 0 13px}article footer{padding:6px 0 0}article footer button{padding:1px 9px;font-size:13px}#duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}#duo iframe,#duo img{width:100%;height:66vh;object-fit:contain;border:0}#side{width:98vw}#duo a{display:block;font:16px/1.4 Georgia;margin:6px 0}
+</style>
+<header><div><small>航空与流体力学　/　科学绘图参考</small><h1>九类论文图谱</h1><div id="total"></div></div><div><a href="子图全库/index.html">子图选材 · 4500 张全库</a>　<a href="子图怎么选.html">27 幅精读</a>　<a href="对照阅读.html">18 张对照例图</a>　<a href="分组统计.md">分组统计</a>　<a href="九类信息与画法.md">九类归纳</a>　<a href="图号与来源.csv">来源明细 CSV</a>　<a href="../index.html">返回总目录</a></div></header>
+<nav id="tabs"></nav>
+<section><div id="meta"></div><div id="obs"></div><div id="style"></div><small id="stat"></small></section>
+<details><summary>对照本类的七刊子集、图注线索与样本来源</summary><p id="cross"></p><p id="subset"></p><p id="source"></p></details><details id="forms"><summary>绘图前填写　·　项目表单与 JSON 导出</summary><p id="fields"></p><p>通常由绘图助手填写。可切换图类对照，页面关闭后草稿不保留。证据文件每行一个，导出后并入绘图计划。</p><form id="entry"></form><div class="bar"><button id="export">导出当前表单</button><button id="ex">查看机翼路线图填写示例</button><small id="warn"></small></div><pre id="example" style="white-space:pre-wrap"></pre></details>
+<details><summary>取样与统计说明　·　候选图经过自动筛选与人工抽查</summary><div id="how"></div></details>
+<div class="bar" id="tools"><input type="search" id="search" placeholder="在本类搜索英文图注、题名、期刊或 DOI"><select id="journ"></select><button id="anchor">仅看两张例图</button><button id="clear">重置</button><span id="counter"></span><button id="back">上页</button><button id="more">下页</button></div>
+<div id="tray" hidden><button id="pair">并排对照</button>　<button id="drop">清空选择</button>　<span id="hint"></span></div><main id="grid"></main><footer><button id="prev">上一页</button><span id="bottom"></span><button id="next">下一页</button></footer>
+<dialog id="modal"><header><div><button id="left">← 上张</button> <button id="right">下张 →</button>　<span id="num"></span></div><div><a id="original" target="_blank">打开本地原图</a>　<a id="article" target="_blank" rel="noopener">原文定位</a>　<a id="doi" target="_blank" rel="noopener">DOI</a>　<button id="close">关闭 ×</button></div></header><div class="split"><div id="art"></div><aside><h2 id="title"></h2><p id="citation"></p><small id="detail"></small><p id="text"></p></aside></div></dialog>
+<dialog id="side"><header><b>双图对照　·　单击图名打开原图</b><button id="out">关闭 ×</button></header><div id="duo"></div></dialog><script src="figures.js"></script>
+<script>
+const $=id=>document.getElementById(id),put=(id,s)=>$(id).textContent=s,btn=(id,fn)=>$(id).onclick=fn,keys=Object.keys(DB.data),draft={}
+let f,o,page=0,j=0,sel=[],only=false
+put('total',DB.msg)
+for(const s of [DB.limits,DB.metrics,DB.intro,DB.flow.join(' · ')]){const p=document.createElement('p');p.textContent=s;$('how').append(p)}
+for(const k of keys){const b=document.createElement('button');b.id='tab_'+k;b.textContent=DB.data[k].name+'  500';b.onclick=()=>{location.hash=k};$('tabs').append(b)}
+function load(){
+ f=keys.includes(location.hash.slice(1))?location.hash.slice(1):keys[0];o=DB.data[f]
+ for(let k of keys)$('tab_'+k).classList.toggle('on',k===f)
+ for(let id of ['cross','subset','source'])put(id,o[id]);put('meta',o.summary);put('stat',o.stats)
+ $('obs').innerHTML='<p><b>例图观察　</b>'+o.obs+'</p><p><b>信息任务　</b>'+o.info+'</p>'
+ $('style').innerHTML='<p><b>选画法　</b>'+o.style+'</p><p><b>排除项　</b>'+o.omit+'</p>'
+ put('fields',o.fields.join('　/　'));$('entry').replaceChildren();$('ex').hidden=f!='roadmap';put('example','');put('warn','')
+ const s=o.schema,v=draft[f]??={family:f,reference:s.papers,observed_information:s.information,observed_style:s.style,project:{},visual_choices:'',omissions:'',evidence:[]}
+ function input(obj,k,name){let l=document.createElement('label'),t=document.createElement('textarea');t.rows=2;t.value=k=='evidence'?obj[k].join('\n'):obj[k]||'';t.oninput=()=>obj[k]=k=='evidence'?t.value.split('\n').map(x=>x.trim()).filter(Boolean):t.value;l.textContent=name;l.append(t);$('entry').append(l)}
+ input(v,'reference','既有参考论文与图号');input(v,'observed_information','原图表达的信息');input(v,'observed_style','原图的画法')
+ s.fields.forEach((k,i)=>{v.project[k]??='';input(v.project,k,o.fields[i])})
+ input(v,'visual_choices','本图视图、用色与排版');input(v,'omissions','省略内容与理由');input(v,'evidence','项目证据文件')
+ const list=$('journ');list.replaceChildren(new Option('所有期刊',''),new Option('航空、流体与计算七刊','core'))
+ for(let n of [...new Set(o.files.map(x=>x.journal))].sort())list.add(new Option(n,n));reset()
+}
+btn('export',()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({figure_form:draft[f]},null,2)],{type:'application/json'}));a.download=f+'-form.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);put('warn','已导出草稿，绘图时还需核验证据与必填项。')})
+btn('ex',()=>put('example',$('example').textContent?'':JSON.stringify(DB.ex,null,2)))
+function reset(){$('search').value='';$('journ').value='';only=false;filter()}
+function filter(){const q=$('search').value.trim().toLowerCase().split(/\s+/),m=$('journ').value;page=0;$('anchor').classList.toggle('on',only)
+ sel=o.files.filter(r=>(!only||r.anchor)&&(!m||(m=='core'?r.flow:r.journal==m))&&q.every(w=>[r.journal,r.doi,r.title,r.caption,r.fig,r.year].join(' ').toLowerCase().includes(w)));render()}
+const pins=new Set()
+function pinPair(r){
+ if(pins.has(r))pins.delete(r);else{if(pins.size===2)pins.delete(pins.values().next().value);pins.add(r)}
+ $('tray').hidden=!pins.size;$('pair').disabled=pins.size!==2
+ put('hint',pins.size===1?'再选一张，可跨图类对照。':'已选两张。继续选择会替换最早的一张。');render()
+}
+btn('drop',()=>{pins.clear();$('tray').hidden=true;render()})
+btn('out',()=>$('side').close())
+btn('pair',()=>{$('duo').replaceChildren();for(let r of pins){
+ let d=document.createElement('div'),l=document.createElement('a'),e=document.createElement(r.file.endsWith('.pdf')?'iframe':'img')
+ l.href=r.file;l.target='_blank';l.textContent=[r.journal,r.year,r.fig,r.title].join(' · ');e.src=r.file+'#view=Fit';d.append(l,e);$('duo').append(d)
+}$('side').showModal()})
+function render(){
+ let s=page*24;$('grid').replaceChildren()
+ sel.slice(s,s+24).forEach((r,i)=>{let card=document.createElement('article');card.tabIndex=0;card.innerHTML='<img loading="lazy"><div></div><p></p><small></small>';let [im,tag,t,meta]=card.children;im.src=r.img;im.alt=r.fig;tag.textContent=r.journal;t.textContent=r.title;meta.textContent=[r.year,r.fig,r.anchor?'归纳例图':'',r.flow?'七刊':''].filter(Boolean).join('  ·  ');const foot=document.createElement('footer'),pin=document.createElement('button');pin.textContent=pins.has(r)?'已选':'对照';pin.classList.toggle('on',pins.has(r));pin.onclick=e=>{e.stopPropagation();pinPair(r)};pin.onkeydown=e=>e.stopPropagation();foot.append(meta,pin);card.append(foot);card.onclick=()=>show(s+i);card.onkeydown=e=>{if(e.key=='Enter')card.click()};$('grid').append(card)})
+ for(let id of ['counter','bottom'])put(id,sel.length?(s+1)+'–'+Math.min(s+24,sel.length)+' / '+sel.length:'无匹配图件')
+ $('back').disabled=$('prev').disabled=!page;$('more').disabled=$('next').disabled=s+24>=sel.length
+}
+function show(idx){
+ if(idx<0||idx>=sel.length)return;j=idx;let r=sel[j],pdf=r.file.endsWith('.pdf'),el=document.createElement(pdf?'iframe':'img')
+ $('art').replaceChildren(el);el.src=r.file+(pdf?'#view=Fit':'');if(!pdf)el.onclick=()=>el.classList.toggle('big')
+ $('original').href=r.file;$('article').href=r.src;$('doi').href='https://doi.org/'+r.doi;put('title',r.title);put('citation',[r.journal,r.year,r.fig].join(' · '));put('detail',r.version+'  /  '+r.doi);put('text',r.caption);put('num',(j+1)+' / '+sel.length)
+ $('left').disabled=j==0;$('right').disabled=j==sel.length-1;if(!$('modal').open)$('modal').showModal();document.querySelector('aside').scrollTop=0;$('art').scrollTo(0,0)
+}
+for(let id of ['prev','back','more','next'])btn(id,()=>{page+=['prev','back'].includes(id)?-1:1;render();$('tools').scrollIntoView()})
+btn('clear',reset);btn('anchor',()=>{only=!only;filter()});btn('left',()=>show(j-1));btn('right',()=>show(j+1));btn('close',()=>$('modal').close())
+$('search').oninput=$('journ').onchange=filter;document.onkeydown=e=>{if($('modal').open){if(e.key=='ArrowLeft')show(j-1);if(e.key=='ArrowRight')show(j+1)}}
+window.onhashchange=load;load()
+</script></html>
